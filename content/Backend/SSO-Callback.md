@@ -4,6 +4,7 @@ publish: true
 date created: 2026-11-25
 tags:
   - backend
+  - Sah
 ---
 ## **What is an SSO Callback?**
 
@@ -73,3 +74,7 @@ The callback allows your application to:
 |Session|Maintains the user's authenticated state|
 
 **In simple terms:** An SSO callback is the endpoint where your application receives the response from an identity provider after a user attempts to log in. It allows your application to complete the authentication process.
+
+
+---
+[[Backend]]

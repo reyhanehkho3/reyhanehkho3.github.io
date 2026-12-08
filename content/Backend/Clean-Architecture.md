@@ -232,3 +232,7 @@ They are not competing approaches. They share many principles and can be combine
 Clean Architecture means organizing your application so that the most important part (business logic) doesn't depend on technical details (databases, frameworks, APIs).
 
 You should be able to change the database or framework without having to rewrite your business rules.
+
+
+---
+[[Backend]]
