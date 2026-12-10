@@ -1,10 +1,11 @@
 ---
 title: Product Owner
-publish:
+publish: true
 date created: 2026-08-27
 tags:
   - codeless
   - project-management
+  - product
 ---
 **Definition:** A Product Owner is the person responsible for **maximizing the value of a product** and deciding what the development team should prioritize.  
 They manage and prioritize the Product Backlog based on customer and business needs.
@@ -17,5 +18,5 @@ They manage and prioritize the Product Backlog based on customer and business ne
 
 
 ---
-[[Project-Management]]
+[[Product]]
 [[My-Journey-In-Codeless]]
