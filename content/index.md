@@ -14,6 +14,7 @@ _Some notes are still on progress and might be empty._
 - [[Kotlin]]: This one's cute.
 - [[Latex]]: I mostly use it in my Markdown files. But I like its syntax.
 - [[Algorithm]]: Discussing algorithms and how to improve them. Also chapters from Neapolitan.
+- [[Programming-Languages]]: Dive into how the programming languages are made.
 - [[Data-Structure]]: I like them I guess.
 - [[Database]]: SQL and related information.
 - [[DevOps]]: the concepts and tools of DevOps.
