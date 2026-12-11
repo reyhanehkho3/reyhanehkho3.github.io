@@ -63,4 +63,4 @@ So for Knapsack problem we had several solutions:
 - I watched Abdul Bari for this.
 
 ---
-[[Algorithm/Neapolitan/List|List]]
+[[Neapolitan|Neapolitan]]

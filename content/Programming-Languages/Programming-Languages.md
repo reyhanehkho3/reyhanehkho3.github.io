@@ -80,6 +80,3 @@ This is a Uni course and I'm gonna leave my notes here.
 
 این مدل‌ها ممکنه برای حل بعضی مسائل مناسب‌تر از روش‌های معمول برنامه‌نویسی باشن.
 
-
----
-[[index]]

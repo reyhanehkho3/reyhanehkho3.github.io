@@ -11,7 +11,7 @@ date created: 2026-05-29
 - [[Selection-Sort]]
 
 ## Neapolitan
-- [[Algorithm/Neapolitan/List|List]]
+- [[Neapolitan|Neapolitan]]
 - [[Algorithm/Neapolitan/Algorithms-Efficiency-Analysis-and-Order|Algorithms: Efficiency, Analysis, and Order]]
 - [[Algorithm/Neapolitan/Divide-and-Conquer|Divide and Conquer]]
 - [[Algorithm/Neapolitan/Dynamic-Programming|Dynamic Programming]]
@@ -20,7 +20,7 @@ date created: 2026-05-29
 - [[Algorithm/Neapolitan/Branch-and-Bound|Branch and Bound]]
 
 ## CLRS
-- [[Algorithm/CLRS/List|List]]
+- [[CLRS|CLRS]]
 - [[Algorithm/CLRS/Characterizing-Running-Times|Characterizing Running Times]]
 - [[Algorithm/CLRS/Strassen’s-algorithm-for-matrix-multiplication|Strassen's Algorithm for Matrix Multiplication]]
 - [[Algorithm/CLRS/Matrix-chain-multiplication|Matrix Chain Multiplication]]

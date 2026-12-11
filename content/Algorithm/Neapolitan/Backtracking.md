@@ -67,4 +67,4 @@ date created: 2026-06-19
 
 
 ---
-[[Algorithm/Neapolitan/List|List]]
+[[Neapolitan|Neapolitan]]

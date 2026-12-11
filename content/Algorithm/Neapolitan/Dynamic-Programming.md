@@ -84,4 +84,4 @@ and in general for $i \ne 1$ abd $v_i$ not in A,
 
 
 ---
-[[Algorithm/Neapolitan/List|List]]
+[[Neapolitan|Neapolitan]]

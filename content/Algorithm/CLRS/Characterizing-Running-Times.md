@@ -26,4 +26,4 @@ some math shit.
 
 
 ---
-[[Algorithm/CLRS/List|List]]
+[[CLRS|CLRS]]

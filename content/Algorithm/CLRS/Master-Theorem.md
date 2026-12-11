@@ -10,4 +10,4 @@ date created: 2026-07-05
 ![[mastert-pic5.png]]
 
 ---
-[[Algorithm/CLRS/List|List]]
+[[CLRS|CLRS]]

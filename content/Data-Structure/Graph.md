@@ -24,4 +24,4 @@ Based on #Neapolitan.
 
 ---
 [[Data-Structure]]
-[[Algorithm/Neapolitan/List|List]]
+[[Neapolitan|Neapolitan]]

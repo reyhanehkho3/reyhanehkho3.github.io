@@ -40,4 +40,4 @@ If possible, we should avoid divide-and-conquer in the following two cases:
 - Sometimes, on the other hand, a problem requires exponentiality, and in such a case there is no reason to avoid the simple divide-and-conquer solution.
 
 ---
-[[Algorithm/Neapolitan/List|List]]
+[[Neapolitan|Neapolitan]]

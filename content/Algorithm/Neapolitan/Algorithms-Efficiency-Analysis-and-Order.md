@@ -123,4 +123,4 @@ $$g(n) \geq e \times f(n)$$
 
 
 ---
-[[Algorithm/Neapolitan/List|List]]
+[[Neapolitan|Neapolitan]]
