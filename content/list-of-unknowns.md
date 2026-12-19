@@ -79,7 +79,7 @@ The frontend is the application the user interacts with.
 
 - Browser storage
 
-- Cookies
+- [[Backend/Cookie|Cookies]]
 
 - CORS
 
@@ -145,7 +145,7 @@ This is the **communication protocol** between frontend and backend.
 
 - Header
 
-- Cookie
+- [[Backend/Cookie|Cookie]]
 
 - Authorization header
 
@@ -209,7 +209,7 @@ Learn these first:
 - [[HTTP-HTTPS-SSL|TLS]]
 
     
-- Connection pooling
+- [[Backend/Pool|Connection pooling]]
     
 
 ---
@@ -253,7 +253,7 @@ This is the **interface/contract** that the backend exposes.
 - [[Database/CRUD-Methods|CRUD]]
 
     
-- Statelessness
+- [[Backend/Stateless&Stateful|Statelessness]]
     
 - Resource representation
     
@@ -303,7 +303,7 @@ DELETE /users/42
 - [[Rate-Limiting|Rate limiting]]
 
     
-- Pagination
+- [[Backend/Keyset-pagination|Pagination]]
     
 - Filtering
     
@@ -320,7 +320,7 @@ This is where your application actually **processes requests and makes decisions
 
 ### Core
 
-- Backend
+- [[Backend/Backend|Backend]]
     
 - Server
     
@@ -460,7 +460,7 @@ Learn:
     
 - Invariant
     
-- State
+- [[Frontend/State|State]]
     
 - State transition
     
@@ -556,7 +556,7 @@ Learn:
     
 - Dependency
     
-- Dependency injection
+- [[Backend/Dependency-Injection|Dependency injection]]
     
 
 For example:
@@ -584,7 +584,7 @@ This is where persistent data lives.
     
 - Database server
     
-- Database connection
+- [[Database/Connection|Database connection]]
     
 - Table
     
@@ -600,7 +600,7 @@ This is where persistent data lives.
     
 - Constraint
     
-- Index
+- [[Database/Index|Index]]
 
     
 - Query
@@ -644,7 +644,7 @@ Since you're using PostgreSQL:
 - [[Database/Atomic-Transaction|Transaction]]
 
     
-- Connection pool
+- [[Backend/Pool|Connection pool]]
     
 - [[Python/Migration|Migration]]
 
@@ -810,7 +810,7 @@ Learn:
 - Role
 
     
-- RBAC
+- [[Backend/RBAC|RBAC]]
     
 - ABAC
     
@@ -977,7 +977,7 @@ Learn:
 - [[Database/Isolation-Level|Isolation level]]
 
     
-- Lock
+- [[Database/Lock|Lock]]
     
 - [[Database/Race-Condition|Race condition]]
 
@@ -1021,9 +1021,9 @@ Learn these gradually:
     
 - CORS
     
-- CSRF
+- [[Backend/CSRF|CSRF]]
     
-- XSS
+- [[Backend/XSS|XSS]]
     
 - SQL injection
     
@@ -1064,7 +1064,7 @@ Learn these gradually:
     
 - SameSite
     
-- Domain
+- [[Backend/Domain|Domain]]
     
 - Path
     
@@ -1187,7 +1187,7 @@ Learn:
     
 - Circuit breaker
     
-- Failover
+- [[Database/Failover|Failover]]
     
 - Health check
     
@@ -1196,7 +1196,7 @@ Learn:
 - [[Database/Idempotency|Idempotency]]
 
     
-- Fault tolerance
+- [[Backend/Fault-Tolerance|Fault tolerance]]
     
 - [[Availability|Availability]]
 
@@ -1237,7 +1237,7 @@ Learn:
 - [[Trace|Tracing]]
 
     
-- Monitoring
+- [[Database/Monitoring|Monitoring]]
     
 - [[Observability|Observability]]
 
@@ -1301,15 +1301,15 @@ Tools:
     
 - Stub
     
-- Fixture
+- [[Backend/Fixture|Fixture]]
     
 - Test database
     
-- Integration test
+- [[Backend/Integration-Test|Integration test]]
     
-- End-to-end test
+- [[Backend/End-to-End-Test|End-to-end test]]
     
-- Regression test
+- [[Backend/Regression-Test|Regression test]]
     
 
 ---
@@ -1330,15 +1330,15 @@ Later, learn:
     
 - Load
     
-- Load testing
+- [[Backend/Load-Test|Load testing]]
     
-- Connection pooling
+- [[Backend/Pool|Connection pooling]]
     
-- Database indexing
+- [[Database/Index|Database indexing]]
     
 - N+1 query problem
     
-- Pagination
+- [[Backend/Keyset-pagination|Pagination]]
     
 - Caching
     
@@ -1385,16 +1385,16 @@ Database
 - [[Monolithic-Architecture|Monolith]]
 
     
-- Modular monolith
+- [[Backend/Modular-Architecture|Modular monolith]]
     
 - [[Microservice-Architecture|Microservices]]
 
     
-- Event-driven architecture
+- [[Backend/Event-driven-architecture|Event-driven architecture]]
     
-- Hexagonal architecture
+- [[Backend/Hexagonal-Architecture|Hexagonal architecture]]
     
-- Clean architecture
+- [[Backend/Clean-Architecture|Clean architecture]]
     
 - [[MVC|MVC]]
 
