@@ -1,17 +1,10 @@
-# Quartz v4
+# reyhan base
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+Personal knowledge base and learning notes published at [reyhanehkho3.github.io](https://reyhanehkho3.github.io/), built with [Quartz v4](https://quartz.jzhao.xyz/).
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+## License
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+This repository contains two separately licensed parts:
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
-
-## Sponsors
-
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+- **Website Content (`content/`):** © 2026 Reyhaneh Khosravi. **All rights reserved.** See [`content/LICENSE`](content/LICENSE) for details. You may read these notes for personal learning, but you may not republish, redistribute, or copy them into another website or repository without prior written permission.
+- **Quartz Framework (source code outside `content/`):** Licensed under the **MIT License** (`Copyright (c) 2021 jackyzha0`). See [`LICENSE.txt`](LICENSE.txt) for details.
