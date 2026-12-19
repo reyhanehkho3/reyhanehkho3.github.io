@@ -5,7 +5,6 @@ date created: 2026-08-28
 tags:
   - backend
 
-  - codeless
 
 ---
 **Definition:** Legacy code is existing software that is still used but relies on **older technologies, designs, or practices** and may be difficult to maintain.  

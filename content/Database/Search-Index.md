@@ -3,7 +3,6 @@ title: Search Index
 publish: true
 date created: 2026-09-06
 tags:
-  - codeless
   - database
 ---
 **Definition:** A search index is a specially organized data structure that makes it **fast to find information in a large collection of documents**, especially text.  

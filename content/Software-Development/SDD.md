@@ -4,7 +4,6 @@ publish: true
 date created: 2026-08-23
 tags:
   - software-development
-  - codeless
 ---
 **SDD (Service-Oriented Development)** is a **software architecture and design strategy** used to build massive, scalable enterprise systems.
 

@@ -3,7 +3,6 @@ title: SSD
 publish:
 date created: 2026-08-29
 tags:
-  - codeless
   - database
 ---
 **Definition:** **SSD = Solid-State Drive**, a storage device that stores data using flash memory rather than spinning magnetic disks.  

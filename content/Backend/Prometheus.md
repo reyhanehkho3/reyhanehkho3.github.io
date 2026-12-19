@@ -5,7 +5,6 @@ date created: 2026-09-11
 tags:
   - backend
 
-  - codeless
 
 ---
 **Prometheus** is a system for **collecting and storing metrics** from your applications and infrastructure.

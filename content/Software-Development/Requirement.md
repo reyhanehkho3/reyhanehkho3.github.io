@@ -4,7 +4,6 @@ publish: true
 date created: 2023-08-28
 tags:
   - software-development
-  - codeless
 ---
 **Definition:** A requirement describes **something the system must do or a condition it must satisfy**.  
 It defines what users, businesses, or other stakeholders expect from the software.

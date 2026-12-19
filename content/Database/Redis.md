@@ -4,7 +4,6 @@ publish: true
 date created: 2026-08-31
 tags:
   - database
-  - codeless
 ---
 **Definition:** **Redis** is a fast, in-memory **NoSQL data store** that stores data primarily in RAM using key-value structures; it can be used as a database, cache, message broker, and more.  
 Because data is kept in memory, Redis can provide very low-latency access, while it also supports persistence to disk when needed.

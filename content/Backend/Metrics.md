@@ -5,7 +5,6 @@ date created: 2026-08-27
 tags:
   - backend
 
-  - codeless
 
 ---
 **Definition:** Metrics are **numerical measurements collected from a system over time** to show its behavior or performance.  

@@ -7,7 +7,6 @@ tags:
 
   - log
 
-  - codeless
 
 ---
 An **audit log** is a record of **important actions performed in your system**.

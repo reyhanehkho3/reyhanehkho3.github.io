@@ -7,7 +7,6 @@ tags:
 
   - architecture
 
-  - codeless
 
 ---
 **MVC** stands for **Model–View–Controller**. It is a way to organize an application by separating responsibilities into three parts.

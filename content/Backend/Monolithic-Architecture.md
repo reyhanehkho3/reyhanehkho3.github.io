@@ -7,7 +7,6 @@ tags:
 
   - backend
 
-  - codeless
 
 ---
 **Definition:** The application is built as one deployable unit containing most or all of its business logic.  

@@ -7,7 +7,6 @@ tags:
 
   - backend
 
-  - codeless
 
 ---
 To understand a **CDN** (Content Delivery Network) in software development, it helps to think of it as **the global "skip-the-line" pass for the internet.**

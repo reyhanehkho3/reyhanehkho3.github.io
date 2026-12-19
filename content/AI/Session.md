@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** A continuous execution of an Agent interacting with a user or performing a task, where its state is maintained throughout the execution.

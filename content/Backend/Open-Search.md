@@ -7,7 +7,6 @@ tags:
 
   - log
 
-  - codeless
 
 ---
 **OpenSearch** is a system for **storing, searching, and analyzing large amounts of data**, especially logs.

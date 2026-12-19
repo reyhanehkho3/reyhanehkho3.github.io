@@ -5,7 +5,6 @@ date created: 2026-08-29
 tags:
   - backend
 
-  - codeless
 
 ---
 **Definition:** **JWT = JSON Web Token**, a compact token containing claims that can be digitally signed so a server can verify who/what the token represents.  

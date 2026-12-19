@@ -7,7 +7,6 @@ tags:
 
   - software-development
 
-  - codeless
 
 ---
 ## Cache Vs. DB

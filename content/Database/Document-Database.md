@@ -4,7 +4,6 @@ publish: true
 date created: 2026-09-05
 tags:
   - database
-  - codeless
 ---
 **Definition:** A document database is a type of **NoSQL database** that stores data as flexible documents, usually in a JSON-like format, instead of fixed rows and columns.  
 Each document can have a different structure, which makes it useful when your data changes or contains nested information. 

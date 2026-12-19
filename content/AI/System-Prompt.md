@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** A high-level instruction that defines the model's behavior, restrictions, role, and fundamental rules.

@@ -3,7 +3,6 @@ title: Out-box Pattern
 publish: true
 date created: 2026-09-05
 tags:
-  - codeless
   - database
 ---
 **Definition:** The Outbox pattern solves the problem of needing to **update a database and publish a message reliably** without using a distributed transaction.  

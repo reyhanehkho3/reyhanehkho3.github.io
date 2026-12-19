@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** Breaking a large and complex task into smaller, manageable tasks.

@@ -4,7 +4,6 @@ publish:
 date created: 2026-08-29
 tags:
   - database
-  - codeless
 ---
 **Definition:** An isolation level defines how much one database transaction is protected from changes made by other concurrent transactions.  
 **Common levels include Read Uncommitted, Read Committed, Repeatable Read, and Serializable.**

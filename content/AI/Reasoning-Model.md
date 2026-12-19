@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** A model designed or optimized for solving complex, multi-step problems that require reasoning.

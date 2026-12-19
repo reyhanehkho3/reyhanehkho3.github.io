@@ -3,7 +3,6 @@ title: Sync vs async communication
 publish: true
 date created: 2026-09-05
 tags:
-  - codeless
 
   - backend
 

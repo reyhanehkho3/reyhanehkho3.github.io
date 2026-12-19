@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** A collection of Agents that collaborate with defined roles to accomplish a larger task.

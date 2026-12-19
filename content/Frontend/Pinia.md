@@ -4,7 +4,6 @@ publish: true
 date created: 2026-09-17
 tags:
   - frontend
-  - codeless
   - Nitros
 ---
 **Pinia** is the **state management library for Vue.js**. Think of it as a place where you keep data that needs to be shared between different components/pages of your Vue application.

@@ -7,7 +7,6 @@ tags:
 
   - ai
 
-  - codeless
 
 ---
 **Definition:** The process through which an Agent decides to execute one of its available tools and receives the result.

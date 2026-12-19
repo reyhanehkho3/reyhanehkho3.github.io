@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** Permission specifies which operations an Agent is allowed to perform, while Approval means that certain operations require human permission before execution.

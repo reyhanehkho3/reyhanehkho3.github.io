@@ -4,7 +4,6 @@ publish:
 date created: 2026-09-11
 tags:
   - frontend
-  - codeless
 ---
 A **toast** is a small temporary notification that appears on the screen to tell the user that something happened.
 

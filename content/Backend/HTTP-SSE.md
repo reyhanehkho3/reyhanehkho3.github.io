@@ -3,7 +3,6 @@ title: HTTP SSE
 publish:
 date created: 2026-09-11
 tags:
-  - codeless
 
   - backend
 

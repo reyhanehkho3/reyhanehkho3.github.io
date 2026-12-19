@@ -5,7 +5,6 @@ date created: 2026-08-29
 tags:
   - backend
 
-  - codeless
 
 ---
 **Definition:** Deployment is the process of putting a software application or a new version of it into an environment where it can run.  

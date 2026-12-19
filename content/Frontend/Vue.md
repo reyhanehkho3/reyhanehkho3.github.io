@@ -4,7 +4,6 @@ publish:
 date created: 2026-09-17
 tags:
   - frontend
-  - codeless
   - Nitros
 ---
 ## 1. What is Vue?

@@ -3,7 +3,6 @@ title: Distributed Consistency Patterns
 publish:
 date created: 2026-09-05
 tags:
-  - codeless
   - database
 ---
 **Definition:** Distributed consistency patterns are techniques for keeping data **correct and coordinated when it is spread across multiple services, databases, or servers**.  

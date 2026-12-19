@@ -7,7 +7,6 @@ tags:
 
   - backend
 
-  - codeless
 
 ---
 **Definition:** A trade-off means gaining something while accepting a disadvantage somewhere else.  

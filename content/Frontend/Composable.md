@@ -5,7 +5,6 @@ date created: 2026-09-11
 tags:
   - frontend
   - basic
-  - codeless
 ---
 In frontend, **composable** means:
 

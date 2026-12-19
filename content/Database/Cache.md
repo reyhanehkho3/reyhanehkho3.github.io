@@ -4,7 +4,6 @@ publish:
 date created: 2026-09-05
 tags:
   - database
-  - codeless
 ---
 **Definition:** A cache is a **fast, temporary storage layer** that keeps copies of frequently used or recently computed data so it can be returned faster than getting it from the original source. ([Amazon Web Services, Inc.](https://aws.amazon.com/caching/?utm_source=chatgpt.com "What is Caching and How it Works | AWS"))  
 Its main purpose is to **reduce response time and reduce load** on slower systems such as databases, APIs, or disk storage. ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-cloud/dev/dev-proxy/concepts/what-is-caching?utm_source=chatgpt.com "What Is Caching? - Dev Proxy | Microsoft Learn"))

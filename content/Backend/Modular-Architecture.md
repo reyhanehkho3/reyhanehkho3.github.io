@@ -7,7 +7,6 @@ tags:
 
   - architecture
 
-  - codeless
 
 ---
 **Modular architecture** means designing an application as a collection of **separate modules**, where each module is responsible for one specific area of functionality.

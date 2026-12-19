@@ -3,7 +3,6 @@ title: Row-Level locking
 publish: true
 date created: 2026-09-05
 tags:
-  - codeless
   - database
 ---
 **Definition:** Row-level locking means the database temporarily **locks a specific row while a transaction is working with it**, preventing conflicting changes to that row at the same time.  

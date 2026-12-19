@@ -4,7 +4,6 @@ publish:
 date created: 2026-09-11
 tags:
   - software-development
-  - codeless
 ---
 **Lean Startup** is a way of building a product where you **build something small, test it with real users, learn from the results, and improve it repeatedly**.
 

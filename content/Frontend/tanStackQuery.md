@@ -4,7 +4,6 @@ publish: true
 date created: 2026-09-11
 tags:
   - frontend
-  - codeless
 ---
 **TanStack Query** is a frontend library for managing **server state** — data that comes from an API/backend.
 

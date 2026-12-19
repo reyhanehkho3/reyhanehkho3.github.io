@@ -5,7 +5,6 @@ date created: 2026-09-05
 tags:
   - backend
 
-  - codeless
 
 ---
 **Definition:** Rate limiting is a technique that **limits how many requests or operations a client can make within a certain amount of time**.  

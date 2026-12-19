@@ -5,7 +5,6 @@ date created: 2026-09-11
 tags:
   - backend
 
-  - codeless
 
 ---
 **Streamable HTTP** is a way for a client and server to communicate over **HTTP while allowing the server to send data progressively as it becomes available**.

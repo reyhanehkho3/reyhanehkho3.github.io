@@ -4,7 +4,6 @@ date created: 2026-09-11
 publish: true
 tags:
   - database
-  - codeless
 ---
 **ORM** stands for **Object-Relational Mapping**.
 

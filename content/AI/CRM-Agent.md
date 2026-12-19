@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 A **CRM agent** usually means an **AI agent that works with a CRM (Customer Relationship Management) system**.

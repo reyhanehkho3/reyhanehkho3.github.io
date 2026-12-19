@@ -5,7 +5,6 @@ date created: 2026-09-10
 tags:
   - frontend
   - basic
-  - codeless
 ---
 An **optimistic update** is a frontend technique where you **update the UI immediately, before the server confirms that the operation succeeded**.
 

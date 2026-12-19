@@ -4,7 +4,6 @@ publish: true
 date created: 2026-08-27
 tags:
   - project-management
-  - codeless
 ---
 ## QA Team — Quality Assurance
 

@@ -4,7 +4,6 @@ publish: true
 date created: 2026-09-11
 tags:
   - git
-  - codeless
 ---
 **Git Flow** is a **Git branching strategy**. It defines how you create and use branches while developing features, fixing bugs, and releasing versions.
 

@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 # MCP — Model Context Protocol

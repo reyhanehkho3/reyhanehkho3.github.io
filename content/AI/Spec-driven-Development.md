@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** A development approach in which the system's behavior and requirements are precisely defined in a Specification before implementation.

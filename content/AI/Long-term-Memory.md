@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** Information stored outside the current Context that can be retrieved in future Sessions.

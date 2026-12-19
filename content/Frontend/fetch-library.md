@@ -5,7 +5,6 @@ date created: 2026-09-10
 tags:
   - frontend
   - basic
-  - codeless
 ---
 A **fetch library** is a frontend library that helps you **communicate with APIs more easily and manage the data you get from them**.
 

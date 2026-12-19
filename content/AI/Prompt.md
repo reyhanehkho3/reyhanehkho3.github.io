@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** An instruction or information given to a model that specifies what it should do or how it should respond.

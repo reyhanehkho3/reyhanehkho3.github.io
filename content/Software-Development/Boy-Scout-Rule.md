@@ -4,7 +4,6 @@ publish:
 date created: 2026-09-11
 tags:
   - software-development
-  - codeless
 ---
 The **Boy Scout Rule** in software development is:
 

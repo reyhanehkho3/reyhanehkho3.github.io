@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** A system in which multiple independent or semi-independent Agents collaborate to achieve a goal.

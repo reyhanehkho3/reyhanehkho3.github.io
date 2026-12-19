@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** A collection of behavioral characteristics, communication style, and personality traits defined for an Agent.

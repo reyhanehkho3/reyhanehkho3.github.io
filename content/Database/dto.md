@@ -4,7 +4,6 @@ publish: true
 date created: 2026-09-17
 tags:
   - database
-  - codeless
   - Nitros
 ---
 **DTO** stands for **Data Transfer Object**.

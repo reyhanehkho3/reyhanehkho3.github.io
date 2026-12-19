@@ -5,7 +5,6 @@ date created: 2026-08-27
 tags:
   - backend
 
-  - codeless
 
 ---
 ## Scalability

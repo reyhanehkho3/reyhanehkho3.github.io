@@ -5,7 +5,6 @@ date created: 2026-08-11
 tags:
   - ai
 
-  - codeless
 
 ---
 **Definition:** A model trained on a huge amount of textual data that can understand and generate text.

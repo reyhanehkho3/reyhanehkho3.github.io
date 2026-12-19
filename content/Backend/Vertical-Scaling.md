@@ -7,7 +7,6 @@ tags:
 
   - architecture
 
-  - codeless
 
 ---
 Also called **scaling up**.

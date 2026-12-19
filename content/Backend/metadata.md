@@ -5,7 +5,6 @@ date created: 2026-09-11
 tags:
   - backend
 
-  - codeless
 
 ---
 **Metadata** means **data about other data**.

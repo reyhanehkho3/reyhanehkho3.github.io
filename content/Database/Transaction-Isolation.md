@@ -4,7 +4,6 @@ publish:
 date created: 2026-08-29
 tags:
   - database
-  - codeless
 ---
 **Definition:** Transaction isolation means concurrent database transactions should not improperly interfere with each other.  
 **It controls which intermediate effects of one transaction can be observed by another transaction.**

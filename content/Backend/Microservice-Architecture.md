@@ -7,7 +7,6 @@ tags:
 
   - architecture
 
-  - codeless
 
 ---
 **Definition:** An application is split into multiple small, independent services, where each service handles a specific business capability.  

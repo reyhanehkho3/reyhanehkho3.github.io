@@ -5,7 +5,6 @@ date created: 2026-09-10
 tags:
   - frontend
   - basic
-  - codeless
 ---
 A component has a **lifecycle**.
 

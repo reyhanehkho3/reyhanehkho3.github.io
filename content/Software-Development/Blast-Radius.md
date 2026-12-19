@@ -3,7 +3,6 @@ title: Blast Radius
 publish: true
 date created: 2026-09-11
 tags:
-  - codeless
   - software-development
 ---
 **Blast radius** means **how much of a system is affected when something goes wrong**.

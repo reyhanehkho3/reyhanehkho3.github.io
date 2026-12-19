@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** A component that coordinates tasks, Agents, or different stages of a workflow.

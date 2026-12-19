@@ -4,7 +4,6 @@ publish: true
 date created: 2026-09-05
 tags:
   - database
-  - codeless
 ---
 **Definition:** Idempotency means that performing the **same operation multiple times has the same intended effect as performing it once**. ([RFC Editor](https://www.rfc-editor.org/rfc/rfc9110.html?utm_source=chatgpt.com "RFC 9110: HTTP Semantics"))  
 It is especially important in APIs because if a request times out, you can **retry it without accidentally performing the action twice**. ([Stripe Docs](https://docs.stripe.com/api/idempotent_requests?lang=curl&utm_source=chatgpt.com "Idempotent requests | Stripe API Reference"))

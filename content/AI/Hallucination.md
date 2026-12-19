@@ -5,7 +5,6 @@ date created: 2026-08-25
 tags:
   - ai
 
-  - codeless
 
 ---
 **Definition:** A situation where the model generates incorrect, fabricated, or unsupported information with confidence.

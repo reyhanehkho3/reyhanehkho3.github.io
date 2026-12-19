@@ -5,7 +5,6 @@ date created: 2026-08-23
 tags:
   - project-management
   - git
-  - codeless
 ---
 Git is the foundational version control system, while GitHub and GitLab are web-based platforms that build on it to help teams collaborate and manage their code. The main difference between GitHub and GitLab is their overall philosophy: GitHub acts as a central hub for code collaboration with a vast community, whereas GitLab is an all-in-one DevOps platform that integrates development, security, and operations tools into a single application .
 

@@ -6,7 +6,6 @@ tags:
   - software-development
   - project-management
   - infrastructure
-  - codeless
 ---
 Kubernetes (often shortened to **K8s**) is **infrastructure software**, but it is not the physical hardware itself. Instead, it is the **"operating system" for the cloud**—a piece of software that sits on top of your servers and actively *manages* your infrastructure for you.
 

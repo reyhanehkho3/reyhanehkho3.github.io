@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** A mechanism for storing and retrieving information that the Agent can use later.

@@ -4,7 +4,6 @@ publish:
 date created: 2026-09-05
 tags:
   - database
-  - codeless
 ---
 **Definition:** Denormalization is the intentional practice of **duplicating data or combining information from multiple tables** to make certain queries faster.  
 

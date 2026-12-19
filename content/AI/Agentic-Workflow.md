@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** A multi-step process in which an Agent or multiple Agents execute stages and make decisions based on the results in order to achieve a goal.

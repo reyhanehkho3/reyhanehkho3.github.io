@@ -5,7 +5,6 @@ date created: 2026-09-10
 tags:
   - frontend
   - basic
-  - codeless
 ---
 **State** is information that can change while your application is running.
 

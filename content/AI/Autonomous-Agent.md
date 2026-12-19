@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** An Agent that can independently choose and execute the steps necessary to achieve a goal with minimal human intervention.

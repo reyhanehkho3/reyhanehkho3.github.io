@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** A method in which, instead of generating a textual response, the model produces the name of a Function and the arguments required to execute it.

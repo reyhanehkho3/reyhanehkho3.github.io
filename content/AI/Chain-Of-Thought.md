@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** A method in which problem-solving is divided into a sequence of reasoning steps.

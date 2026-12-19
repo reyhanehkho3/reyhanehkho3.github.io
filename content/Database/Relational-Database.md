@@ -4,7 +4,6 @@ publish: true
 date created: 2026-09-05
 tags:
   - database
-  - codeless
 ---
 **Definition:** A relational database stores data in **tables made of rows and columns**, where each table represents a type of thing, such as users, products, or orders.  
 The tables can be **connected to each other through relationships**, usually using primary keys and foreign keys, and SQL is commonly used to work with the data.

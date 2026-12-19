@@ -4,7 +4,6 @@ publish: true
 date created: 2026-08-28
 tags:
   - software-development
-  - codeless
 ---
 To put it simply, an **MVP (Minimum Viable Product)** is the **most basic version of your software that can actually be released to real users**. 
 

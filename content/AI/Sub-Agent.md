@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** An Agent that is invoked by another Agent to perform a specific task.

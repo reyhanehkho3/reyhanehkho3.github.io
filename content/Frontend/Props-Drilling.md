@@ -5,7 +5,6 @@ date created: 2026-09-10
 tags:
   - frontend
   - basic
-  - codeless
 ---
 **Props drilling** means passing data through multiple components **just to get it from a higher-level component to a deeply nested component**, even though the components in between don't actually need the data.
 

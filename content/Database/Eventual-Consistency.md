@@ -4,7 +4,6 @@ publish:
 date created: 2026-08-29
 tags:
   - database
-  - codeless
 ---
 **Definition:** Eventual consistency means different copies of data may temporarily contain different values, but they will eventually converge to the same value.  
 **You sacrifice immediate consistency in exchange for properties such as availability, scalability, or lower coupling.**

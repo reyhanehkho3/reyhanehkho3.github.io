@@ -5,7 +5,6 @@ date created: 2026-09-10
 tags:
   - frontend
   - basic
-  - codeless
 ---
 Performance means making the application do **less unnecessary work** and load only what is needed.
 

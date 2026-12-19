@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** A conventional Markdown file used to provide Coding Agents with project Context, rules, build/test commands, and conventions.

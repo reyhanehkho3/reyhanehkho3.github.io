@@ -5,7 +5,6 @@ date created: 2026-08-23
 tags:
   - backend
 
-  - codeless
 
 ---
 To understand what it means for a **backend to be stateless or stateful**, you have to look at one core question: 

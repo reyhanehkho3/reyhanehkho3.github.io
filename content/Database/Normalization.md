@@ -4,7 +4,6 @@ publish: true
 date created: 2026-09-05
 tags:
   - database
-  - codeless
 ---
 **Definition:** Normalization is the process of **organizing data into separate, related tables** to reduce unnecessary duplication and keep data consistent. 
 

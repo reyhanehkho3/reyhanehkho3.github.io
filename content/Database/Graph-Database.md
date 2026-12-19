@@ -4,7 +4,6 @@ publish: true
 date created: 2026-09-05
 tags:
   - database
-  - codeless
 ---
 **Definition:** A graph database stores data as **nodes (things)** and **relationships (connections between things)** instead of mainly using tables and rows.  
 It is especially useful when the **relationships between data are important**, such as people connected to friends, products, or transactions. ([Neo4j Graph Intelligence Platform](https://neo4j.com/docs/getting-started/graph-database/?utm_source=chatgpt.com "What is a graph database - Getting Started"))

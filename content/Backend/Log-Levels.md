@@ -7,7 +7,6 @@ tags:
 
   - log
 
-  - codeless
 
 ---
 **Log levels** tell you how important or severe a log message is.

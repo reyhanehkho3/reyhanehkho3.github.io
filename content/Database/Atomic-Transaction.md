@@ -4,7 +4,6 @@ publish: true
 date created: 2026-08-29
 tags:
   - database
-  - codeless
 ---
 **Definition:** An **atomic transaction** is a group of database operations that is treated as **one indivisible unit: either all operations succeed, or none of them take effect**.
 

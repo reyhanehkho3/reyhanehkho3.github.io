@@ -5,7 +5,6 @@ date created: 2026-08-29
 tags:
   - backend
 
-  - codeless
 
 ---
 **Definition:** A domain service contains business logic that belongs to the business/domain but does not naturally belong to one specific entity or object.  

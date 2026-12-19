@@ -5,7 +5,6 @@ date created: 2026-09-11
 tags:
   - frontend
   - basic
-  - codeless
 ---
 In frontend, a **hook** is a function that lets a component **use or “hook into” a feature of the framework**.
 

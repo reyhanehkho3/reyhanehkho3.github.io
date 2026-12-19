@@ -4,7 +4,6 @@ publish:
 date created: 2026-09-05
 tags:
   - database
-  - codeless
 ---
 **Definition:** A race condition happens when **two or more operations run at the same time and the final result depends on which one happens first**.  
 It usually occurs when they access shared data without proper synchronization, potentially producing incorrect or inconsistent results. ([CWE](https://cwe.mitre.org/data/definitions/362.html?utm_source=chatgpt.com "CWE - CWE-362: Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') (4.20)"))

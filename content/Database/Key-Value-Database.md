@@ -4,7 +4,6 @@ publish: true
 date created: 2026-09-05
 tags:
   - database
-  - codeless
 ---
 **Definition:** A key-value database is a type of **NoSQL database** that stores information as pairs: a unique **key** points directly to a **value**. 
 

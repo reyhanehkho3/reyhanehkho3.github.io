@@ -3,7 +3,6 @@ title: Search Database
 publish: true
 tags:
   - database
-  - codeless
 date created: 2026-09-05
 ---
 **Definition:** A search database is designed specifically to **find information quickly and return relevant results**, especially across large amounts of text or semi-structured data.  

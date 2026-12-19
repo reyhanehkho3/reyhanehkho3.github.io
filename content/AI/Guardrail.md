@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** A mechanism that limits and controls an Agent's inputs, outputs, or actions to prevent unsafe or undesirable behavior.

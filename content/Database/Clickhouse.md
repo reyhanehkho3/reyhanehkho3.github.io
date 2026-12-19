@@ -4,7 +4,6 @@ publish: true
 date created: 2026-08-31
 tags:
   - database
-  - codeless
 ---
 **Definition:** **ClickHouse** is an open-source, column-oriented **OLAP database** designed for very fast analytical queries over huge amounts of data.  
 **Instead of storing data primarily row-by-row like PostgreSQL/MySQL, it stores values column-by-column, which makes operations such as filtering, grouping, and aggregation over millions or billions of rows very efficient.**

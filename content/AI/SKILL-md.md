@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 `SKILL.md` is usually a **documentation/instruction file for an AI agent or coding tool**.

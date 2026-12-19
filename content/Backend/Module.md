@@ -5,7 +5,6 @@ date created: 2026-09-11
 tags:
   - backend
 
-  - codeless
 
 ---
 A **module** is a **self-contained part of a program that handles one specific responsibility**.

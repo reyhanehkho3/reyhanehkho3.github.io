@@ -4,7 +4,6 @@ publish:
 date created: 2026-09-17
 tags:
   - frontend
-  - codeless
   - Nitros
 ---
 **Vite** is a **build tool and development server** commonly used with modern frontend frameworks like Vue, React, and Svelte.

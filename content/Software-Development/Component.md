@@ -4,7 +4,6 @@ publish: true
 date created: 2026-08-28
 tags:
   - software-development
-  - codeless
 ---
 **Definition:** A component is a **distinct, reusable part of a software system** that performs a specific responsibility.  
 A component usually has a defined interface through which other parts of the system interact with it.

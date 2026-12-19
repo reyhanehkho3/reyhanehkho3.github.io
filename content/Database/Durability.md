@@ -4,7 +4,6 @@ publish: true
 date created: 2026-08-29
 tags:
   - database
-  - codeless
   - acid
 ---
 **Definition:** Durability means that once a transaction successfully commits, its changes survive failures such as a database/server crash.  

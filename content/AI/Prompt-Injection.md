@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** An attack or technique in which malicious text attempts to divert or replace an Agent's instructions.

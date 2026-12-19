@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** Information that the Agent maintains during the current Session, usually within the Context of the ongoing execution.

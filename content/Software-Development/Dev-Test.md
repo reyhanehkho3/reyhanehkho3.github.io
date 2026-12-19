@@ -3,7 +3,6 @@ title: Dev/Test
 publish:
 date created: 2026-08-28
 tags:
-  - codeless
   - software-development
 ---
 **Definition:** Dev/Test usually refers to **development and testing environments** that are separate from the production environment.  

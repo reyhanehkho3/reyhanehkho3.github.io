@@ -3,7 +3,6 @@ title: BullMQ
 publish: true
 date created: 2026-09-18
 tags:
-  - codeless
 
   - backend
 

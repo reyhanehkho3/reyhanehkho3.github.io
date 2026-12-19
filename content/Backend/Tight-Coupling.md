@@ -5,7 +5,6 @@ date created: 2026-09-11
 tags:
   - backend
 
-  - codeless
 
 ---
 **Tight coupling** means that **one part of your code depends heavily on another part**.

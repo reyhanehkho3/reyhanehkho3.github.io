@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** Requiring the model to produce output in a specific structure that can be processed by software.

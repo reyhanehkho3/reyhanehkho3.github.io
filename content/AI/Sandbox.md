@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** An isolated and restricted environment where an Agent can perform operations without having full access to the main system.

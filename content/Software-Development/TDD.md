@@ -4,7 +4,6 @@ publish: true
 date created: 2026-08-23
 tags:
   - software-development
-  - codeless
 ---
 ### TDD (Test-Driven Development): "Test First, Code Later"
 

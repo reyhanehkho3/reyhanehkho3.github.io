@@ -7,7 +7,6 @@ tags:
 
   - orm
 
-  - codeless
 
 ---
 **Prisma** is a **database toolkit for Node.js/TypeScript**. It is most commonly used as an **ORM**.

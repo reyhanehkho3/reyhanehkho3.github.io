@@ -4,7 +4,6 @@ publish: true
 date created: 2026-09-05
 tags:
   - database
-  - codeless
 ---
 **Definition:** A business transaction is a **real-world business action or process** that accomplishes a specific business goal, often involving an exchange of money, products, information, or services. ([ScienceDirect](https://www.sciencedirect.com/topics/computer-science/business-transaction?utm_source=chatgpt.com "Business Transaction - an overview | ScienceDirect Topics"))  
 In software, one business transaction can involve **multiple operations or systems** that together complete that business action—for example, buying a product. ([IBM](https://www.ibm.com/docs/en/integration-bus/10.0.0?topic=interface-creating-business-transaction-definition&utm_source=chatgpt.com "Creating a business transaction definition"))

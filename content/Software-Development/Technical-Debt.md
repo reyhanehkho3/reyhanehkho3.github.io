@@ -4,7 +4,6 @@ publish:
 date created: 2026-08-27
 tags:
   - software-development
-  - codeless
 ---
 **Definition:** Technical debt is the **extra future work** created when developers choose a quick or imperfect solution instead of a better long-term one.  
 Like financial debt, it can become more expensive over time if it is not addressed.

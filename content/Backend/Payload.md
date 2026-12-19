@@ -5,7 +5,6 @@ date created: 2026-09-11
 tags:
   - backend
 
-  - codeless
 
 ---
 **Payload** means the **actual data being carried inside a message/request/response**.

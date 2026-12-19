@@ -5,7 +5,6 @@ date created: 2026-09-11
 tags:
   - backend
 
-  - codeless
 
 ---
 **Grafana** is a tool for **visualizing and monitoring your application's data**.

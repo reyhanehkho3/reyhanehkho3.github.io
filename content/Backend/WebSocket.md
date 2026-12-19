@@ -5,7 +5,6 @@ date created: 2026-08-29
 tags:
   - backend
 
-  - codeless
 
 ---
 **Definition:** WebSocket is a communication protocol that creates a persistent, two-way connection between a client and server.  

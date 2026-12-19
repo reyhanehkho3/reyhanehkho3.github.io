@@ -5,7 +5,6 @@ date created: 2026-09-11
 tags:
   - backend
 
-  - codeless
 
 ---
 A **code smell** is a sign in code that **something might be poorly designed or difficult to maintain**.

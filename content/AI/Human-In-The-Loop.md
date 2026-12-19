@@ -7,7 +7,6 @@ tags:
 
   - agent
 
-  - codeless
 
 ---
 **Definition:** An architecture where, at important points, the Agent pauses and asks a human for confirmation or input.

@@ -3,7 +3,6 @@ title: SAGA Pattern
 publish: true
 date created: 2026-09-05
 tags:
-  - codeless
   - database
 ---
 **Definition:** The Saga pattern handles a business operation that spans **multiple services** by breaking it into a sequence of local transactions.  

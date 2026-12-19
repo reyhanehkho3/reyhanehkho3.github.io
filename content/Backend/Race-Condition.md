@@ -5,7 +5,6 @@ date created: 2026-08-29
 tags:
   - backend
 
-  - codeless
 
 ---
 **Definition:** A race condition happens when multiple operations access/change shared data concurrently and the final result depends on the order in which they execute.  
