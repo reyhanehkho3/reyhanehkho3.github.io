@@ -1,0 +1,16 @@
+---
+title: Semantic Versioning
+publish: true
+date created: 2026-05-17
+tags:
+  - git
+---
+Format: `MAJOR.MINOR.PATCH`
+
+- **MAJOR** version increments when you make breaking API changes.
+- **MINOR** version increments when you add functionality in a backward-compatible way.
+- **PATCH** version increments when you make backward-compatible bug fixes.
+
+---
+[[Project-Management]]
+[[Git&Github]]
