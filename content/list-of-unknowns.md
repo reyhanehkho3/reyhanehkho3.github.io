@@ -4,51 +4,42 @@ publish: true
 date created: 2026-09-10
 tags:
 ---
-
 # 1. Frontend
 
 The frontend is the application the user interacts with.
 ### Core concepts
 
-- HTML
-
-- CSS
+- [[HTML-&-CSS]]
 
 - [[JavaScript/JavaScript|JavaScript]]
 
 - [[JavaScript/TypeScript|TypeScript]]
 
+- [[DOM]]
 
-- DOM
+- [[Browser]]
 
-- Browser
+- [[Event]]
 
-- Event
-
-- Event handler
+- [[Event-handler]]
 
 - [[Frontend/Component|Component]]
 
+- [[State]]
 
-- State
-
-- Props
+- [[Props]]
 
 - [[Frontend/Routing&Navigation|Routing]]
 
-
 - [[Frontend/Forms&Validation|Form handling]]
 
+- [[Client-side-validation]]
 
-- Client-side validation
+- [[Client-side-rendering]]
 
-- Client-side rendering
+- [[SPA]]
 
-- SPA
-
-- SSR
-
-- CSR
+- [[SSR]]
 
 ### API communication
 

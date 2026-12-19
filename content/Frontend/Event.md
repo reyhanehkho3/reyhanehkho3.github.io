@@ -1,0 +1,84 @@
+---
+title: Event
+publish: true
+date created: 2026-12-19
+tags:
+  - frontend
+---
+An **Event** is an action or occurrence that happens in a program or browser and can be detected and handled by JavaScript or TypeScript.
+
+In web development, events usually happen when a user interacts with a webpage or when the browser performs an action.
+
+## **1. Examples of Events**
+
+Some common browser events are:
+
+|Event|When does it happen?|
+|---|---|
+|`click`|When a user clicks an element|
+|`mouseover`|When the mouse moves over an element|
+|`keydown`|When a keyboard key is pressed|
+|`keyup`|When a keyboard key is released|
+|`submit`|When a form is submitted|
+|`change`|When an input value changes|
+|`load`|When a page or resource finishes loading|
+
+## **2. How do we handle Events?**
+
+We can use an **Event Listener** to listen for a specific event and execute some code when it happens.
+
+For example:
+
+```
+const button = document.querySelector("button");
+
+button?.addEventListener("click", () => {
+  console.log("Button clicked!");
+});
+```
+
+What happens here?
+
+1. `querySelector("button")` finds the button in the DOM.
+    
+2. `addEventListener()` listens for a `click` event.
+    
+3. When the user clicks the button, the callback function executes.
+    
+4. `"Button clicked!"` is printed in the console.
+    
+
+## **3. What is an Event Object?**
+
+When an event happens, the browser creates an **Event Object** containing information about that event.
+
+We can access this object inside the event handler.
+
+```
+button?.addEventListener("click", (event) => {
+  console.log(event);
+});
+```
+
+For example, the event object can provide information about:
+
+- Which element triggered the event.
+    
+- What type of event happened.
+    
+- Where the mouse was when a click occurred.
+    
+
+## **4. Important Terminology**
+
+|Term|Meaning|
+|---|---|
+|Event|An action or occurrence|
+|Event Listener|Listens for a specific event|
+|Event Handler|The function that handles the event|
+|Event Object|Contains information about the event|
+
+**Remember:** An Event is something that happens, an Event Listener detects it, and an Event Handler executes code in response to it.
+
+---
+[[Frontend]]
