@@ -5,6 +5,8 @@ date created: 2026-09-17
 tags:
   - frontend
   - Nitros
+flashcards:
+  q-wex7: { nid: 1797765409072, hash: qgmuhrjt, sync: pb8wsmj4 }
 ---
 ## API calls in Vue #card
 
@@ -60,3 +62,4 @@ Then your component doesn't need to know all the API details.
 [[Vue]]
 [[Data-Fetching-&-Async-States]]
 [[Frontend]]
+^q-wex7

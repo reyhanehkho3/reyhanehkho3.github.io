@@ -4,6 +4,8 @@ publish:
 date created: 2026-09-11
 tags:
   - software-development
+flashcards:
+  q-7nzx: { nid: 1797765387188, hash: rcxba9fc, sync: 65awdb8s }
 ---
 ## Boy Scout Rule #card
 
@@ -84,3 +86,4 @@ This helps prevent **technical debt from continuously accumulating**.
 ---
 [[Software-Development]]
 [[My-Journey-In-Codeless]]
+^q-7nzx

@@ -4,6 +4,11 @@ publish: true
 date created: 2026-12-19
 tags:
   - frontend
+flashcards:
+  q-swkm: { nid: 1797765417506, hash: vkqurjbw, sync: utz8vmwf }
+  q-583c: { nid: 1797765417552, hash: rh3v9ue5, sync: ffaiuuhz }
+  q-s99j: { nid: 1797765417601, hash: z38f5bvj, sync: ca9jejcb }
+  q-89uc: { nid: 1797765417656, hash: 755wfzx9, sync: qumcdret }
 ---
 ## Client-Side Validation #card
 
@@ -49,6 +54,7 @@ For example, when a user fills out a registration form, we might want to check t
 >     
 > 
 > The browser can perform these validations before submitting the form.
+^q-swkm
 
 ## Client-Side Validation with JavaScript #card
 
@@ -68,6 +74,7 @@ if (password.length < 8) {
 ```
 
 The application checks the input and displays an error if it doesn't meet the requirements.
+^q-583c
 
 ## Client-Side vs. Server-Side Validation #card
 
@@ -79,6 +86,7 @@ There are two important types of validation:
 |Provides immediate feedback.|Checks data before processing or storing it.|
 |Improves user experience.|Protects the application and its data.|
 |Can be bypassed by users.|Cannot be replaced by client-side checks.|
+^q-s99j
 
 ## Why do we need Both? #card
 
@@ -102,3 +110,4 @@ Imagine a user submits a registration form.
 
 ---
 [[Frontend]]
+^q-89uc

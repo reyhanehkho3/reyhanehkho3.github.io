@@ -4,6 +4,9 @@ publish:
 date created: 2026-09-05
 tags:
   - database
+flashcards:
+  q-rhn5: { nid: 1797765427454, hash: 88ezaxj9, sync: rpev63mh }
+  q-9wyk: { nid: 1797765427514, hash: pfgr8yem, sync: 4hjkkcuq }
 ---
 ## Denormalization #card
 **Definition:** Denormalization is the intentional practice of **duplicating data or combining information from multiple tables** to make certain queries faster.  
@@ -40,6 +43,7 @@ It is usually done when joins become expensive or too frequent, trading **less e
 > 2. **Social media:** Store `post.comment_count` directly on a post instead of counting all comments every time someone opens the post.
 >     
 > 3. **Analytics:** Store `product_name` and `category_name` directly in sales records so reports don't have to repeatedly join several large tables.
+^q-rhn5
     
 
 ## Normalization vs. Denormalization #card
@@ -64,3 +68,4 @@ And importantly, **denormalization doesn't mean bad database design**. You norma
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-9wyk

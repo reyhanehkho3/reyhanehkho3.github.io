@@ -4,6 +4,8 @@ publish: true
 date created: 2026-08-29
 tags:
   - database
+flashcards:
+  q-6yu5: { nid: 1797765428068, hash: emuhq7ye, sync: zcz5jyqq }
 ---
 ## Cardinality #card
 **Definition:** Cardinality means the number of **distinct values** in a column or dataset.  
@@ -23,3 +25,4 @@ In ClickHouse, understanding cardinality is important because it affects storage
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-6yu5

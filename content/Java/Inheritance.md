@@ -6,7 +6,8 @@ tags:
   - java
 
   - oop
-
+flashcards:
+  q-ka7w: { hash: kvtp8awe }
 ---
 ## Inheritance #card
 
@@ -31,3 +32,4 @@ class B extends A{
 
 ---
  [[Java]]
+^q-ka7w

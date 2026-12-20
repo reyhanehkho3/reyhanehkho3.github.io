@@ -4,6 +4,12 @@ publish: true
 date created: 2026-12-19
 tags:
   - frontend
+flashcards:
+  q-rtf9: { nid: 1797765412700, hash: he9t34h3, sync: jrjmveew }
+  q-vm9w: { nid: 1797765412761, hash: kagmwmqx, sync: 6rtkg9ec }
+  q-9nvx: { nid: 1797765412836, hash: z2p7apvq, sync: 5xefkavw }
+  q-xvmq: { nid: 1797765412911, hash: ycrik4vw, sync: cn3kqiqf }
+  q-2dhg: { nid: 1797765412986, hash: 4ahj2mdy, sync: tu3ty3pi }
 ---
 ## Props #card
 
@@ -44,6 +50,7 @@ The main idea is that a parent component can pass data to a child component, and
 > ```
 > Hello, Reyhaneh!
 > ```
+^q-rtf9
 
 ## Props Destructuring #card
 
@@ -56,6 +63,7 @@ function User({ name }) {
 ```
 
 Both examples do the same thing.
+^q-vm9w
 
 ## Props Can Have Different Types #card
 
@@ -88,6 +96,7 @@ function User({ name, age, isLoggedIn }: UserProps) {
   );
 }
 ```
+^q-9nvx
 
 ## Important Characteristics of Props #card
 
@@ -100,6 +109,7 @@ function User({ name, age, isLoggedIn }: UserProps) {
 - Props are read-only: a child component should not directly modify its props.
     
 - Different instances of the same component can receive different props.
+^q-xvmq
     
 
 ## Props vs. State #card
@@ -124,3 +134,4 @@ For example, a parent component can pass a user's name to a child using props, w
 
 ---
 [[Frontend]]
+^q-2dhg

@@ -2,6 +2,10 @@
 title: The General Problem of Describing Syntax
 publish: true
 date created: 2026-12-11
+flashcards:
+  q-hvhd: { nid: 1797765396847, hash: aizzv9x3, sync: 84jruikv }
+  q-h587: { nid: 1797765396909, hash: si22u4am, sync: m77hqw3u }
+  q-u9jv: { nid: 1797765396989, hash: gfj3t3yc, sync: gyetqhpc }
 ---
 ## Language, Lexemes, and Tokens #card
 
@@ -30,6 +34,7 @@ a token of a language is a category of its lexemes. For example, an identifier
 is a token that can have lexemes, or instances, such as sum and total. In
 some cases, a token has only a single possible lexeme. For example, the
 token for the arithmetic operator symbol + has just one possible lexeme.
+^q-hvhd
 
 
 ## Language Recognizer #card
@@ -55,6 +60,7 @@ language. Rather, it need only determine whether given programs are in the
 language. In effect then, the syntax analyzer determines whether the given
 programs are syntactically correct. The structure of syntax analyzers, also
 known as parsers, is discussed in Chapter 4
+^q-h587
 
 
 ## Language Generators #card
@@ -76,3 +82,4 @@ statement is correct by comparing it with the structure of the generator.
 
 ---
 [[Concepts]]
+^q-u9jv

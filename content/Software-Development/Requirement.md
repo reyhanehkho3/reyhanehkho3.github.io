@@ -4,6 +4,8 @@ publish: true
 date created: 2023-08-28
 tags:
   - software-development
+flashcards:
+  q-3nc9: { nid: 1797765384235, hash: s7a9k75j, sync: rb3ze5rx }
 ---
 ## Requirement (REQ) #card
 
@@ -19,3 +21,4 @@ It defines what users, businesses, or other stakeholders expect from the softwar
 ---
 [[Software-Development]]
 [[My-Journey-In-Codeless]]
+^q-3nc9

@@ -4,7 +4,8 @@ publish: true
 date created: 2026-08-12
 tags:
   - ai
-
+flashcards:
+  q-r8px: { nid: 1797765446148, hash: zqiqu7xj, sync: zfzbqeiz }
 ---
 ## Core AI Definitions #card
 
@@ -16,3 +17,4 @@ tags:
 
 ---
 [[AI]]
+^q-r8px

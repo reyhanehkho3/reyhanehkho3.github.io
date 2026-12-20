@@ -4,6 +4,8 @@ publish:
 date created: 2026-08-29
 tags:
   - database
+flashcards:
+  q-7atz: { nid: 1797765426958, hash: nftpmhhn, sync: c62yssez }
 ---
 ## Elasticsearch #card
 **Definition:** Elasticsearch is a distributed search and analytics engine designed for very fast searching, filtering, and analyzing large amounts of data.  
@@ -19,3 +21,4 @@ tags:
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-7atz

@@ -2,6 +2,8 @@
 title: Selection Sort
 publish: true
 date created: 2026-05-17
+flashcards:
+  q-6enr: { nid: 1797765432771, hash: zvmhdmus, sync: czjtdprr }
 ---
 ## Selection Sort #card
 
@@ -42,4 +44,5 @@ public class SelectionSort{
 
 [[Data-Structure]]
 [[Algorithm]]
+^q-6enr
 # [Source](https://www.geeksforgeeks.org/dsa/selection-sort-algorithm-2/)

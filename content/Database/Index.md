@@ -5,6 +5,10 @@ date created: 2026-11-10
 tags:
   - database
   - dba-agent
+flashcards:
+  q-3fbr: { nid: 1797765425668, hash: 2i93jpdk, sync: n6hbhc2x }
+  q-zu4m: { nid: 1797765425734, hash: fyswdyxa, sync: 68qxnead }
+  q-hrp8: { nid: 1797765425801, hash: iycvwctm, sync: qri97nwf }
 ---
 ## Index #card
 Imagine you have a table containing 10 million orders.
@@ -55,6 +59,7 @@ You might see:
 - `Index Scan`: PostgreSQL uses an index to locate rows.
     
 - `Bitmap Index Scan`: PostgreSQL uses an index to identify matching rows, then accesses the table pages efficiently.
+^q-3fbr
     
 
 ## Types of Indexes in PostgreSQL #card
@@ -66,6 +71,7 @@ You might see:
 |GIN|JSONB, arrays, full-text search|
 |GiST|Geometric data, ranges, specialized searches|
 |BRIN|Very large tables with physically correlated data|
+^q-zu4m
 
 ## Are Indexes Always Good? #card
 
@@ -105,3 +111,4 @@ A DBA needs to determine:
 
 ---
 [[Database]]
+^q-hrp8

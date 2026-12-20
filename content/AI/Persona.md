@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-jd8r: { nid: 1797765444876, hash: y5ych4ne, sync: jymcdacq }
 ---
 ## Persona #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-jd8r

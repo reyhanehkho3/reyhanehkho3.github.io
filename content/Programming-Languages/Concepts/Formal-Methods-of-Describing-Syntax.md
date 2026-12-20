@@ -2,6 +2,9 @@
 title: Formal Methods of Describing Syntax
 publish: true
 date created: 2026-12-11
+flashcards:
+  q-ud7q: { nid: 1797765399224, hash: pgg3mbq5, sync: dk5ismsp }
+  q-es3c: { nid: 1797765399276, hash: v9uriu7h, sync: ijz3hdew }
 ---
 This section discusses the formal language-generation mechanisms, usually
 called grammars, that are commonly used to describe the syntax of
@@ -23,6 +26,7 @@ It is remarkable that BNF is nearly identical to Chomsky’s generative devices
 for context-free languages, called context-free grammars. In the remainder
 of the chapter, we refer to context-free grammars simply as ​grammars. ​-
 Furthermore, the terms BNF and grammar are used interchangeably.
+^q-ud7q
 
 ## BNF Fundamentals #card
 A metalanguage is a language that is used to describe another language.
@@ -52,5 +56,6 @@ the syntax of programming languages. In particular, it can describe lists of
 similar constructs, the order in which different constructs must appear, and
 nested structures to any depth, and even imply operator precedence and
 operator associativity.
+^q-es3c
 
 ## Describing Lists

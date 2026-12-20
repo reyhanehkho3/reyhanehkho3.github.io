@@ -7,7 +7,8 @@ tags:
 
 
   - agent
-
+flashcards:
+  q-iq4g: { nid: 1797765443428, hash: 8h6btdw7, sync: bcmu8cas }
 ---
 ## Rule #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[My-Journey-In-Codeless]]
 [[Agent]]
+^q-iq4g

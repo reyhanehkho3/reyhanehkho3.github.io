@@ -4,12 +4,19 @@ publish: true
 date created: 2026-12-19
 tags:
   - frontend
+flashcards:
+  q-5e8h: { nid: 1797765417728, hash: 6fp8ukfe, sync: j5bym4ej }
+  q-h3r4: { nid: 1797765417775, hash: 8g58i4hp, sync: j42accbf }
+  q-s8r5: { nid: 1797765417829, hash: 96q2uiuc, sync: 932t4rtu }
+  q-4w4a: { nid: 1797765417881, hash: hvgnq58k, sync: 5d6tpkdf }
+  q-y7u6: { nid: 1797765417957, hash: 4t7dmigw, sync: 9yxk9cfq }
 ---
 ## Client-Side Rendering (CSR) #card
 
 **Client-Side Rendering (CSR)** is a rendering approach where the browser uses JavaScript to generate and display the webpage's content.
 
 Instead of the server generating the complete HTML page and sending it to the browser, the server typically sends a basic HTML file and JavaScript files. The browser executes the JavaScript and builds the page.
+^q-5e8h
 
 ## How does CSR work? #card
 
@@ -70,6 +77,7 @@ The process usually looks like this:
 > - React creates and updates the DOM.
 >     
 > - The browser displays the result.
+^q-h3r4
     
 
 ## Client-Side Rendering vs. Server-Side Rendering #card
@@ -82,6 +90,7 @@ There are two common rendering approaches:
 |Browser receives HTML and JavaScript.|Browser receives pre-rendered HTML.|
 |Initial display may be slower.|Initial content can appear sooner.|
 |Requires JavaScript to render the application content.|Initial HTML can be displayed before JavaScript executes.|
+^q-s8r5
 
 ## CSR Advantages and Disadvantages #card
 
@@ -103,6 +112,7 @@ There are two common rendering approaches:
 - Search engine optimization (SEO) can require additional consideration.
     
 - More work happens in the browser.
+^q-4w4a
     
 
 ## Where is CSR commonly used? #card
@@ -125,3 +135,4 @@ React applications are a common example of CSR, although React can also be used 
 
 ---
 [[Frontend]]
+^q-y7u6

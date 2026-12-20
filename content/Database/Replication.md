@@ -5,6 +5,8 @@ date created: 2026-11-10
 tags:
   - database
   - dba-agent
+flashcards:
+  q-7g99: { nid: 1797765422333, hash: chmweuc3, sync: nftd9p4x }
 ---
 ## Replication #card
 
@@ -23,3 +25,4 @@ PostgreSQL supports streaming replication.
 
 ---
 [[Database]]
+^q-7g99

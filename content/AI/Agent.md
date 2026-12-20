@@ -5,7 +5,12 @@ date created: 2026-08-11
 tags:
   - ai
 
-
+flashcards:
+  q-8zn7: { nid: 1797765446998, hash: zcyhkbv7, sync: mu4ag64y }
+  q-dw26: { nid: 1797765447050, hash: 2cbkjc4y, sync: 9f9h2vac }
+  q-rxth: { nid: 1797765447109, hash: h7sa4nhz, sync: mei7x7sj }
+  q-sfan: { nid: 1797765447165, hash: is7izfnd, sync: feqjwcek }
+  q-6bcs: { nid: 1797765447222, hash: qp4y9u5q, sync: hsdcmg7b }
 ---
 ## Agent (AI Agent) #card
 
@@ -77,6 +82,7 @@ This is the key to an Agent. Tools are functions or APIs that the Agent can call
 
 **Architecture of an Agent:**
 ‫Goal -> Inspect -> Plan -> Act with tools -> Observe -> Verify -> Repeat/Finish‬‬
+^q-8zn7
 
 
 ## Running a Project with an Agent #card
@@ -89,6 +95,7 @@ This is the key to an Agent. Tools are functions or APIs that the Agent can call
 
 
 Note: when using git via Agent, never confirm commit/push without reading the diff, checking the secrets and test. (diffs are the changes in the code)
+^q-dw26
 
 
 ## Types of Agents #card
@@ -120,6 +127,7 @@ Among multiple possible paths, it selects the option with the highest utility—
 
 **Learning Agent**
 Improves its policy or choices over time through feedback or performance data. In production, one must be cautious about contaminated feedback, drift, and uncontrolled changes in behavior.
+^q-rxth
 ## Key Agent Concepts #card
 
 - **Rule:** A permanent and mandatory project directive; for example, style guidelines, the test command, or a prohibition on modifying a certain part of the repo.
@@ -165,6 +173,7 @@ Improves its policy or choices over time through feedback or performance data. I
 **An Agent is useful for** searching call sites, comparing history, analyzing logs, and generating useful tests; but the hypothesis must be confirmed with evidence.
 
 Not every multi-step workflow is an "agent." If the path is fixed and predictable in advance, a pipeline or a machine state is usually cheaper, faster, and more reliable. An agent is valuable when the decision for the next step depends on the context and the results at runtime.
+^q-sfan
 
 ## Components of an Agentic System #card
 
@@ -195,3 +204,4 @@ Not every multi-step workflow is an "agent." If the path is fixed and predictabl
 ---
 [[AI]]
 [[My-Journey-In-Codeless]]
+^q-6bcs

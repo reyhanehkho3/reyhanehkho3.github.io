@@ -4,6 +4,8 @@ publish: true
 date created: 2026-08-01
 tags:
   - java
+flashcards:
+  q-ms4i: { nid: 1797765403779, hash: 7zzzm685, sync: 5xdnheaf }
 ---
 ## Reflection #card
 
@@ -25,3 +27,4 @@ We can break Encapsulation with Reflection. So the security is in danger. It is 
 
 ---
 [[Java]]
+^q-ms4i

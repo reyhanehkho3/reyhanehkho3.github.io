@@ -5,6 +5,12 @@ date created: 2026-09-10
 tags:
   - frontend
   - basic
+flashcards:
+  q-qidw: { nid: 1797765410370, hash: kpvt9y8t, sync: 9hsx4xdc }
+  q-eaua: { nid: 1797765410436, hash: uqeidc6g, sync: metjxh5x }
+  q-8aw8: { nid: 1797765410512, hash: m8msjg7q, sync: wk4xqmt2 }
+  q-4qbj: { nid: 1797765410587, hash: 5f9hfjb5, sync: db345j9p }
+  q-dbih: { nid: 1797765410661, hash: nx4vftaj, sync: fzp9urvw }
 ---
 ## State Management #card
 
@@ -22,6 +28,7 @@ isLoading = false
 There are three important categories.
 
 ---
+^q-qidw
 
 ## Local State #card
 
@@ -52,6 +59,7 @@ You don't need a global state system for this.
 > ```
 
 ---
+^q-eaua
 
 ## Global State #card
 
@@ -81,6 +89,7 @@ A state-management library/store can hold this shared state.
 In Vue, for example, **Pinia** is commonly used.
 
 ---
+^q-8aw8
 
 ## Server State #card
 
@@ -125,6 +134,7 @@ That's why server state often needs things like:
 - synchronization
 - invalidation
 - retrying
+^q-4qbj
 
 ## Local vs. Global vs. Server State #card
 
@@ -149,3 +159,4 @@ probably doesn't belong in your global store.
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+^q-dbih

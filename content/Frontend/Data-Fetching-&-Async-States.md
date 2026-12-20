@@ -5,6 +5,12 @@ date created: 2026-09-10
 tags:
   - frontend
   - basic
+flashcards:
+  q-qk3j: { nid: 1797765416282, hash: 5yrwk5i7, sync: 3gfxb77t }
+  q-ait7: { nid: 1797765416325, hash: 3nvgmhu3, sync: 25u9qe53 }
+  q-7gim: { nid: 1797765416388, hash: f8susi47, sync: 2h7m6356 }
+  q-ryvv: { nid: 1797765416455, hash: hsksyhkq, sync: nptskpd3 }
+  q-mzzq: { nid: 1797765416535, hash: iabmfyy4, sync: dtwsaa9a }
 ---
 ## Data Fetching and Async States #card
 
@@ -25,6 +31,7 @@ Database
 But the response doesn't arrive immediately.
 
 Therefore, you have different states.
+^q-qk3j
 
 ## Loading State #card
 
@@ -45,6 +52,7 @@ GET /api/tasks
 ```
 
 ---
+^q-ait7
 
 ## Success State #card
 
@@ -59,6 +67,7 @@ display tasks
 ```
 
 ---
+^q-7gim
 
 ## Error State #card
 
@@ -94,6 +103,7 @@ Request ┤
 > else:
 >     show tasks
 > ```
+^q-ryvv
 
 ## Why fetching tools exist #card
 
@@ -126,3 +136,4 @@ Understand:
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+^q-mzzq

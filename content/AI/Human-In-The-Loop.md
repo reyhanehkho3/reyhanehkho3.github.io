@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-btvi: { nid: 1797765445771, hash: j9rstcbk, sync: n2kx7r6c }
 ---
 ## Human-in-the-Loop #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-btvi

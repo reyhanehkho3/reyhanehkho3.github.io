@@ -4,6 +4,9 @@ publish: true
 date created: 2026-09-05
 tags:
   - database
+flashcards:
+  q-duhe: { nid: 1797765428589, hash: vur3gaf4, sync: dus4aqfs }
+  q-hmbq: { nid: 1797765428650, hash: hxg9prie, sync: dnnekpf5 }
 ---
 ## Business Transaction #card
 **Definition:** A business transaction is a **real-world business action or process** that accomplishes a specific business goal, often involving an exchange of money, products, information, or services. ([ScienceDirect](https://www.sciencedirect.com/topics/computer-science/business-transaction?utm_source=chatgpt.com "Business Transaction - an overview | ScienceDirect Topics"))  
@@ -49,6 +52,7 @@ In software, one business transaction can involve **multiple operations or syste
 >     ```
 >     
 >     Both changes belong to the business action **“Transfer $100 from A to B.”** If you're talking specifically about the **database transaction**, the two changes should be handled as one atomic unit so they don't partially succeed. ([Microsoft Learn](https://learn.microsoft.com/en-us/windows/win32/ktm/what-is-a-transaction?utm_source=chatgpt.com "What is a Transaction? - Win32 apps | Microsoft Learn"))
+^q-duhe
     
 
 ## Business Transaction vs. Database Transaction #card
@@ -63,3 +67,4 @@ For example, **“Buy a laptop”** is a business transaction, while the databas
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-hmbq

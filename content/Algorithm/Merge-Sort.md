@@ -2,6 +2,8 @@
 title: Merge Sort
 publish: true
 date created: 2026-05-17
+flashcards:
+  q-fz7x: { nid: 1797765439472, hash: 6833szwz, sync: rqrk59me }
 ---
 ## Merge Sort #card
 
@@ -53,4 +55,5 @@ public class MergeSort {
 
 [[Data-Structure]]
 [[Algorithm]]
+^q-fz7x
 # [Source](https://www.geeksforgeeks.org/dsa/merge-sort/)

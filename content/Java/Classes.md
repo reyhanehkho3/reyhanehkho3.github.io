@@ -4,6 +4,8 @@ publish: true
 date created: 2026-05-28
 tags:
   - java
+flashcards:
+  q-nyrt: { nid: 1797765405199, hash: k28pg9gz, sync: n9j6piwc }
 ---
 ## Inner Classes / Nested Classes #card
 It lets us to put the related classes together in a group and have a cleaner code.
@@ -50,3 +52,4 @@ public class Test{
 
 ---
 [[Java]]
+^q-nyrt

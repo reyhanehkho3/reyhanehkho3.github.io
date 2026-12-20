@@ -2,6 +2,8 @@
 title: Singleton
 publish: true
 date created: 2026-08-03
+flashcards:
+  q-tawg: { nid: 1797765383688, hash: ifkymy79, sync: yeitqjux }
 ---
 ## Singleton #card
 
@@ -10,3 +12,4 @@ A **Singleton** is a software design pattern that ensures a class has only one i
 
 ---
 [[System-Design]]
+^q-tawg

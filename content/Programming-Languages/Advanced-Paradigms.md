@@ -4,6 +4,11 @@ publish: true
 date created: 2026-11-27
 tags:
   - uni
+flashcards:
+  q-3zs8: { nid: 1797765401251, hash: brz4q88p, sync: uhyji9jq }
+  q-mh6d: { hash: 53wdjydv }
+  q-gi24: { hash: w3qibnie }
+  q-t3y5: { nid: 1797765401418, hash: 8npm7r6y, sync: gykubvdm }
 ---
 ## Contents
 - Functional Abstraction
@@ -24,6 +29,7 @@ tags:
 | Functional      | محاسبه با استفاده از توابع                    |
 | Logic           | بیان حقایق و قواعد و استنتاج پاسخ             |
 | Concurrent      | اجرای چند فعالیت به‌صورت هم‌زمان یا هم‌پوشان  |
+^q-3zs8
 
 ## Functional Programming #card
 در برنامه‌نویسی تابعی، تابع‌ها نقش اصلی رو دارن.
@@ -40,11 +46,13 @@ tags:
     
 
 در این پارادایم اهمیت زیادی دارن.
+^q-mh6d
 
 ## Logic Programming #card
 در برنامه‌نویسی منطقی، به‌جای اینکه تمام مراحل حل مسئله رو به‌صورت دستور مشخص کنیم، حقایق و قواعد رو تعریف می‌کنیم و سیستم از اون‌ها نتیجه‌گیری می‌کنه.
 
 زبان Prolog نمونه معروفی از این پارادایمه.
+^q-gi24
 
 ## Concurrency #card
 یعنی چند فعالیت در یک بازه زمانی، به‌صورت هم‌پوشان پیش برن.
@@ -53,3 +61,4 @@ tags:
 
 ---
 [[Programming-Languages]]
+^q-t3y5

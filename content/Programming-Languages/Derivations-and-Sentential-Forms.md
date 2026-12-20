@@ -4,6 +4,13 @@ publish: true
 date created: 2026-11-27
 tags:
   - uni
+flashcards:
+  q-2muz: { nid: 1797765396201, hash: wmmzmkcy, sync: qe9nitn6 }
+  q-5i9n: { nid: 1797765396247, hash: rzc3r2h8, sync: vdyt7en9 }
+  q-bmtd: { hash: kqaitm4w }
+  q-3ciy: { nid: 1797765396360, hash: 8br4qfgg, sync: pfaxxzna }
+  q-ypgw: { nid: 1797765396437, hash: 7d8j2m4q, sync: imqwg9fw }
+  q-kikp: { nid: 1797765396513, hash: iq5ctf5e, sync: c2hpz8y3 }
 ---
 ## Derivations — اشتقاق #card
 
@@ -106,6 +113,7 @@ begin a = b + const end
 در متن اسلاید، ابتدا `<program>` به `begin <stmt> end` تبدیل شده است؛ درحالی‌که Rule اسلاید ۹ برای Program از `<stmts>` استفاده می‌کند. همچنین یک مرحله‌ی تکراری در متن اشتقاق وجود دارد.
 
 بنابراین این مثال را به‌عنوان نمایش مفهوم Derivation یاد بگیر، ولی از نظر تطابق دقیق Ruleها با Grammar اسلاید، متن دارای ناهماهنگی است.
+^q-2muz
 
 ## Sentential Forms و ترتیب اشتقاق
 
@@ -136,6 +144,7 @@ begin a = b + const end
 ```
 
 هم یک Sentential Form است.
+^q-5i9n
 
 ## Sentence #card
 
@@ -163,6 +172,7 @@ begin a = b + const end
 ```
 
 Sentence است؛ چون هیچ Nonterminalای در آن وجود ندارد.
+^q-bmtd
 
 ## Derivation Order — ترتیب اشتقاق
 
@@ -197,6 +207,7 @@ Sentence است؛ چون هیچ Nonterminalای در آن وجود ندارد.
 ```
 
 در هر مرحله، چپ‌ترین Nonterminal انتخاب شده است.
+^q-3ciy
 
 ## Rightmost Derivation #card
 
@@ -213,6 +224,7 @@ Sentence است؛ چون هیچ Nonterminalای در آن وجود ندارد.
 ```
 
 در اینجا ابتدا Term سمت راست را گسترش داده‌ایم.
+^q-ypgw
 
 ## Derivationهای دیگر #card
 
@@ -225,3 +237,4 @@ Sentence است؛ چون هیچ Nonterminalای در آن وجود ندارد.
 ---
 [[Syntax&Semantics]]
 [[Programming-Languages]]
+^q-kikp

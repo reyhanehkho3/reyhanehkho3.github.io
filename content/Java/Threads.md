@@ -5,6 +5,14 @@ date created: 2026-08-06
 tags:
   - java
   - threads
+flashcards:
+  q-b5hx: { nid: 1797765403070, hash: fzsapp7r, sync: v6g2bmae }
+  q-wj5i: { nid: 1797765403120, hash: cm3gnqe7, sync: cuzaukj9 }
+  q-jfdj: { nid: 1797765403171, hash: 7ud9qncy, sync: 4ywwk59c }
+  q-pcha: { nid: 1797765403220, hash: z29kcgap, sync: p92iry8r }
+  q-as7k: { nid: 1797765403271, hash: v28hm3tb, sync: z5xpz34s }
+  q-2z5h: { nid: 1797765403320, hash: u54m653j, sync: t8b9vpbp }
+  q-9i87: { nid: 1797765403376, hash: vutr2eny, sync: xrwyizvm }
 ---
 ## Threads #card
 
@@ -27,6 +35,7 @@ Threads are a unit of running inside a process. A java program usually has a Mai
 > ```
 
 Using the interface is more recommended.
+^q-b5hx
 ## Thread Class #card
 - `start()`: makes a new thread and runs the `run()` method.
 - `sleep(long millis)`: the thread goes to sleep for a while.
@@ -65,16 +74,20 @@ Using the interface is more recommended.
 > }
 >
 > ```
+^q-wj5i
 
 ## Synchronizing Threads #card
 The key word `synchronized` is used to make sure only one thread can access a certain part of the code at the time.
 
 This is an example of using synchronization for solving Race Conditions.
+^q-jfdj
 
 ## Executor Framework #card
 In big programs, manually managing the threads might not be a good idea. So we can use this tool to manage Thread Pools.
+^q-pcha
 ## Executor #card
 The main interface for the tasks. A task is sent to `execute()` and runs asynchronously. 
+^q-as7k
 ## ExecutorService #card
 A subclass of Executor that has more options. Like performing the tasks.
 - Creating a `Thread Pool` with `Fixed Thread Pool`. Example:
@@ -181,6 +194,7 @@ public class Main {
 }
 
 ```
+^q-2z5h
 
 ## CompletableFuture Class #card
 A tool for managing synchronizing and not synchronizing tasks. It has:
@@ -188,6 +202,7 @@ A tool for managing synchronizing and not synchronizing tasks. It has:
 - Task Composition.
 - Managing results and error.
 - Customized Thread Pool.
+^q-9i87
 
 ## CompletableFuture Functions
 - `supplyAsync()`: Running asynchronous tasks than return values. Turns the output as a `CompletableFuture<T>` than we can do chained actives on. 

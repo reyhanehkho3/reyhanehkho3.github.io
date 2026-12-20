@@ -7,7 +7,9 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-t85c: { nid: 1797765442824, hash: pyxv8f4p, sync: zr38fsq2 }
+  q-9gyv: { nid: 1797765442882, hash: 7bqabhn9, sync: cra4q34d }
 ---
 ## Spec-Driven Development #card
 
@@ -72,6 +74,7 @@ Refine
 > ```
 >
 > Then implement the login functionality until the tests pass.
+^q-t85c
 
 ## Spec-Driven Development vs. TDD #card
 
@@ -123,3 +126,4 @@ Verify against spec
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-9gyv

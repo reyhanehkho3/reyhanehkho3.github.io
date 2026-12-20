@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-u73h: { nid: 1797765445250, hash: 85n9238j, sync: zrkx77w6 }
 ---
 ## Multi-Agent System #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-u73h

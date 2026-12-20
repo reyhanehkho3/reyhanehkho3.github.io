@@ -4,6 +4,9 @@ publish: true
 date created: 2026-07-31
 tags:
   - database
+flashcards:
+  q-8juv: { nid: 1797765423538, hash: 4dfh6hwz, sync: zuwnim3t }
+  q-t9j9: { nid: 1797765423611, hash: z2mkmzn6, sync: 3gnvpry5 }
 ---
 ## PostgreSQL #card
 
@@ -12,6 +15,7 @@ PostgreSQL is **an advanced, enterprise-class open-source relational database th
 PostgreSQL is a **server-based database system**.
 
 Note:  PostgreSQL runs as a **service** (background process) that's always running on your system. Your applications connect to it via **network** (even though it's on the same computer)
+^q-8juv
 
 
 ## PostgreSQL vs. MySQL #card
@@ -21,3 +25,4 @@ PostgreSQL is built for extensibility and advanced features, while MySQL is buil
 
 ---
 [[Database]]
+^q-t9j9

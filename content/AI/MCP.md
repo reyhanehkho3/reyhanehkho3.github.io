@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-5xh6: { nid: 1797765445377, hash: 2c9s4pzv, sync: 53c8xquz }
 ---
 ## MCP (Model Context Protocol) #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-5xh6

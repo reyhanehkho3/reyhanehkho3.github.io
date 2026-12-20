@@ -4,6 +4,12 @@ publish: true
 date created: 2026-11-27
 tags:
   - uni
+flashcards:
+  q-42pk: { nid: 1797765401557, hash: 4bvj7isy, sync: g8by9d4r }
+  q-brcx: { nid: 1797765401632, hash: qj2f2ctz, sync: d5fqvqbs }
+  q-kkmb: { hash: 23u59jm5 }
+  q-86a4: { nid: 1797765401746, hash: b7hufwik, sync: 3w833y9d }
+  q-8vyx: { nid: 1797765401798, hash: feqfqgrz, sync: cx739mcs }
 ---
 ## Contents:
 - ADTs
@@ -16,6 +22,7 @@ tags:
   
 ## Abstraction #card
 Abstraction یا انتزاع یعنی جزئیات غیرضروری رو پنهان کنیم و فقط ویژگی‌های مهم رو در اختیار کاربر قرار بدیم.
+^q-42pk
 
 ## Abstract Data Type / ADT #card
 
@@ -29,15 +36,18 @@ ADT مشخص می‌کنه:
     
 
 اما لزوماً مشخص نمی‌کنه این ساختار دقیقاً چطور پیاده‌سازی شده. مثل ADT.
+^q-brcx
 
 ## Encapsulation #card
 کپسوله‌سازی یعنی داده‌ها و عملیات مرتبط با اون‌ها رو در یک واحد قرار بدیم و دسترسی به جزئیات داخلی رو کنترل کنیم.
+^q-kkmb
 
 
 ## VTable #card
 VTable یا Virtual Table یک سازوکار رایج در پیاده‌سازی زبان‌های شیءگرا برای مدیریت توابع مجازی است.
 
 در زبان‌هایی مثل C++، این سازوکار می‌تونه به اجرای درست Dynamic Dispatch کمک کنه.
+^q-86a4
 
 
 ## Dynamic Binding #card
@@ -46,3 +56,4 @@ VTable یا Virtual Table یک سازوکار رایج در پیاده‌ساز�
 
 ---
 [[Programming-Languages]]
+^q-8vyx

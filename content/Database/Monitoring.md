@@ -5,6 +5,9 @@ date created: 2026-11-10
 tags:
   - database
   - dba-agent
+flashcards:
+  q-exue: { nid: 1797765424834, hash: 8krg3xzq, sync: yke3thgp }
+  q-r9yh: { nid: 1797765424917, hash: 73fgygmg, sync: 5thhk58a }
 ---
 ## Database Monitoring #card
 
@@ -51,6 +54,7 @@ Monitoring tools:
 - Grafana Alloy
     
 - pg_stat_statements
+^q-exue
     
 
 ## Monitoring vs. Diagnosis #card
@@ -63,3 +67,4 @@ For example, Prometheus might detect that CPU usage is 100%, but you need to inv
 
 ---
 [[Database]]
+^q-r9yh

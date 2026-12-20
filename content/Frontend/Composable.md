@@ -5,6 +5,11 @@ date created: 2026-09-11
 tags:
   - frontend
   - basic
+flashcards:
+  q-z73h: { nid: 1797765416942, hash: 9nhtqvij, sync: a6c4vbii }
+  q-47tx: { nid: 1797765417004, hash: 46kkijby, sync: xbdyr4au }
+  q-vneh: { nid: 1797765417049, hash: pu7qhgua, sync: 4ihwc4pt }
+  q-cxfn: { nid: 1797765417104, hash: rwrbd666, sync: 4ndwg74n }
 ---
 ## Composable #card
 
@@ -13,6 +18,7 @@ In frontend, **composable** means:
 > **You can combine small pieces of logic or UI together to build something more complex.**
 
 Think **LEGO blocks** 🧱.
+^q-z73h
 
 ## Composable components #card
 
@@ -50,6 +56,7 @@ Profile → Settings
 That's **component composition**.
 
 ---
+^q-47tx
 
 ## Composable logic #card
 
@@ -86,6 +93,7 @@ Each component can use the same logic.
 ```
 
 That's **composable logic**.
+^q-vneh
 
 ## Hook vs composable #card
 
@@ -139,3 +147,4 @@ So the mental model is:
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+^q-cxfn

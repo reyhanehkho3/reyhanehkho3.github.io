@@ -4,6 +4,8 @@ publish:
 date created: 2026-08-29
 tags:
   - database
+flashcards:
+  q-7k8n: { nid: 1797765423688, hash: 56ru8ugx, sync: 9gqg9g49 }
 ---
 ## Outbox Pattern #card
 
@@ -43,3 +45,4 @@ tags:
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-7k8n

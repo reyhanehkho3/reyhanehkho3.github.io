@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-hxnc: { nid: 1797765445297, hash: y7xa27iz, sync: tpje3h94 }
 ---
 ## Memory #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-hxnc

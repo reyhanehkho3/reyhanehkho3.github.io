@@ -5,6 +5,9 @@ date created: 2026-09-10
 tags:
   - frontend
   - basic
+flashcards:
+  q-vf6h: { nid: 1797765407770, hash: 7jppk7fh, sync: 5a58nm9s }
+  q-h8bu: { nid: 1797765407820, hash: 49y393qq, sync: atjedu8i }
 ---
 ## Fetch Library (Data-Fetching Library) #card
 
@@ -81,6 +84,7 @@ The library manages:
 > ```
 > 
 > Now the library handles much of the surrounding machinery.
+^q-vf6h
 
 ## Fetch Library vs. Backend API #card
 
@@ -107,3 +111,4 @@ Also, "fetch library" isn't a strict technical term. People often say **data-fet
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+^q-h8bu

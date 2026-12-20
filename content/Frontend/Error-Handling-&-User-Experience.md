@@ -5,6 +5,10 @@ date created: 2026-09-10
 tags:
   - frontend
   - basic
+flashcards:
+  q-76p2: { nid: 1797765416040, hash: qhg89qes, sync: je7942gu }
+  q-zvkk: { nid: 1797765416107, hash: 64rbyzxh, sync: jeptc93y }
+  q-6snt: { nid: 1797765416200, hash: vxhvkt6n, sync: k2f55zdy }
 ---
 Errors are not just backend problems.
 
@@ -49,6 +53,7 @@ Error Boundary
 This concept is especially associated with React; Vue has its own error-handling mechanisms rather than React's `ErrorBoundary` API.
 
 ---
+^q-76p2
 
 ## Empty State #card
 
@@ -87,6 +92,7 @@ Create your first task.
 That's an empty state.
 
 ---
+^q-zvkk
 
 ## User Feedback #card
 
@@ -134,3 +140,4 @@ The goal is:
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+^q-6snt

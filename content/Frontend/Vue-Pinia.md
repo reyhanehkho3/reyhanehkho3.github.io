@@ -5,6 +5,8 @@ date created: 2026-09-17
 tags:
   - frontend
   - Nitros
+flashcards:
+  q-dizy: { nid: 1797765408523, hash: h9bx952n, sync: f99turcd }
 ---
 ## Pinia in Vue #card
 
@@ -77,3 +79,4 @@ That's why Pinia is called a **state management library**.
 [[Vue]]
 [[Pinia]]
 [[Frontend]]
+^q-dizy

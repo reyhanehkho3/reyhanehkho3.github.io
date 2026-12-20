@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-vrjv: { nid: 1797765444824, hash: x6ewym44, sync: 6v6i3a4r }
 ---
 ## Prompt Injection #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-vrjv

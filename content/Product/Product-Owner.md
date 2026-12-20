@@ -5,6 +5,8 @@ date created: 2026-08-27
 tags:
   - project-management
   - product
+flashcards:
+  q-7vkn: { nid: 1797765401927, hash: ezir4hkn, sync: uudk2xsd }
 ---
 ## Product Owner #card
 
@@ -20,3 +22,4 @@ They manage and prioritize the Product Backlog based on customer and business ne
 ---
 [[Product]]
 [[My-Journey-In-Codeless]]
+^q-7vkn

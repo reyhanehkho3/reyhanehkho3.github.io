@@ -2,6 +2,8 @@
 title: Introduction
 publish: true
 date created: 2026-12-11
+flashcards:
+  q-3y8i: { nid: 1797765398124, hash: zt3vmgpx, sync: nh9wytdr }
 ---
 ## Syntax and Semantics #card
 
@@ -17,3 +19,4 @@ but none has yet been developed for semantics.
 
 ---
 [[Concepts]]
+^q-3y8i

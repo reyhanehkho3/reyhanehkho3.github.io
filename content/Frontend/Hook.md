@@ -5,6 +5,10 @@ date created: 2026-09-11
 tags:
   - frontend
   - basic
+flashcards:
+  q-ytz5: { nid: 1797765414405, hash: ibrxqq9y, sync: g4zjgzxq }
+  q-bgkz: { nid: 1797765414453, hash: 9cw2ccjf, sync: 9j8ehifd }
+  q-kv67: { nid: 1797765414505, hash: 7fkb4pfc, sync: 3s84nepp }
 ---
 ## Hook #card
 
@@ -71,6 +75,7 @@ You’ll hear this term especially with **React**, where hooks are a major conce
 >        ↓
 > UI updates
 > ```
+^q-ytz5
 
 ## Custom hooks #card
 
@@ -97,6 +102,7 @@ const { user, logout } = useAuth();
 ```
 
 Multiple components can reuse that logic.
+^q-bgkz
 
 ## Hook vs component #card
 
@@ -131,3 +137,4 @@ So a good mental model is:
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+^q-kv67

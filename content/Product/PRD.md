@@ -4,6 +4,11 @@ publish: true
 date created: 2026-11-22
 tags:
   - product
+flashcards:
+  q-zjmy: { nid: 1797765402020, hash: aqnx4dmm, sync: n54jpfsy }
+  q-hkkc: { nid: 1797765402072, hash: yehdgzw3, sync: 4tqknyti }
+  q-bf2x: { nid: 1797765402135, hash: wy3bh2wf, sync: 4yxndtgp }
+  q-pchn: { nid: 1797765402212, hash: pr9449pp, sync: kjgc39j6 }
 ---
 ## PRD (Product Requirements Document) #card
 
@@ -12,6 +17,7 @@ tags:
 It's a document that describes **what a product should do, why we're building it, and what requirements it must satisfy.**
 
 Think of it as a blueprint for building a product. Before developers start implementing features, they should understand what they're building and what problem they're solving.
+^q-zjmy
 
 ## What Does a PRD Contain? #card
 
@@ -78,6 +84,7 @@ A typical PRD includes these sections:
 > - When a slow query exceeds the configured threshold, an alert must be generated.
 >
 > - The agent must provide an explanation of the detected issue.
+^q-hkkc
 
 ## PRD vs. Technical Design Document (TDD) #card
 
@@ -95,6 +102,7 @@ For example:
 - **PRD:** The system must detect slow database queries.
     
 - **TDD:** Use PostgreSQL `pg_stat_activity`, Prometheus metrics, and Grafana alerts to detect slow queries.
+^q-bf2x
     
 
 ## Where Does PRD Fit in the Development Process? #card
@@ -123,3 +131,4 @@ This keeps product requirements independent of technology choices.
 
 ---
 [[Product]]
+^q-pchn

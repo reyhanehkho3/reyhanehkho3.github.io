@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-s64w: { nid: 1797765445201, hash: 25fj9zjp, sync: 9e4kcfai }
 ---
 ## Orchestrator #card
 
@@ -51,3 +52,4 @@ A key insight from the text: **an orchestrator doesn't have to be an AI**. In pr
 [[AI]]
 [[Agent]]
 [[Orchestrator]]
+^q-s64w

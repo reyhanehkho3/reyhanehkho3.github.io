@@ -7,7 +7,12 @@ tags:
 
   - backend
 
-
+flashcards:
+  q-yzvw: { nid: 1797765386714, hash: k447hfaf, sync: j662y3vz }
+  q-6tzm: { nid: 1797765386785, hash: thvg377q, sync: azzgiyfa }
+  q-7e4p: { nid: 1797765386856, hash: e8cn5shv, sync: v3iwk2mc }
+  q-zccd: { nid: 1797765386901, hash: 5cbad6v5, sync: 52zkn6b4 }
+  q-fnv9: { nid: 1797765386953, hash: 57shvzwq, sync: r3a3bpp6 }
 ---
 ## CDN (Content Delivery Network) #card
 
@@ -16,6 +21,7 @@ To understand a **CDN** (Content Delivery Network) in software development, it h
 Instead of every user in the world downloading your app's files from a single server in one location (say, Virginia), a CDN stores copies of those files on thousands of servers scattered all over the globe. When a user requests your file, the CDN automatically delivers it from the **nearest** server to them.
 
 ---
+^q-yzvw
 
 ## How a CDN Works (Technical Breakdown) #card
 
@@ -28,6 +34,7 @@ Here is what it actually does under the hood:
 3. **The TTL (Time-To-Live):** The next 10,000 users in Tokyo get the file from the Tokyo PoP in milliseconds. You control how long that cached copy lives using HTTP headers (e.g., `Cache-Control: max-age=3600`).
 
 ---
+^q-6tzm
 
 ## Why Developers Use CDNs #card
 
@@ -38,6 +45,7 @@ Here is what it actually does under the hood:
 | **🛡️ Resilience & Scalability** | CDNs absorb massive traffic spikes (e.g., Black Friday). If your main server crashes, the CDN still serves cached static assets, keeping your site partially functional. |
 
 ---
+^q-7e4p
 
 ## What Gets Stored on a CDN? #card
 
@@ -52,6 +60,7 @@ In modern development, CDNs are split into two categories:
 - You can use this to personalize cached HTML, perform A/B testing, reroute API calls, or even authenticate users *before* the request hits your main backend.
 
 ---
+^q-zccd
 
 ## CDN Cache Invalidation & Cache-Busting #card
 
@@ -71,6 +80,7 @@ In your build pipeline (Webpack, Vite), you hash the file's contents:
 > - **With a CDN:** It’s like that library secretly prints copies of popular books and stocks them in small local bookshops in Tokyo, London, and Sydney. When you ask for the book, you walk next door and grab it instantly.
 
 ---
+^q-fnv9
 
 ## Popular CDN Providers for Developers
 

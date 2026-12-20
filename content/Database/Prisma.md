@@ -7,7 +7,10 @@ tags:
 
   - orm
 
-
+flashcards:
+  q-n3ww: { nid: 1797765423305, hash: cvh5bypv, sync: 39ag8xcr }
+  q-ra86: { nid: 1797765423354, hash: fii692vu, sync: s9gtazbs }
+  q-fzwd: { nid: 1797765423442, hash: 667dtkx8, sync: k5d3axps }
 ---
 ## Prisma #card
 
@@ -47,6 +50,7 @@ Your Node.js / Express code
 > ```
 >
 > Prisma handles the communication with PostgreSQL for you.
+^q-n3ww
 
 ## Prisma Parts (Client, Schema, Migrate) #card
 
@@ -91,6 +95,7 @@ Change email constraint
 ```
 
 Prisma can generate/apply migrations for these changes.
+^q-ra86
 
 ## Prisma vs. PostgreSQL #card
 
@@ -128,3 +133,4 @@ it means **PostgreSQL is the database, and Prisma is the tool your Node.js backe
 [[Database]]
 [[ORM]]
 [[My-Journey-In-Codeless]]
+^q-fzwd

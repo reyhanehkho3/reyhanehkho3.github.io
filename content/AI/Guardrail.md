@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-f2bs: { nid: 1797765445970, hash: 85b6garc, sync: 2rv95sge }
 ---
 ## Guardrail #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[My-Journey-In-Codeless]]
 [[Agent]]
+^q-f2bs

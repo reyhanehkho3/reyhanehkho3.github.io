@@ -5,6 +5,8 @@ date created: 2026-08-01
 tags:
   - java
   - springframework
+flashcards:
+  q-pab4: { nid: 1797765405249, hash: 5vn97jtg, sync: fza5dbbc }
 ---
 ## Spring Bean #card
 
@@ -19,3 +21,4 @@ A bean isÂ **an object that is instantiated, assembled, and managed by a SpringÂ
 
 ---
 [[Java]]
+^q-pab4

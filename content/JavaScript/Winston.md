@@ -9,6 +9,12 @@ tags:
 
 
   - Nitros
+flashcards:
+  q-3k4b: { nid: 1797765405351, hash: kwqp43wq, sync: supww72s }
+  q-jpdn: { nid: 1797765405411, hash: p239ehre, sync: igjhc2e5 }
+  q-7xyw: { nid: 1797765405471, hash: ktb4pbue, sync: 2thvjmcy }
+  q-4xcf: { nid: 1797765405523, hash: 7cb45zt4, sync: ur8zzwnn }
+  q-d5ns: { nid: 1797765405571, hash: 5d2nshtm, sync: mz2vcqm3 }
 ---
 ## Winston #card
 
@@ -25,6 +31,7 @@ you can use Winston:
 ```ts
 logger.info("User logged in");
 ```
+^q-3k4b
 
 ## Why Use Winston? #card
 
@@ -41,6 +48,7 @@ Your application
        ├── Database
        └── External logging system
 ```
+^q-jpdn
 
 ## Winston Log Levels #card
 
@@ -54,6 +62,7 @@ logger.debug("Request payload: ...");
 ```
 
 This lets you distinguish between normal application activity and problems.
+^q-7xyw
 
 ## Logging to Files #card
 
@@ -75,6 +84,7 @@ new winston.transports.File({
 ```
 
 So errors can be persisted rather than disappearing when the terminal closes.
+^q-4xcf
 
 ## Winston vs. console.log #card
 
@@ -85,6 +95,7 @@ So errors can be persisted rather than disappearing when the terminal closes.
 |No standard log levels by default|`error`, `warn`, `info`, `debug`, etc.|
 |Harder to manage in production|Designed for production logging|
 |Basic formatting|Structured/custom formatting|
+^q-d5ns
 
 ## Winston in a NestJS Application
 

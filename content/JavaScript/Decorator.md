@@ -7,6 +7,9 @@ tags:
 
 
   - Nitros
+flashcards:
+  q-fni5: { nid: 1797765406648, hash: h4ncgf4x, sync: c3ktjiek }
+  q-33sg: { nid: 1797765406697, hash: avbhm9ee, sync: e5i5vskq }
 ---
 ## Decorator #card
 
@@ -66,6 +69,7 @@ You can think of it as a **label/instruction placed on code**.
 >      ↓
 > getUsers()
 > ```
+^q-fni5
 
 ## Common NestJS Decorators #card
 
@@ -163,3 +167,4 @@ The `@` symbol is the giveaway: **`@Something` is usually a decorator.**
 ---
 [[JavaScript]]
 [[My-Journey-In-Codeless]]
+^q-33sg

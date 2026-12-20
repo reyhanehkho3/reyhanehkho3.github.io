@@ -4,6 +4,8 @@ publish:
 date created: 2026-08-28
 tags:
   - software-development
+flashcards:
+  q-vzce: { nid: 1797765385685, hash: rdrf2g85, sync: vykixq5w }
 ---
 ## Dev/Test Environments #card
 
@@ -19,3 +21,4 @@ Developers build and experiment in Dev, while Test is used to verify that the so
 ---
 [[Software-Development]]
 [[My-Journey-In-Codeless]]
+^q-vzce

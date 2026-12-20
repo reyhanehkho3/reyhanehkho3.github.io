@@ -5,6 +5,9 @@ date created: 2026-05-28
 tags:
   - java
   - springboot
+flashcards:
+  q-z9tc: { nid: 1797765403550, hash: awe39tfv, sync: i9f3haaf }
+  q-u4xi: { nid: 1797765403596, hash: wdr62a4x, sync: 3wfbq83s }
 ---
 ## Spring Boot #card
 
@@ -17,6 +20,7 @@ Spring Boot is an "opinionated" extension of the Spring Framework. Its main goal
 - **Deployment**: Comes with an **embedded web server** (like Tomcat, Jetty, or Undertow). You can package your application as a self-contained JAR file and run it with a simple `java -jar` command, which is ideal for microservices and cloud-native development.
     
 - **How to Think of It**: It's the **quick-start** tool that simplifies Spring development, making it perfect for new projects and microservices.
+^q-z9tc
 
 
 ## Spring Boot vs. Spring Framework #card
@@ -31,3 +35,4 @@ In almost all cases today, Spring Boot is the default and recommended way to sta
 
 ---
 [[Java]]
+^q-u4xi

@@ -2,6 +2,8 @@
 title: Graphs
 publish: true
 date created: 2026-08-03
+flashcards:
+  q-vpbm: { nid: 1797765402746, hash: fg5zger2, sync: 6n849qka }
 ---
 ## Mermaid Graphs in Obsidian #card
 
@@ -27,3 +29,4 @@ graph TD;
 
 ---
 [[Obsidian]]
+^q-vpbm

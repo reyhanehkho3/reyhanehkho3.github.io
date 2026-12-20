@@ -4,6 +4,8 @@ publish: true
 date created: 2026-09-05
 tags:
   - database
+flashcards:
+  q-dtbp: { nid: 1797765425913, hash: qy3jfzr6, sync: yqsg8hak }
 ---
 ## Idempotency #card
 **Definition:** Idempotency means that performing the **same operation multiple times has the same intended effect as performing it once**. ([RFC Editor](https://www.rfc-editor.org/rfc/rfc9110.html?utm_source=chatgpt.com "RFC 9110: HTTP Semantics"))  
@@ -108,3 +110,4 @@ It is especially important in APIs because if a request times out, you can **ret
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-dtbp

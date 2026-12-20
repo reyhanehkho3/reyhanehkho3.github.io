@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-7y58: { nid: 1797765446423, hash: hsb9penk, sync: r5axsj3f }
 ---
 ## Chain of Thought #card
 
@@ -26,3 +27,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-7y58

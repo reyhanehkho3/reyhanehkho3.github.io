@@ -2,6 +2,8 @@
 title: Cost
 publish: true
 date created: 2026-12-10
+flashcards:
+  q-yjex: { hash: h8ptn4jn }
 ---
 ## Cost #card
 
@@ -34,3 +36,4 @@ a number of other criteria could be used for evaluating programming languages:
 
 ---
 [[Concepts]]
+^q-yjex

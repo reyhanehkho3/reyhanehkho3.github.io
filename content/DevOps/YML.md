@@ -4,6 +4,12 @@ publish: true
 date created: 2026-09-11
 tags:
   - devops
+flashcards:
+  q-yj6u: { nid: 1797765418659, hash: smrmi9hu, sync: etmnn4y8 }
+  q-ahfn: { nid: 1797765418730, hash: nr7bvg2q, sync: p7wcmier }
+  q-xkcy: { nid: 1797765418784, hash: 9kwy2e7a, sync: b5e69jrq }
+  q-58cc: { nid: 1797765418854, hash: aaffb9nr, sync: pevuu7gh }
+  q-wb9m: { nid: 1797765418926, hash: h43xaysd, sync: mrwa6k7s }
 ---
 ## YAML (YML) #card
 
@@ -37,6 +43,7 @@ or:
 > port    → 3000
 > debug   → true
 > ```
+^q-yj6u
 
 ## Why Is YAML Used? #card
 
@@ -74,6 +81,7 @@ install dependencies
       ↓
 run tests
 ```
+^q-ahfn
 
 ## YAML vs. JSON #card
 
@@ -98,6 +106,7 @@ debug: true
 ```
 
 YAML is often easier for humans to read and write because it doesn't need `{}`, quotes, and commas everywhere.
+^q-xkcy
 
 ## YAML Indentation #card
 
@@ -125,6 +134,7 @@ server:
 ```
 
 is different from incorrectly structured indentation.
+^q-58cc
 
 ## Common Uses of YAML #card
 
@@ -148,3 +158,4 @@ is different from incorrectly structured indentation.
 
 ---
 [[DevOps]]
+^q-wb9m

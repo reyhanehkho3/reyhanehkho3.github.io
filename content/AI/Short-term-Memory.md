@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-y7xr: { nid: 1797765443029, hash: vfs43idp, sync: 6u4s8pih }
 ---
 ## Short-term Memory #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-y7xr

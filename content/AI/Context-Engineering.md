@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-t543: { nid: 1797765446322, hash: xg2g5ybn, sync: zg8snp9s }
 ---
 ## Context Engineering #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-t543

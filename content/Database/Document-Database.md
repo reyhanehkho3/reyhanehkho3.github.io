@@ -4,6 +4,8 @@ publish: true
 date created: 2026-09-05
 tags:
   - database
+flashcards:
+  q-vphy: { nid: 1797765427239, hash: tgbgbh3g, sync: mtkehzby }
 ---
 ## Document Database #card
 **Definition:** A document database is a type of **NoSQL database** that stores data as flexible documents, usually in a JSON-like format, instead of fixed rows and columns.  
@@ -70,3 +72,4 @@ Each document can have a different structure, which makes it useful when your da
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-vphy

@@ -2,6 +2,10 @@
 title: Divide and Conquer
 publish: true
 date created: 2026-06-19
+flashcards:
+  q-m7jj: { nid: 1797765436620, hash: 3jg27rk6, sync: kq5qchsm }
+  q-xetc: { nid: 1797765436671, hash: bgdbxz3s, sync: k93mwnjn }
+  q-q3ub: { nid: 1797765436720, hash: gj8gvxxx, sync: bdstd4j4 }
 ---
 ## Divide and Conquer #card
 
@@ -15,6 +19,7 @@ The divide-and-conquer design strategy involves the following steps:
 1. Divide an instance of a problem into one or more smaller instances.
 2. Conquer (solve) each of the smaller instances. Unless a smaller instance is sufficiently small, use recursion to do this.
 3. If necessary, combine the solutions to the smaller instances to obtain the solution to the original instance.
+^q-m7jj
 
 ## Strassen’s Matrix Multiplication Algorithm #card
 - ![[Divide-pic1.png]]
@@ -28,6 +33,7 @@ The divide-and-conquer design strategy involves the following steps:
 ![[Divide-pic4.png]]
 
 - the standard algorithm and Strassen’s algorithm for n a power of 2: If we ignore for the moment the overhead involved in the recursive calls, Strassen’s algorithm is always more efficient in terms of multiplications, and for large values of n, Strassen’s algorithm is more efficient in terms of additions/subtractions.
+^q-xetc
 ## When Not to Use Divide-and-Conquer #card
 If possible, we should avoid divide-and-conquer in the following two cases:
 1. An instance of size n is divided into two or more instances each almost of size n
@@ -44,3 +50,4 @@ If possible, we should avoid divide-and-conquer in the following two cases:
 
 ---
 [[Neapolitan|Neapolitan]]
+^q-q3ub

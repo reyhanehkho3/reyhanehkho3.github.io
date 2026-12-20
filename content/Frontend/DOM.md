@@ -4,6 +4,11 @@ publish: true
 date created: 2026-12-19
 tags:
   - frontend
+flashcards:
+  q-i8bv: { nid: 1797765416636, hash: sbyv3v9r, sync: 5wx7cwj8 }
+  q-2df5: { nid: 1797765416701, hash: v3wv2gbi, sync: 94e22nxc }
+  q-xd6j: { nid: 1797765416763, hash: sf2ej3uj, sync: rj7a6h87 }
+  q-szf8: { nid: 1797765416827, hash: 9bgc6n5b, sync: nb76d6dy }
 ---
 ## DOM (Document Object Model) #card
 
@@ -12,6 +17,7 @@ tags:
 When a browser loads an HTML page, it creates a DOM representation of that page.
 
 JavaScript and TypeScript can use the DOM to access and modify HTML elements.
+^q-i8bv
 
 ## How does the DOM work? #card
 
@@ -41,6 +47,7 @@ The browser represents it as a tree:
 ```
 
 Each element is represented as a **Node** in the DOM tree.
+^q-2df5
 
 ## What can we do with the DOM? #card
 
@@ -68,6 +75,7 @@ if (heading) {
 ```
 
 This code finds the `h1` element and changes its text.
+^q-xd6j
 
 ## DOM and JavaScript/TypeScript #card
 
@@ -89,3 +97,4 @@ For example:
 
 ---
 [[Backend]]
+^q-szf8

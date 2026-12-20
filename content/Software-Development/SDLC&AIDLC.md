@@ -5,6 +5,8 @@ date created: 2026-08-26
 tags:
   - software-development
   - ai
+flashcards:
+  q-5tfz: { nid: 1797765384081, hash: yizdd4nn, sync: 7kzhsrx8 }
 ---
 ## SDLC vs. AIDLC #card
 
@@ -27,3 +29,4 @@ In summary, [[SDLC]] is the established, human-centric blueprint for building so
 [[AI]]
 [[Software-Development]]
 [[My-Journey-In-Codeless]]
+^q-5tfz

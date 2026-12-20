@@ -4,6 +4,12 @@ publish: true
 date created: 2026-08-23
 tags:
   - software-development
+flashcards:
+  q-7sdn: { nid: 1797765385284, hash: 657bi8g6, sync: 3h7c863a }
+  q-qdhw: { nid: 1797765385334, hash: 4m35wfwx, sync: as3tkk5a }
+  q-8mzm: { nid: 1797765385382, hash: m3xcuyy5, sync: rnrvzwc9 }
+  q-vdfi: { nid: 1797765385458, hash: fpbdvfps, sync: ihs5heg2 }
+  q-x5py: { nid: 1797765385502, hash: 8ryijejj, sync: jgbitkuj }
 ---
 ## Infrastructure #card
 
@@ -17,6 +23,7 @@ Here is a breakdown of what it includes, why it matters, and how it has evolved.
 > - **Your Application Code** is the **recipe** for a new dish.
 > - **Infrastructure** is the **kitchen**: the ovens, the stovetops, the refrigerators, the prep tables, and the dishwasher.
 > - **Infrastructure as Code** is having a magical button that, when pressed, builds that entire kitchen from scratch in 5 minutes, exactly the way the head chef wants it, every single time. 
+^q-7sdn
 
 ## The 4 Layers of Modern Software Infrastructure #card
 
@@ -50,6 +57,7 @@ The tools that automate everything so you don't have to click buttons manually.
 - **Monitoring & Logging:** Datadog, Prometheus, Splunk (tell you if the system crashes and why).
 
 ---
+^q-qdhw
 
 ## Infrastructure as Code (IaC) #card
 
@@ -64,6 +72,7 @@ Instead of a sysadmin manually plugging in cables or clicking "Create Server" in
 - **Speed:** Spinning up a full copy of your production environment takes minutes, not weeks.
 
 ---
+^q-8mzm
 
 ## The 3 Main Flavors of Infrastructure #card
 
@@ -76,6 +85,7 @@ Depending on your company size, you will hear these terms:
 | **Platform (PaaS)** | The provider manages the hardware *and* the operating system; you just upload your code. | Heroku, Google App Engine, Vercel. |
 
 ---
+^q-vdfi
 
 ## Who Is Responsible for Infrastructure? #card
 
@@ -86,6 +96,7 @@ Infrastructure is no longer just "the IT guy's job." In modern development, resp
 - **Site Reliability Engineers (SREs):** Focus specifically on keeping the infrastructure *reliable*—handling outages, scaling, and performance.
 
 ---
+^q-x5py
 
 ## In Summary
 Infrastructure is **the underlying foundation that keeps your software alive**. In 2026, if you are writing software and *not* using infrastructure as code (like Terraform or Kubernetes), you are doing it the hard way. It is the bridge between writing a line of code and having a million users actually use it.

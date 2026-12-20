@@ -4,6 +4,8 @@ publish: true
 date created: 2026-08-12
 tags:
   - software-development
+flashcards:
+  q-fyrw: { nid: 1797765385603, hash: px6mvctj, sync: 7ib8ps8p }
 ---
 ## Planning from Idea to Task #card
 
@@ -32,3 +34,4 @@ Need → Discovery → Scope → Constraints → Solution Options → Plan → T
 
 ----
 [[Software-Development]]
+^q-fyrw

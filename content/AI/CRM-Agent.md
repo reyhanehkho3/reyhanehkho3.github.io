@@ -7,7 +7,9 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-e3ey: { nid: 1797765446597, hash: v839sh4t, sync: u9hmyapu }
+  q-d42z: { nid: 1797765446646, hash: 65wqqfim, sync: dhpx67j8 }
 ---
 ## CRM Agent #card
 
@@ -80,6 +82,7 @@ Depending on the system, it might:
 - Notify sales/support teams
     
 - Generate reports
+^q-e3ey
     
 
 ## CRM vs. CRM Agent #card
@@ -110,3 +113,4 @@ they could ask the agent, and it could query the CRM and return the results—or
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-d42z

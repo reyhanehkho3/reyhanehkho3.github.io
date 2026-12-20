@@ -5,12 +5,17 @@ date created: 2026-10-26
 tags:
   - database
   - python
+flashcards:
+  q-xe8c: { nid: 1797765421559, hash: 9wajji5y, sync: e38gtf3i }
+  q-5awh: { nid: 1797765421629, hash: 9fxvsh7b, sync: 362zjqeu }
+  q-ki5g: { nid: 1797765421676, hash: cvtcch5d, sync: e9fassnw }
 ---
 ## SQLAlchemy #card
 
 SQLAlchemy is a Python library that lets your Python application communicate with a database. It supports databases such as PostgreSQL, MySQL, and SQLite.
 
 In your Agno database expert project, SQLAlchemy acts as the connection between your Python code and the actual database.
+^q-xe8c
 
 ## Where does SQLAlchemy fit?
 
@@ -83,6 +88,7 @@ customer = session.get(Customer, 5)print(customer.name)
 Useful when your application models database tables as Python classes.
 
 SQLAlchemy supports both approaches. The ORM is optional; you can use SQLAlchemy without defining any ORM models.
+^q-5awh
 
 ## Why does Agno use it?
 
@@ -136,6 +142,7 @@ Let's break down the connection URL:
 The engine also manages a connection pool. Rather than establishing a brand-new database connection for every query, SQLAlchemy can reuse existing connections.
 
 One subtle detail: creating the engine usually doesn't immediately connect to the database. A connection is typically established when you first execute a query or otherwise request a connection.
+^q-ki5g
 
 ## Why does Agno have two engines?
 

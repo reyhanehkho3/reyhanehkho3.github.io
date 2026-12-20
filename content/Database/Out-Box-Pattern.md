@@ -4,6 +4,8 @@ publish: true
 date created: 2026-09-05
 tags:
   - database
+flashcards:
+  q-sjhj: { hash: t492x4e4 }
 ---
 ## Outbox Pattern #card
 
@@ -69,3 +71,4 @@ So:
 [[Database]]
 [[Distributed-Consistency-Patterns]]
 [[My-Journey-In-Codeless]]
+^q-sjhj

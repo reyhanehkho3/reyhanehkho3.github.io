@@ -4,6 +4,9 @@ publish: true
 date created: 2026-09-06
 tags:
   - database
+flashcards:
+  q-9mvq: { nid: 1797765420937, hash: fzmkukev, sync: d8786nnu }
+  q-3r3v: { nid: 1797765421009, hash: hxpyakqj, sync: x5g5csej }
 ---
 ## Search Index #card
 
@@ -67,6 +70,7 @@ For example, Elasticsearch analyzes text and builds an **inverted index** that m
 > ```
 >
 > It doesn't necessarily require the exact sentence to appear; text analysis and relevance scoring can help return useful matches. ([Elastic](https://www.elastic.co/docs/solutions/search/full-text/how-full-text-works?utm_source=chatgpt.com "How full-text search works | Elastic Docs"))
+^q-9mvq
 
 ## Search Index vs. Database #card
 
@@ -102,3 +106,4 @@ Elasticsearch itself can store documents and act as a data store, but in many ar
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-3r3v

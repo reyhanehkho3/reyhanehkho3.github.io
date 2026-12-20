@@ -5,6 +5,8 @@ date created: 2026-08-29
 tags:
   - database
   - acid
+flashcards:
+  q-8qzg: { nid: 1797765427135, hash: qezv2qyq, sync: mq7482kd }
 ---
 ## Durability #card
 **Definition:** Durability means that once a transaction successfully commits, its changes survive failures such as a database/server crash.  
@@ -20,3 +22,4 @@ tags:
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-8qzg

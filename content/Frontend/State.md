@@ -4,6 +4,11 @@ publish: true
 date created: 2026-12-19
 tags:
   - frontend
+flashcards:
+  q-y3ns: { nid: 1797765410101, hash: gjd2apps, sync: yd4yxnd5 }
+  q-uwhv: { nid: 1797765410186, hash: cjqihmfn, sync: cryp8sby }
+  q-s7jy: { nid: 1797765410251, hash: cf2jh4e3, sync: 7t46mexd }
+  q-26c6: { nid: 1797765410295, hash: 6hz2kjbm, sync: zjna6wx2 }
 ---
 ## State #card
 
@@ -35,6 +40,7 @@ In frontend development, state is often used to store information that can chang
 > ```
 > 
 > The state changes whenever the user clicks the button.
+^q-y3ns
 
 ## State in React #card
 
@@ -72,6 +78,7 @@ Let's understand the code:
     
 
 **Important:** When React state changes, React updates the component's UI (re-rendering it).
+^q-uwhv
 
 ## Other Examples of State #card
 
@@ -85,6 +92,7 @@ Frontend applications use state to keep track of many things:
 |`username`|Current username entered by the user|
 |`isMenuOpen`|Whether a menu is open or closed|
 |`items`|Products currently in a shopping cart|
+^q-s7jy
 
 ## Why do we need State? #card
 
@@ -106,3 +114,4 @@ For example:
 
 ---
 [[Frontend]]
+^q-26c6

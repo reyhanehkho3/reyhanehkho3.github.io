@@ -5,6 +5,8 @@ date created: 2026-10-11
 tags:
   - database
   - dba-agent
+flashcards:
+  q-apc3: { nid: 1797765422235, hash: z52ca23m, sync: ebb7y8h7 }
 ---
 ## Database Roles & Permissions #card
 
@@ -36,3 +38,4 @@ One important DBA principle: Never give an application or monitoring agent more 
 
 ---
 [[Database]]
+^q-apc3

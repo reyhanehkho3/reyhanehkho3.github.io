@@ -4,6 +4,10 @@ publish:
 date created: 2026-09-11
 tags:
   - software-development
+flashcards:
+  q-kb3j: { nid: 1797765384656, hash: uwxkayix, sync: nkefteev }
+  q-kuhz: { nid: 1797765384721, hash: zdvjxs7g, sync: 3j6apztg }
+  q-ysr5: { nid: 1797765384771, hash: qjm7bnj3, sync: a7jrjkhm }
 ---
 ## Lean Startup #card
 
@@ -66,6 +70,7 @@ The core idea is:
 > - Would they pay for it?
 >
 > Based on what you learn, you decide what to build next.
+^q-kb3j
 
 ## Lean Startup Key Concepts #card
 
@@ -97,6 +102,7 @@ late-night university students
 **Iteration**
 
 Repeatedly improving the product based on what you learn.
+^q-kuhz
 
 ## Why Is It Called "Lean"? #card
 
@@ -133,3 +139,4 @@ So the key principle is:
 ---
 [[Software-Development]]
 [[My-Journey-In-Codeless]]
+^q-ysr5

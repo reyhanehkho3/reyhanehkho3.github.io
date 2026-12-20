@@ -5,6 +5,11 @@ date created: 2026-09-17
 tags:
   - frontend
   - Nitros
+flashcards:
+  q-knps: { nid: 1797765408274, hash: quvs59ng, sync: 6wrh4d96 }
+  q-fbqu: { nid: 1797765408320, hash: 7bmcp2j9, sync: cniy6yqb }
+  q-zgbu: { nid: 1797765408373, hash: 6q5zws6w, sync: 955wqzbv }
+  q-skzc: { nid: 1797765408436, hash: ktimdb5t, sync: vna56qrw }
 ---
 ## The basic Vue structure #card
 
@@ -61,6 +66,7 @@ Vite             → Development/build tool
 Let's go through them.
 
 ---
+^q-knps
 
 ## `main.js` in Vue #card
 
@@ -99,6 +105,7 @@ main.js
 ```
 
 ---
+^q-fbqu
 
 ## `App.vue` #card
 
@@ -131,6 +138,7 @@ RouterView
 ```
 
 ---
+^q-zgbu
 
 ## Where Vite fits in Vue #card
 
@@ -172,6 +180,7 @@ npm run build
 Vite builds the Vue application for production.
 
 ---
+^q-skzc
 
 ## Putting Vue architecture together
 

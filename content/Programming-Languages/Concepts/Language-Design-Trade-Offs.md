@@ -2,6 +2,8 @@
 title: Language Design Trade-Offs
 publish: true
 date created: 2026-12-11
+flashcards:
+  q-w3rp: { nid: 1797765398025, hash: ehdp298j, sync: jbi67qi3 }
 ---
 ## Language Design Trade-Offs #card
 
@@ -16,3 +18,4 @@ Examples of conflicts among language design (and evaluation) criteria abound; so
 
 ---
 [[Concepts]]
+^q-w3rp

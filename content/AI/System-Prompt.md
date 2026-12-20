@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-atqg: { nid: 1797765442671, hash: puifkddj, sync: 5sbp5bm4 }
 ---
 ## System Prompt #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-atqg

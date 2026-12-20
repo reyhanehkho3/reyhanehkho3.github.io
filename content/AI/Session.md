@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-z7c9: { nid: 1797765443098, hash: rcmxxtk5, sync: a6kjkh96 }
 ---
 ## Session #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-z7c9

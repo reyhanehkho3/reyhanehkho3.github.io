@@ -7,7 +7,9 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-qbw8: { nid: 1797765443271, hash: 2vkhnybr, sync: ms8d3thn }
+  q-ayye: { nid: 1797765443339, hash: 4ubwn3gs, sync: amd9jha4 }
 ---
 ## SKILL.md #card
 
@@ -68,6 +70,7 @@ Then you can tell the agent:
 > "Use the testing skill and add tests for this feature."
 
 The agent reads the relevant `SKILL.md` and follows its instructions.
+^q-qbw8
 
 ## SKILL.md vs. README.md #card
 
@@ -185,3 +188,4 @@ We can even have a skill for making skills.
 [[AI]]
 [[Agent]]
 [[SKILL-md]]
+^q-ayye

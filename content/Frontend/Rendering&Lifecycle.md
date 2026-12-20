@@ -5,6 +5,13 @@ date created: 2026-09-10
 tags:
   - frontend
   - basic
+flashcards:
+  q-krwe: { nid: 1797765412320, hash: w44mrncq, sync: mbbnhhmt }
+  q-umtf: { nid: 1797765412378, hash: rm9vwuth, sync: bz6nrv9z }
+  q-3ghb: { nid: 1797765412437, hash: m2wvvrz4, sync: mp7sswpt }
+  q-85qm: { nid: 1797765412496, hash: ee8bwshn, sync: q6v8zhs9 }
+  q-kjek: { nid: 1797765412545, hash: jfr4bbwe, sync: e52auen2 }
+  q-rb3n: { nid: 1797765412601, hash: 98en8iyw, sync: xwyv9h8b }
 ---
 ## Component Lifecycle #card
 
@@ -23,6 +30,7 @@ Destroyed
 ```
 
 ---
+^q-krwe
 
 ## Effects #card
 
@@ -73,6 +81,7 @@ runs after the component is mounted.
 A watcher can run when a particular reactive value changes.
 
 ---
+^q-umtf
 
 ## Preventing unnecessary re-renders #card
 
@@ -97,6 +106,7 @@ You therefore learn techniques such as:
 - avoiding expensive calculations during rendering
 
 ---
+^q-3ghb
 
 ## CSR #card
 
@@ -119,6 +129,7 @@ UI appears
 Typical SPA applications use CSR heavily.
 
 ---
+^q-85qm
 
 ## SSR #card
 
@@ -143,6 +154,7 @@ The browser can display meaningful HTML sooner.
 Frameworks such as Next.js and Nuxt support SSR.
 
 ---
+^q-kjek
 
 ## Hydration #card
 
@@ -176,3 +188,4 @@ Interactive application
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+^q-rb3n

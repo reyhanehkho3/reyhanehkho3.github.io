@@ -5,6 +5,9 @@ date created: 2026-11-10
 tags:
   - dba-agent
   - database
+flashcards:
+  q-7sh8: { hash: n4nykxvs }
+  q-z5g7: { nid: 1797765427653, hash: dk3ztx2d, sync: 8t8gsk22 }
 ---
 ## DDL (Data Definition Language) #card
 DDL stands for Data Definition Language.
@@ -68,6 +71,7 @@ Remember that SQL statements are commonly divided into categories:
 > CREATE INDEX idx_employee_name
 > ON employees(name);
 > ```
+^q-7sh8
 
 ## Why DDL Operations Matter for a DBA #card
 
@@ -101,3 +105,4 @@ One detail: DDL is a classification of SQL operations, not a guarantee that ever
 
 ---
 [[Database]]
+^q-z5g7

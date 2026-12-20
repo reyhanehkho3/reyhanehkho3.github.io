@@ -8,7 +8,15 @@ tags:
 
   - Nitros
   - nodejs
-
+flashcards:
+  q-emyf: { nid: 1797765406071, hash: tfcf3377, sync: i7auwdan }
+  q-2fw3: { nid: 1797765406120, hash: pwyd3tad, sync: kkcsz4qk }
+  q-9ah4: { nid: 1797765406172, hash: we4kbh3v, sync: j9bkzqxr }
+  q-ki92: { nid: 1797765406236, hash: ghsyewpa, sync: thx6ubte }
+  q-852p: { hash: 6ev7vtv6 }
+  q-rik3: { nid: 1797765406360, hash: 7rjfmmpu, sync: 8ivjuf5j }
+  q-qkjc: { nid: 1797765406432, hash: i7xsivqx, sync: wic2gxu6 }
+  q-bxag: { nid: 1797765406479, hash: f46pk5ej, sync: m7pnmx3m }
 ---
 ## NestJS #card
 
@@ -36,6 +44,7 @@ PostgreSQL / MySQL / MongoDB
 ```
 
 NestJS runs on the **server**, not in the browser.
+^q-emyf
 
 ## Why Use NestJS? #card
 
@@ -58,6 +67,7 @@ src/
 ```
 
 Instead of putting all your backend code into a few large files, NestJS encourages you to divide the application into **modules, controllers, services, DTOs, guards, pipes**, etc.
+^q-2fw3
 
 ## Controller #card
 
@@ -82,6 +92,7 @@ UsersController
       ↓
 getUsers()
 ```
+^q-9ah4
 
 ## Service #card
 
@@ -107,6 +118,7 @@ Service
    ↓
 Database
 ```
+^q-ki92
 
 ## Module #card
 
@@ -127,6 +139,7 @@ UsersModule
  ├── UsersController
  └── UsersService
 ```
+^q-852p
 
 ## DTO #card
 
@@ -153,6 +166,7 @@ A request might look like:
 ```
 
 NestJS can also validate DTOs.
+^q-rik3
 
 ## NestJS vs. Node.js #card
 
@@ -177,6 +191,7 @@ JavaScript → Node.js → NestJS
 ```
 
 You can build a backend directly with Node.js, but NestJS gives you a lot of structure and tools.
+^q-qkjc
 
 ## NestJS vs. Next.js #card
 
@@ -212,3 +227,4 @@ If your project has a **`backend/` directory containing things like `app.module.
 ---
 [[JavaScript]]
 [[My-Journey-In-Codeless]]
+^q-bxag

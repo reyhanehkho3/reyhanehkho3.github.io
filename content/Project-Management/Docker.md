@@ -2,6 +2,10 @@
 title: Docker
 publish: true
 date created: 2026-07-31
+flashcards:
+  q-hmre: { nid: 1797765390866, hash: uw9g5mvw, sync: igax9yda }
+  q-v6yv: { nid: 1797765390931, hash: dwmxpq78, sync: a2dziaip }
+  q-bg9f: { nid: 1797765390999, hash: qee9yic2, sync: 7qji2sgx }
 ---
 ## Docker #card
 
@@ -20,6 +24,7 @@ A **container** is a standalone, executable package that includes everything n
 2. **Image:** You run that recipe to build a **Docker Image**. This is a read-only snapshot/template of your app and its environment.
     
 3. **Container:** You take that Image and "run" it. This creates a **Container**—the living, running instance of that image.
+^q-hmre
 
 ## Why Is Docker Used? #card
 
@@ -29,6 +34,7 @@ A **container** is a standalone, executable package that includes everything n
 **4. Portability**  
 **5. Efficient Resource Usage**  
 **6. Microservices Architecture**  
+^q-v6yv
 
 ## Common Docker Use Cases #card
 
@@ -41,3 +47,4 @@ A **container** is a standalone, executable package that includes everything n
 
 ---
 [[Project-Management]]
+^q-bg9f

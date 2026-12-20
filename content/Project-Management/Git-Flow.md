@@ -4,6 +4,14 @@ publish: true
 date created: 2026-09-11
 tags:
   - git
+flashcards:
+  q-7mqg: { nid: 1797765390414, hash: aujfmjkm, sync: zc3qes9f }
+  q-j7c5: { nid: 1797765390483, hash: at6pu53v, sync: hbybcyk3 }
+  q-dmcv: { nid: 1797765390556, hash: 6qbjny4g, sync: tccbb9g8 }
+  q-vj2e: { nid: 1797765390615, hash: 3kqi9dfn, sync: pcnbemdj }
+  q-pbt7: { nid: 1797765390680, hash: 6e3zmhd8, sync: 3c86w7vs }
+  q-8eg7: { nid: 1797765390732, hash: fwhup6et, sync: 33j8ffui }
+  q-gxvs: { nid: 1797765390783, hash: hscqpkrv, sync: yy3h44r2 }
 ---
 ## Git Flow #card
 
@@ -22,6 +30,7 @@ main
   │
   └── release / hotfix
 ```
+^q-7mqg
 
 ## Main Branches in Git Flow #card
 
@@ -44,6 +53,7 @@ develop
  ↓
 next version
 ```
+^q-j7c5
 
 ## Feature Branch in Git Flow #card
 
@@ -67,6 +77,7 @@ feature/login
        ↓
     develop
 ```
+^q-dmcv
 
 ## Release Branch in Git Flow #card
 
@@ -89,6 +100,7 @@ release/1.2.0
 ```
 
 and usually also merge the fixes back into `develop`.
+^q-vj2e
 
 ## Hotfix Branch in Git Flow #card
 
@@ -105,6 +117,7 @@ main
 After fixing it, you also merge the fix into `develop`.
 
 ---
+^q-pbt7
 
 ## The Complete Git Flow #card
 
@@ -118,6 +131,7 @@ develop ────────────────→
                               ↑
                          hotfix/bug
 ```
+^q-8eg7
 
 ## Git Flow vs. Other Workflows #card
 
@@ -149,3 +163,4 @@ is often enough.
 ---
 [[Git&Github]]
 [[My-Journey-In-Codeless]]
+^q-gxvs

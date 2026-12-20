@@ -4,6 +4,9 @@ publish: true
 date created: 2026-09-05
 tags:
   - database
+flashcards:
+  q-c69v: { nid: 1797765422819, hash: p995qss6, sync: wjq7tywy }
+  q-9ymm: { nid: 1797765422888, hash: qwfr5hsv, sync: uxnte33c }
 ---
 ## Relational Database #card
 
@@ -35,6 +38,7 @@ The tables can be **connected to each other through relationships**, usually usi
 > - `Orders.user_id` → **Foreign Key**: points to a user.
 >
 > - Because `Orders.user_id = Users.id`, we know **which user made which order**. ([Microsoft Learn](https://learn.microsoft.com/en-us/sql/relational-databases/tables/primary-and-foreign-key-constraints?view=sql-server-ver17&utm_source=chatgpt.com "Primary and foreign key constraints - SQL Server | Microsoft Learn"))
+^q-c69v
 
 ## Why is it called "relational"? #card
 
@@ -71,3 +75,4 @@ Common relational databases include **PostgreSQL, MySQL, Microsoft SQL Server, a
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-9ymm

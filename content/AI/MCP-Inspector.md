@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-fqi4: { nid: 1797765445463, hash: 4pa8z6h8, sync: bix7jmr9 }
 ---
 ## MCP Inspector #card
 
@@ -106,3 +107,4 @@ So if you're developing an MCP server, **Inspector is basically a debugging/test
 [[MCP]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-fqi4

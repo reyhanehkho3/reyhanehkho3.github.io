@@ -7,7 +7,8 @@ tags:
 
 
   - agent
-
+flashcards:
+  q-vvf2: { nid: 1797765442975, hash: dtyk2eh3, sync: 2eeehhgs }
 ---
 ## Skill #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[My-Journey-In-Codeless]]
 [[Agent]]
+^q-vvf2

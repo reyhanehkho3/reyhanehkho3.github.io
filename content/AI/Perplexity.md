@@ -4,6 +4,10 @@ publish: true
 date created: 2026-10-06
 tags:
   - ai
+flashcards:
+  q-4ew5: { nid: 1797765444949, hash: qqpayy9s, sync: vx3iqvxj }
+  q-f7vw: { nid: 1797765444997, hash: txutguce, sync: bdprr64x }
+  q-j6sq: { nid: 1797765445061, hash: 5uqaxhbr, sync: 7uiritrn }
 ---
 ## Perplexity #card
 
@@ -44,6 +48,7 @@ Not exactly.
 Perplexity is more like an **AI search/research platform**. It can use different underlying AI models and combines them with web search. ([Perplexity AI](https://www.perplexity.ai/hub?utm_source=chatgpt.com "Perplexity | AI for the Curious"))
 
 For example, depending on the feature/plan, it can work with models from companies such as OpenAI and Anthropic, alongside Perplexity's own models.
+^q-4ew5
 
 ## Perplexity vs. ChatGPT #card
 
@@ -62,6 +67,7 @@ A rough comparison:
 |Search-engine replacement|Good|**Excellent**|
 
 Perplexity itself describes its product as an **“AI answer engine”** that researches the open web and returns cited answers. ([Perplexity AI](https://www.perplexity.ai/hub?utm_source=chatgpt.com "Perplexity | AI for the Curious"))
+^q-f7vw
 
 ## When to Use Perplexity #card
 
@@ -87,3 +93,4 @@ And there's quite a bit of overlap now—ChatGPT itself also has web search/rese
 
 ---
 [[AI]]
+^q-j6sq

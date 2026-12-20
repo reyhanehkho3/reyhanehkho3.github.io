@@ -5,7 +5,8 @@ date created: 2026-08-25
 tags:
   - ai
 
-
+flashcards:
+  q-7u7p: { nid: 1797765445887, hash: xahw67zk, sync: 844yswxg }
 ---
 ## Hallucination #card
 
@@ -22,3 +23,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-7u7p

@@ -2,6 +2,8 @@
 title: Insertion Sort
 publish: true
 date created: 2026-05-17
+flashcards:
+  q-g6xj: { nid: 1797765439524, hash: b9diviuj, sync: xnxheiz7 }
 ---
 ## Insertion Sort #card
 
@@ -37,6 +39,7 @@ public class InsertionSort {
 }
 ```
 ---
+^q-g6xj
 # [Source](https://www.geeksforgeeks.org/dsa/insertion-sort-algorithm/)
 [[Algorithm]]
 [[Data-Structure]]

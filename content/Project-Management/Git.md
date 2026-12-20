@@ -4,11 +4,16 @@ publish: true
 date created: 2026-05-17
 tags:
   - git
+flashcards:
+  q-yrkc: { nid: 1797765390136, hash: nnzdu5h6, sync: mnyhp5yk }
+  q-qvzb: { nid: 1797765390221, hash: rabpre75, sync: rqq7m4mq }
+  q-waes: { nid: 1797765390298, hash: 3kix69m4, sync: bcgm4j7v }
 ---
 ## Git #card
 
 Git keeps track of the snapshots of a project through commits. There are 3 important phases:
 - Working Tree -> Staging Area -> Commit History.
+^q-yrkc
 
 ## Git Definitions #card
 - A **Branch** is a separated path for making changes.
@@ -16,6 +21,7 @@ Git keeps track of the snapshots of a project through commits. There are 3 impor
 - **Merge/Rebase** means combining histories with different trade-offs.
 - A **Conflict** is when git can't merge the changes all together. Solving it requires understanding the changes.
 - **Merge Request/ Pull Request** is the place for review, discussion, CI and confirmation before merging.
+^q-qvzb
 
 ## Suggested Git Workflow #card
 - Understanding the issue/requirements.
@@ -25,6 +31,7 @@ Git keeps track of the snapshots of a project through commits. There are 3 impor
 - Push.
 - Make a pull request with short explanation(what and why), reason, ways to test.
 - Enable feedback and merge after review/CI. This means only merge your PR after the automated CI pipeline passes successfully and you've received a human code review approval.
+^q-waes
 
 ## Setup
 ### Initialize:

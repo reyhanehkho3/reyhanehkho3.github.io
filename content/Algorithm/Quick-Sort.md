@@ -2,6 +2,8 @@
 title: Quick Sort
 publish: true
 date created: 2026-05-17
+flashcards:
+  q-ecnr: { nid: 1797765432835, hash: zwrecvf5, sync: 87nucjx2 }
 ---
 ## Quick Sort #card
 
@@ -49,4 +51,5 @@ public class QuickSort {
 
 [[Data-Structure]]
 [[Algorithm]]
+^q-ecnr
 # [Source](https://www.geeksforgeeks.org/dsa/quick-sort-algorithm/)

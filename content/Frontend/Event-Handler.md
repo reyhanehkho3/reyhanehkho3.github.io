@@ -4,6 +4,10 @@ publish: true
 date created: 2026-12-19
 tags:
   - frontend
+flashcards:
+  q-ir32: { nid: 1797765415784, hash: ehyet8uz, sync: b7vwqaxg }
+  q-5phf: { nid: 1797765415865, hash: iim5d4mz, sync: wkibne4i }
+  q-3uyv: { nid: 1797765415931, hash: aau2kcq4, sync: xuxjfitq }
 ---
 ## Event Handler #card
 
@@ -38,6 +42,7 @@ In frontend development, users interact with elements such as buttons, forms, an
 >     
 > 
 > When the user clicks the button, the handler function executes.
+^q-ir32
 
 ## Event vs. Event Listener vs. Event Handler #card
 
@@ -62,6 +67,7 @@ These three concepts are related but different:
 > ```
 > 
 > In these examples, `handleClick`, `handleKeyDown`, and `handleSubmit` are event handlers.
+^q-5phf
 
 ## Event Handler in React #card
 
@@ -84,3 +90,4 @@ Here, `handleClick` is the event handler, and `onClick` tells React which event 
 
 ---
 [[Frontend]]
+^q-3uyv

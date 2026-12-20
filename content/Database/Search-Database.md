@@ -4,6 +4,9 @@ publish: true
 tags:
   - database
 date created: 2026-09-05
+flashcards:
+  q-uein: { nid: 1797765421085, hash: 6rx3yv6k, sync: 9jat3p3x }
+  q-7x7t: { nid: 1797765421163, hash: f8ir3zkf, sync: s6xip7ry }
 ---
 ## Search Database #card
 
@@ -78,6 +81,7 @@ Instead of mainly asking for exact matches like SQL, it can support **full-text 
     
 
 These systems are specifically optimized around search and indexing rather than being general-purpose relational databases. ([Doofinder](https://www.doofinder.com/en/blog/search-engine-database?utm_source=chatgpt.com "Search Engine Database: How It Works & Why It Matters"))
+^q-uein
 
 ## Database Types Comparison #card
 
@@ -92,3 +96,4 @@ These systems are specifically optimized around search and indexing rather than 
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-7x7t

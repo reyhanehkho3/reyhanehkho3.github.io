@@ -4,6 +4,8 @@ publish: true
 date created: 2026-08-03
 tags:
   - network
+flashcards:
+  q-bh6n: { nid: 1797765402845, hash: hi66tqpn, sync: 9sx4xqky }
 ---
 ## HTTP Methods #card
 
@@ -20,3 +22,4 @@ HTTP (Hypertext Transfer Protocol) has several "verbs" that tell the server what
 
 ---
 [[Network]]
+^q-bh6n

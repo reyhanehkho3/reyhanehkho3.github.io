@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-mwmp: { nid: 1797765442602, hash: 9wauhr2w, sync: feqwycza }
 ---
 ## Task Decomposition #card
 
@@ -40,3 +41,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-mwmp

@@ -4,6 +4,9 @@ publish:
 date created: 2026-09-05
 tags:
   - database
+flashcards:
+  q-8pev: { nid: 1797765428210, hash: a7pr3it9, sync: 273jhc3g }
+  q-huqj: { nid: 1797765428284, hash: w8yuussy, sync: 6a4mmdug }
 ---
 ## Cache #card
 **Definition:** A cache is a **fast, temporary storage layer** that keeps copies of frequently used or recently computed data so it can be returned faster than getting it from the original source. ([Amazon Web Services, Inc.](https://aws.amazon.com/caching/?utm_source=chatgpt.com "What is Caching and How it Works | AWS"))  
@@ -47,6 +50,7 @@ Its main purpose is to **reduce response time and reduce load** on slower system
 >     The application can retrieve the product from the cache instead of querying the database every time.
 >     
 > 3. **Browser:** Your browser caches images, CSS, and other website files so that when you revisit the site, it doesn't need to download everything again. ([TechTarget](https://www.techtarget.com/whatis/definition/caching?utm_source=chatgpt.com "What is caching and how does it work? – TechTarget Definition"))
+^q-8pev
     
 
 ## Cache Hit vs. Cache Miss #card
@@ -68,3 +72,4 @@ Its main purpose is to **reduce response time and reduce load** on slower system
 ---
 [[My-Journey-In-Codeless]]
 [[Database]]
+^q-huqj

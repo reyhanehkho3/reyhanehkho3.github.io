@@ -5,6 +5,12 @@ date created: 2026-02-10
 tags:
   - python
   - django
+flashcards:
+  q-tkdf: { nid: 1797765389004, hash: izs7we29, sync: xqh99kag }
+  q-fx9m: { nid: 1797765389073, hash: sipndebq, sync: wgq4whhe }
+  q-mnip: { nid: 1797765389130, hash: h3ihcuha, sync: 4zakqe6n }
+  q-9r3y: { nid: 1797765389173, hash: w4kserrx, sync: gk3skh59 }
+  q-j8sw: { nid: 1797765389223, hash: gib9qi9x, sync: eehykzer }
 ---
 ## Migrations #card
 
@@ -17,6 +23,7 @@ Migrations are the **bridge** between your Python code and your SQL database. In
 - They are **incremental** (each migration builds on the last one).
 - They are **reversible** (you can apply a migration to change the DB, or roll it back to a previous state).
 - They are **database-agnostic** (the same migration works on PostgreSQL, MySQL, SQLite, etc., because Django translates the Python into the correct SQL for your specific database).
+^q-tkdf
 
 ## Migration Files #card
 
@@ -51,6 +58,7 @@ class Migration(migrations.Migration):
 
 - **`dependencies`** – This tells Django the order to run the files. It lists the previous migration file that must be applied before this one.
 - **`operations`** – This is the actual change. It could be `AddField`, `CreateModel`, `RemoveField`, `RenameColumn`, etc.
+^q-fx9m
 
 ## The 3-Step Workflow #card
 
@@ -61,6 +69,7 @@ Every time you change your `models.py`, you follow this exact workflow:
 | **1** | `python manage.py makemigrations` | Django compares your models to the current database state and **creates** a new migration file in your `migrations/` folder. |
 | **2** | `python manage.py migrate` | Django takes the migration files and **executes** the SQL commands against your actual database. |
 | **3** | (Optional) `python manage.py showmigrations` | Shows you which migrations have been applied and which are pending. |
+^q-mnip
 
 ## Why Keep Migration Files in Git #card
 
@@ -73,6 +82,7 @@ Here is why:
 - By running `migrate`, Django reads the migration file they committed and updates your local database to match. 
 
 *Never* delete a migration file unless you know exactly what you are doing, or your teammates' databases will break.
+^q-9r3y
 
 ## Fake Migrations (Advanced) #card
 
@@ -89,3 +99,4 @@ This tells Django, *"Don't run the SQL, just mark this migration as already appl
 
 ---
 [[Python]]
+^q-j8sw

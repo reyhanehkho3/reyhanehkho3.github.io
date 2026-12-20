@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-u9wu: { nid: 1797765446704, hash: q2k8y74s, sync: xsdmgqha }
 ---
 ## Autonomous Agent #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-u9wu

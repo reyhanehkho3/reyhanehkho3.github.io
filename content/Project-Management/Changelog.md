@@ -4,6 +4,8 @@ publish: true
 date created: 2026-05-17
 tags:
   - git
+flashcards:
+  q-xkru: { nid: 1797765391094, hash: r7uwiqax, sync: icjg5yn8 }
 ---
 ## Changelog #card
 
@@ -16,3 +18,4 @@ A changelog must contain meaningful changes for users, not a list of the commits
 ---
 [[Project-Management]]
 [[Git&Github]]
+^q-xkru

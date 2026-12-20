@@ -2,6 +2,8 @@
 title: Programming Domains
 publish: true
 date created: 2026-12-10
+flashcards:
+  q-ihcn: { nid: 1797765397880, hash: fvi7tyfg, sync: 3pvhs5pi }
 ---
 ## Programming Domains #card
 
@@ -17,3 +19,4 @@ characterized by the use of symbolic rather than numeric computations. Symbolic 
 ---
 [[Concepts]]
 [[AI]]
+^q-ihcn

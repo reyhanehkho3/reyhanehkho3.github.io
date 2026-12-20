@@ -4,6 +4,8 @@ publish: true
 date created: 2026-08-27
 tags:
   - software-development
+flashcards:
+  q-b95n: { nid: 1797765386543, hash: c9yjm3q9, sync: j5m4qm5c }
 ---
 ## CI/CD — Continuous Integration / Continuous Delivery #card
 
@@ -18,3 +20,4 @@ It helps teams find problems early and release new versions faster and more reli
 ---
 [[Software-Development]]
 [[My-Journey-In-Codeless]]
+^q-b95n

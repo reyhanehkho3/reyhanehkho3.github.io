@@ -4,12 +4,19 @@ publish: true
 date created: 2026-12-19
 tags:
   - frontend
+flashcards:
+  q-2and: { nid: 1797765411023, hash: x59h3vd5, sync: fqkfvrsm }
+  q-f9np: { nid: 1797765411070, hash: b7mjdg72, sync: cv9iypvp }
+  q-hzma: { nid: 1797765411120, hash: vzmbr5vr, sync: 3tafrvta }
+  q-ewz4: { nid: 1797765411173, hash: bnd3pt75, sync: qmum7jj2 }
+  q-kkk8: { nid: 1797765411236, hash: dteu67ue, sync: x2uuaauu }
 ---
 ## SPA (Single Page Application) #card
 
 **SPA (Single Page Application)** is a web application that loads a single HTML page initially and dynamically updates its content as the user navigates through the application.
 
 Instead of loading a completely new HTML page every time the user navigates to another section, the application updates the necessary parts of the existing page.
+^q-2and
 
 ## How does an SPA work? #card
 
@@ -53,6 +60,7 @@ For example:
        No full page reload
        during navigation
 ```
+^q-f9np
 
 ## SPA vs. Traditional Website (MPA) #card
 
@@ -82,6 +90,7 @@ For example:
 > The application can update the content without reloading the entire webpage.
 > 
 > Gmail is an example of a web application that uses SPA techniques.
+^q-hzma
 
 ## SPA and Client-Side Rendering (CSR) #card
 
@@ -93,6 +102,7 @@ These concepts are related, but they are not the same.
     
 
 Many SPAs use CSR, but SPA and CSR are not interchangeable concepts.
+^q-ewz4
 
 ## SPA Advantages and Disadvantages #card
 
@@ -122,3 +132,4 @@ Many SPAs use CSR, but SPA and CSR are not interchangeable concepts.
 
 ---
 [[Frontend]]
+^q-kkk8

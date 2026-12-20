@@ -2,6 +2,11 @@
 title: Backtracking
 publish: true
 date created: 2026-06-19
+flashcards:
+  q-z7ad: { nid: 1797765437951, hash: uzeq6jqg, sync: w7cvw3dx }
+  q-ad8b: { nid: 1797765438014, hash: wtbsnzmt, sync: i2xdvtfq }
+  q-vasy: { nid: 1797765438073, hash: 75baqqsj, sync: 68398dhi }
+  q-nkan: { nid: 1797765438124, hash: e93cbc5m, sync: wz5g8pn9 }
 ---
 ## The Backtracking Technique #card
 - Backtracking is used to solve problems in which a sequence of objects is chosen from a specified set so that the sequence satisfies some criterion. The classic example of the use of backtracking is in the n-Queens problem.
@@ -29,6 +34,7 @@ date created: 2026-06-19
 - Notice that a backtracking algorithm need not actually create a tree. Rather, it only needs to keep track of the values in the current branch being investigated. This is the way we implement backtracking algorithms. We say that the state space tree exists implicitly in the algorithm because it is not actually constructed.
 
 - A more efficient algorithm:![[backtracking-pic2.png]]
+^q-z7ad
 
 ## The Sum-of-Subsets Problem #card
 - Specifically, in the Sum-of-Subsets problem, there are n positive integers (weights) wi and a positive integer W. The goal is to find all subsets of the integers that sum to W. ![[backtracking-pic3.png]]
@@ -39,6 +45,7 @@ date created: 2026-06-19
 - some notes on page 245 which are worthy of consideration.
 
 - even though the worst case is exponential, the algorithm can be efficient for many large instances.
+^q-ad8b
 ## Graph Coloring #card
 - The m-Coloring problem concerns finding all ways to color an undirected graph using at most m different colors, so that no two adjacent vertices are the same color. We usually call the m-Coloring problem a unique problem for each value of m.
 
@@ -48,6 +55,7 @@ date created: 2026-06-19
 
 - Algorithm: ![[backtracking-pic6.png]]
 - ![[backtracking-pic7.png]]
+^q-vasy
 
 ## The 0-1 Knapsack Problem
 ## A Backtracking Algorithm for the 0-1 Knapsack Problem #card
@@ -59,6 +67,7 @@ date created: 2026-06-19
 - Algorithm:![[backtracking-pic9.png]]
   ![[backtracking-pic10.png]]
 - Recall that leaves in the state space tree are automatically nonpromising because their bounds cannot be greater than maxprofit. Therefore, we should not need a check for the terminal condition that i = n in function promising. Let’s confirm that our algorithm does not need to do this check. If i = n, bound does not change from its initial value profit. Because profit is less than or equal to maxprofit, the expression bound>maxprofit is false, which means that function promising returns false. Our upper bound does not change value as we repeatedly proceed to the left in the state space tree until we reach the node at level k. (This can he seen by looking again at the first few steps in Example 5.6.) Therefore, each time a value of k is established, we can save its value and proceed to the left without calling function promising until we reach the node at the (k − 1)st level. We know that the left child of this node is nonpromising because including the kth item would bring the value of weight above W . Therefore, we proceed only to the right from this node. It is only after a move to the right that we need to call function promising and determine a new value of k.
+^q-nkan
 
 
 ## Comparing the Dynamic Programming Algorithm and the Backtracking Algorithm for the 0-1 Knapsack Problem

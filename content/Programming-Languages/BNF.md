@@ -4,6 +4,14 @@ publish: true
 date created: 2026-11-27
 tags:
   - uni
+flashcards:
+  q-fvtb: { nid: 1797765399922, hash: 6dxyibd9, sync: ab9ej5v7 }
+  q-vcuh: { nid: 1797765399970, hash: iigc5pm9, sync: qqea5m44 }
+  q-7q5m: { nid: 1797765400021, hash: mxfm69kj, sync: 7z3z3bah }
+  q-jr58: { nid: 1797765400072, hash: cyev9fyw, sync: y23jwfyf }
+  q-wcnd: { nid: 1797765400120, hash: sdcmt6b5, sync: y8yjxf4j }
+  q-xuw9: { nid: 1797765400172, hash: fk5r82rm, sync: ge3rpsk3 }
+  q-7z6d: { nid: 1797765400223, hash: 686rcfqi, sync: chzsjdtp }
 ---
 ## BNF چیست؟ #card
 
@@ -20,6 +28,7 @@ BNF مخفف عبارت زیر است:
 > BNF = Context-Free Grammars
 
 یعنی BNF در این درس به‌عنوان روشی برای نوشتن Grammarهای مستقل از متن معرفی می‌شود.
+^q-fvtb
 
 ## Metalanguage #card
 
@@ -41,6 +50,7 @@ Metalanguage یعنی:
     
 
 به زبان ساده، BNF خودش برنامه‌ی C نیست؛ بلکه ابزاری برای تعریف ساختار برنامه‌های C است.
+^q-vcuh
 
 ## Nonterminalها در BNF
 
@@ -83,6 +93,7 @@ while (x < 10) x = x + 1;
 ```
 
 البته اعتبار کامل این مثال به قواعد تعریف‌شده برای `<logic_expr>` و `<stmt>` هم وابسته است.
+^q-7q5m
 
 ## قواعد BNF و ساخت لیست‌ها
 
@@ -103,6 +114,7 @@ while (x < 10) x = x + 1;
 بخش سمت راست؛ ساختاری که Nonterminal سمت چپ می‌تواند به آن تبدیل شود.
 
 یک Grammar مجموعه‌ای متناهی و غیرتهی از Ruleهاست.
+^q-jr58
 
 ## Terminal و Nonterminal #card
 
@@ -126,6 +138,7 @@ while
 ```
 
 معمولاً Nonterminalها را داخل زاویه‌پرانتز می‌نویسیم تا از Terminalها قابل‌تشخیص باشند.
+^q-wcnd
 
 ## Alternative RHS — چند انتخاب #card
 
@@ -149,6 +162,7 @@ while
     
 
 بنابراین `|` به معنی این نیست که هر دو بخش باید هم‌زمان ظاهر شوند؛ بلکه نشان‌دهنده‌ی انتخاب بین چند گزینه است.
+^q-xuw9
 
 ## Recursive Lists — لیست‌های بازگشتی #card
 
@@ -213,6 +227,7 @@ a, b, c
 در اینجا باید در نهایت به حالت ساده‌ی `ident` برسیم تا Recursion متوقف شود.
 
 این نکته مهم است: در تعریف بازگشتی، باید یک **Base Case** داشته باشیم؛ یعنی حالتی که دیگر ادامه‌ی بازگشت لازم نباشد.
+^q-7z6d
 
 ## مثال یک Grammar
 

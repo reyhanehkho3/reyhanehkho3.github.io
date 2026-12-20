@@ -4,6 +4,10 @@ publish: true
 date created: 2026-11-27
 tags:
   - uni
+flashcards:
+  q-hji8: { nid: 1797765392047, hash: 8w38t62w, sync: s7yk43h8 }
+  q-cbyt: { nid: 1797765392112, hash: exse8h6e, sync: 89d2zzcy }
+  q-rnf2: { nid: 1797765392187, hash: iec7h8mc, sync: apfvb2es }
 ---
 ## Recognizers و Generators
 
@@ -49,6 +53,7 @@ x = + a;
 ممکن است رد شود.
 
 پس Recognizer **کد را بررسی می‌کند**؛ خودش الزاماً کد جدید تولید نمی‌کند.
+^q-hji8
 
 ## Generator — تولیدکننده #card
 
@@ -79,6 +84,7 @@ x = 5 - 2;
 ```
 
 در اسلاید، Grammar و BNF به‌عنوان نمونه‌هایی از توصیف ساختاری یا Blueprint معرفی شده‌اند.
+^q-cbyt
 
 ## ارتباط Recognizer و Generator #card
 
@@ -94,3 +100,4 @@ x = 5 - 2;
 ---
 [[Syntax&Semantics]]
 [[Programming-Languages]]
+^q-rnf2

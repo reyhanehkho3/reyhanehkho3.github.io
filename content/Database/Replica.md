@@ -4,6 +4,12 @@ publish:
 date created: 2026-10-07
 tags:
   - database
+flashcards:
+  q-y7qy: { nid: 1797765422414, hash: 5zjn78vv, sync: v3h388gf }
+  q-sbuu: { nid: 1797765422484, hash: efp8up6i, sync: 9ire7zxn }
+  q-zmwp: { nid: 1797765422560, hash: 9feskrpu, sync: p3dyz3xc }
+  q-aq2h: { nid: 1797765422634, hash: tfcr4k9w, sync: 53n2nzqt }
+  q-mkms: { nid: 1797765422702, hash: 6z7mfmq6, sync: yfyt244v }
 ---
 ## Database Replica #card
 
@@ -24,6 +30,7 @@ Imagine you have:
              ↓         ↓
         Replica 1   Replica 2
 ```
+^q-y7qy
 
 ## Why Do We Need Replicas? #card
 
@@ -64,6 +71,7 @@ SELECT                     → Replicas
 This allows you to handle many more read requests.
 
 ---
+^q-sbuu
 
 ## Replication Lag #card
 
@@ -105,6 +113,7 @@ This is called **replication lag**.
 Therefore, you shouldn't blindly assume that every replica always has exactly the latest data.
 
 ---
+^q-zmwp
 
 ## Replicas for Availability #card
 
@@ -126,6 +135,7 @@ Primary
 So replicas can help with **high availability / disaster recovery** as well as read scaling.
 
 ---
+^q-aq2h
 
 ## Replica vs. Backup #card
 
@@ -155,6 +165,7 @@ DROP TABLE users;
 that destructive operation can also replicate to the replica. So the replica doesn't necessarily protect you from logical mistakes.
 
 ---
+^q-mkms
 
 ## In simple terms
 

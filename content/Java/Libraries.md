@@ -4,6 +4,12 @@ publish: true
 date created: 2026-08-01
 tags:
   - java
+flashcards:
+  q-2j9n: { nid: 1797765404000, hash: kmzq345v, sync: uivkx5nm }
+  q-i4fk: { nid: 1797765404046, hash: ra5ihkwi, sync: etq5kip6 }
+  q-y6ns: { nid: 1797765404095, hash: br9pgzte, sync: wem5gx28 }
+  q-qk3u: { nid: 1797765404146, hash: xvzajivn, sync: fp6qwzji }
+  q-urqs: { nid: 1797765404220, hash: 7v75xbc4, sync: bbs8be4b }
 ---
 ## Lombok #card
 
@@ -23,6 +29,7 @@ tags:
     <scope>provided</scope>
 	</dependency>
 	```
+^q-2j9n
 ## Apache Commons Lang #card
 
 - Helper for working with strings and numbers and objects.
@@ -39,6 +46,7 @@ tags:
 </dependency>
 
 ```
+^q-i4fk
 
 ## Gson #card
 
@@ -53,6 +61,7 @@ tags:
 
 ```
 - what is سریال سازی و دسریال سازی?
+^q-y6ns
 
 ## Logback #card
 
@@ -66,6 +75,7 @@ tags:
 </dependency>
 
 ```
+^q-qk3u
 
 ## Picocli #card
 - Creating CLI tools and auto-generating documents.
@@ -83,3 +93,4 @@ tags:
 
 ---
 [[Java]]
+^q-urqs

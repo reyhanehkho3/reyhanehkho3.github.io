@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-jcff: { nid: 1797765445150, hash: pcpripmq, sync: nt7cyhix }
 ---
 ## Permission / Approval #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-jcff

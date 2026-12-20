@@ -4,6 +4,8 @@ publish: true
 date created: 2026-05-24
 tags:
   - java
+flashcards:
+  q-ey3k: { nid: 1797765405152, hash: 48gquuau, sync: t7pfpsyt }
 ---
 ## Constructor #card
 
@@ -29,3 +31,4 @@ class Student{
 
 ---
 [[Java]]
+^q-ey3k

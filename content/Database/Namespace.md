@@ -4,6 +4,10 @@ publish: true
 date created: 2026-10-20
 tags:
   - database
+flashcards:
+  q-f3ip: { nid: 1797765424612, hash: 9n2v3yrv, sync: zynbrhae }
+  q-7wq2: { nid: 1797765424683, hash: bayrbksd, sync: caw2jz2q }
+  q-bj6v: { nid: 1797765424733, hash: bbv36hm4, sync: 82vzambx }
 ---
 ## Namespace #card
 
@@ -31,6 +35,7 @@ Think of it like a folder on your computer.
 > payments
 >
 > The namespace helps you identify which group an object belongs to.
+^q-f3ip
 
 ## What does it look like in SQL?
 
@@ -75,6 +80,7 @@ Both tables are called `orders`, but they belong to different schemas.
 For PostgreSQL, the typical hierarchy is:
 
 `Database → Schema → Table → Column`
+^q-7wq2
 
 ## Why is a namespace useful? #card
 
@@ -93,3 +99,4 @@ In short: A namespace is a naming and organizational boundary that helps disting
 
 ---
 [[Database]]
+^q-bj6v

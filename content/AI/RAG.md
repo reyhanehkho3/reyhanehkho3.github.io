@@ -7,7 +7,12 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-ewyb: { nid: 1797765443700, hash: y5ef3tbr, sync: gqmuk6ee }
+  q-epta: { nid: 1797765443747, hash: mrnaxut2, sync: paj6sshz }
+  q-kki6: { nid: 1797765443814, hash: ab7qgqkx, sync: jis96f5u }
+  q-xpsu: { nid: 1797765443874, hash: 59mcwjgk, sync: f3a4drfb }
+  q-ysda: { nid: 1797765443938, hash: vjrevgcv, sync: jziuvwhm }
 ---
 ## RAG (Retrieval-Augmented Generation) #card
 
@@ -44,6 +49,7 @@ The AI takes your original question and literally pastes the retrieved text righ
 The AI reads the provided context and generates a fluent, natural-sounding answer based *specifically* on that data. If the data isn't there, the AI says "I don't know" rather than making something up.
 
 ---
+^q-ewyb
 
 ## Why RAG Matters #card
 
@@ -63,6 +69,7 @@ RAG completely changed how businesses use AI. Here is why:
 > - **With RAG:** You ask the same question. The system searches your company's internal HR drive, finds the "Employee Handbook 2026.pdf," reads the vacation section, and answers: *"According to the 2026 handbook, employees get 15 days of PTO."* (Correct, and you can click the link to verify).
 
 ---
+^q-epta
 
 ## How RAG Works Technically #card
 
@@ -80,6 +87,7 @@ To search a massive database in a fraction of a second, RAG uses **embeddings** 
 - **Finance:** Analysts asking questions about quarterly earnings reports buried in 500-page PDFs.
 
 **The golden rule of RAG:** It doesn't make the AI *smarter*; it gives the AI *access to the right book at the right time*.
+^q-kki6
 
 
 ## Agentic RAG vs. Ordinary RAG #card
@@ -94,6 +102,7 @@ In ordinary RAG, retrieval is performed almost always and through a fixed path. 
 
 > [!example] Example fallback flow
 > Internal KB → relevance check → rerank → if insufficient: approved web/API → cite → answer
+^q-xpsu
 
 
 
@@ -106,3 +115,4 @@ Authorization must be applied *before* retrieval (or with metadata filtering). R
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-ysda

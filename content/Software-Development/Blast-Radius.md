@@ -4,6 +4,9 @@ publish: true
 date created: 2026-09-11
 tags:
   - software-development
+flashcards:
+  q-4ubf: { nid: 1797765387285, hash: iknv95ic, sync: k6yy8cek }
+  q-bwn4: { nid: 1797765387350, hash: 6qer5t4h, sync: 3hp672jw }
 ---
 ## Blast Radius #card
 
@@ -53,6 +56,7 @@ The bigger the affected area, the bigger the **blast radius**.
 > ```
 >
 > → **Large blast radius**
+^q-4ubf
 
 ## Why Developers Care About Blast Radius #card
 
@@ -79,3 +83,4 @@ You can also hear it in security: _“If this account is compromised, what's its
 ---
 [[Software-Development]]
 [[My-Journey-In-Codeless]]
+^q-bwn4

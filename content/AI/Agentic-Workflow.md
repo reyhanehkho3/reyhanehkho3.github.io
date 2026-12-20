@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-agh3: { nid: 1797765446772, hash: ebymzjq7, sync: 5aqzis93 }
 ---
 ## Agentic Workflow #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-agh3

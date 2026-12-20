@@ -4,12 +4,21 @@ publish: true
 date created: 2026-11-14
 tags:
   - database
+flashcards:
+  q-qh3u: { nid: 1797765426459, hash: 6vnzhnsy, sync: pxxxm3h3 }
+  q-ikry: { hash: xh8ictpq }
+  q-b2na: { nid: 1797765426552, hash: zvrtuxei, sync: u42smk78 }
+  q-rn9c: { nid: 1797765426601, hash: ujvm6usu, sync: 3eb3k5ew }
+  q-68pg: { nid: 1797765426655, hash: 9gcbjkym, sync: zv8xemm5 }
+  q-q9v2: { nid: 1797765426706, hash: kkm2x2i7, sync: 6k3zjj7e }
+  q-frxx: { nid: 1797765426757, hash: 2772v3jf, sync: qagytnn6 }
 ---
 ## Event Streaming #card
 
 **Event streaming** is a way of continuously collecting, processing, and distributing data as soon as something happens in a system.
 
 Think of it as a **real-time data pipeline**.
+^q-qh3u
 
 ## Event #card
 
@@ -39,6 +48,7 @@ An event might look like this:
 ```
 
 The important thing is that an event describes **something that has already happened**.
+^q-ikry
 
 ## How Event Streaming Works #card
 
@@ -77,6 +87,7 @@ Imagine a customer places an order.
 ```
 
 The application doesn't need to communicate directly with every other service. It publishes an event, and interested services consume it.
+^q-b2na
 
 ## Event Streaming vs. Batch Processing #card
 
@@ -94,6 +105,7 @@ For example:
 - Batch: Every night, calculate the total sales of the day.
     
 - Streaming: Whenever an order is created, immediately update the sales statistics.
+^q-rn9c
     
 
 ## Popular Event Streaming Technologies #card
@@ -141,6 +153,7 @@ A tool for Change Data Capture (CDC).
 It captures database changes and converts them into events.
 
 Website: [https://debezium.io/](https://debezium.io/?utm_source=chatgpt.com)
+^q-68pg
 
 ## Event Streaming and Databases (CDC) #card
 
@@ -184,6 +197,7 @@ For example:
 ```
 
 This allows other applications to receive database changes without constantly querying PostgreSQL.
+^q-q9v2
 
 ## Event Streaming Terminology #card
 
@@ -199,6 +213,7 @@ This allows other applications to receive database changes without constantly qu
 |Consumer Group|Consumers cooperating to process events|
 |CDC|Capturing database changes|
 |Event-driven architecture|Architecture where components communicate through events|
+^q-frxx
 
 ## Summary
 

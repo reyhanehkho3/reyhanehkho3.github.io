@@ -4,6 +4,8 @@ publish: true
 date created: 2026-08-26
 tags:
   - software-development
+flashcards:
+  q-54ph: { nid: 1797765384004, hash: gqt8a23v, sync: stjnvwct }
 ---
 ## SDLC (Software Development Life Cycle) #card
 
@@ -15,3 +17,4 @@ A typical SDLC includes phases like **Planning**, **Design**, **Implementation (
 [[Software-Development]]
 [[SDLC&AIDLC]]
 [[My-Journey-In-Codeless]]
+^q-54ph

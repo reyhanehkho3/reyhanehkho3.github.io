@@ -5,6 +5,11 @@ date created: 2026-09-10
 tags:
   - frontend
   - basic
+flashcards:
+  q-uimj: { nid: 1797765412024, hash: 9wck863i, sync: xaubbqyz }
+  q-irqj: { nid: 1797765412077, hash: rmy2h9xb, sync: 8jicjtnw }
+  q-qend: { nid: 1797765412137, hash: reme4wcu, sync: t4t5fyyn }
+  q-huh5: { nid: 1797765412211, hash: dzrsjcmh, sync: v5j8kv7t }
 ---
 ## Routing #card
 
@@ -38,6 +43,7 @@ SettingsPage
 ```
 
 ---
+^q-uimj
 
 ## Dynamic routes #card
 
@@ -72,6 +78,7 @@ You can use that ID to fetch:
 ```
 GET /api/users/123
 ```
+^q-irqj
 
 ## Protected routes #card
 
@@ -108,6 +115,7 @@ might require:
 ```
 role = ADMIN
 ```
+^q-qend
 
 ## State through the URL #card
 
@@ -156,3 +164,4 @@ and they see the same filter.
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+^q-huh5

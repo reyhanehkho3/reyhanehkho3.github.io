@@ -4,6 +4,20 @@ publish: true
 date created: 2026-11-27
 tags:
   - uni
+flashcards:
+  q-dc7d: { nid: 1797765392335, hash: dj5agicd, sync: x6hvi75a }
+  q-5v7c: { nid: 1797765392405, hash: gvpkiva6, sync: us2g5ig7 }
+  q-3bpm: { nid: 1797765392451, hash: a546p5fj, sync: igpwacw6 }
+  q-ncey: { nid: 1797765392501, hash: pi9cm7gv, sync: 4ns2gqdn }
+  q-sgtd: { nid: 1797765392554, hash: 4pk69nha, sync: g74wq9aq }
+  q-gy8v: { nid: 1797765392607, hash: p5tiwewf, sync: anpaj6hr }
+  q-u4mm: { nid: 1797765392685, hash: fvs2jpjn, sync: ga5e888t }
+  q-9p89: { nid: 1797765392757, hash: tmy3u7d4, sync: fupm3jh9 }
+  q-4q3q: { nid: 1797765392802, hash: xbmaqatk, sync: kqv2948w }
+  q-2r3h: { nid: 1797765392856, hash: dusgxjvq, sync: 7rqh92tp }
+  q-5x2v: { nid: 1797765392908, hash: iufcftr4, sync: wbxh6n2t }
+  q-nhud: { nid: 1797765392983, hash: ctqzu9q9, sync: hiujpsdg }
+  q-amwd: { nid: 1797765393066, hash: tmpqfw4q, sync: u3gnsrbc }
 ---
 ## The Paradigm Comparison Matrix
 
@@ -41,6 +55,7 @@ Perfect fit for Von Neumann architecture.
 - Pascal
     
 - Ada
+^q-dc7d
     
 
 ## Object-Oriented Programming #card
@@ -77,6 +92,7 @@ Built on imperative foundations for modern complexity.
 - C++
     
 - C#
+^q-5v7c
     
 
 ## Functional Programming #card
@@ -116,6 +132,7 @@ Poor fit for Von Neumann architecture (requires non-standard architecture for pe
 - Scheme
     
 - Haskell
+^q-3bpm
     
 
 ## Logic Programming #card
@@ -156,6 +173,7 @@ Highly abstracted from hardware.
 **Examples:**
 
 - Prolog
+^q-ncey
 
 ## مقایسه چهار پارادایم #card
 
@@ -174,6 +192,7 @@ Highly abstracted from hardware.
 - Functional: مسئله رو با استفاده از توابع و ترکیب اون‌ها بیان می‌کنیم.
     
 - Logic: حقایق و قواعد رو تعریف می‌کنیم تا سیستم نتیجه‌گیری کنه.
+^q-sgtd
   
   
 ## Implementation: The Compiler Assembly Line #card
@@ -193,6 +212,7 @@ int result = 10 + 20;
 ```
 
 حالا ببینیم کامپایلر چطور با اون برخورد می‌کنه.
+^q-gy8v
 
 ## Lexical Analyzer #card
 
@@ -229,6 +249,7 @@ int result = 10 + 20;
 |`;`|Separator|
 
 بنابراین Lexical Analyzer کاراکترها رو گروه‌بندی می‌کنه و Token تولید می‌کنه.
+^q-u4mm
 
 ## Syntax Analyzer #card
 
@@ -259,6 +280,7 @@ int = result 10 + ;
 ساختار نحوی مشکل داره و Syntax Error ایجاد می‌شه.
 
 خروجی این مرحله معمولاً Parse Tree یا ساختار نحوی مشابه اون است.
+^q-9p89
 
 ## Semantic Analyzer #card
 
@@ -291,6 +313,7 @@ Semantic Analyzer مواردی مثل این رو بررسی می‌کنه:
 - معتبر بودن استفاده از شناسه‌ها
     
 - رعایت قواعد معنایی زبان
+^q-4q3q
     
 
 ## Intermediate Code Generator #card
@@ -325,6 +348,7 @@ result = t1
 چرا کد میانی تولید می‌کنیم؟
 
 چون می‌خوایم مراحل تحلیل و بهینه‌سازی برنامه تا حد امکان از سخت‌افزار خاصی مستقل باشن.
+^q-2r3h
 
 ## Optimizer #card
 
@@ -361,6 +385,7 @@ x = 30;
 - کاهش تعداد دستورها
     
 - حذف محاسبات غیرضروری
+^q-5x2v
     
 
 ## Code Generator #card
@@ -378,6 +403,7 @@ x = 30;
 یعنی دستورهایی تولید می‌شن که پردازنده بتونه اجراشون کنه.
 
 مثلاً ممکنه خروجی شامل دستورهای اسمبلی یا کد ماشین باشه.
+^q-nhud
 
 ## Symbol Table #card
 
@@ -406,3 +432,4 @@ float score = 18.5;
 ---
 [[Evaluation-Criteria]]
 [[Programming-Languages]]
+^q-amwd

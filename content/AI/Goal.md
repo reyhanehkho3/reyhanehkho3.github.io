@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-vjs6: { nid: 1797765446024, hash: agesfy4y, sync: b278vrvt }
 ---
 ## Goal #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-vjs6

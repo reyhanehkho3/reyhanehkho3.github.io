@@ -5,6 +5,9 @@ date created: 2026-11-10
 tags:
   - database
   - dba-agent
+flashcards:
+  q-ztz5: { nid: 1797765420454, hash: bedx5zf4, sync: 5m2ws6r2 }
+  q-gxmk: { nid: 1797765420514, hash: 72jz9uw9, sync: tmnt47rs }
 ---
 ## VACUUM #card
 
@@ -57,6 +60,7 @@ One important distinction:
 - `VACUUM` usually doesn't shrink the physical table file.
     
 - `VACUUM FULL` can shrink it, but requires an exclusive lock and can be disruptive.
+^q-ztz5
     
 
 ## Autovacuum #card
@@ -69,3 +73,4 @@ You generally shouldn't need to run VACUUM manually all the time.
 
 ---
 [[Database]]
+^q-gxmk

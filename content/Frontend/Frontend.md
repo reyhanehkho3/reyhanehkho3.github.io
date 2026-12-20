@@ -2,6 +2,8 @@
 title: Frontend
 publish: true
 date created: 2026-07-31
+flashcards:
+  q-73ys: { nid: 1797765415038, hash: ymv8gh5t, sync: nq82v2jw }
 ---
 ## Frontend #card
 
@@ -29,6 +31,7 @@ The frontend is responsible for things like:
 - managing what the user currently sees
 
 ---
+^q-73ys
 # List of contents:
 
 - [[Frontend/Component|Component]]

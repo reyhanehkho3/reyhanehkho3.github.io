@@ -4,6 +4,8 @@ publish: true
 date created: 2026-08-31
 tags:
   - database
+flashcards:
+  q-xs9n: { nid: 1797765422984, hash: 787qbc6k, sync: bveyun4h }
 ---
 ## Redis #card
 
@@ -44,3 +46,4 @@ Because data is kept in memory, Redis can provide very low-latency access, while
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-xs9n

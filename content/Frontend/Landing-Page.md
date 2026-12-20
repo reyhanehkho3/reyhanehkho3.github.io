@@ -5,6 +5,10 @@ date created: 2026-11-25
 tags:
   - frontend
   - Sah
+flashcards:
+  q-ak8i: { nid: 1797765414205, hash: 6ugnn6rq, sync: pe5z9ypm }
+  q-r8p4: { nid: 1797765414252, hash: mmwr2fwv, sync: wrj4nfhg }
+  q-6p5c: { nid: 1797765414299, hash: vy4kid2q, sync: 8gki9228 }
 ---
 ## Landing Page #card
 
@@ -36,6 +40,7 @@ Its main purpose is usually to encourage the visitor to take a specific action, 
 >     
 > 
 > That page is the landing page.
+^q-ak8i
 
 ## Landing Page vs. Homepage #card
 
@@ -44,6 +49,7 @@ Its main purpose is usually to encourage the visitor to take a specific action, 
 |Focuses on a specific goal|Introduces the overall website|
 |Often designed for marketing campaigns|Provides general website navigation|
 |Usually has a specific Call to Action (CTA)|May have multiple purposes and links|
+^q-r8p4
 
 ## Call to Action (CTA) #card
 
@@ -67,3 +73,4 @@ Examples:
 
 ---
 [[Frontend]]
+^q-6p5c

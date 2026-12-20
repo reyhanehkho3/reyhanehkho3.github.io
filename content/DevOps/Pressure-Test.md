@@ -4,6 +4,14 @@ publish: true
 date created: 2026-10-07
 tags:
   - devops
+flashcards:
+  q-bgug: { nid: 1797765419036, hash: 4s5s3awk, sync: ndf82bqa }
+  q-3aie: { hash: 4g2j7n7i }
+  q-ihrz: { hash: diwbimdt }
+  q-894e: { nid: 1797765419198, hash: 99rywadq, sync: tgmz7nyk }
+  q-vy6b: { nid: 1797765419258, hash: 5izsercs, sync: ju34q77q }
+  q-6nth: { nid: 1797765419336, hash: pq9zuft5, sync: eyt25g42 }
+  q-kvgr: { nid: 1797765419404, hash: vmvga44c, sync: et3iftqi }
 ---
 ## Pressure Test #card
 
@@ -34,6 +42,7 @@ You're essentially asking:
 > **"How much traffic can my system handle before performance becomes unacceptable or it starts failing?"**
 
 ---
+^q-bgug
 
 ## Types of Pressure Tests
 
@@ -54,6 +63,7 @@ Example:
 > Our application normally has 500 concurrent users. Let's simulate 500 users.
 
 ---
+^q-3aie
 
 ## Stress Test #card
 
@@ -90,6 +100,7 @@ For example:
 ```
 
 ---
+^q-ihrz
 
 ## Spike Test #card
 
@@ -118,6 +129,7 @@ This tests things like:
 - Does the queue handle the spike?
 
 ---
+^q-894e
 
 ## Soak Test #card
 
@@ -139,6 +151,7 @@ This can reveal problems that don't appear during a 5-minute test:
 - resource exhaustion
 
 ---
+^q-vy6b
 
 ## Latency Percentiles (p95 and p99) #card
 
@@ -193,6 +206,7 @@ average = 150ms
 because averages can hide slow requests.
 
 ---
+^q-6nth
 
 ## A Realistic k6 Example
 
@@ -276,3 +290,4 @@ That's where load testing becomes really useful.
 
 ---
 [[DevOps]]
+^q-kvgr

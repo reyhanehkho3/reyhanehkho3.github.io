@@ -4,6 +4,12 @@ publish: true
 date created: 2026-09-20
 tags:
   - frontend
+flashcards:
+  q-kc9s: { nid: 1797765414713, hash: qjtdmagq, sync: tei72k5a }
+  q-2xhv: { nid: 1797765414773, hash: xp3v64x8, sync: az3h9fpe }
+  q-z6d4: { nid: 1797765414822, hash: 2evix6vj, sync: 3h98r5ub }
+  q-9pf6: { nid: 1797765414871, hash: kufrzf42, sync: e6fmnqtm }
+  q-qhgu: { nid: 1797765414933, hash: evkt5t4a, sync: bs4ybcxv }
 ---
 ## HSB vs. RGB #card
 
@@ -12,6 +18,7 @@ tags:
       
     
 - **HSB (Hue, Saturation, Brightness):** A human-centric abstraction of color based on mental models used intuitively in physical mediums.
+^q-kc9s
     
       
     
@@ -80,6 +87,7 @@ tags:
           
         
     - **$100\%$ Brightness:** Maximum illumination. Yields **pure white** _only if_ $S = 0\%$; otherwise, yields the brightest version of the selected color.
+^q-2xhv
         
           
         
@@ -107,6 +115,7 @@ In the HSB color space, **Black is not the geometric opposite of White**.
             ▼                                      ▼
      Dull Dark Shade                       Rich Dark Shade (0% B)
 ```
+^q-z6d4
 
 ## The "Dull Dark" Trap vs. "Removing White" #card
 
@@ -126,6 +135,7 @@ In the HSB color space, **Black is not the geometric opposite of White**.
     To create rich, vibrant dark shades (e.g., hover states, dark mode surfaces, shadows), execute two simultaneous moves:
     
     $$\text{Decrease Brightness } (B) \quad + \quad \text{Increase Saturation } (S)$$
+^q-9pf6
     
 
 ## HSB vs. HSL #card
@@ -141,3 +151,4 @@ In the HSB color space, **Black is not the geometric opposite of White**.
 
 ---
 [[Frontend]]
+^q-qhgu

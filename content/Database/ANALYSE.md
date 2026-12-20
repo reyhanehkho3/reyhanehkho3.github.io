@@ -5,6 +5,8 @@ date created: 2026-11-10
 tags:
   - database
   - dba-agent
+flashcards:
+  q-738n: { nid: 1797765429253, hash: zzkaxvvi, sync: 49hz7xf2 }
 ---
 ## ANALYSE #card
 Imagine PostgreSQL needs to execute:
@@ -43,3 +45,4 @@ If statistics are outdated, PostgreSQL might choose a poor execution plan.
 
 ---
 [[Database]]
+^q-738n

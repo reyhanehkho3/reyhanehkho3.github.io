@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-ka4t: { nid: 1797765443503, hash: ujey3hh9, sync: hf3dckid }
 ---
 ## Router #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-ka4t

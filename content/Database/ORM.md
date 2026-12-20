@@ -4,6 +4,11 @@ date created: 2026-09-11
 publish: true
 tags:
   - database
+flashcards:
+  q-tyj2: { nid: 1797765423885, hash: f8i38zrd, sync: pv98jza8 }
+  q-wtys: { nid: 1797765423955, hash: mumfqqgt, sync: wurtdha4 }
+  q-t4yt: { nid: 1797765424052, hash: tf4bwvdr, sync: fjvik445 }
+  q-nkbk: { nid: 1797765424130, hash: rb2x6sxj, sync: dgntkw78 }
 ---
 ## ORM (Object-Relational Mapping) #card
 
@@ -49,6 +54,7 @@ It's a tool/library that lets you work with a **database using programming-langu
 >    ↓
 > Your objects
 > ```
+^q-tyj2
 
 ## Why use an ORM? #card
 
@@ -88,6 +94,7 @@ Instead of repeatedly writing SQL, you use the ORM's API.
 > ```sql
 > SELECT * FROM users;
 > ```
+^q-wtys
 
 ## ORM and Relationships #card
 
@@ -113,6 +120,7 @@ const user = await prisma.user.findUnique({
 ```
 
 Instead of manually writing the SQL joins.
+^q-t4yt
 
 ## ORM vs. Database #card
 
@@ -142,3 +150,4 @@ Express application
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-nkbk

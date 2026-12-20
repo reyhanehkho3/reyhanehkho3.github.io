@@ -8,13 +8,16 @@ tags:
   - team-work
 
   - ai
-
+flashcards:
+  q-hi6t: { nid: 1797765389553, hash: n83hxpvc, sync: neyu5hmq }
+  q-u9uc: { nid: 1797765389603, hash: 2n76eax8, sync: 79tuma6h }
 ---
 ## Sprint #card
 
 A **sprint** is a fixed, time-boxed period (usually **1 to 4 weeks**) during which a development team completes a specific set of work and prepares it for release.
 
 Think of it like a **"mini-project"** that repeats every few weeks. At the start, the team picks a list of features to build. At the end of the sprint, they have a working, tested, and potentially shippable product increment.
+^q-hi6t
 
 ## The 5 Key Parts of a Sprint #card
 
@@ -36,3 +39,4 @@ A sprint isn't just "coding for two weeks." It follows a strict rhythm:
 
 ---
 [[Project-Management]]
+^q-u9uc

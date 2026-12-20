@@ -2,6 +2,12 @@
 title: Readability
 publish: true
 date created: 2026-12-10
+flashcards:
+  q-qwr2: { hash: q57jkjri }
+  q-ving: { nid: 1797765397472, hash: 6gpg6g4s, sync: ina3aiky }
+  q-mvbz: { nid: 1797765397560, hash: j34faki2, sync: svtkux4z }
+  q-f5ef: { nid: 1797765397635, hash: 8vyycgbw, sync: g8ps8hg6 }
+  q-dgiv: { nid: 1797765397710, hash: 4m48be5v, sync: f3ztii9s }
 ---
 ## Readability #card
 
@@ -9,6 +15,7 @@ the ease with which programs can be read and understood. Because ease of mainten
 readability of programs, readability became an important measure of the quality of programs and programming languages.
 
 Readability must be considered in the context of the problem domain. For example, if a program that describes a computation is written in a language not designed for such use, the program may be unnatural and convoluted, making it unusually difficult to read.
+^q-qwr2
 
 ## Overall Simplicity #card
 
@@ -22,6 +29,7 @@ defining + between two vector operands to mean the difference between their resp
 
 Simplicity in languages can, of course, be carried too far. This very simplicity, however, makes assembly language programs less readable. Because they lack more complex control statements, program structure is less obvious; because the statements are simple, far more of them are required than in equivalent programs in a high-level language.
 These same arguments apply to the less extreme case of high-level languages with inadequate control and data-structuring constructs.
+^q-ving
 
 
 ## Orthogonality #card
@@ -43,10 +51,12 @@ combination of a relatively small number of primitive constructs and a limited u
 
 Some believe that functional languages offer a good combination of simplicity and orthogonality. A functional language, such as Lisp, is one in which computations are made primarily by applying functions to given parameters. In contrast, in imperative languages such as C, C++, and Java, computations are usually specified with variables and assignment statements.
 Functional languages offer potentially the greatest overall simplicity, because they can accomplish everything with a single construct, the function call, which can be combined simply with other function calls. This simple elegance is the reason why some language researchers are attracted to functional languages as the primary alternative to complex nonfunctional languages such as Java. Other factors, the most important of which is probably efficiency, however, have prevented functional languages from becoming more widely used.
+^q-mvbz
 
 
 ## Data Types #card
 The presence of adequate facilities for defining data types and data structures in a language is another significant aid to readability. Like boolean instead of 1 and 0.
+^q-f5ef
 
 
 ## Syntax Design #card
@@ -56,3 +66,4 @@ The syntax, or form, of the elements of a language has a significant effect on t
   
 ---
 [[Concepts]]
+^q-dgiv

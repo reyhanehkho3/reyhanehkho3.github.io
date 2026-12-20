@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-vee4: { nid: 1797765445552, hash: qfnumm6n, sync: wtv8y7hr }
 ---
 ## Long-term Memory #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-vee4

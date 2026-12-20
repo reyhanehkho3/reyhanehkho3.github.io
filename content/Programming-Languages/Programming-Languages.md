@@ -4,6 +4,12 @@ publish: true
 date created: 2026-11-27
 tags:
   - uni
+flashcards:
+  q-3sd5: { nid: 1797765393161, hash: d9eq593w, sync: wcdk3qxc }
+  q-ps3y: { nid: 1797765393236, hash: f47224is, sync: enhp7hi7 }
+  q-m7pt: { nid: 1797765393307, hash: smf6iw8j, sync: x2iviumg }
+  q-cqyx: { nid: 1797765393349, hash: 44b5r9ns, sync: ad2fyu74 }
+  q-udbz: { nid: 1797765393400, hash: xgd5kn85, sync: g2m575e6 }
 ---
 This is a Uni course and I'm gonna leave my notes here.
 
@@ -33,6 +39,7 @@ This is a Uni course and I'm gonna leave my notes here.
     
 
 هدف اینه که بتونی با شناخت ویژگی‌های زبان‌ها، برای هر مسئله انتخاب مناسبی داشته باشی.
+^q-3sd5
 
 ## Learn Faster #card
 اگر مفاهیم بنیادی زبان‌ها رو بفهمی، یادگیری زبان‌های جدید راحت‌تر می‌شه.
@@ -40,6 +47,7 @@ This is a Uni course and I'm gonna leave my notes here.
 مثلاً اگر مفهوم Scope رو در یک زبان خوب یاد گرفته باشی، هنگام یادگیری زبان جدید لازم نیست از صفر بفهمی Scope چیست؛ فقط باید تفاوت نحوه پیاده‌سازی اون زبان رو یاد بگیری.
 
 به همین دلیل، مطالعه زبان‌های برنامه‌نویسی باعث می‌شه به‌جای حفظ کردن Syntax هر زبان، مفاهیم مشترک رو بشناسی.
+^q-ps3y
 
 ## Understand Implementation #card
 مطالعه زبان‌ها کمک می‌کنه بفهمی پشت صحنه اجرای برنامه چه اتفاقی می‌افته.
@@ -56,6 +64,7 @@ This is a Uni course and I'm gonna leave my notes here.
     
 
 این دانش باعث می‌شه هنگام مواجهه با خطاهای پیچیده یا مشکلات عملکردی، بهتر بتونی علت رو پیدا کنی.
+^q-m7pt
 
 
 ## Master Known Tools #card
@@ -64,6 +73,7 @@ This is a Uni course and I'm gonna leave my notes here.
 مثلاً اگر مفهوم Higher-order Function رو بفهمی، استفاده از `map`، `filter` و `reduce` در JavaScript یا Python برات منطقی‌تر می‌شه.
 
 به‌جای اینکه فقط بدونی یک قابلیت وجود داره، می‌فهمی چرا وجود داره و چه زمانی باید ازش استفاده کنی.
+^q-cqyx
 
 
 ## Advance Computing #card
@@ -79,4 +89,5 @@ This is a Uni course and I'm gonna leave my notes here.
     
 
 این مدل‌ها ممکنه برای حل بعضی مسائل مناسب‌تر از روش‌های معمول برنامه‌نویسی باشن.
+^q-udbz
 

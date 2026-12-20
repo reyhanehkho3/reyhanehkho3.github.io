@@ -7,7 +7,8 @@ tags:
 
 
   - agent
-
+flashcards:
+  q-i2qy: { nid: 1797765445821, hash: 88p9duu2, sync: mbbwnuqw }
 ---
 ## Harness #card
 
@@ -24,3 +25,4 @@ tags:
 [[Agent]]
 [[AI]]
 [[My-Journey-In-Codeless]]
+^q-i2qy

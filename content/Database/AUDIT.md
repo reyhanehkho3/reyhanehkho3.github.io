@@ -5,6 +5,9 @@ date created: 2026-11-10
 tags:
   - database
   - dba-agent
+flashcards:
+  q-28eq: { nid: 1797765429094, hash: qtdau6du, sync: rxmd7uh4 }
+  q-cd6w: { nid: 1797765429157, hash: rc67udbi, sync: 34xrgzjw }
 ---
 ## Database Auditing #card
 Imagine someone executes:
@@ -41,6 +44,7 @@ Common things to audit:
 |Schema changes|Who dropped a table?|
 |Permission changes|Who granted SUPERUSER?|
 |Data changes|Who changed an employee's salary?|
+^q-28eq
 
 ## PostgreSQL Auditing Approaches #card
 
@@ -117,3 +121,4 @@ Important distinction:
 
 ---
 [[Database]]
+^q-cd6w

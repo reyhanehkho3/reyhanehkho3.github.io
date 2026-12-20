@@ -4,6 +4,9 @@ publish: true
 date created: 2026-11-27
 tags:
   - uni
+flashcards:
+  q-q9hz: { nid: 1797765393919, hash: 7nxh3jym, sync: sn466q6y }
+  q-p9j6: { nid: 1797765393984, hash: ihkxvgx6, sync: 4bf76mz5 }
 ---
 ## Parse Tree #card
 
@@ -60,6 +63,7 @@ Parse Tree — ساختار مفهومی
 این نمایش، ساختار کلی‌ای است که در متن اسلاید توصیف شده؛ متن ارسالیِ اسلاید ۱۲ در بخش ادامه‌ی شاخه‌ی expr قطع شده است.
 
 در واقع Parse Tree نشان می‌دهد هر قسمت از رشته‌ی نهایی از کدام Rule ساخته شده است.
+^q-q9hz
 
 ## Ambiguity — ابهام در Grammar #card
 
@@ -94,3 +98,4 @@ a+(b\*c)
 ---
 [[Syntax&Semantics]]
 [[Programming-Languages]]
+^q-p9j6

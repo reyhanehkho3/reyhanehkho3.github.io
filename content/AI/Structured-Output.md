@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-pnd7: { nid: 1797765442773, hash: qt6evyiy, sync: 3ncxmm63 }
 ---
 ## Structured Output #card
 
@@ -46,3 +47,4 @@ tags:
 [[My-Journey-In-Codeless]]
 
 ???
+^q-pnd7

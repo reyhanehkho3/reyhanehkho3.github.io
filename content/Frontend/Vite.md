@@ -5,6 +5,12 @@ date created: 2026-09-17
 tags:
   - frontend
   - Nitros
+flashcards:
+  q-5jc6: { nid: 1797765409146, hash: c5mbrvs9, sync: 8kis23kg }
+  q-f7f8: { nid: 1797765409195, hash: 92gjp7jd, sync: wewv8sh3 }
+  q-cyvy: { nid: 1797765409250, hash: 7p2bbry6, sync: edwxgnvu }
+  q-hdjd: { nid: 1797765409307, hash: b7whq7ib, sync: vnb6u6sn }
+  q-226t: { nid: 1797765409387, hash: ji8wgckx, sync: cyvtjihy }
 ---
 ## Vite #card
 
@@ -28,6 +34,7 @@ Vue application
      ▼
  Browser
 ```
+^q-5jc6
 
 ## Vite Development Server #card
 
@@ -44,6 +51,7 @@ http://localhost:5173
 ```
 
 You can then open your Vue application in the browser.
+^q-f7f8
 
 ## Hot Module Replacement (HMR) #card
 
@@ -72,6 +80,7 @@ Vite detects change
      ↓
 Browser updates immediately
 ```
+^q-cyvy
 
 ## Vite Build #card
 
@@ -102,6 +111,7 @@ dist/
 ```
 
 Those files can then be served by a web server.
+^q-hdjd
 
 ## Vite vs. Vue vs. Pinia #card
 
@@ -145,3 +155,4 @@ A typical Vue project's `package.json` might contain:
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+^q-226t

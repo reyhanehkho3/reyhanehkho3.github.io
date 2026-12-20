@@ -2,6 +2,12 @@
 title: PHP
 publish: true
 date created: 2026-06-03
+flashcards:
+  q-ag2f: { nid: 1797765402380, hash: dri4ipvj, sync: wzw9eicq }
+  q-ujst: { nid: 1797765402455, hash: djp4tdu5, sync: 8imuxkvj }
+  q-gnqq: { nid: 1797765402498, hash: u4kkk9g6, sync: admezc3d }
+  q-85t6: { nid: 1797765402547, hash: bnsn47m7, sync: r4tbnjj7 }
+  q-vdx4: { nid: 1797765402609, hash: tzfqzh3d, sync: krdnuqmu }
 ---
 ## Structure and variables #card
 
@@ -39,6 +45,7 @@ echo $firstName . " " . $lastName;
 // Outputs: Hello Alex, you are 28.
 echo "Hello $name, you are $age.";
 ```
+^q-ag2f
 
 ## If/Else #card
 same as java. Standard I guess.
@@ -53,6 +60,7 @@ if ($score >= 90) {
     echo "Keep studying!";
 }
 ```
+^q-ujst
 
 ## Arrays #card
 ```php
@@ -67,6 +75,7 @@ $user = [
 ];
 echo $user["username"]; // Outputs: dev_mind
 ```
+^q-gnqq
 
 ## Functions #card
 
@@ -79,6 +88,7 @@ function greetUser($userName) {
 // Calling the function
 echo greetUser("Sarah");
 ```
+^q-85t6
 
 ## PHP with HTML #card
 PHP is a server-side language, so we can drop it right into our HTML structure.
@@ -93,6 +103,7 @@ PHP is a server-side language, so we can drop it right into our HTML structure.
 </body>
 </html>
 ```
+^q-vdx4
 
 ## List of contents:
 

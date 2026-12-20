@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-epdf: { nid: 1797765442722, hash: ups6dcg3, sync: xmskrknq }
 ---
 ## Sub-Agent #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-epdf

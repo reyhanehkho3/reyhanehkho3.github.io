@@ -4,6 +4,8 @@ publish: true
 date created: 2026-06-03
 tags:
   - frontend
+flashcards:
+  q-ndzi: { nid: 1797765414585, hash: e2awueqi, sync: de7hp6hm }
 ---
 ## HTML #card
 
@@ -65,3 +67,4 @@ Welcome back!
 ---
 [[Frontend]]
 [[HTML-&-CSS]]
+^q-ndzi

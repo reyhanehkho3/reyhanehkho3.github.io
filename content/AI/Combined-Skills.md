@@ -6,7 +6,8 @@ tags:
   - ai
 
   - soft-skills
-
+flashcards:
+  q-9uqd: { nid: 1797765446374, hash: mr3zcr29, sync: jwfxpzgn }
 ---
 ## Essential Skills for Working with AI #card
 
@@ -25,3 +26,4 @@ A strong engineer is **T-shaped:** depth in one area and sufficient breadth in t
 
 ---
 [[AI]]
+^q-9uqd

@@ -4,6 +4,8 @@ publish:
 date created: 2026-09-05
 tags:
   - database
+flashcards:
+  q-5sh2: { nid: 1797765427337, hash: rbmr344w, sync: dmjywwvx }
 ---
 ## Distributed Consistency Patterns #card
 **Definition:** Distributed consistency patterns are techniques for keeping data **correct and coordinated when it is spread across multiple services, databases, or servers**.  
@@ -37,3 +39,4 @@ Because you usually cannot use one normal database transaction across all of the
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-5sh2

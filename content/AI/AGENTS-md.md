@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-n82t: { nid: 1797765447471, hash: iwwf8uh4, sync: bzz37kuh }
 ---
 ## AGENTS.md #card
 
@@ -35,3 +36,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-n82t

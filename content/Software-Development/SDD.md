@@ -4,6 +4,8 @@ publish: true
 date created: 2026-08-23
 tags:
   - software-development
+flashcards:
+  q-iva3: { nid: 1797765384134, hash: 78bb4x4x, sync: 7vjzr4hv }
 ---
 ## SDD / SOA (Service-Oriented Development/Architecture) #card
 
@@ -34,3 +36,4 @@ _(Note: Today, this concept has evolved into **Microservices**, which is essent
 ---
 [[Software-Development]]
 [[My-Journey-In-Codeless]]
+^q-iva3

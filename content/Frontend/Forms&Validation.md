@@ -5,6 +5,11 @@ date created: 2026-09-10
 tags:
   - frontend
   - basic
+flashcards:
+  q-qkgd: { nid: 1797765415159, hash: 8j2pscwg, sync: kbvbddp4 }
+  q-2fhm: { nid: 1797765415234, hash: 5kk79yyz, sync: hsaq6rzs }
+  q-3evx: { nid: 1797765415284, hash: qdzvnv3m, sync: 9gi3udk3 }
+  q-vsab: { nid: 1797765415353, hash: 7jyu4xvj, sync: ph557rgc }
 ---
 Forms are everywhere:
 
@@ -50,6 +55,7 @@ username = "reyhaneh"
 The UI and state remain synchronized.
 
 ---
+^q-qkgd
 
 ## Client-side validation #card
 
@@ -76,6 +82,7 @@ Password:
 This gives the user immediate feedback.
 
 ---
+^q-2fhm
 
 ## Server-side validation #card
 
@@ -110,6 +117,7 @@ Therefore:
 > **Client validation improves UX. Server validation provides actual security/integrity.**
 
 ---
+^q-3evx
 
 ## Schema-based validation #card
 
@@ -152,3 +160,4 @@ Common schema-validation libraries include:
 ---
 [[Frontend]]
 [[Forms&Validation]]
+^q-vsab

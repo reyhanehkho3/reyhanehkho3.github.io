@@ -7,6 +7,12 @@ tags:
 
 
   - Nitros
+flashcards:
+  q-qci2: { nid: 1797765405646, hash: c52m8ukg, sync: 6majs27h }
+  q-xwtm: { nid: 1797765405696, hash: m3q8mja3, sync: a768qx2g }
+  q-4vmi: { nid: 1797765405746, hash: ra8ucywd, sync: di4uyy3z }
+  q-zwwv: { nid: 1797765405795, hash: 3fnb6und, sync: j6ptqb2u }
+  q-p9e5: { nid: 1797765405845, hash: wskivjup, sync: iwg3tcmn }
 ---
 ## TypeScript #card
 
@@ -15,6 +21,7 @@ tags:
 The simplest way to think about it:
 
 > **TypeScript = JavaScript + types + better developer tooling**
+^q-qci2
 
 ## TypeScript vs. JavaScript #card
 
@@ -67,6 +74,7 @@ add("hello", 20);
 ```
 
 because `"hello"` is a string, not a number.
+^q-xwtm
 
 ## Why Use TypeScript? #card
 
@@ -100,6 +108,7 @@ It also helps your IDE give you better:
     
 
 ---
+^q-4vmi
 
 ## How TypeScript Runs #card
 
@@ -132,6 +141,7 @@ const name = "Alice";
 The browser ultimately runs **JavaScript**, not TypeScript.
 
 ---
+^q-zwwv
 
 ## TypeScript as a Superset of JavaScript #card
 
@@ -166,6 +176,7 @@ const user: User = {
   email: "alice@example.com"
 };
 ```
+^q-p9e5
 
 ## TypeScript in NestJS
 

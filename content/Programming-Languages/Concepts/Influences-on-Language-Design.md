@@ -2,6 +2,9 @@
 title: Influences on Language Design
 publish: true
 date created: 2026-12-10
+flashcards:
+  q-4bb3: { nid: 1797765398298, hash: 7kqck82j, sync: 6iqj754q }
+  q-uj8r: { nid: 1797765398361, hash: yvpiy4e9, sync: fvms4y9p }
 ---
 ## Computer Architecture (von Neumann) #card
 Most of the popular languages of the past 60 years have been designed around the prevalent computer architecture, called the **von Neumann ​architecture**. These languages are called imperative languages. In a von Neumann computer, both data and programs are stored in the same memory. The central processing unit (CPU), which executes instructions, is separate from the memory. Therefore, instructions and data must be transmitted, or piped, from memory to the CPU. Results of operations in the CPU must be moved back to memory. Nearly all digital computers built since the 1940s have been based on the von Neumann architecture.
@@ -24,6 +27,7 @@ The “decode the instruction” step in the algorithm means the instruction is 
 As stated earlier, a functional, or applicative, language is one in which the primary means of computation is applying functions to given parameters. Programming can be done in a functional language without the kind of variables that are used in imperative languages, without assignment statements, and without iteration. Although many computer scientists have expounded on the myriad benefits of functional languages, such as Scheme, it is unlikely that they will displace the imperative languages until a non–von Neumann computer is designed that allows efficient execution of programs in functional languages.
 
 In spite of the fact that the structure of imperative programming languages is modeled on a machine architecture, rather than on the abilities and inclinations of the users of programming languages, some believe that using imperative languages is somehow more natural than using a functional language.
+^q-4bb3
 
 
 ## Programming Design Methodologies #card
@@ -38,3 +42,4 @@ Procedure-oriented programming is, in a sense, the opposite of data-​oriented 
 
 ---
 [[Concepts]]
+^q-uj8r

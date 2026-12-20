@@ -4,6 +4,8 @@ publish: true
 date created: 2026-08-27
 tags:
   - project-management
+flashcards:
+  q-t3ws: { nid: 1797765389860, hash: i2u82unm, sync: 76ik96rw }
 ---
 ## QA Team — Quality Assurance #card
 
@@ -20,3 +22,4 @@ They find bugs through testing and help prevent defects from reaching production
 ---
 [[Project-Management]]
 [[My-Journey-In-Codeless]]
+^q-t3ws

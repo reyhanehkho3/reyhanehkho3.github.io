@@ -5,6 +5,10 @@ date created: 2026-09-17
 tags:
   - frontend
   - Nitros
+flashcards:
+  q-c2sg: { nid: 1797765407976, hash: z6b3vkqu, sync: yqbtsug6 }
+  q-3vh2: { nid: 1797765408022, hash: kikzvh6m, sync: p6djhsg4 }
+  q-83pf: { nid: 1797765408084, hash: 2ve2whhg, sync: rqukdzqt }
 ---
 ## Vue Single-File Components (`.vue`) #card
 
@@ -55,6 +59,7 @@ A `.vue` file usually has three sections:
 This is called a **Single File Component (SFC)**.
 
 ---
+^q-c2sg
 
 ## `<template>` in Vue #card
 
@@ -96,6 +101,7 @@ Hello Reyhaneh
 `{{ }}` is called **interpolation**.
 
 ---
+^q-3vh2
 
 ## `<script setup>` in Vue #card
 
@@ -149,3 +155,4 @@ Browser
 ---
 [[Vue]]
 [[Frontend]]
+^q-83pf

@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-thzz: { nid: 1797765446201, hash: 34d3gui4, sync: 84q2tzcu }
 ---
 ## Crew #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-thzz

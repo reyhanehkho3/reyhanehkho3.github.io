@@ -5,6 +5,9 @@ date created: 2026-10-26
 tags:
   - ai
   - agent
+flashcards:
+  q-tqbn: { nid: 1797765442502, hash: gu27nb36, sync: vy35a6qh }
+  q-xjhh: { nid: 1797765442547, hash: smw4gatb, sync: dmytnrkz }
 ---
 ## Temperature in AI #card
 
@@ -89,6 +92,7 @@ Here:
     
 
 As \(T\) approaches zero, the distribution increasingly favors the highest-scoring token. At \(T=1\), the original softmax distribution is unchanged.
+^q-tqbn
 
 ## When to Use Each Temperature #card
 
@@ -109,3 +113,4 @@ If you're configuring an AI agent, a good default is a low temperature for datab
 ---
 [[Agent]]
 [[AI]]
+^q-xjhh

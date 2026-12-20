@@ -4,6 +4,9 @@ publish: true
 date created: 2026-08-31
 tags:
   - database
+flashcards:
+  q-3tw2: { nid: 1797765427953, hash: xbvy5suv, sync: ka7b4bah }
+  q-atqs: { nid: 1797765428002, hash: rsqhrtua, sync: udpnfi9x }
 ---
 ## ClickHouse #card
 **Definition:** **ClickHouse** is an open-source, column-oriented **OLAP database** designed for very fast analytical queries over huge amounts of data.  
@@ -55,6 +58,7 @@ tags:
 > ```
 >
 > ClickHouse is designed for real-time analytics and can analyze very large datasets with low query latency.
+^q-3tw2
 
 ## ClickHouse vs. PostgreSQL #card
 
@@ -90,3 +94,4 @@ ClickHouse **can support SQL and joins**, but its main strength is **large-scale
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-atqs

@@ -6,21 +6,30 @@ tags:
   - database
 
   - acid
-
+flashcards:
+  q-kqen: { nid: 1797765429350, hash: 9nxkwb6a, sync: 99x72nve }
+  q-y8rm: { nid: 1797765429402, hash: c9gh6jwj, sync: xjxeby28 }
+  q-eunm: { nid: 1797765429453, hash: vapmsdvi, sync: fypn9k6i }
+  q-tuhf: { hash: guge35dr }
+  q-u9dg: { hash: 9983qddq }
+  q-uu4q: { nid: 1797765429631, hash: eukvwrm9, sync: t8hchxwf }
 ---
 ## ACID #card
 ACID is an acronym that guarantees database transactions are processed reliably.
+^q-kqen
 
 ## Atomicity #card
 **The "All or Nothing" Rule**
 - In the occurrence of failure, the database is returned to its state before the transaction started.
 - The transaction is all-or-nothing.
+^q-y8rm
 
 ## Consistency #card
 **The "Rules Must Be Followed" Rule**
 Consistency ensures that a transaction brings the database from one **valid state** to another. It guarantees that all data written to the database must be valid according to all defined rules, including constraints, cascades, triggers, and any other application-specific logic.
 - If a transaction would violate this (or any other) rule, it is aborted and rolled back.
 - The transaction follows all database rules.
+^q-eunm
 
 ## Isolation #card
 **The "Mind Your Own Business" Rule**
@@ -32,12 +41,14 @@ Isolation ensures that concurrent execution of transactions leaves the database 
 - read commited
 - repeatable read/ snapshot isolation
 - serialized
+^q-tuhf
 
 ## Durability #card
 **The "It's Permanent" Rule**
 Durability guarantees that once a transaction has been committed, it will remain committed even in the case of a system failure (like a power outage or crash). The changes are permanent and stored in non-volatile memory (like a disk).
 - The database system ensures this by writing the transaction details to a log _before_ it confirms the commit. After a crash, the database can recover by replaying this log.
 - Once done, a transaction's changes are permanent.
+^q-u9dg
 
 
 ## BASE #card
@@ -45,3 +56,4 @@ It's important to note that while ACID  is a cornerstone of traditional relation
 
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-uu4q

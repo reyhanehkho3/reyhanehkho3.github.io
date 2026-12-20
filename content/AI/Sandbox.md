@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-ceew: { nid: 1797765443199, hash: da2nfj77, sync: tkqrz85d }
 ---
 ## Sandbox #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-ceew

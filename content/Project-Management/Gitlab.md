@@ -5,6 +5,9 @@ date created: 2026-08-23
 tags:
   - project-management
   - git
+flashcards:
+  q-3v3a: { nid: 1797765389986, hash: zzpk5nb4, sync: d5yppm76 }
+  q-7ih8: { nid: 1797765390053, hash: uaigizzi, sync: bpw9xpym }
 ---
 ## Git vs. GitHub vs. GitLab #card
 
@@ -19,6 +22,7 @@ To make it clearer, here is a simple breakdown:
 | **Key Features** | Branching, merging, and local version history . | Pull requests, GitHub Actions (CI/CD via integrations), issue tracking, and a large marketplace . | Merge requests, built-in GitLab CI/CD, integrated security scanning (SAST/DAST), and project management tools (epics, roadmaps) . |
 | **Self-Hosting** | No (it's a local tool). | Only available with a paid **Enterprise** plan . | **Free** and open-source **Community Edition (CE)** that you can run on your own servers . |
 | **Community/Ecosystem** | The foundational tool used globally. | The largest developer community, the go-to place for open source . | Strong in enterprise and DevOps circles, with a growing community . |
+^q-3v3a
 
 ## GitHub vs. GitLab: How to Choose #card
 
@@ -37,4 +41,5 @@ In short, Git is the engine, and both GitHub and GitLab are vehicles built on to
 ---
 [[Project-Management]]
 [[My-Journey-In-Codeless]]
+^q-7ih8
 

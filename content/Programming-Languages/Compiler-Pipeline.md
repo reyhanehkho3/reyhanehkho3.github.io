@@ -4,6 +4,13 @@ publish: true
 date created: 2026-11-27
 tags:
   - uni
+flashcards:
+  q-7ubs: { nid: 1797765399476, hash: n4w6zmzv, sync: u279xmwh }
+  q-7uhs: { nid: 1797765399535, hash: 3z3s5kz9, sync: 6bcnkprb }
+  q-kk4a: { nid: 1797765399611, hash: wraxcexb, sync: qz5rtjvp }
+  q-ea52: { hash: 76kqgg8n }
+  q-ywj8: { nid: 1797765399735, hash: crreh6zy, sync: 7r85zpga }
+  q-rxb6: { nid: 1797765399811, hash: c2eid7sk, sync: zc9qqpkj }
 ---
 ## کل خط تولید کامپایلر
 
@@ -42,6 +49,7 @@ Generate Machine Code
 Symbol Table در مراحل مختلف مورد استفاده قرار می‌گیرد.
 
 این ترتیب رو خوب یاد بگیر؛ چون هر مرحله وظیفه مشخصی داره.
+^q-7ubs
 
 
 ## Three Paths to Execution #card
@@ -56,6 +64,7 @@ Symbol Table در مراحل مختلف مورد استفاده قرار می‌
     
 
 برای فهم تفاوت‌ها، باید بدونیم هر کدوم چطور کد منبع رو به اجرا می‌رسونن.
+^q-7uhs
 
 ## Ahead-of-Time Compilation (AOT) #card
 
@@ -96,6 +105,7 @@ Symbol Table در مراحل مختلف مورد استفاده قرار می‌
 > High upfront cost, maximum execution speed.
 
 یعنی هزینه اولیه بالاست، اما سرعت اجرای برنامه می‌تونه بسیار بالا باشه.
+^q-kk4a
 
 ## Pure Interpretation #card
 
@@ -132,6 +142,7 @@ Symbol Table در مراحل مختلف مورد استفاده قرار می‌
 مثال اسلاید: JavaScript قدیمی.
 
 نکته: عبارت Pure Interpretation یک مدل مفهومی است. JavaScript امروزی معمولاً از موتورهای ترکیبی شامل تفسیر و JIT استفاده می‌کنه.
+^q-ea52
 
 ## Hybrid Implementation (JIT) #card
 
@@ -180,6 +191,7 @@ Bytecode توسط JVM اجرا می‌شه و JVM می‌تونه بخش‌ها�
 - پیچیدگی بیشتر سیستم اجرا
     
 - هزینه و تأخیر اولیه برای کامپایل JIT
+^q-ywj8
     
 
 ## مقایسه سه روش (AOT vs. Interpretation vs. JIT) #card
@@ -196,3 +208,4 @@ Bytecode توسط JVM اجرا می‌شه و JVM می‌تونه بخش‌ها�
 ---
 [[Evaluation-Criteria]]
 [[Programming-Languages]]
+^q-rxb6

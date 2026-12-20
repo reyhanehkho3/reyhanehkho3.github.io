@@ -4,6 +4,12 @@ publish: true
 date created: 2026-12-19
 tags:
   - frontend
+flashcards:
+  q-ukws: { nid: 1797765418164, hash: 73rpxu7x, sync: yv65pywt }
+  q-yh6r: { nid: 1797765418222, hash: hq7mw2v4, sync: kw4i92au }
+  q-yiky: { nid: 1797765418281, hash: e77jvxb7, sync: 8hq2b9wv }
+  q-svu9: { nid: 1797765418338, hash: a8sed6y7, sync: zuna6erh }
+  q-8gnj: { nid: 1797765418401, hash: fvsdi6ng, sync: sfvqw32x }
 ---
 ## Browser #card
 
@@ -22,6 +28,7 @@ Examples of browsers:
 - Safari
     
 - Opera
+^q-ukws
     
 
 ## How does a Browser work? #card
@@ -38,6 +45,7 @@ When you enter a website address (URL), the browser performs several steps:
     
 
 For example, when you open `https://example.com`, the browser downloads the required resources and displays the website.
+^q-yh6r
 
 ## What does a Browser do? #card
 
@@ -51,6 +59,7 @@ A browser has several important responsibilities:
 |JavaScript execution|Runs JavaScript code.|
 |Rendering|Displays the webpage visually.|
 |Event handling|Handles user interactions such as clicks and keyboard input.|
+^q-yiky
 
 ## Browser and DOM #card
 
@@ -66,6 +75,7 @@ These concepts are closely related:
     
 
 For example, when JavaScript changes the text of an HTML element, the browser updates the displayed webpage.
+^q-svu9
 
 ## Browser vs. Search Engine #card
 
@@ -82,3 +92,4 @@ You can use Google Search inside Chrome, but Chrome itself is not a search engin
 
 ---
 [[Frontend]]
+^q-8gnj

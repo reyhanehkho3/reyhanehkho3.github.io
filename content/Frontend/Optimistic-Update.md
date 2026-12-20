@@ -5,6 +5,12 @@ date created: 2026-09-10
 tags:
   - frontend
   - basic
+flashcards:
+  q-ajnn: { nid: 1797765413833, hash: snsuk9nc, sync: 8gwxt3fa }
+  q-qcu3: { nid: 1797765413908, hash: ridx54sh, sync: ue6h6b63 }
+  q-kfv4: { nid: 1797765413970, hash: ne95z85u, sync: 83zv5jfs }
+  q-e9rj: { nid: 1797765414042, hash: hhduxkvh, sync: t2wrsrmb }
+  q-iy2n: { nid: 1797765414112, hash: z5nwfu9e, sync: 78i49hgj }
 ---
 ## Optimistic Update #card
 
@@ -48,6 +54,7 @@ The idea is:
 > It feels much faster.
 
 ---
+^q-ajnn
 
 ## Optimistic Update Rollback (When Request Fails) #card
 
@@ -109,6 +116,7 @@ So the basic pattern is:
 > The user doesn't have to wait for the network before seeing the task disappear.
 
 ---
+^q-qcu3
 
 ## Why is it called "optimistic"? #card
 
@@ -119,6 +127,7 @@ Because the frontend is being **optimistic**:
 If you're wrong, you correct the UI.
 
 ---
+^q-kfv4
 
 ## When is an Optimistic Update useful? #card
 
@@ -144,6 +153,7 @@ Examples:
 It's less appropriate when an operation has complicated consequences or a high chance of failure.
 
 ---
+^q-e9rj
 
 ## Optimistic Update vs. Server-Driven Update #card
 
@@ -179,3 +189,4 @@ Libraries like **TanStack Query** provide mechanisms for implementing optimistic
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+^q-iy2n

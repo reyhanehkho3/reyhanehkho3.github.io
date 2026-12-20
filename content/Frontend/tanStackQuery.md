@@ -4,6 +4,13 @@ publish: true
 date created: 2026-09-11
 tags:
   - frontend
+flashcards:
+  q-ehyx: { nid: 1797765406846, hash: iyy5dryz, sync: k6uv7gtf }
+  q-kr7m: { nid: 1797765406903, hash: uz2cwyxi, sync: d4khtwsq }
+  q-ri99: { nid: 1797765406946, hash: yga6uhc6, sync: e5zuus2h }
+  q-jwj5: { nid: 1797765406997, hash: biay2ugm, sync: 6ipan4rb }
+  q-yzde: { nid: 1797765407060, hash: 2xfsddc7, sync: ijmnyvdp }
+  q-rbug: { nid: 1797765407136, hash: 2qakuiez, sync: cid7hcr9 }
 ---
 ## TanStack Query #card
 
@@ -12,6 +19,7 @@ tags:
 The simplest mental model:
 
 > **TanStack Query = a smart manager for fetching, caching, updating, and synchronizing API data.**
+^q-ehyx
 
 ## Without vs. With TanStack Query #card
 
@@ -89,6 +97,7 @@ Now TanStack Query manages the server data:
           ▼
        Component
 ```
+^q-kr7m
 
 ## Why is TanStack Query's cache important? #card
 
@@ -114,6 +123,7 @@ GET /api/users
 TanStack Query can reuse the cached result when appropriate.
 
 ---
+^q-ri99
 
 ## TanStack Query Mutations #card
 
@@ -142,6 +152,7 @@ Invalidate/refetch tasks
        ↓
 UI shows updated list
 ```
+^q-jwj5
 
 ## TanStack Query vs. state management #card
 
@@ -178,6 +189,7 @@ Frontend State
 └── Server state
       └── TanStack Query
 ```
+^q-yzde
 
 ## TanStack Query vs. `fetch()` #card
 
@@ -216,3 +228,4 @@ So:
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+^q-rbug

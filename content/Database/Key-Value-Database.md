@@ -4,6 +4,8 @@ publish: true
 date created: 2026-09-05
 tags:
   - database
+flashcards:
+  q-xw82: { nid: 1797765425384, hash: a2tqkx7n, sync: 2htapnd2 }
 ---
 ## Key-Value Database #card
 **Definition:** A key-value database is a type of **NoSQL database** that stores information as pairs: a unique **key** points directly to a **value**. 
@@ -81,3 +83,4 @@ It is especially useful when you already know the key and need to **retrieve dat
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-xw82

@@ -4,6 +4,8 @@ publish:
 date created: 2026-08-27
 tags:
   - software-development
+flashcards:
+  q-auyy: { nid: 1797765383835, hash: kra2dj9d, sync: cu3efhb6 }
 ---
 ## Technical Debt #card
 
@@ -18,3 +20,4 @@ Like financial debt, it can become more expensive over time if it is not address
 ---
 [[Software-Development]]
 [[My-Journey-In-Codeless]]
+^q-auyy

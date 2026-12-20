@@ -4,6 +4,9 @@ publish: true
 date created: 2026-08-12
 tags:
   - software-development
+flashcards:
+  q-scpy: { nid: 1797765387055, hash: qmzvj6xd, sync: 5jfshxhy }
+  q-7dz3: { nid: 1797765387098, hash: 6sg8pqm9, sync: m4t7f4g3 }
 ---
 ## Bug Fixing Process #card
 
@@ -21,6 +24,7 @@ Report → Reproduce → Isolate → Hypothesize → Observe → Fix → Test �
 4. Apply the smallest fix that addresses the root cause.
 5. A regression test must fail before the fix and pass after it.
 6. Verify that the fix doesn't break other behavior.
+^q-scpy
 
 ## Root Cause Analysis (RCA) #card
 
@@ -52,4 +56,5 @@ A **symptom** is what we observe; a **root cause** is the mechanism that, if fix
 
 ---
 [[Software-Development]]
+^q-7dz3
 

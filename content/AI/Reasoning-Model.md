@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-d785: { nid: 1797765443625, hash: s4uzcjk3, sync: 6bqau886 }
 ---
 ## Reasoning Model #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-d785

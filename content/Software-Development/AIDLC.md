@@ -5,12 +5,16 @@ date created: 2026-08-26
 tags:
   - software-development
   - ai
+flashcards:
+  q-2vsa: { nid: 1797765387693, hash: bheaa68c, sync: gwy77ias }
+  q-6c4k: { nid: 1797765387755, hash: 9q2krtz5, sync: kacrc83w }
 ---
 ## AIDLC (AI-Driven Development Life Cycle) #card
 
 The **AI-Driven Development Life Cycle (AIDLC)** is a fundamental shift in how software is created. It's a new methodology that treats AI not just as a tool for code completion, but as a core "collaborator" or even a "co-pilot" that is deeply integrated into every stage of the lifecycle, from initial concept to deployment.
 
 The core idea is to reimagine what the SDLC would look like if AI had always existed, focusing on human intent and AI-powered execution rather than rigid, sequential phases.
+^q-2vsa
 
 ## AIDLC in Practice: New Concepts and Tools #card
 
@@ -27,3 +31,4 @@ New roles are also emerging to manage this new paradigm:
 [[Software-Development]]
 [[SDLC&AIDLC]]
 [[My-Journey-In-Codeless]]
+^q-6c4k

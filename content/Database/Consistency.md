@@ -7,7 +7,8 @@ tags:
 
 
   - acid
-
+flashcards:
+  q-k8tq: { nid: 1797765427744, hash: 7vni6jwy, sync: bies4mzc }
 ---
 ## Consistency — ACID #card
 
@@ -23,3 +24,4 @@ tags:
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-k8tq

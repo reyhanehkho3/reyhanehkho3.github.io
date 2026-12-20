@@ -4,12 +4,19 @@ publish: true
 date created: 2026-12-19
 tags:
   - frontend
+flashcards:
+  q-4gtb: { nid: 1797765415439, hash: 53fhu6yy, sync: hqwda98e }
+  q-sq9f: { nid: 1797765415505, hash: b8mccqy8, sync: fadmipc8 }
+  q-cwch: { nid: 1797765415554, hash: d82qzgeu, sync: qzem3q2p }
+  q-z8rz: { nid: 1797765415639, hash: nxmxesvh, sync: 8ewnxthh }
+  q-5k3r: { nid: 1797765415706, hash: 3kf8gu5y, sync: sb2sawyk }
 ---
 ## Event #card
 
 An **Event** is an action or occurrence that happens in a program or browser and can be detected and handled by JavaScript or TypeScript.
 
 In web development, events usually happen when a user interacts with a webpage or when the browser performs an action.
+^q-4gtb
 
 ## Examples of Events #card
 
@@ -24,6 +31,7 @@ Some common browser events are:
 |`submit`|When a form is submitted|
 |`change`|When an input value changes|
 |`load`|When a page or resource finishes loading|
+^q-sq9f
 
 ## How do we handle Events? #card
 
@@ -48,6 +56,7 @@ What happens here?
 3. When the user clicks the button, the callback function executes.
     
 4. `"Button clicked!"` is printed in the console.
+^q-cwch
     
 
 ## Event Object #card
@@ -69,6 +78,7 @@ For example, the event object can provide information about:
 - What type of event happened.
     
 - Where the mouse was when a click occurred.
+^q-z8rz
     
 
 ## Important Event Terminology #card
@@ -84,3 +94,4 @@ For example, the event object can provide information about:
 
 ---
 [[Frontend]]
+^q-5k3r

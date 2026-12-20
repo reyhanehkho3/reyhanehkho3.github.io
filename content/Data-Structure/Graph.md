@@ -6,7 +6,8 @@ tags:
   - neapolitan
 
   - data-structure
-
+flashcards:
+  q-2nf3: { nid: 1797765430322, hash: j97gn7m6, sync: x2m33eqc }
 ---
 Based on #Neapolitan.
 ## Undirected Graph #card
@@ -25,3 +26,4 @@ Based on #Neapolitan.
 ---
 [[Data-Structure]]
 [[Neapolitan|Neapolitan]]
+^q-2nf3

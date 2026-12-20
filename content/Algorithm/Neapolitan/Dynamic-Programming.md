@@ -2,6 +2,9 @@
 title: Dynamic Programming
 publish: true
 date created: 2026-06-19
+flashcards:
+  q-jyyp: { nid: 1797765436075, hash: n5w427kg, sync: si2jmyij }
+  q-fnh8: { nid: 1797765436137, hash: nfh4xruh, sync: z2y3u6hq }
 ---
 ## Floyd’s Algorithm for Shortest Paths #card
 - A common problem encountered by air travelers is the determination of the shortest way to fly from one city to another when a direct flight does not exist.
@@ -51,6 +54,7 @@ date created: 2026-06-19
 	path (q , r) ;
 	Given the value of P in Figure 3.5, if the values of q and r were 5 and 3,
 	respectively, the output would be v1 v4.
+^q-jyyp
 	
 ## The Traveling Salesperson Problem (DP) #card
 - Suppose a salesperson is planning a sales trip that includes 20 cities. Each city is connected to some of the other cities by a road. To minimize travel time, we want to determine a shortest route that starts at the salesperson’s home city, visits each of the cities once, and ends up at the home city. This problem of determining a shortest route is called the Traveling Salesperson problem.
@@ -85,3 +89,4 @@ and in general for $i \ne 1$ abd $v_i$ not in A,
 
 ---
 [[Neapolitan|Neapolitan]]
+^q-fnh8

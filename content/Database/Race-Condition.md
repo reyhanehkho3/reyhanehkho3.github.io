@@ -4,6 +4,9 @@ publish:
 date created: 2026-09-05
 tags:
   - database
+flashcards:
+  q-mc4w: { hash: yx767z5e }
+  q-yykp: { nid: 1797765423149, hash: vurgg5zv, sync: s7rqkpux }
 ---
 ## Race Condition #card
 
@@ -68,6 +71,7 @@ It usually occurs when they access shared data without proper synchronization, p
 > ```
 >
 > Both threads read the same old value, so one update effectively gets lost. ([OWASP](https://owasp.org/www-project-code-review-guide/assets/OWASP_Code_Review_Guide_v2.pdf?utm_source=chatgpt.com "RACE CONDITIONS"))
+^q-mc4w
 
 ## How to Prevent a Race Condition #card
 
@@ -88,3 +92,4 @@ You need to make the critical operation **atomic or properly synchronized**. Com
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-yykp

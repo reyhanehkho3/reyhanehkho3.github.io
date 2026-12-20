@@ -4,6 +4,12 @@ publish: true
 date created: 2026-11-27
 tags:
   - uni
+flashcards:
+  q-qv8k: { nid: 1797765394336, hash: sey3thnm, sync: 3xbh2zt9 }
+  q-j6rn: { nid: 1797765394410, hash: f87b59z9, sync: 4t2zqad7 }
+  q-d59a: { nid: 1797765394482, hash: zyhvqrc9, sync: 427drknx }
+  q-9wfp: { nid: 1797765394553, hash: 4g9b5z6c, sync: a6tds8dt }
+  q-8keh: { nid: 1797765394610, hash: qt4tuk7u, sync: wxmz67vd }
 ---
 ## چرا باید Syntax و Semantics زبان را تعریف کنیم؟ #card
 
@@ -20,6 +26,7 @@ tags:
 **Programmers**
 
 برنامه‌نویسان؛ کاربران زبان که باید بدانند چگونه کد معتبر بنویسند و کدشان چه معنایی دارد.
+^q-qv8k
 
 ## زبان چیست؟
 
@@ -30,6 +37,7 @@ tags:
 یعنی زبان مجموعه‌ای از جمله‌هاست.
 
 در زبان برنامه‌نویسی، منظور از جمله، عبارت یا دستور معتبری است که طبق قواعد زبان ساخته شده باشد.
+^q-j6rn
 
 ## Sentence #card
 
@@ -58,6 +66,7 @@ a++=b;
 ```
 
 ممکن است از کاراکترهای مجاز ساخته شده باشد، اما طبق قواعد زبان معتبر نباشد.
+^q-d59a
 
 ## Lexeme #card
 
@@ -91,6 +100,7 @@ a
 ```
 
 یعنی هر بخش واقعی و مشخصی که در کد نوشته شده است.
+^q-9wfp
 
 ## Token #card
 
@@ -128,3 +138,4 @@ identifier
 ---
 [[Syntax&Semantics]]
 [[Programming-Languages]]
+^q-8keh

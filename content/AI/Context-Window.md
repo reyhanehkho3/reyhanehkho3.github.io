@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-qrgn: { nid: 1797765446271, hash: vzsv49tp, sync: h46b38fy }
 ---
 ## Context Window #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-qrgn

@@ -2,6 +2,11 @@
 title: Branch and Bound
 publish: true
 date created: 2026-06-19
+flashcards:
+  q-hd9g: { nid: 1797765436798, hash: 8pjrxm23, sync: 7yzretkb }
+  q-mtp2: { nid: 1797765436846, hash: r66wu5pi, sync: sj75cu8u }
+  q-mdp9: { nid: 1797765436921, hash: 53gt8wpb, sync: pjmijrpc }
+  q-yz5x: { nid: 1797765436987, hash: ng2pudmj, sync: gh2gpsm4 }
 ---
 ## Branch and Bound #card
 
@@ -14,6 +19,7 @@ date created: 2026-06-19
 - Related to the backtracking method of Knapsack 0-1, Besides using the bound to determine whether a node is promising, we can compare the bounds of promising nodes and visit the children of the one with the best bound.
 
 - The implementation of the approach is a simple modification of another methodical approach called breadth-first search with branch-and-bound pruning.best-first search with branch-and-bound pruning.
+^q-hd9g
 
 ## Branch-and-Bound with the 0-1 Knapsack Problem
 I couldn't understand the book on this part so I used AI to teach myself. 
@@ -41,6 +47,7 @@ Without pruning, the backtracking method would check all the $2^n$ nodes. Theref
   ```
 
 - Items should be sorted by **profit/weight ratio** (descending) for the bound calculation! This ordering ensures the algorithm can get a tight upper bound on the potential profit of a node, which is key to effective pruning.
+^q-mtp2
 
 ## Knapsack 0-1 Using Branch-and-Bound #card
 We consider 2 strategies. 
@@ -59,6 +66,7 @@ So for Knapsack problem we had several solutions:
 - branch and bound with Best-First search.(explores fewer nodes.) $O(n × 2ⁿ × log n)$
 - DP $(O(n \times w)$)
 - Greedy $O(nlogn)$
+^q-mdp9
 
 ## Traveling Salesperson Problem (Branch-and-Bound) #card
 - An obvious state space tree for this problem is one in which each vertex other than the starting one is tried as the first vertex (after the starting one) at level 1, each vertex other than the starting one and the one chosen at level 1 is tried as the second vertex at level 2, and so on.
@@ -66,3 +74,4 @@ So for Knapsack problem we had several solutions:
 
 ---
 [[Neapolitan|Neapolitan]]
+^q-yz5x

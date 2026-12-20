@@ -5,6 +5,11 @@ date created: 2026-11-10
 tags:
   - database
   - dba-agent
+flashcards:
+  q-3h8y: { nid: 1797765428733, hash: 8wbtczj6, sync: 3893mkfy }
+  q-4sq5: { nid: 1797765428805, hash: j3u4pwvn, sync: b3z9yisg }
+  q-j447: { nid: 1797765428852, hash: t2sp3av7, sync: 6rk8qzjs }
+  q-83am: { nid: 1797765428901, hash: mw3ccj76, sync: jkg8zpwg }
 ---
 This category is about protecting data against failures.
 
@@ -33,6 +38,7 @@ Example of a logical backup:
 ```
 pg_dump -U postgres -d mydb -F c -f mydb.backup
 ```
+^q-3h8y
 
 ## Restore #card
 
@@ -43,6 +49,7 @@ pg_restore -U postgres -d mydb mydb.backup
 ```
 
 A backup is only useful if you know it can actually be restored. DBAs should regularly test restoration.
+^q-4sq5
 
 ## WAL (Write-Ahead Logging) #card
 
@@ -59,6 +66,7 @@ WAL is useful for:
 - Replication.
     
 - Point-in-Time Recovery.
+^q-j447
     
 
 ## PITR (Point-in-Time Recovery) #card
@@ -82,3 +90,4 @@ Instead of restoring only the last backup, you replay WAL records until the desi
 
 ---
 [[Database]]
+^q-83am

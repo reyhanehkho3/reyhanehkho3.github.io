@@ -6,7 +6,8 @@ tags:
   - java
 
   - oop
-
+flashcards:
+  q-eea5: { hash: c2vzwpka }
 ---
 ## Polymorphism #card
 
@@ -48,3 +49,4 @@ Niha
 
 ---
 [[Java]]
+^q-eea5

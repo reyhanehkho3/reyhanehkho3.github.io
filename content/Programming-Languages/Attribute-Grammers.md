@@ -4,6 +4,23 @@ publish: true
 date created: 2026-11-27
 tags:
   - uni
+flashcards:
+  q-83yt: { nid: 1797765400372, hash: yrygrp7c, sync: 8c8j9y7n }
+  q-smzs: { nid: 1797765400421, hash: db2zznst, sync: 5fwfhi3f }
+  q-p9gw: { nid: 1797765400471, hash: 47kbigbz, sync: v45ya4uh }
+  q-5v2q: { nid: 1797765400521, hash: yssqyhqn, sync: ewj8cq2z }
+  q-jvwe: { nid: 1797765400570, hash: pmkzz583, sync: azez35va }
+  q-utk8: { nid: 1797765400621, hash: cy2rqbrc, sync: uemajs43 }
+  q-cgh4: { nid: 1797765400689, hash: q64ciq6i, sync: 9fuvjkux }
+  q-4wb2: { nid: 1797765400750, hash: ak2w5c45, sync: bhqde52y }
+  q-e5xr: { nid: 1797765400796, hash: v44i9ujb, sync: 2w2ut65p }
+  q-vpms: { nid: 1797765400845, hash: x8iqsui2, sync: qrmuhau3 }
+  q-ec8m: { nid: 1797765400897, hash: 4xcgch72, sync: 7uwx9bxw }
+  q-zif5: { nid: 1797765400960, hash: g9ckwypm, sync: q85t6esb }
+  q-c68e: { nid: 1797765401037, hash: bvk5w9jx, sync: y7hqf53g }
+  q-fjt6: { nid: 1797765401108, hash: cntknue4, sync: w6yauiqu }
+  q-n49h: { nid: 1797765401145, hash: 6cra8srx, sync: rxm4gmjn }
+  q-uws4: { nid: 1797765401197, hash: fgn3zp9k, sync: z6yjfmz5 }
 ---
 حالا می‌خواهیم ببینیم چطور می‌توانیم با استفاده از Grammar، قواعدی مثل سازگاری نوع‌ها و تعریف شدن متغیرها را هم بررسی کنیم.
 
@@ -27,6 +44,7 @@ tags:
     
 
 بیاییم ارتباط این سه بخش را روشن کنیم.
+^q-83yt
 
 ## Syntax — ساختار زبان #card
 
@@ -59,6 +77,7 @@ T → num | ( E )
 ```
 
 اما Grammar به‌تنهایی مشخص نمی‌کند که نوع `5` و `3` چیست یا آیا عمل جمع از نظر نوع داده مجاز است.
+^q-smzs
 
 ## Static Semantics — معنای ایستا #card
 
@@ -97,6 +116,7 @@ x = 10;
 - متغیرها باید قبل از استفاده تعریف شده باشند.
     
 - برخی عملیات فقط روی نوع‌های خاصی مجاز هستند.
+^q-p9gw
     
 
 ## Parse Tree Decoration — تزئین درخت تجزیه #card
@@ -130,6 +150,7 @@ x = 10;
 |Inherited|از والد یا خواهر و برادرها به گره؛ Top-down و Sideways|
 
 این دو نوع را در اسلایدهای بعدی دقیق‌تر بررسی می‌کنیم.
+^q-5v2q
 
 ## Basic Concepts
 
@@ -159,6 +180,7 @@ x = 10;
     
 
 برای توصیف این قواعد، Attribute Grammar را گسترش Context-Free Grammar در نظر می‌گیریم.
+^q-jvwe
 
 ## Static Semantics #card
 
@@ -199,6 +221,7 @@ x = 10;
     
 
 اسلاید همچنین تأکید می‌کند که بسیاری از قواعد Static Semantics مربوط به **Type Constraints** هستند؛ یعنی محدودیت‌هایی که نوع داده‌ها باید رعایت کنند.
+^q-utk8
 
 ## The Architecture of an Attribute Grammar
 
@@ -235,6 +258,7 @@ E.val = 8
 - `val` یک Attribute است.
     
 - `8` مقدار Attribute است.
+^q-cgh4
     
 
 ## Attribute Computation Functions #card
@@ -268,6 +292,7 @@ $$T_2.val=3 $$
 $$E.val=5+3=8 $$
 
 این رابطه به ما می‌گوید مقدار گره والد چگونه از مقدار گره‌های فرزند به دست می‌آید.
+^q-4wb2
 
 ## Predicate Functions #card
 
@@ -302,6 +327,7 @@ false
 |Attributes|نگهداری اطلاعات و مقادیر|
 |Attribute Computation Functions|محاسبه‌ی Attributeها|
 |Predicate Functions|بررسی محدودیت‌ها و قواعد|
+^q-e5xr
 
 ## Attribute Directionality and Dependency Constraints
 
@@ -371,6 +397,7 @@ $$S(X_0)=f(A(X_1),\ldots,A(X_n)) $$
 به زبان ساده:
 
 **مقدار Synthesized در والد، از اطلاعات فرزندان محاسبه می‌شود.**
+^q-vpms
 
 ## Inherited Attributes #card
 
@@ -412,6 +439,7 @@ $$I(X_j)=f(A(X_0),\ldots,A(X_{j-1})) $$
 $$I(X_j)=f(A(X_0),\ldots,A(X_{j-2})) $$
 
 طبق محدودیت نوشته‌شده در اسلاید، Inherited Attribute فقط می‌تواند به Attributeهای سمت چپ خودش وابسته باشد و نباید به خودش یا Attributeهای سمت راست وابسته شود.
+^q-ec8m
 
 ## چرا Circularity مشکل ایجاد می‌کند؟ #card
 
@@ -426,6 +454,7 @@ $$x=x+1 $$
 به همین دلیل اسلاید بر محدود کردن وابستگی‌ها تأکید می‌کند.
 
 نکته: فرمول محدودیت Inherited در این اسلاید به شکل خاصی نوشته شده است. در این توضیح، همان محدودیت اسلاید را دنبال کردیم؛ تعریف عمومی Attribute Grammarها می‌تواند وابستگی‌های Inherited را با جزئیات متفاوتی بیان کند.
+^q-zif5
 
 ## Enforcing Constraints and Binding External Data
 
@@ -480,6 +509,7 @@ INTEGER == STRING
 پس این انتساب از نظر Type Compatibility پذیرفته نمی‌شود.
 
 توجه کن که این یک مثال آموزشی برای توضیح Predicate است؛ عبارت دقیق Predicate در اسلاید ۵ به همین شکل نوشته نشده است.
+^q-c68e
 
 ## Intrinsic Attributes — ویژگی‌های ذاتی #card
 
@@ -542,6 +572,7 @@ Symbol Table ممکن است اطلاعات زیر را داشته باشد:
 محاسبه‌ی Attributeهای دیگر در Parse Tree
 
 پس Intrinsic Attribute نقطه‌ی شروعی برای محاسبه‌ی Attributeهای دیگر فراهم می‌کند.
+^q-fjt6
 
 ## Simple Assignment Statements
 
@@ -599,6 +630,7 @@ x = 10;
 باشد.
 
 اما تعریف کامل جدول Attributeها و Ruleهای این اسلاید در متن ارسالی موجود نیست؛ بنابراین هنوز نمی‌توانیم فرمول دقیق Attribute Grammar این مثال را از روی اسلاید مشخص کنیم.
+^q-n49h
 
 ## جمع‌بندی Attribute Grammars #card
 
@@ -630,3 +662,4 @@ x = 10;
 
 ---
 [[Programming-Languages]]
+^q-uws4

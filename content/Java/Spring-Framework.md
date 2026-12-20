@@ -5,6 +5,8 @@ date created: 2026-08-03
 tags:
   - java
   - springframework
+flashcards:
+  q-wbfr: { nid: 1797765403499, hash: mpbatwrp, sync: d62kd234 }
 ---
 ## Spring Framework #card
 
@@ -22,3 +24,4 @@ The Spring Framework is a comprehensive, modular platform for building enterpris
 
 ---
 [[Java]]
+^q-wbfr

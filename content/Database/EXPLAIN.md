@@ -5,6 +5,8 @@ date created: 2026-11-10
 tags:
   - database
   - dba-agent
+flashcards:
+  q-8sfr: { nid: 1797765427052, hash: sukdzc7f, sync: pp3sarz2 }
 ---
 ## EXPLAIN #card
 You probably know how to write queries. But how do you know how PostgreSQL executes them?
@@ -32,3 +34,4 @@ You can investigate:
 
 ---
 [[Database]]
+^q-8sfr

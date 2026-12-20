@@ -4,6 +4,8 @@ publish: true
 date created: 2026-09-05
 tags:
   - database
+flashcards:
+  q-jf7p: { nid: 1797765426141, hash: 79rf8b47, sync: 4vgbuhvm }
 ---
 ## Graph Database #card
 **Definition:** A graph database stores data as **nodes (things)** and **relationships (connections between things)** instead of mainly using tables and rows.  
@@ -74,3 +76,4 @@ It is especially useful when the **relationships between data are important**, s
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-jf7p

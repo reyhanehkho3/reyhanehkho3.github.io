@@ -5,6 +5,11 @@ date created: 2026-09-17
 tags:
   - frontend
   - Nitros
+flashcards:
+  q-dt4b: { nid: 1797765408849, hash: awayx7t5, sync: 8dt8ag8f }
+  q-t8bf: { nid: 1797765408911, hash: px864edy, sync: q5biuh96 }
+  q-gzh2: { nid: 1797765408971, hash: zaeh2669, sync: ejxm6azu }
+  q-idmp: { nid: 1797765409020, hash: krfc6k5h, sync: cy7p3nw2 }
 ---
 ## Vue Components #card
 
@@ -62,6 +67,7 @@ Then the parent can use it:
 ```
 
 ---
+^q-dt4b
 
 ## Parent → Child communication in Vue #card
 
@@ -106,6 +112,7 @@ const props = defineProps({
 ```
 
 ---
+^q-t8bf
 
 ## Child → Parent communication in Vue #card
 
@@ -150,6 +157,7 @@ Parent
 This is a fundamental Vue pattern.
 
 ---
+^q-gzh2
 
 ## `views/` vs `components/` in Vue #card
 
@@ -207,3 +215,4 @@ ChatView
 [[Vue]]
 [[Frontend/Component|Component]]
 [[Frontend]]
+^q-idmp

@@ -5,10 +5,16 @@ date created: 2026-09-17
 tags:
   - frontend
   - Nitros
+flashcards:
+  q-xd5e: { nid: 1797765413188, hash: awa3hm6u, sync: 8shcmjqx }
+  q-vbkf: { nid: 1797765413262, hash: badqchve, sync: uhq5znc3 }
+  q-p84y: { nid: 1797765413337, hash: tasf7a3p, sync: yyuftqpn }
+  q-j9gd: { nid: 1797765413409, hash: nsqanvf5, sync: uhqwwd7h }
 ---
 ## Pinia #card
 
 **Pinia** is the **state management library for Vue.js**. Think of it as a place where you keep data that needs to be shared between different components/pages of your Vue application.
+^q-xd5e
 
 ## Without Pinia vs. With Pinia #card
 
@@ -107,6 +113,7 @@ So the architecture becomes:
           ↓              ↓              ↓
        Sidebar        ChatView       UserMenu
 ```
+^q-vbkf
 
 ## Pinia Use Cases #card
 
@@ -163,6 +170,7 @@ settingsStore
   ├── language
   └── updateSettings()
 ```
+^q-p84y
 
 ## Pinia vs database #card
 
@@ -212,3 +220,4 @@ So for your chatbot project, a common pattern is:
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+^q-j9gd

@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-rcpp: { nid: 1797765444773, hash: zv88v6rd, sync: nshwbhac }
 ---
 ## Prompt #card
 
@@ -48,3 +49,4 @@ A prompt usually has:
 
 ---
 [[AI]]
+^q-rcpp

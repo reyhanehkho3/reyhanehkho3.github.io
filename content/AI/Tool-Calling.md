@@ -7,7 +7,8 @@ tags:
 
   - ai
 
-
+flashcards:
+  q-uf8w: { nid: 1797765442413, hash: r5k99ajw, sync: 2uqpudje }
 ---
 ## Tool Calling #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-uf8w

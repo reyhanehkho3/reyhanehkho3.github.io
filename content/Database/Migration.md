@@ -5,12 +5,18 @@ date created: 2026-11-10
 tags:
   - dba-agent
   - database
+flashcards:
+  q-itmy: { nid: 1797765425033, hash: itdq2n45, sync: mgfbgban }
+  q-qxzx: { nid: 1797765425081, hash: zdbyk8jw, sync: uudykurb }
+  q-qtwn: { nid: 1797765425131, hash: inzkthzp, sync: q99wjss8 }
+  q-gtrw: { nid: 1797765425176, hash: rzvdhhuk, sync: ft5p93zh }
 ---
 ## Database Migration #card
 
 Migration means moving a database from one state or environment to another.
 
 There are two particularly important meanings of database migration.
+^q-itmy
 
 ## Schema Migration #card
 
@@ -92,6 +98,7 @@ For example:
 - Staging database
     
 - Production database
+^q-qxzx
     
 
 ## Database Migration Between Servers #card
@@ -129,6 +136,7 @@ A migration might happen because:
 - The company is upgrading PostgreSQL.
     
 - The company is moving from one database engine to another.
+^q-qtwn
     
 
 ## Schema Migration vs. Server/Database Migration #card
@@ -144,3 +152,4 @@ Important distinction:
 
 ---
 [[Database]]
+^q-gtrw

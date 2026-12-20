@@ -4,7 +4,9 @@ publish: true
 date created: 2026-08-12
 tags:
   - ai
-
+flashcards:
+  q-3ct2: { nid: 1797765445599, hash: ewg2rcet, sync: kaxtc3pq }
+  q-38s7: { nid: 1797765445646, hash: jbn34tde, sync: x4uixw7n }
 ---
 ## The Pattern of Learning Something New #card
 
@@ -18,6 +20,7 @@ tags:
 
 
 Unknown problem -> Known facts + Unknowns + Constraints + Small experiments.
+^q-3ct2
 
 
 ## A Good Prompt for Learning #card
@@ -27,3 +30,4 @@ Note: AI's answer must be fact checked with original source or practical experim
 
 ---
 [[AI]]
+^q-38s7

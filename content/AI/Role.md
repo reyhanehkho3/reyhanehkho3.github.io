@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-fut4: { nid: 1797765443575, hash: 7qg8j7uq, sync: c829f6gi }
 ---
 ## Role #card
 
@@ -24,3 +25,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-fut4

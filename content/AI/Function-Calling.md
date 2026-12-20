@@ -7,7 +7,8 @@ tags:
 
   - agent
 
-
+flashcards:
+  q-ap3w: { nid: 1797765446095, hash: tpkn9azy, sync: ecvsv7tm }
 ---
 ## Function Calling #card
 
@@ -32,3 +33,4 @@ tags:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+^q-ap3w

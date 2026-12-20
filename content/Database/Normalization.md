@@ -4,6 +4,9 @@ publish: true
 date created: 2026-09-05
 tags:
   - database
+flashcards:
+  q-hcze: { nid: 1797765424434, hash: b3438dar, sync: n3ucuduk }
+  q-72ff: { nid: 1797765424506, hash: ti5vifhh, sync: acjfyput }
 ---
 ## Normalization #card
 
@@ -40,6 +43,7 @@ It uses a set of rules called **normal forms** (such as 1NF, 2NF, and 3NF) to de
 > |3|2|Phone|
 >
 > Now Ali's email is stored **only once**, and `customer_id` connects the order to the customer. This reduces redundancy and helps prevent update, insertion, and deletion anomalies. ([IBM](https://www.ibm.com/think/topics/database-normalization?utm_source=chatgpt.com "What Is Database Normalization? | IBM"))
+^q-hcze
 
 ## The Main Normal Forms (1NF, 2NF, 3NF) #card
 
@@ -69,3 +73,4 @@ One important point: **normalization isn't simply "make as many tables as possib
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+^q-72ff

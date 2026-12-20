@@ -5,6 +5,11 @@ date created: 2026-09-10
 tags:
   - frontend
   - basic
+flashcards:
+  q-8v7q: { nid: 1797765417187, hash: r6r99urj, sync: m9xaw93u }
+  q-94cj: { nid: 1797765417260, hash: hdvy8mrf, sync: 8zmtgeip }
+  q-xmhm: { nid: 1797765417334, hash: y5bnmvaz, sync: tzc2ci38 }
+  q-zgrc: { nid: 1797765417400, hash: kgqbxb2k, sync: 8wb38hmd }
 ---
 ## Component Architecture and Composition #card
 
@@ -26,6 +31,7 @@ TaskPage
 ```
 
 Each component has a specific responsibility.
+^q-8v7q
 
 ## Presentational component #card
 
@@ -49,6 +55,7 @@ Think:
 ```
 Data → Component → UI
 ```
+^q-94cj
 
 ## Component with logic #card
 
@@ -78,6 +85,7 @@ TaskList
 TaskCard
   → displays one task
 ```
+^q-xmhm
 
 ## Composition #card
 
@@ -153,3 +161,4 @@ Don't split components just for the sake of having many files. Split them when d
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+^q-zgrc

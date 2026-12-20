@@ -4,6 +4,12 @@ publish: true
 date created: 2026-08-28
 tags:
   - software-development
+flashcards:
+  q-2grt: { nid: 1797765384330, hash: ji2yqrwc, sync: tskdkuht }
+  q-rpge: { nid: 1797765384396, hash: emdwke5w, sync: 4689a5zv }
+  q-tv7a: { nid: 1797765384446, hash: b2hgdxtr, sync: z39i6hsi }
+  q-gjyz: { nid: 1797765384496, hash: vxkzwcx3, sync: 2yhzzczj }
+  q-3amy: { nid: 1797765384554, hash: ww25j3zs, sync: nq3je64w }
 ---
 ## MVP (Minimum Viable Product) #card
 
@@ -19,6 +25,7 @@ Think of it this way: If you were building a car, an MVP wouldn't be a luxury se
 > - **Uber:** Their MVP was a simple app that connected a few friends in San Francisco with a single black car. No multiple vehicle types, no fare-splitting, no ETA tracking—just a button to get a ride.
 
 ---
+^q-2grt
 
 ## The 3 Core Principles of an MVP #card
 
@@ -29,6 +36,7 @@ To qualify as a true MVP, a product must hit these three marks:
 3. **Product:** It is a real, released product that real paying or active users can interact with (unlike a wireframe or a mockup).
 
 ---
+^q-rpge
 
 ## Why Build an MVP? #card
 
@@ -39,6 +47,7 @@ The MVP is the cornerstone of the **Lean Startup** methodology. Companies build 
 - **Secure early funding/interest:** A working MVP is far more convincing to investors than a PowerPoint presentation. It proves you can execute.
 
 ---
+^q-tv7a
 
 ## MVP vs. Prototype vs. Proof of Concept (PoC) #card
 
@@ -51,6 +60,7 @@ People often confuse these. Here is the quick difference:
 | **MVP** | To test the *market and product value* (e.g., "Will people pay for this service?"). | Real, early-adopter customers. | **Yes.** It is a live, functional product. |
 
 ---
+^q-gjyz
 
 ## How MVP Fits into SDLC, AIDLC, and Sprints #card
 
@@ -65,3 +75,4 @@ Since you've been asking about development lifecycles, here is how the MVP fits 
 ---
 [[Software-Development]]
 [[My-Journey-In-Codeless]]
+^q-3amy

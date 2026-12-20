@@ -5,6 +5,9 @@ date created: 2026-09-17
 tags:
   - frontend
   - Nitros
+flashcards:
+  q-jzmv: { nid: 1797765407871, hash: pcyeejcw, sync: dvyzhd4s }
+  q-h285: { nid: 1797765407920, hash: igqj2mke, sync: x9rfv9vf }
 ---
 ## Vue.js #card
 
@@ -28,6 +31,7 @@ Think of your application as:
 Vue primarily handles the **frontend**.
 
 ---
+^q-jzmv
 
 ## Topics
 
@@ -73,3 +77,4 @@ Once you understand **components + reactivity + props/events + Pinia + Router**,
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+^q-h285

@@ -2,6 +2,16 @@
 title: "Algorithms: Efficiency, Analysis, and Order"
 publish: true
 date created: 2026-06-14
+flashcards:
+  q-wsrq: { nid: 1797765438799, hash: ire3fn5z, sync: x9d55jcv }
+  q-tcrx: { nid: 1797765438858, hash: 2pjx9eef, sync: crdykj8z }
+  q-uhwv: { nid: 1797765438935, hash: 5gnh7w3g, sync: u36y5atj }
+  q-8jeg: { nid: 1797765439010, hash: vbqmypx9, sync: an3xes6h }
+  q-humf: { nid: 1797765439085, hash: zczftky4, sync: gdatmau3 }
+  q-s8gk: { nid: 1797765439161, hash: y2h2xt63, sync: twkqebra }
+  q-rr6j: { nid: 1797765439235, hash: xus4nski, sync: s54ipb25 }
+  q-ftbp: { nid: 1797765439310, hash: eayiweet, sync: yhqkuxcv }
+  q-3nwe: { nid: 1797765439387, hash: 2mtedafv, sync: jbfwhmb6 }
 ---
 ## Analysis of Algorithms
 ## Complexity Analysis #card
@@ -34,9 +44,11 @@ date created: 2026-06-14
 - In general, a complexity function can be any function that maps the positive integers to the nonnegative reals. When not referring to the time complexity or memory complexity for some particular algorithm, we will usually use standard function notation, such as f(n) and g(n), to represent complexity functions
 
 - The time complexity of an algorithm sometimes depends on the data structure used to implement
+^q-wsrq
 
 ## Applying the Theory #card
 - When applying the theory of algorithm analysis, one must sometimes be aware of the time it takes to execute the basic operation, the overhead instructions, and the control instructions on the actual computer on which the algorithm is implemented. By “overhead instructions” we mean instructions such as initialization instructions before a loop. The number of times these instructions execute does not increase with input size. By “control instructions” we mean instructions such as incrementing an index to control a loop. The number of times these instructions execute increases with input size. The basic operation, overhead instructions, and control instructions are all properties of an algorithm and the implementation of the algorithm. They are not properties of a problem. This means that they are usually different for two different algorithms for the same problem.
+^q-tcrx
 
 ## Analysis of Correctness
 - analysis of an algorithm means an efficiency analysis in terms of either
@@ -47,6 +59,7 @@ time or memory.
 - Quadratic-time-algorithms: like $n^2$, their time complexities are quadratic in the input size n.
 
 - any linear-time algorithm is eventually more efficient than any quadratic-time algorithm.
+^q-uhwv
 ## An Intuitive Introduction to Order #card
 - pure quadratic: contains no linear term.
 - complete quadratic: contains a linear term.
@@ -66,6 +79,7 @@ time or memory.
 - In this ordering, if f(n) is in a category to the left of the category containing g(n), then f(n) eventually lies beneath g(n) on a graph.
 
 - We stress that there is more information in knowing a time complexity exactly than in simply knowing its order. There are times when it is quite difficult to determine the time complexities exactly. Therefore, we are sometimes content to determine only the order.
+^q-8jeg
 ## A Rigorous Introduction to Order
 asymptotic behavior of a function. (they are concerned only with eventual behavior.)
 ## Big O Notation #card
@@ -83,6 +97,7 @@ $$g(n) \leq c \times f(n)$$
 - This last example makes a crucial point about “big O.” A complexity function need not have a quadratic term to be in O($n^2$). It need only eventually lie beneath some pure quadratic function on a graph. Therefore, any logarithmic or linear complexity function is in O($n^2$). Similarly, any logarithmic, linear, or quadratic complexity function is in O($n^3$), and so on.
 
 ![[order-pic3.png]]
+^q-humf
 
 ## $\Omega$ Notation #card
 - Definition: For a given complexity function f(n), Ω(f(n)) is the set of complexity functions g(n) for which there exists some positive real constant c and some nonnegative integer N such that, for all n ≥ N,
@@ -91,10 +106,12 @@ $$g(n) \geq e \times f(n)$$
 - If a function is in Ω(n2), then eventually the function lies above some pure quadratic function on a graph.
 
 - For the purposes of analysis, this means that eventually it is at least as bad as a pure quadratic function.
+^q-s8gk
 ## $\Theta$ Notation #card
 - Definition: For a given complexity function f(n), $$\Theta(f(n)= O(f(n)) \cap \Omega(f(n))$$This means that Θ(f(n)) is the set of complexity functions g(n) for which there exists some positive real constants c and d and some nonnegative integer N such that, for all n ≥ N,$$c \times f(n) \leq g(n) \leq d \times f(n)$$
 
 - If g(n) ∈ Θ(f(n)), we say that g(n) is order of f(n).
+^q-rr6j
 ## Small o Notation #card
 - Definition: For a given complexity function f(n), o(f(n)) is the set of all complexity functions g(n) satisfying the following: For every positive real constant c there exists a nonnegative integer N such that, for all n ≥ N, $$g(n) \leq c \times f(n)$$
 - If g(n) ∈ o(f(n)), we say that g(n) is small o of f(n). Recall that “big O” means there must be some real positive constant c for which the bound holds. This definition says that the bound must hold for every real positive constant c. Because the bound holds for every positive c, it holds for arbitrarily small c.
@@ -104,6 +121,7 @@ $$g(n) \geq e \times f(n)$$
 ![[order-pic4.png]]
 
 - if $g(n) \in o(f(n))$ then $g(n) \in O(f(n)) - \Omega (f(n))$. proof in page 58.
+^q-ftbp
 ## Asymptotic Notation Properties #card
 - $g(n) \in \Theta(f(n))$ if and only if $f(n) \in \Theta(g(n))$. This means that Θ separates complexity functions into disjoint sets. We will call these sets complexity categories. Any function from a given category can represent the category. For convenience, we ordinarily represent a category by its simplest member. The previous complexity category is represented by Θ($n^2$).
 
@@ -118,6 +136,7 @@ $$g(n) \geq e \times f(n)$$
 ![[order-pic5.png]]
 
 - Any logarithmic function is eventually better than any polynomial, any polynomial is eventually better than any exponential function, and any exponential function is eventually better than the factorial function.
+^q-3nwe
 ## Using a Limit to Determine Order
 ![[order-pic6.png]]
 

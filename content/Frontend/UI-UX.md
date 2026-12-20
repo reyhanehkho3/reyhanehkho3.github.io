@@ -4,6 +4,13 @@ publish: true
 date created: 2026-09-29
 tags:
   - frontend
+flashcards:
+  q-jad2: { nid: 1797765409501, hash: e43rwnrc, sync: vr3frbpu }
+  q-6m68: { nid: 1797765409571, hash: 4rjdy56e, sync: t7s3px3q }
+  q-q7sp: { nid: 1797765409620, hash: qrtf37b7, sync: icccji3c }
+  q-dya3: { nid: 1797765409675, hash: 54cfu8gd, sync: at8cc58g }
+  q-qmse: { nid: 1797765409723, hash: i54ujshz, sync: jw8b8yk5 }
+  q-3su4: { nid: 1797765409773, hash: wxzeyzkv, sync: ix7bnvj4 }
 ---
 ## Color & Visual Hierarchy #card
 
@@ -34,6 +41,7 @@ tags:
           
         
     - Save high-contrast accent colors strictly for elements that _require_ user attention (e.g., error states, interactive nodes, primary metrics).
+^q-jad2
         
           
         
@@ -49,6 +57,7 @@ tags:
       
     
 - **Label Deduplication:** Eliminate redundant heading text when the parent context already establishes it (e.g., avoid writing "Last 10 Votes" directly under a "Voting History" card header).
+^q-6m68
     
       
     
@@ -63,6 +72,7 @@ tags:
           
         
 - **Proximity Principle:** Keep related controls and labels closer together than unrelated functional clusters to group them logically without relying heavily on decorative card borders or shadows.
+^q-q7sp
     
       
     
@@ -80,6 +90,7 @@ tags:
 |**Junior** (1–3 yrs)|"Make it functional."|• Over-correcting into flat, sterile monochrome designs.<br><br>  <br>  <br><br>• Heavy skeuomorphic or multi-layered shadows.<br><br>  <br>  <br><br>• Slightly ambiguous terminology.|Implementing systematic spacing and clear messaging hierarchies.|
 |**Mid-Level** (3–6 yrs)|"Make it polished."|• Visual overworking (adding visual density purely because skills permit).<br><br>  <br>  <br><br>• Over-engineering visual details.|Leveraging monochromatic tint scales and rigid design systems.|
 |**Senior** (7+ yrs)|"Make it drive business outcomes."|• Over-focusing purely on static artboards rather than dynamic flows.|Reducing cognitive load, contextual micro-patterns, and minimalist UX copy.|
+^q-dya3
 
 ## Cognitive Load Reduction #card
 
@@ -88,6 +99,7 @@ tags:
       
     
 - **Micro-Copy Optimization:** Write short, direct UI text. If an icon or header conveys context, shorten adjacent labels to lower textual processing overhead.
+^q-qmse
     
       
     
@@ -107,3 +119,4 @@ tags:
 
 ---
 [[Frontend]]
+^q-3su4

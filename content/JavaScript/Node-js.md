@@ -4,7 +4,8 @@ publish: true
 date created: 2026-09-11
 tags:
   - javascript
-
+flashcards:
+  q-xpqn: { nid: 1797765405949, hash: 7m3xatj6, sync: rtckiv3z }
 ---
 ## Node.js #card
 
@@ -53,3 +54,4 @@ Node.js provides things that browser JavaScript doesn't normally have, such as a
 
 ---
 [[JavaScript]]
+^q-xpqn

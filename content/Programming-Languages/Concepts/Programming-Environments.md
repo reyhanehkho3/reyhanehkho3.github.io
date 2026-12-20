@@ -2,6 +2,8 @@
 title: Programming Environments
 publish: true
 date created: 2026-12-11
+flashcards:
+  q-9ick: { nid: 1797765397805, hash: ucpe3vfe, sync: vp7v7wux }
 ---
 ## Programming Environments #card
 
@@ -15,3 +17,4 @@ the only measure of the software development capability of a system.
 
 ---
 [[Concepts]]
+^q-9ick

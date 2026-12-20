@@ -8,7 +8,9 @@ tags:
   - agent
 
   - orchestrator
-
+flashcards:
+  q-78xj: { nid: 1797765446847, hash: mudgu575, sync: ku3g5d6q }
+  q-2hi4: { nid: 1797765446897, hash: wfjaj26w, sync: e5f85mp9 }
 ---
 ## Agentic System #card
 
@@ -28,6 +30,7 @@ Trigger → Validate/Deduplicate → Orchestrator → Agent/Worker Steps → App
 An Orchestrator does not necessarily have to be an LLM. Often it's better for the lifecycle and deterministic policies to be hardcoded, with only ambiguous decisions delegated to the model.
 
 **Trigger considerations:** authentication, rate limiting, ordering, idempotency, deduplication, webhook verification, and the ability to replay.
+^q-78xj
 
 ## Designing a Human-in-the-Loop with an Agentic System #card
 
@@ -55,3 +58,4 @@ An Orchestrator does not necessarily have to be an LLM. Often it's better for th
 
 ---
 [[AI]]
+^q-2hi4

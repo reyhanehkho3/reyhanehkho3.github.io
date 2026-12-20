@@ -4,6 +4,10 @@ publish: true
 date created: 2026-11-23
 tags:
   - git
+flashcards:
+  q-qb59: { nid: 1797765389402, hash: 4svmy4sk, sync: uzst634y }
+  q-ue3d: { nid: 1797765389452, hash: djgw8ze3, sync: tymmk3tg }
+  q-bkq6: { nid: 1797765389505, hash: dwifwfzd, sync: 877uepzi }
 ---
 ## Squash Merge #card
 
@@ -79,6 +83,7 @@ git commit -m "Add user authentication"
 Now your changes are in `develop` as one commit.
 
 Note: `git merge --squash` does not automatically create a commit. That's why you need the separate `git commit` command.
+^q-qb59
 
 ## Normal Merge vs. Squash Merge #card
 
@@ -88,6 +93,7 @@ Note: `git merge --squash` does not automatically create a commit. That's why yo
 |Git history|More detailed|Cleaner|
 |Original commit history|Preserved|Not preserved as individual commits|
 |Best for|Detailed development history|Clean feature-level history|
+^q-ue3d
 
 ## When to Use Squash Merge #card
 
@@ -127,3 +133,4 @@ One important detail: Squash Merge does not delete your feature branch automatic
 
 ---
 [[Git&Github]]
+^q-bkq6

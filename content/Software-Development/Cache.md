@@ -7,7 +7,14 @@ tags:
 
   - software-development
 
-
+flashcards:
+  q-qddj: { nid: 1797765386067, hash: eeuqhp99, sync: gucgg4k3 }
+  q-8rp6: { nid: 1797765386133, hash: 533bb2bv, sync: kn8tcvmz }
+  q-4h2q: { nid: 1797765386180, hash: c6wcnxx6, sync: rfzyvvv7 }
+  q-cvna: { nid: 1797765386226, hash: xmknemcj, sync: 6cu3xkxi }
+  q-ae6c: { nid: 1797765386296, hash: qe3u9a6i, sync: zvrbqs9w }
+  q-3tdd: { nid: 1797765386359, hash: gp7ebzgf, sync: bqf9gdmi }
+  q-dumf: { nid: 1797765386466, hash: fzjbam3z, sync: nmm9anq6 }
 ---
 ## Cache vs. DB #card
 This is one of the most fundamental trade-offs in software engineering. 
@@ -19,6 +26,7 @@ You don't choose *between* them; you choose *how* they work together. Here is th
 **The Core Definitions:**
 - **Database (DB)**: A persistent, durable, and usually authoritative storage system. Data is written to disk (SSD/HDD). It is optimized for **integrity, relationships, and complex queries** (ACID compliance, indexing, joins).
 - **Cache**: A temporary, high-speed storage layer (usually stored in RAM). It stores a subset of data so that future requests for that data are served **faster**. It is optimized for **speed and throughput**.
+^q-qddj
 
 ## Cache vs. DB Comparison #card
 
@@ -33,6 +41,7 @@ You don't choose *between* them; you choose *how* they work together. Here is th
 | **Query Power** | Complex (JOINs, aggregations, full-text search) | Extremely simple (Key-Value lookups, basic sets/sorted sets) |
 
 ---
+^q-8rp6
 
 ## Cache-Aside Pattern #card
 In 95% of applications, you use the **Cache-Aside** strategy:
@@ -44,6 +53,7 @@ In 95% of applications, you use the **Cache-Aside** strategy:
 *This means your cache is always a **copy** of what is in the DB, never the master.*
 
 ---
+^q-4h2q
 
 ## When to Use a Cache (and When Not To) #card
 
@@ -61,6 +71,7 @@ In 95% of applications, you use the **Cache-Aside** strategy:
 - Your dataset is tiny (e.g., a config file with 100 rows—just query the DB directly).
 
 ---
+^q-cvna
 
 ## Cache Invalidation Strategies #card
 There are only two hard things in Computer Science: **cache invalidation** and naming things. 
@@ -74,6 +85,7 @@ You have three strategies to handle this:
 3. **Write-Back**: Write only to the cache, and asynchronously flush to the DB later (fastest writes, **risky**—if the cache crashes, you lose data).
 
 ---
+^q-ae6c
 
 ## Real-World Cache Architecture #card
 In modern microservices, this looks like:
@@ -93,6 +105,7 @@ In modern microservices, this looks like:
 *But wait!* There is also a **Database Cache** (built-in buffer pool). Postgres and MySQL keep a "cache" of frequently accessed disk pages in RAM internally. So even when you "query the DB," you might be reading from RAM, not the physical disk.
 
 ---
+^q-3tdd
 
 ## Cache Summary for Developers #card
 
@@ -112,3 +125,4 @@ In modern microservices, this looks like:
 [[Backend]]
 [[My-Journey-In-Codeless]]
 [[Database]]
+^q-dumf

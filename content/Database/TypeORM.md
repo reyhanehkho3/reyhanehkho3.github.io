@@ -5,6 +5,8 @@ date created: 2026-09-17
 tags:
   - database
   - Nitros
+flashcards:
+  q-ug2g: { nid: 1797765420612, hash: 7c8vz5yt, sync: itmw83tn }
 ---
 ## TypeORM #card
 
@@ -23,6 +25,7 @@ const user = await userRepository.findOne({
   where: { id: 10 }
 });
 ```
+^q-ug2g
 
 ## How TypeORM works
 

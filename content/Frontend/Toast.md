@@ -4,6 +4,10 @@ publish:
 date created: 2026-09-11
 tags:
   - frontend
+flashcards:
+  q-ewmp: { nid: 1797765409874, hash: ccf79k6k, sync: piksppki }
+  q-6j4i: { nid: 1797765409924, hash: uijqu63q, sync: 59j9j5nq }
+  q-jnjj: { nid: 1797765409986, hash: bki2fehk, sync: 7yff2wqu }
 ---
 ## Toast #card
 
@@ -33,6 +37,7 @@ It usually disappears automatically after a few seconds.
 It's called a **toast** because it briefly "pops up" and then disappears.
 
 ---
+^q-ewmp
 
 ## Sonner #card
 
@@ -89,6 +94,7 @@ Then anywhere in your app:
 ```jsx
 toast.success("Saved!");
 ```
+^q-6j4i
 
 ## Toast vs Sonner #card
 
@@ -116,3 +122,4 @@ it basically means:
 ---
 [[My-Journey-In-Codeless]]
 [[Frontend]]
+^q-jnjj

@@ -2,6 +2,8 @@
 title: Reasons for Studying Concepts of Programming Languages
 publish: true
 date created: 2026-12-10
+flashcards:
+  q-c9nd: { nid: 1797765397370, hash: t5ifapya, sync: are2ivmz }
 ---
 ## Reasons for Studying Concepts of Programming Languages #card
 
@@ -30,3 +32,4 @@ date created: 2026-12-10
   
 ---
 [[Concepts]]
+^q-c9nd

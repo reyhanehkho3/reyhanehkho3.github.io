@@ -5,6 +5,15 @@ date created: 2026-11-25
 tags:
   - Sah
   - frontend
+flashcards:
+  q-vgda: { nid: 1797765411413, hash: n7zucptz, sync: azkeapdd }
+  q-rkgn: { nid: 1797765411484, hash: snmnpk2i, sync: etna6n53 }
+  q-yav4: { nid: 1797765411569, hash: bbqgymct, sync: 934eeabc }
+  q-nyjx: { nid: 1797765411628, hash: 34kzxaud, sync: 5ymbj3mc }
+  q-ku2d: { nid: 1797765411686, hash: exnpndf4, sync: kw28iimg }
+  q-6zf2: { nid: 1797765411762, hash: ea53j5aj, sync: nh48immg }
+  q-t3na: { nid: 1797765411836, hash: 2qvsnzi4, sync: qqibr5py }
+  q-9qaa: { nid: 1797765411910, hash: y2fpsia4, sync: armxwq3w }
 ---
 ## SEO (Search Engine Optimization) #card
 
@@ -28,6 +37,7 @@ Imagine you have an online store selling laptops.
     
 
 SEO helps your website become more visible in these search results.
+^q-vgda
 
 ## Important SEO factors #card
 
@@ -39,6 +49,7 @@ SEO helps your website become more visible in these search results.
 |Mobile friendliness|Ensuring the website works well on mobile devices|
 |Backlinks|Getting links to your website from other websites|
 |Technical SEO|Improving website structure, indexing, and crawlability|
+^q-rkgn
 
 ## SEO and SSR #card
 
@@ -54,6 +65,7 @@ For example:
     
 
 However, Google can process JavaScript too, so CSR doesn't automatically mean poor SEO.
+^q-yav4
 
 ## SEO vs. SEM #card
 
@@ -64,6 +76,7 @@ However, Google can process JavaScript too, so CSR doesn't automatically mean po
 |Doesn't require paying for each click|Paid advertising typically involves paying for clicks or impressions|
 
 **In simple terms:** SEO is about making your website easier to find through search engines, so more people can discover it without you having to pay for every visit.
+^q-nyjx
 
 
 ## How does SEO work? (Crawling, Indexing, Ranking) #card
@@ -77,6 +90,7 @@ It generally involves three stages:
 2. **Indexing:** Google analyzes the pages and stores information about them in its search index.
     
 3. **Ranking:** When someone searches for something, Google selects and orders relevant pages based on many factors.
+^q-ku2d
     
 
 ## Is SEO related to frontend or backend? #card
@@ -136,6 +150,7 @@ Examples:
 - **URL management:** Handling redirects and canonical URLs.
     
 - **Performance:** Optimizing server response times and database queries.
+^q-6zf2
     
 
 ## Frontend vs. Backend SEO #card
@@ -148,6 +163,7 @@ Examples:
 |Image optimization|HTTP status codes|
 |Page content|URL redirects|
 |Browser performance|Server performance|
+^q-t3na
 
 ## How SEO relates to Node.js and React #card
 
@@ -178,3 +194,4 @@ You can implement SEO by:
 
 ---
 [[Frontend]]
+^q-9qaa

@@ -5,6 +5,9 @@ date created: 2026-08-12
 tags:
   - software-development
   - git
+flashcards:
+  q-mqwc: { nid: 1797765387550, hash: m45ucy6u, sync: 4d4mmatv }
+  q-yy8f: { nid: 1797765387615, hash: ur739s2s, sync: aknfzk69 }
 ---
 ## Mental Model Discovery & Feature Implementation #card
 
@@ -22,6 +25,7 @@ Requirement → Domain Logic → Validation → UI/API Contract → Persistence 
 8. Update the mental model and documentation to reflect the new reality.
 
 **Architectural fit principle:** Code that works but bypasses the project's conventions and boundaries does not count as a complete Feature.
+^q-mqwc
 
 ## Implementing a Real Feature on an Existing Product #card
 
@@ -39,3 +43,4 @@ A feature must be a usable vertical slice, not a collection of half-finished lay
 
 ---
 [[Software-Development]]
+^q-yy8f

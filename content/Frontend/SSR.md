@@ -5,6 +5,11 @@ date created: 2026-11-25
 tags:
   - Sah
   - frontend
+flashcards:
+  q-8gj8: { nid: 1797765410770, hash: 332hmzsc, sync: zj27ffis }
+  q-6cmj: { nid: 1797765410821, hash: fd6y6i2h, sync: cjgwxcav }
+  q-qafk: { nid: 1797765410886, hash: jtd9adtz, sync: c4br4q9i }
+  q-b3up: { nid: 1797765410947, hash: 2bzg564j, sync: yjarhjuk }
 ---
 ## SSR (Server-Side Rendering) #card
 
@@ -35,6 +40,7 @@ Instead of the browser generating the entire page using JavaScript, the server p
 > - It generates the HTML containing the product name, price, and description.
 >     
 > - Your browser receives the HTML and displays the page.
+^q-8gj8
 
 ## SSR vs. CSR #card
 
@@ -46,6 +52,7 @@ Instead of the browser generating the entire page using JavaScript, the server p
 |Browser receives pre-rendered HTML|Browser receives JavaScript and initial HTML|
 |Often improves initial content visibility|May require JavaScript execution before content appears|
 |Can help search engine indexing|Search engine indexing may require additional processing|
+^q-6cmj
 
 ## Advantages of SSR #card
 
@@ -54,6 +61,7 @@ Instead of the browser generating the entire page using JavaScript, the server p
 - **Initial loading:** Users can see meaningful content before the full JavaScript application loads.
     
 - **Performance:** Reduces some of the initial rendering work required from the browser.
+^q-qafk
     
 
 ## Frameworks supporting SSR #card
@@ -72,3 +80,4 @@ Instead of the browser generating the entire page using JavaScript, the server p
 
 ---
 [[Frontend]]
+^q-b3up
