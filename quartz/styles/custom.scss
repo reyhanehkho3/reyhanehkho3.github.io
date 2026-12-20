@@ -1,11 +1,3 @@
 @use "./base.scss";
-// Hide the #card marker from headings on the website
-h1 a.tag-link[href*="card"],
-h2 a.tag-link[href*="card"],
-h3 a.tag-link[href*="card"],
-h4 a.tag-link[href*="card"],
-h5 a.tag-link[href*="card"],
-h6 a.tag-link[href*="card"] {
-  display: none;
-}
+
 // put your custom CSS here!

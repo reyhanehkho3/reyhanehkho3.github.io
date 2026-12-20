@@ -66,6 +66,26 @@ const config: QuartzConfig = {
         },
         keepBackground: false,
       }),
+      {
+        name: "StripCardTag",
+        textTransform(_ctx, src) {
+          let inFence = false
+          return src
+            .split("\n")
+            .map((line) => {
+              if (/^(`{3,}|~{3,})/.test(line.trimStart())) {
+                inFence = !inFence
+                return line
+              }
+              if (inFence) return line
+              if (/^#{1,6}\s/.test(line)) {
+                return line.replace(/\s+#card(?=\s|$)/gi, "")
+              }
+              return line
+            })
+            .join("\n")
+        },
+      },
       Plugin.ObsidianFlavoredMarkdown({ enableInHtmlEmbed: false }),
       Plugin.GitHubFlavoredMarkdown(),
       Plugin.TableOfContents(),
