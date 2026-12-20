@@ -6,7 +6,7 @@ tags:
   - java
   - springboot
 ---
-### 🚀 The Accelerator: Spring Boot
+## Spring Boot #card
 
 Spring Boot is an "opinionated" extension of the Spring Framework. Its main goal is to drastically reduce the boilerplate code and configuration required to set up a Spring application. It does this through **auto-configuration** and **starter dependencies**.
 
@@ -19,7 +19,7 @@ Spring Boot is an "opinionated" extension of the Spring Framework. Its main goal
 - **How to Think of It**: It's the **quick-start** tool that simplifies Spring development, making it perfect for new projects and microservices.
 
 
-### Spring Boot VS. Spring Framework
+## Spring Boot vs. Spring Framework #card
 A simple way to see the difference is in how you add dependencies for a web application.
 
 - **With Spring Framework**, you must manually specify each required dependency and its version in your build file, like `spring-web` and `spring-webmvc`.

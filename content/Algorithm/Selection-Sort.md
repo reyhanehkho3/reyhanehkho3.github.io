@@ -3,6 +3,8 @@ title: Selection Sort
 publish: true
 date created: 2026-05-17
 ---
+## Selection Sort #card
+
 It sorts by repeatedly selecting the smallest(or largest) element from the unsorted portion and swapping it with the first unsorted element. Here is the implementation:
 ```java
 import java.util.Scanner;

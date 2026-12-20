@@ -5,13 +5,15 @@ date created: 2026-12-19
 tags:
   - frontend
 ---
+## DOM (Document Object Model) #card
+
 **DOM (Document Object Model)** is a programming interface that represents an HTML document as a tree of objects.
 
 When a browser loads an HTML page, it creates a DOM representation of that page.
 
 JavaScript and TypeScript can use the DOM to access and modify HTML elements.
 
-## **1. How does it work?**
+## How does the DOM work? #card
 
 Imagine we have this HTML:
 
@@ -40,7 +42,7 @@ The browser represents it as a tree:
 
 Each element is represented as a **Node** in the DOM tree.
 
-## **2. What can we do with the DOM?**
+## What can we do with the DOM? #card
 
 Using JavaScript or TypeScript, we can:
 
@@ -67,7 +69,7 @@ if (heading) {
 
 This code finds the `h1` element and changes its text.
 
-## **3. DOM and JavaScript/TypeScript**
+## DOM and JavaScript/TypeScript #card
 
 The DOM is provided by the browser, not by JavaScript or TypeScript themselves.
 

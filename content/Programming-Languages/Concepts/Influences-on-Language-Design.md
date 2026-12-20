@@ -3,7 +3,7 @@ title: Influences on Language Design
 publish: true
 date created: 2026-12-10
 ---
-### Computer Architecture
+## Computer Architecture (von Neumann) #card
 Most of the popular languages of the past 60 years have been designed around the prevalent computer architecture, called the **von Neumann ​architecture**. These languages are called imperative languages. In a von Neumann computer, both data and programs are stored in the same memory. The central processing unit (CPU), which executes instructions, is separate from the memory. Therefore, instructions and data must be transmitted, or piped, from memory to the CPU. Results of operations in the CPU must be moved back to memory. Nearly all digital computers built since the 1940s have been based on the von Neumann architecture.
 
 ![[von.png]]
@@ -26,7 +26,7 @@ As stated earlier, a functional, or applicative, language is one in which the pr
 In spite of the fact that the structure of imperative programming languages is modeled on a machine architecture, rather than on the abilities and inclinations of the users of programming languages, some believe that using imperative languages is somehow more natural than using a functional language.
 
 
-### Programming Design Methodologies
+## Programming Design Methodologies #card
 
 For data abstraction to be used effectively in software system design, it must be supported by the languages used for implementation.
 

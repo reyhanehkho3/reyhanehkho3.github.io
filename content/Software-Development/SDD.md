@@ -5,11 +5,13 @@ date created: 2026-08-23
 tags:
   - software-development
 ---
+## SDD / SOA (Service-Oriented Development/Architecture) #card
+
 **SDD (Service-Oriented Development)** is a **software architecture and design strategy** used to build massive, scalable enterprise systems.
 
 However, **SDD** is a less common acronym today. In modern software, it is almost always referred to as **SOA (Service-Oriented Architecture)**
 
-### SDD / SOA (Service-Oriented Development/Architecture): "Building with LEGOs"
+**"Building with LEGOs":**
 
 **SDD (Service-Oriented Development)** is not about how you _write_ a single function; it is about how you _structure_ an entire enterprise software system.
 

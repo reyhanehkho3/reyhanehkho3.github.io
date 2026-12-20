@@ -7,15 +7,16 @@ tags:
 
 
 ---
+## LLM (Large Language Model) #card
+
 **Definition:** A model trained on a huge amount of textual data that can understand and generate text.
 
 **Simply put:** An LLM is the **base model**, such as GPT, Claude, Gemini, or Qwen, that an Agent uses for reasoning and text generation.
 
-**Examples:**
-
-1. GPT.
-2. Claude.
-3. Qwen.
+> [!example] Examples
+> 1. GPT.
+> 2. Claude.
+> 3. Qwen.
 
 ---
 
@@ -29,7 +30,6 @@ An LLM is a type of artificial intelligence that is trained to understand, gener
 
 
  An LLM is the _brain_. When you interact with it through a chat window, that overall product is called a **chatbot** or an **AI assistant**. The LLM is the underlying engine that makes the assistant smart.
-
 
 ---
 [[AI]]

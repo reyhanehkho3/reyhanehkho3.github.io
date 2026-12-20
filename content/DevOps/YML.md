@@ -5,6 +5,8 @@ date created: 2026-09-11
 tags:
   - devops
 ---
+## YAML (YML) #card
+
 **YML** usually means **YAML**, a human-readable format for writing **configuration and structured data**.
 
 YAML files usually end with:
@@ -19,25 +21,24 @@ or:
 .yaml
 ```
 
-### Simple example
+> [!example] Simple example
+> ```yaml
+> name: my-app
+> version: 1.0
+> port: 3000
+> debug: true
+> ```
+>
+> This represents structured data:
+>
+> ```text
+> name    → my-app
+> version → 1.0
+> port    → 3000
+> debug   → true
+> ```
 
-```yaml
-name: my-app
-version: 1.0
-port: 3000
-debug: true
-```
-
-This represents structured data:
-
-```text
-name    → my-app
-version → 1.0
-port    → 3000
-debug   → true
-```
-
-### Why is YAML used?
+## Why Is YAML Used? #card
 
 It's very common for **configuration**, especially in development and DevOps.
 
@@ -74,7 +75,7 @@ install dependencies
 run tests
 ```
 
-### YAML vs JSON
+## YAML vs. JSON #card
 
 Both can represent structured data.
 
@@ -98,7 +99,7 @@ debug: true
 
 YAML is often easier for humans to read and write because it doesn't need `{}`, quotes, and commas everywhere.
 
-### One important thing: indentation
+## YAML Indentation #card
 
 YAML uses **indentation to represent structure**:
 
@@ -125,7 +126,7 @@ server:
 
 is different from incorrectly structured indentation.
 
-### Common places you'll see YAML
+## Common Uses of YAML #card
 
 - GitHub Actions → `.github/workflows/test.yml`
     

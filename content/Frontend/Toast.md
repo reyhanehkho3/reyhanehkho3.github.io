@@ -5,6 +5,8 @@ date created: 2026-09-11
 tags:
   - frontend
 ---
+## Toast #card
+
 A **toast** is a small temporary notification that appears on the screen to tell the user that something happened.
 
 For example:
@@ -17,7 +19,7 @@ For example:
 
 It usually disappears automatically after a few seconds.
 
-### Common uses
+**Common uses:**
 
 ```text
 ✓ Saved successfully
@@ -32,7 +34,7 @@ It's called a **toast** because it briefly "pops up" and then disappears.
 
 ---
 
-## What is Sonner?
+## Sonner #card
 
 **Sonner** is a **React library for creating toast notifications**.
 
@@ -65,7 +67,7 @@ Sonner handles things like:
 - success/error styles
     
 
-### Typical setup
+**Typical setup:**
 
 You usually add a `<Toaster />` somewhere near the root of your application:
 
@@ -88,7 +90,7 @@ Then anywhere in your app:
 toast.success("Saved!");
 ```
 
-### Toast vs Sonner
+## Toast vs Sonner #card
 
 The important distinction is:
 

@@ -12,7 +12,7 @@ Your frontend needs to handle them gracefully.
 
 ---
 
-## Error Boundary
+## Error Boundary #card
 
 An **Error Boundary** catches certain errors occurring during rendering/component execution so that one broken part of the UI doesn't necessarily destroy the entire application.
 
@@ -50,7 +50,7 @@ This concept is especially associated with React; Vue has its own error-handling
 
 ---
 
-# Empty State
+## Empty State #card
 
 An **empty state** is not an error.
 
@@ -88,38 +88,38 @@ That's an empty state.
 
 ---
 
-# User Feedback
+## User Feedback #card
 
 The user should know what happened.
 
 For example:
 
-### Loading
+**Loading:**
 
 ```
 Loading tasks...
 ```
 
-### Success
+**Success:**
 
 ```
 ✓ Task created successfully
 ```
 
-### Validation error
+**Validation error:**
 
 ```
 Email is required.
 ```
 
-### API error
+**API error:**
 
 ```
 Could not save the task.
 Please try again.
 ```
 
-### Empty state
+**Empty state:**
 
 ```
 You don't have any tasks yet.

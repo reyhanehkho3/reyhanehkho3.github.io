@@ -5,7 +5,7 @@ date created: 2026-05-28
 tags:
   - java
 ---
-## Inner Classes / nested classes
+## Inner Classes / Nested Classes #card
 It lets us to put the related classes together in a group and have a cleaner code.
 
 First we need to make an object from the outer class and then use to to make an object from the inner class.

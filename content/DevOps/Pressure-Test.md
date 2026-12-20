@@ -5,7 +5,7 @@ date created: 2026-10-07
 tags:
   - devops
 ---
-# What is a pressure test?
+## Pressure Test #card
 
 People often use **pressure test** to mean putting your system under significant load and seeing how it behaves.
 
@@ -35,9 +35,9 @@ You're essentially asking:
 
 ---
 
-## There are several types of tests
+## Types of Pressure Tests
 
-### 1. Load test
+## Load Test #card
 
 Test your expected normal traffic.
 
@@ -55,7 +55,7 @@ Example:
 
 ---
 
-### 2. Stress test
+## Stress Test #card
 
 Push beyond the expected capacity.
 
@@ -91,7 +91,7 @@ For example:
 
 ---
 
-### 3. Spike test
+## Spike Test #card
 
 Suddenly throw a huge amount of traffic at the system.
 
@@ -119,7 +119,7 @@ This tests things like:
 
 ---
 
-### 4. Soak test
+## Soak Test #card
 
 Run a relatively high load for a **long time**.
 
@@ -140,7 +140,7 @@ This can reveal problems that don't appear during a 5-minute test:
 
 ---
 
-# Why do we care about p95 and p99?
+## Latency Percentiles (p95 and p99) #card
 
 Suppose you have 10,000 requests.
 
@@ -158,7 +158,7 @@ But some are extremely slow.
 
 The **percentiles** help you see that.
 
-### p95
+**p95:**
 
 95% of requests were **faster than this value**.
 
@@ -174,7 +174,7 @@ means roughly:
 
 The slowest 5% took longer.
 
-### p99
+**p99:**
 
 99% completed within that time.
 
@@ -194,7 +194,7 @@ because averages can hide slow requests.
 
 ---
 
-# A realistic k6 example
+## A Realistic k6 Example
 
 Suppose your AI chat platform has:
 
@@ -232,7 +232,7 @@ Then k6 gives you performance metrics.
 
 ---
 
-## One thing to remember
+## k6 Load Testing Workflow #card
 
 **k6 doesn't make your application faster.**
 

@@ -5,7 +5,7 @@ date created: 2026-08-12
 tags:
   - software-development
 ---
-### **Planning from Idea to Task**
+## Planning from Idea to Task #card
 
 **The correct path:**
 Need → Discovery → Scope → Constraints → Solution Options → Plan → Tasks → Delivery → Feedback

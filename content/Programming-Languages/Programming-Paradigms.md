@@ -5,13 +5,13 @@ date created: 2026-11-27
 tags:
   - uni
 ---
-### **The Paradigm Comparison Matrix**
+## The Paradigm Comparison Matrix
 
 این اسلاید چهار پارادایم اصلی رو با هم مقایسه می‌کنه.
 
 این جدول ارزش یادگیری زیادی داره؛ چون هم تفاوت پارادایم‌ها رو مشخص می‌کنه و هم مثال‌هایی از زبان‌های هر دسته ارائه می‌ده.
 
-### **۱. Imperative Programming**
+## Imperative Programming #card
 **Core Mechanism:**
 
 State changes via assignments and sequential execution.
@@ -43,7 +43,7 @@ Perfect fit for Von Neumann architecture.
 - Ada
     
 
-### **۲. Object-Oriented Programming**
+## Object-Oriented Programming #card
 
 **Core Mechanism:**
 
@@ -79,7 +79,7 @@ Built on imperative foundations for modern complexity.
 - C#
     
 
-### **۳. Functional Programming**
+## Functional Programming #card
 
 
 **Core Mechanism:**
@@ -118,7 +118,7 @@ Poor fit for Von Neumann architecture (requires non-standard architecture for pe
 - Haskell
     
 
-### **۴. Logic Programming**
+## Logic Programming #card
 
 **Core Mechanism:**
 
@@ -157,7 +157,7 @@ Highly abstracted from hardware.
 
 - Prolog
 
-### **جدول نهایی اسلاید**
+## مقایسه چهار پارادایم #card
 
 |ویژگی|Imperative|OOP|Functional|Logic|
 |---|---|---|---|---|
@@ -176,7 +176,7 @@ Highly abstracted from hardware.
 - Logic: حقایق و قواعد رو تعریف می‌کنیم تا سیستم نتیجه‌گیری کنه.
   
   
-#### **Implementation: The Compiler Assembly Line**
+## Implementation: The Compiler Assembly Line #card
 
 این اسلاید بسیار مهمه؛ چون فرایند تبدیل کد منبع به کد قابل اجرا رو توضیح می‌ده.
 
@@ -194,7 +194,7 @@ int result = 10 + 20;
 
 حالا ببینیم کامپایلر چطور با اون برخورد می‌کنه.
 
-#### **مرحله اول: Lexical Analyzer**
+## Lexical Analyzer #card
 
 مرحله ۱
 
@@ -230,7 +230,7 @@ int result = 10 + 20;
 
 بنابراین Lexical Analyzer کاراکترها رو گروه‌بندی می‌کنه و Token تولید می‌کنه.
 
-#### **مرحله دوم: Syntax Analyzer**
+## Syntax Analyzer #card
 
 مرحله ۲
 
@@ -260,7 +260,7 @@ int = result 10 + ;
 
 خروجی این مرحله معمولاً Parse Tree یا ساختار نحوی مشابه اون است.
 
-#### **مرحله سوم: Semantic Analyzer**
+## Semantic Analyzer #card
 
 مرحله ۳
 
@@ -293,7 +293,7 @@ Semantic Analyzer مواردی مثل این رو بررسی می‌کنه:
 - رعایت قواعد معنایی زبان
     
 
-#### **مرحله چهارم: Intermediate Code Generator**
+## Intermediate Code Generator #card
 
 مرحله ۴
 
@@ -326,7 +326,7 @@ result = t1
 
 چون می‌خوایم مراحل تحلیل و بهینه‌سازی برنامه تا حد امکان از سخت‌افزار خاصی مستقل باشن.
 
-#### **مرحله پنجم: Optimizer**
+## Optimizer #card
 
 مرحله ۵
 
@@ -363,7 +363,7 @@ x = 30;
 - حذف محاسبات غیرضروری
     
 
-#### **مرحله ششم: Code Generator**
+## Code Generator #card
 
 مرحله ۶
 
@@ -379,7 +379,7 @@ x = 30;
 
 مثلاً ممکنه خروجی شامل دستورهای اسمبلی یا کد ماشین باشه.
 
-#### **Symbol Table چیست؟**
+## Symbol Table #card
 
 در تصویر اسلاید یک بخش به نام Symbol Table وجود داره که به مراحل مختلف کامپایلر متصل شده.
 

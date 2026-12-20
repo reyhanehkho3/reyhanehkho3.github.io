@@ -5,13 +5,20 @@ date created: 2026-08-23
 tags:
   - software-development
 ---
+## Infrastructure #card
+
 To understand **infrastructure in software development**, it helps to think of it as the **"digital factory floor"**—everything you need to build, test, run, and deliver your software, *except* the actual code you write.
 
 In the past, "infrastructure" meant physical servers in a closet. Today, it is almost entirely virtual, programmable, and hosted in the cloud. 
 
 Here is a breakdown of what it includes, why it matters, and how it has evolved.
 
-### The 4 Layers of Modern Software Infrastructure
+> [!example] A Quick Analogy
+> - **Your Application Code** is the **recipe** for a new dish.
+> - **Infrastructure** is the **kitchen**: the ovens, the stovetops, the refrigerators, the prep tables, and the dishwasher.
+> - **Infrastructure as Code** is having a magical button that, when pressed, builds that entire kitchen from scratch in 5 minutes, exactly the way the head chef wants it, every single time. 
+
+## The 4 Layers of Modern Software Infrastructure #card
 
 **1. Compute (The Engines)**
 The raw processing power that runs your code. 
@@ -44,7 +51,7 @@ The tools that automate everything so you don't have to click buttons manually.
 
 ---
 
-### The Most Important Shift: "Infrastructure as Code" (IaC)
+## Infrastructure as Code (IaC) #card
 
 The single most important concept in modern infrastructure is **IaC**. 
 
@@ -58,7 +65,7 @@ Instead of a sysadmin manually plugging in cables or clicking "Create Server" in
 
 ---
 
-### The 3 Main "Flavors" of Infrastructure
+## The 3 Main Flavors of Infrastructure #card
 
 Depending on your company size, you will hear these terms:
 
@@ -70,7 +77,7 @@ Depending on your company size, you will hear these terms:
 
 ---
 
-### Who is Responsible for It?
+## Who Is Responsible for Infrastructure? #card
 
 Infrastructure is no longer just "the IT guy's job." In modern development, responsibilities are split:
 
@@ -80,13 +87,7 @@ Infrastructure is no longer just "the IT guy's job." In modern development, resp
 
 ---
 
-### A Quick Analogy
-
-- **Your Application Code** is the **recipe** for a new dish.
-- **Infrastructure** is the **kitchen**: the ovens, the stovetops, the refrigerators, the prep tables, and the dishwasher.
-- **Infrastructure as Code** is having a magical button that, when pressed, builds that entire kitchen from scratch in 5 minutes, exactly the way the head chef wants it, every single time. 
-
-### In Summary
+## In Summary
 Infrastructure is **the underlying foundation that keeps your software alive**. In 2026, if you are writing software and *not* using infrastructure as code (like Terraform or Kubernetes), you are doing it the hard way. It is the bridge between writing a line of code and having a million users actually use it.
 
 

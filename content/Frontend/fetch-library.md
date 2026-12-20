@@ -6,6 +6,8 @@ tags:
   - frontend
   - basic
 ---
+## Fetch Library (Data-Fetching Library) #card
+
 A **fetch library** is a frontend library that helps you **communicate with APIs more easily and manage the data you get from them**.
 
 First, there's the built-in JavaScript `fetch()`:
@@ -19,7 +21,7 @@ This works, but `fetch()` itself doesn't manage things like caching, retries, or
 
 A **fetching/data-fetching library** adds those features.
 
-### Think of it like this
+**Think of it like this:**
 
 ```text
 Without a library:
@@ -54,34 +56,33 @@ The library manages:
  └── stale data
 ```
 
-### Example
+> [!example] Example
+> Without a library:
+> 
+> ```js
+> const [tasks, setTasks] = useState([]);
+> const [loading, setLoading] = useState(true);
+> const [error, setError] = useState(null);
+> 
+> fetch("/api/tasks")
+>   .then(...)
+>   .catch(...);
+> ```
+> 
+> You have to build the behavior yourself.
+> 
+> With something like **TanStack Query**, conceptually:
+> 
+> ```js
+> const { data, isLoading, isError } = useQuery({
+>   queryKey: ["tasks"],
+>   queryFn: () => fetch("/api/tasks").then(r => r.json())
+> });
+> ```
+> 
+> Now the library handles much of the surrounding machinery.
 
-Without a library:
-
-```js
-const [tasks, setTasks] = useState([]);
-const [loading, setLoading] = useState(true);
-const [error, setError] = useState(null);
-
-fetch("/api/tasks")
-  .then(...)
-  .catch(...);
-```
-
-You have to build the behavior yourself.
-
-With something like **TanStack Query**, conceptually:
-
-```js
-const { data, isLoading, isError } = useQuery({
-  queryKey: ["tasks"],
-  queryFn: () => fetch("/api/tasks").then(r => r.json())
-});
-```
-
-Now the library handles much of the surrounding machinery.
-
-### One important distinction
+## Fetch Library vs. Backend API #card
 
 A fetch library **doesn't replace your backend or API**.
 

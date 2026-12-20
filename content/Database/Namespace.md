@@ -5,33 +5,34 @@ date created: 2026-10-20
 tags:
   - database
 ---
+## Namespace #card
+
 A namespace in a database is a way to group and organize database objects (like tables, views, and functions) under a specific name.
 
 Think of it like a folder on your computer.
 
-## 1. Simple example
+> [!example] Simple example
+> Imagine you have a database for an online store. It contains tables for users, products, and orders.
+>
+> Without namespaces, things can get messy as your project grows. With namespaces, you can organize tables into groups.
+>
+> Online Store Database
+>
+> users namespace
+>
+> customers
+>
+> profiles
+>
+> sales namespace
+>
+> orders
+>
+> payments
+>
+> The namespace helps you identify which group an object belongs to.
 
-Imagine you have a database for an online store. It contains tables for users, products, and orders.
-
-Without namespaces, things can get messy as your project grows. With namespaces, you can organize tables into groups.
-
-Online Store Database
-
-users namespace
-
-customers
-
-profiles
-
-sales namespace
-
-orders
-
-payments
-
-The namespace helps you identify which group an object belongs to.
-
-## 2. What does it look like in SQL?
+## What does it look like in SQL?
 
 In PostgreSQL, a namespace is commonly represented by a schema.
 
@@ -62,7 +63,7 @@ SELECT * FROM support.orders;
 
 Both tables are called `orders`, but they belong to different schemas.
 
-## 3. Namespace vs. database vs. schema
+## Namespace vs. database vs. schema #card
 
 |Term|Meaning|
 |---|---|
@@ -75,7 +76,7 @@ For PostgreSQL, the typical hierarchy is:
 
 `Database → Schema → Table → Column`
 
-## 4. Why is a namespace useful?
+## Why is a namespace useful? #card
 
 - Organization: Groups related tables together.
     

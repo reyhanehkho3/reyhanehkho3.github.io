@@ -5,43 +5,44 @@ date created: 2026-09-05
 tags:
   - database
 ---
+## Denormalization #card
 **Definition:** Denormalization is the intentional practice of **duplicating data or combining information from multiple tables** to make certain queries faster.  
 
 It is usually done when joins become expensive or too frequent, trading **less efficient writes and more duplicate data** for faster reads. 
 
-### Simple example
+> [!example] Simple example
+>
+> With **normalization**:
+>
+> ```text
+> Customers
+> id | name
+>
+> Orders
+> id | customer_id | product
+> ```
+>
+> To display an order with the customer's name, you need a **JOIN**.
+>
+> With **denormalization**:
+>
+> ```text
+> Orders
+> id | customer_id | customer_name | product
+> ```
+>
+> Now the customer's name is duplicated, but you can retrieve the order and name **without the JOIN**.
 
-With **normalization**:
-
-```text
-Customers
-id | name
-
-Orders
-id | customer_id | product
-```
-
-To display an order with the customer's name, you need a **JOIN**.
-
-With **denormalization**:
-
-```text
-Orders
-id | customer_id | customer_name | product
-```
-
-Now the customer's name is duplicated, but you can retrieve the order and name **without the JOIN**.
-
-### 3 examples
-
-1. **E-commerce:** Store `customer_name` directly inside `Orders` because order pages are viewed millions of times.
+> [!example] 3 examples
+>
+> 1. **E-commerce:** Store `customer_name` directly inside `Orders` because order pages are viewed millions of times.
+>     
+> 2. **Social media:** Store `post.comment_count` directly on a post instead of counting all comments every time someone opens the post.
+>     
+> 3. **Analytics:** Store `product_name` and `category_name` directly in sales records so reports don't have to repeatedly join several large tables.
     
-2. **Social media:** Store `post.comment_count` directly on a post instead of counting all comments every time someone opens the post.
-    
-3. **Analytics:** Store `product_name` and `category_name` directly in sales records so reports don't have to repeatedly join several large tables.
-    
 
-### Normalization vs. Denormalization
+## Normalization vs. Denormalization #card
 
 ||Normalization|Denormalization|
 |---|---|---|

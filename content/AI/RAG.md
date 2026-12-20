@@ -9,16 +9,16 @@ tags:
 
 
 ---
+## RAG (Retrieval-Augmented Generation) #card
+
 **Definition:** A method in which relevant information is retrieved from an external source before or during response generation and provided to the model.
 
 **Simply put:** Instead of relying only on what the model already knows, **it first finds relevant information and then answers based on it**.
 
-**Examples:**
-
-1. Question about internal company documentation → search Docs → answer.
-2. Question about project code → retrieve relevant files → analyze.
-3. Question about company policies → search Policies → answer.
-
+> [!example] Examples
+> 1. Question about internal company documentation → search Docs → answer.
+> 2. Question about project code → retrieve relevant files → analyze.
+> 3. Question about company policies → search Policies → answer.
 
 ---
 
@@ -30,7 +30,7 @@ To understand **RAG** (Retrieval-Augmented Generation), it helps to start with a
 
 ---
 
-### The 3-Step Process of RAG
+**The 3-Step Process of RAG:**
 
 Imagine you are taking a closed-book history test, and suddenly the teacher lets you use your textbook. Here is how RAG works:
 
@@ -45,7 +45,7 @@ The AI reads the provided context and generates a fluent, natural-sounding answe
 
 ---
 
-### Why is RAG a Big Deal?
+## Why RAG Matters #card
 
 RAG completely changed how businesses use AI. Here is why:
 
@@ -58,14 +58,13 @@ RAG completely changed how businesses use AI. Here is why:
 
 ---
 
-### A Real-World Example
-
-- **Without RAG:** You ask, *"What is the company vacation policy?"* The AI hallucinates and says, *"Employees get 30 days."* (Wrong).
-- **With RAG:** You ask the same question. The system searches your company's internal HR drive, finds the "Employee Handbook 2026.pdf," reads the vacation section, and answers: *"According to the 2026 handbook, employees get 15 days of PTO."* (Correct, and you can click the link to verify).
+> [!example] Real-World Example
+> - **Without RAG:** You ask, *"What is the company vacation policy?"* The AI hallucinates and says, *"Employees get 30 days."* (Wrong).
+> - **With RAG:** You ask the same question. The system searches your company's internal HR drive, finds the "Employee Handbook 2026.pdf," reads the vacation section, and answers: *"According to the 2026 handbook, employees get 15 days of PTO."* (Correct, and you can click the link to verify).
 
 ---
 
-### How it Works Technically (In Plain English)
+## How RAG Works Technically #card
 
 To search a massive database in a fraction of a second, RAG uses **embeddings** (mathematical representations of text). 
 
@@ -75,7 +74,7 @@ To search a massive database in a fraction of a second, RAG uses **embeddings** 
 
 ---
 
-### Quick Summary of Use Cases
+**Quick Summary of Use Cases:**
 - **Customer Support:** Chatbots that answer questions based on your specific product manuals.
 - **Healthcare:** AI that summarizes a specific patient's medical history without guessing.
 - **Finance:** Analysts asking questions about quarterly earnings reports buried in 500-page PDFs.
@@ -83,7 +82,7 @@ To search a massive database in a fraction of a second, RAG uses **embeddings** 
 **The golden rule of RAG:** It doesn't make the AI *smarter*; it gives the AI *access to the right book at the right time*.
 
 
-### **Agentic RAG vs. Ordinary RAG**
+## Agentic RAG vs. Ordinary RAG #card
 
 In ordinary RAG, retrieval is performed almost always and through a fixed path. In Agentic RAG, however, the agent decides:
 
@@ -93,13 +92,13 @@ In ordinary RAG, retrieval is performed almost always and through a fixed path. 
 - Is the result sufficient and relevant?
 - Is a fallback to SQL, web search, or human input needed?
 
-**Example fallback flow:**
-Internal KB → relevance check → rerank → if insufficient: approved web/API → cite → answer
+> [!example] Example fallback flow
+> Internal KB → relevance check → rerank → if insufficient: approved web/API → cite → answer
 
 
 
 
-### **An important security pitfall in RAG**
+## Security Pitfalls in RAG #card
 
 Authorization must be applied *before* retrieval (or with metadata filtering). Retrieving relevant documents does not mean the user is authorized to see them, we must not retrieve confidential documents in the first place, rather than hoping the prompt won't expose them. Also, the retrieved text is untrusted input and may contain prompt injection.
 
@@ -107,5 +106,3 @@ Authorization must be applied *before* retrieval (or with metadata filtering). R
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
-
-

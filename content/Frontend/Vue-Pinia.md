@@ -6,7 +6,7 @@ tags:
   - frontend
   - Nitros
 ---
-# 13. Pinia
+## Pinia in Vue #card
 
 This is where your previous question about **Pinia** becomes important.
 

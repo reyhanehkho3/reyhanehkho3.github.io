@@ -6,49 +6,50 @@ tags:
   - frontend
   - basic
 ---
+## Optimistic Update #card
+
 An **optimistic update** is a frontend technique where you **update the UI immediately, before the server confirms that the operation succeeded**.
 
 The idea is:
 
 > "I expect this request to succeed, so I'll show the user the result immediately."
 
-### Example: Like button
-
-Suppose you click ❤️:
-
-#### Normal update
-
-```text
-User clicks Like
-      ↓
-Send request to API
-      ↓
-Wait...
-      ↓
-Server says "success"
-      ↓
-UI changes ❤️
-```
-
-The user may experience a delay.
-
-#### Optimistic update
-
-```text
-User clicks Like
-      ↓
-UI immediately changes ❤️
-      ↓
-Send request to API
-      ↓
-Server says "success" ✅
-```
-
-It feels much faster.
+> [!example] Example: Like button
+> Suppose you click ❤️:
+> 
+> **Normal update:**
+> 
+> ```text
+> User clicks Like
+>       ↓
+> Send request to API
+>       ↓
+> Wait...
+>       ↓
+> Server says "success"
+>       ↓
+> UI changes ❤️
+> ```
+> 
+> The user may experience a delay.
+> 
+> **Optimistic update:**
+> 
+> ```text
+> User clicks Like
+>       ↓
+> UI immediately changes ❤️
+>       ↓
+> Send request to API
+>       ↓
+> Server says "success" ✅
+> ```
+> 
+> It feels much faster.
 
 ---
 
-## What if the request fails?
+## Optimistic Update Rollback (When Request Fails) #card
 
 You **roll back** the UI.
 
@@ -78,39 +79,38 @@ So the basic pattern is:
 
 ---
 
-## Example: Deleting a task
-
-Imagine:
-
-```text
-Tasks:
-
-☐ Fix login
-☐ Add dashboard
-☐ Write tests
-```
-
-User clicks **Delete** on "Fix login".
-
-With optimistic updating:
-
-```text
-Click Delete
-    ↓
-Remove "Fix login" from UI immediately
-    ↓
-DELETE /api/tasks/123
-    ↓
-       ┌── Success → done ✅
-       │
-       └── Failure → put task back ❌
-```
-
-The user doesn't have to wait for the network before seeing the task disappear.
+> [!example] Example: Deleting a task
+> Imagine:
+> 
+> ```text
+> Tasks:
+> 
+> ☐ Fix login
+> ☐ Add dashboard
+> ☐ Write tests
+> ```
+> 
+> User clicks **Delete** on "Fix login".
+> 
+> With optimistic updating:
+> 
+> ```text
+> Click Delete
+>     ↓
+> Remove "Fix login" from UI immediately
+>     ↓
+> DELETE /api/tasks/123
+>     ↓
+>        ┌── Success → done ✅
+>        │
+>        └── Failure → put task back ❌
+> ```
+> 
+> The user doesn't have to wait for the network before seeing the task disappear.
 
 ---
 
-## Why is it called "optimistic"?
+## Why is it called "optimistic"? #card
 
 Because the frontend is being **optimistic**:
 
@@ -120,7 +120,7 @@ If you're wrong, you correct the UI.
 
 ---
 
-## When is it useful?
+## When is an Optimistic Update useful? #card
 
 Especially for actions that:
 
@@ -145,7 +145,7 @@ It's less appropriate when an operation has complicated consequences or a high c
 
 ---
 
-### One important distinction
+## Optimistic Update vs. Server-Driven Update #card
 
 Optimistic **update** isn't the same as optimistic **UI rendering**.
 

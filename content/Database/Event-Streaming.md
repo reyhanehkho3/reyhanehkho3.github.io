@@ -5,13 +5,13 @@ date created: 2026-11-14
 tags:
   - database
 ---
-# **What is Event Streaming?**
+## Event Streaming #card
 
 **Event streaming** is a way of continuously collecting, processing, and distributing data as soon as something happens in a system.
 
 Think of it as a **real-time data pipeline**.
 
-## **1. What is an Event?**
+## Event #card
 
 An event is a record of something that happened.
 
@@ -40,7 +40,7 @@ An event might look like this:
 
 The important thing is that an event describes **something that has already happened**.
 
-## **2. How Does Event Streaming Work?**
+## How Event Streaming Works #card
 
 Event streaming has three main components:
 
@@ -78,7 +78,7 @@ Imagine a customer places an order.
 
 The application doesn't need to communicate directly with every other service. It publishes an event, and interested services consume it.
 
-## **3. Event Streaming vs. Batch Processing**
+## Event Streaming vs. Batch Processing #card
 
 There are two common ways to process data.
 
@@ -96,9 +96,9 @@ For example:
 - Streaming: Whenever an order is created, immediately update the sales statistics.
     
 
-## **4. Popular Event Streaming Technologies**
+## Popular Event Streaming Technologies #card
 
-### **Apache Kafka**
+### Apache Kafka
 
 A distributed event streaming platform.
 
@@ -113,7 +113,7 @@ A distributed event streaming platform.
 
 Website: [https://kafka.apache.org/](https://kafka.apache.org/?utm_source=chatgpt.com)
 
-### **Apache Flink**
+### Apache Flink
 
 A framework for processing streaming data.
 
@@ -128,13 +128,13 @@ For example:
 
 Website: [https://flink.apache.org/](https://flink.apache.org/?utm_source=chatgpt.com)
 
-### **RabbitMQ**
+### RabbitMQ
 
 A message broker that allows applications to communicate asynchronously.
 
 Website: [https://www.rabbitmq.com/](https://www.rabbitmq.com/?utm_source=chatgpt.com)
 
-### **Debezium**
+### Debezium
 
 A tool for Change Data Capture (CDC).
 
@@ -142,7 +142,7 @@ It captures database changes and converts them into events.
 
 Website: [https://debezium.io/](https://debezium.io/?utm_source=chatgpt.com)
 
-## **5. Event Streaming and Databases**
+## Event Streaming and Databases (CDC) #card
 
 Event streaming is particularly useful when working with databases.
 
@@ -185,7 +185,7 @@ For example:
 
 This allows other applications to receive database changes without constantly querying PostgreSQL.
 
-## **6. Important Terminology**
+## Event Streaming Terminology #card
 
 |Term|Meaning|
 |---|---|
@@ -200,7 +200,7 @@ This allows other applications to receive database changes without constantly qu
 |CDC|Capturing database changes|
 |Event-driven architecture|Architecture where components communicate through events|
 
-## **7. Summary**
+## Summary
 
 Event streaming allows different applications and services to communicate through events continuously.
 

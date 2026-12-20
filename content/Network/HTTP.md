@@ -5,7 +5,7 @@ date created: 2026-08-03
 tags:
   - network
 ---
-### HTTP Methods (The Basics)
+## HTTP Methods #card
 
 HTTP (Hypertext Transfer Protocol) has several "verbs" that tell the server what kind of action you want to perform:
 

@@ -6,6 +6,7 @@ tags:
   - database
   - dba-agent
 ---
+## EXPLAIN #card
 You probably know how to write queries. But how do you know how PostgreSQL executes them?
 
 ```

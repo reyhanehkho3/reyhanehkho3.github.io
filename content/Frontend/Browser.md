@@ -5,6 +5,8 @@ date created: 2026-12-19
 tags:
   - frontend
 ---
+## Browser #card
+
 A **Browser (Web Browser)** is a software application that allows users to access and interact with websites on the internet.
 
 You use a browser to open websites, view web pages, watch videos, fill out forms, and interact with web applications.
@@ -22,7 +24,7 @@ Examples of browsers:
 - Opera
     
 
-## **1. How does a Browser work?**
+## How does a Browser work? #card
 
 When you enter a website address (URL), the browser performs several steps:
 
@@ -37,7 +39,7 @@ When you enter a website address (URL), the browser performs several steps:
 
 For example, when you open `https://example.com`, the browser downloads the required resources and displays the website.
 
-## **2. What does a Browser do?**
+## What does a Browser do? #card
 
 A browser has several important responsibilities:
 
@@ -50,7 +52,7 @@ A browser has several important responsibilities:
 |Rendering|Displays the webpage visually.|
 |Event handling|Handles user interactions such as clicks and keyboard input.|
 
-## **3. Browser and DOM**
+## Browser and DOM #card
 
 These concepts are closely related:
 
@@ -65,7 +67,7 @@ These concepts are closely related:
 
 For example, when JavaScript changes the text of an HTML element, the browser updates the displayed webpage.
 
-## **4. Browser vs. Search Engine**
+## Browser vs. Search Engine #card
 
 These two are different:
 

@@ -16,7 +16,7 @@ DROP TABLE orders;
 
 How do you recover?
 
-## 4.1 Backup
+## Backup #card
 
 A backup is a copy of your database that you can use to restore data.
 
@@ -34,7 +34,7 @@ Example of a logical backup:
 pg_dump -U postgres -d mydb -F c -f mydb.backup
 ```
 
-## 4.2 Restore
+## Restore #card
 
 Restore means recovering a database from a backup.
 
@@ -44,7 +44,7 @@ pg_restore -U postgres -d mydb mydb.backup
 
 A backup is only useful if you know it can actually be restored. DBAs should regularly test restoration.
 
-## 4.3 WAL (Write-Ahead Logging)
+## WAL (Write-Ahead Logging) #card
 
 This is a very important PostgreSQL concept.
 
@@ -61,7 +61,7 @@ WAL is useful for:
 - Point-in-Time Recovery.
     
 
-## 4.4 PITR (Point-in-Time Recovery)
+## PITR (Point-in-Time Recovery) #card
 
 Imagine:
 

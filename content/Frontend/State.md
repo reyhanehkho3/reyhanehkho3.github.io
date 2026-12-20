@@ -5,37 +5,38 @@ date created: 2026-12-19
 tags:
   - frontend
 ---
+## State #card
+
 **State** is data that an application keeps track of while it is running.
 
 It represents the current condition of a component or application.
 
 In frontend development, state is often used to store information that can change over time and affect what the user sees on the webpage.
 
-## **1. Simple Example**
+> [!example] Simple Example
+> Imagine a counter application with a button.
+> 
+> Initially, the counter displays `0`.
+> 
+> When the user clicks the button, the counter increases by 1.
+> 
+> The counter's value is the **State**.
+> 
+> ```
+> Initial State: 0
+> 
+> User clicks button
+> 
+> New State: 1
+> 
+> User clicks button
+> 
+> New State: 2
+> ```
+> 
+> The state changes whenever the user clicks the button.
 
-Imagine a counter application with a button.
-
-Initially, the counter displays `0`.
-
-When the user clicks the button, the counter increases by 1.
-
-The counter's value is the **State**.
-
-```
-Initial State: 0
-
-User clicks button
-
-New State: 1
-
-User clicks button
-
-New State: 2
-```
-
-The state changes whenever the user clicks the button.
-
-## **2. State in React**
+## State in React #card
 
 React provides a Hook called `useState` to manage state inside functional components.
 
@@ -72,7 +73,7 @@ Let's understand the code:
 
 **Important:** When React state changes, React updates the component's UI (re-rendering it).
 
-## **3. Other Examples of State**
+## Other Examples of State #card
 
 Frontend applications use state to keep track of many things:
 
@@ -85,7 +86,7 @@ Frontend applications use state to keep track of many things:
 |`isMenuOpen`|Whether a menu is open or closed|
 |`items`|Products currently in a shopping cart|
 
-## **4. Why do we need State?**
+## Why do we need State? #card
 
 State allows an application to respond dynamically to user interactions.
 

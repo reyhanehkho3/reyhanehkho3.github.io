@@ -3,6 +3,8 @@ title: Quick Sort
 publish: true
 date created: 2026-05-17
 ---
+## Quick Sort #card
+
 It is a sorting algorithm based on the Divide and Conquer that picks an element as a pivot and partitions the given array around the picked pivot by placing the pivot in its correct position in the sorted array. 
 ```java
 import java.util.Scanner;

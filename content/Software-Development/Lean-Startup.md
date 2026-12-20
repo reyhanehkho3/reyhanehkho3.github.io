@@ -5,13 +5,15 @@ date created: 2026-09-11
 tags:
   - software-development
 ---
+## Lean Startup #card
+
 **Lean Startup** is a way of building a product where you **build something small, test it with real users, learn from the results, and improve it repeatedly**.
 
 The core idea is:
 
 > **Don't spend months building a product based only on assumptions. Test your assumptions early.**
 
-### The main cycle
+**The main cycle:**
 
 ```text
         Build
@@ -24,51 +26,48 @@ The core idea is:
           ↺
 ```
 
-### Example
+> [!example] Example
+> Imagine you want to build a **food delivery app**.
+>
+> Instead of immediately building:
+>
+> - mobile apps
+>
+> - payment system
+>
+> - restaurant dashboard
+>
+> - delivery tracking
+>
+> - recommendation system
+>
+> - notifications
+>
+> you might first build an **MVP (Minimum Viable Product)**:
+>
+> ```text
+> Simple website
+>      ↓
+> User chooses food
+>      ↓
+> Places order
+>      ↓
+> You manually send the order to the restaurant
+> ```
+>
+> Then you observe:
+>
+> - Do people actually order?
+>
+> - What do they want?
+>
+> - Where do they get stuck?
+>
+> - Would they pay for it?
+>
+> Based on what you learn, you decide what to build next.
 
-Imagine you want to build a **food delivery app**.
-
-Instead of immediately building:
-
-- mobile apps
-    
-- payment system
-    
-- restaurant dashboard
-    
-- delivery tracking
-    
-- recommendation system
-    
-- notifications
-    
-
-you might first build an **MVP (Minimum Viable Product)**:
-
-```text
-Simple website
-     ↓
-User chooses food
-     ↓
-Places order
-     ↓
-You manually send the order to the restaurant
-```
-
-Then you observe:
-
-- Do people actually order?
-    
-- What do they want?
-    
-- Where do they get stuck?
-    
-- Would they pay for it?
-    
-
-Based on what you learn, you decide what to build next.
-
-### Important concepts
+## Lean Startup Key Concepts #card
 
 **MVP — Minimum Viable Product**
 
@@ -99,7 +98,7 @@ late-night university students
 
 Repeatedly improving the product based on what you learn.
 
-### Why "Lean"?
+## Why Is It Called "Lean"? #card
 
 "Lean" means trying to **reduce wasted time, money, and effort**.
 

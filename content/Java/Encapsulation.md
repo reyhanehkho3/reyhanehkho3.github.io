@@ -8,17 +8,19 @@ tags:
   - oop
 
 ---
+## Encapsulation #card
+
 In java we have 4 modifiers to manage access.
-## public
+## public #card
 Visible for all classes.
 
-## private
+## private #card
 Only visible to the class it's in.
 
-## default
+## default #card
 Only visible to the class and package it's in.
 
-## protected
+## protected #card
 Only visible to the classes of that package and the classes that inherit from it.
 ```java
 class A{

@@ -5,6 +5,7 @@ date created: 2026-08-29
 tags:
   - database
 ---
+## Cardinality #card
 **Definition:** Cardinality means the number of **distinct values** in a column or dataset.  
 **High-cardinality columns have many unique values; low-cardinality columns have relatively few unique values.**
 

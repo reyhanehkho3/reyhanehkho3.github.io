@@ -5,13 +5,15 @@ date created: 2026-11-22
 tags:
   - product
 ---
+## PRD (Product Requirements Document) #card
+
 **PRD** stands for **Product Requirements Document**.
 
 It's a document that describes **what a product should do, why we're building it, and what requirements it must satisfy.**
 
 Think of it as a blueprint for building a product. Before developers start implementing features, they should understand what they're building and what problem they're solving.
 
-## **1. What does a PRD contain?**
+## What Does a PRD Contain? #card
 
 A typical PRD includes these sections:
 
@@ -28,60 +30,56 @@ A typical PRD includes these sections:
 |**9. Acceptance Criteria**|How do we know a feature is correctly implemented?|
 |**10. Constraints & Assumptions**|What limitations or assumptions exist?|
 
-## **2. A practical example**
+> [!example] A practical example
+> Imagine we're building a **Database Monitoring Agent**.
+>
+> A simplified PRD might look like this:
+>
+> **Product:** AI Database Monitoring Agent
+>
+> **Problem Statement:**
+>
+> Database administrators need to continuously monitor databases and manually investigate performance issues. This process is time-consuming.
+>
+> **Goal:**
+>
+> Build an AI agent that monitors PostgreSQL databases, detects problems, and helps identify their root causes.
+>
+> **Functional Requirements:**
+>
+> 1. Connect to a PostgreSQL database.
+>
+> 2. Collect database metrics.
+>
+> 3. Detect slow queries.
+>
+> 4. Identify potential performance bottlenecks.
+>
+> 5. Analyze alerts and suggest possible root causes.
+>
+> 6. Generate optimization recommendations.
+>
+> **Non-Functional Requirements:**
+>
+> - Must support self-hosted deployment.
+>
+> - Must work without an internet connection for database monitoring.
+>
+> - Must protect database credentials.
+>
+> - Must not execute destructive SQL without authorization.
+>
+> **Acceptance Criteria:**
+>
+> For example:
+>
+> - When PostgreSQL becomes unavailable, the monitoring system must detect it.
+>
+> - When a slow query exceeds the configured threshold, an alert must be generated.
+>
+> - The agent must provide an explanation of the detected issue.
 
-Imagine we're building a **Database Monitoring Agent**.
-
-A simplified PRD might look like this:
-
-**Product:** AI Database Monitoring Agent
-
-**Problem Statement:**
-
-Database administrators need to continuously monitor databases and manually investigate performance issues. This process is time-consuming.
-
-**Goal:**
-
-Build an AI agent that monitors PostgreSQL databases, detects problems, and helps identify their root causes.
-
-**Functional Requirements:**
-
-1. Connect to a PostgreSQL database.
-    
-2. Collect database metrics.
-    
-3. Detect slow queries.
-    
-4. Identify potential performance bottlenecks.
-    
-5. Analyze alerts and suggest possible root causes.
-    
-6. Generate optimization recommendations.
-    
-
-**Non-Functional Requirements:**
-
-- Must support self-hosted deployment.
-    
-- Must work without an internet connection for database monitoring.
-    
-- Must protect database credentials.
-    
-- Must not execute destructive SQL without authorization.
-    
-
-**Acceptance Criteria:**
-
-For example:
-
-- When PostgreSQL becomes unavailable, the monitoring system must detect it.
-    
-- When a slow query exceeds the configured threshold, an alert must be generated.
-    
-- The agent must provide an explanation of the detected issue.
-    
-
-## **3. PRD vs. Technical Design Document (TDD)**
+## PRD vs. Technical Design Document (TDD) #card
 
 These two documents are related but have different purposes.
 
@@ -99,7 +97,7 @@ For example:
 - **TDD:** Use PostgreSQL `pg_stat_activity`, Prometheus metrics, and Grafana alerts to detect slow queries.
     
 
-## **4. Where does PRD fit in the development process?**
+## Where Does PRD Fit in the Development Process? #card
 
 **PRD**
 

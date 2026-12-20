@@ -6,6 +6,7 @@ tags:
   - database
   - dba-agent
 ---
+## Database Auditing #card
 Imagine someone executes:
 
 ```
@@ -41,7 +42,7 @@ Common things to audit:
 |Permission changes|Who granted SUPERUSER?|
 |Data changes|Who changed an employee's salary?|
 
-### How does PostgreSQL auditing work?
+## PostgreSQL Auditing Approaches #card
 
 PostgreSQL has several approaches.
 

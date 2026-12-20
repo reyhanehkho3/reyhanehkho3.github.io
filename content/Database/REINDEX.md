@@ -6,6 +6,8 @@ tags:
   - database
   - dba-agent
 ---
+## REINDEX #card
+
 Indexes can become inefficient or corrupted.
 
 `REINDEX` rebuilds an index.

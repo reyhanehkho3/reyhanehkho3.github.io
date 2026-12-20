@@ -5,10 +5,12 @@ date created: 2026-06-03
 tags:
   - frontend
 ---
+## HTML #card
+
 - HyperText Markup Language
 - It tells the web browser what content is on the page.
 
-### Syntax
+**Syntax:**
 - HTML uses **tags** enclosed in angle brackets (`< >`). Most tags come in pairs: an opening tag to start the element, and a closing tag (with a forward slash `/`) to end it.
 ```html
 <h1>This is a Main Heading</h1>
@@ -35,28 +37,26 @@ Welcome back!
 [ Logout ]
 ```
 
-### Example 1
+> [!example] Example 1
+> A login form:
+> 
+> ```
+> <form>
+>   <input type="email">
+>   <input type="password">
+>   <button>Login</button>
+> </form>
+> ```
 
-A login form:
-
-```
-<form>
-  <input type="email">
-  <input type="password">
-  <button>Login</button>
-</form>
-```
-
-### Example 2
-
-A task:
-
-```
-<div>
-  <h2>Learn APIs</h2>
-  <p>Study HTTP requests and responses.</p>
-</div>
-```
+> [!example] Example 2
+> A task:
+> 
+> ```
+> <div>
+>   <h2>Learn APIs</h2>
+>   <p>Study HTTP requests and responses.</p>
+> </div>
+> ```
 
 **Simple idea:**
 

@@ -5,6 +5,7 @@ date created: 2026-08-29
 tags:
   - database
 ---
+## Elasticsearch #card
 **Definition:** Elasticsearch is a distributed search and analytics engine designed for very fast searching, filtering, and analyzing large amounts of data.  
 **It is especially useful for full-text search and log/observability workloads.**
 

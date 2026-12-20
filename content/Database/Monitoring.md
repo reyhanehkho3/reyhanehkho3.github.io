@@ -6,6 +6,8 @@ tags:
   - database
   - dba-agent
 ---
+## Database Monitoring #card
+
 Monitoring is about continuously observing database health.
 
 This is especially relevant when you're using Grafana and Prometheus.
@@ -25,35 +27,20 @@ Here are some important metrics:
 |Replication lag|How far a replica is behind|
 |Database availability|Whether the database can be reached|
 
-For example, imagine your Grafana dashboard shows:
-
-Example PostgreSQL monitoring dashboard
-
-## CPU usage:
-
-# 95% 
-
-High
-
-## Connections:
-
-# 85 / 100
-
- Warning
-
-## Cache hit ratio:
-
-# 98.5%
-
-Healthy
-
-## Deadlocks:
-
-# 3
-
-Investigate
-
-
+> [!example] Example PostgreSQL monitoring dashboard
+> For example, imagine your Grafana dashboard shows:
+>
+> **CPU usage:**
+> **95%** — High
+>
+> **Connections:**
+> **85 / 100** — Warning
+>
+> **Cache hit ratio:**
+> **98.5%** — Healthy
+>
+> **Deadlocks:**
+> **3** — Investigate
 
 Monitoring tools:
 
@@ -65,6 +52,8 @@ Monitoring tools:
     
 - pg_stat_statements
     
+
+## Monitoring vs. Diagnosis #card
 
 An important distinction:
 

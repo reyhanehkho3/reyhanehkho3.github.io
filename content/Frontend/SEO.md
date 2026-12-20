@@ -6,13 +6,13 @@ tags:
   - Sah
   - frontend
 ---
-## **What is SEO?**
+## SEO (Search Engine Optimization) #card
 
 **SEO (Search Engine Optimization)** is the process of improving a website so that it appears higher in search engine results, such as Google or Bing.
 
 The goal is to increase the amount of **organic traffic** (visitors who find your website through unpaid search results).
 
-### **How does it work?**
+**How does it work?**
 
 Imagine you have an online store selling laptops.
 
@@ -29,7 +29,7 @@ Imagine you have an online store selling laptops.
 
 SEO helps your website become more visible in these search results.
 
-### **Important SEO factors**
+## Important SEO factors #card
 
 |Factor|Description|
 |---|---|
@@ -40,7 +40,7 @@ SEO helps your website become more visible in these search results.
 |Backlinks|Getting links to your website from other websites|
 |Technical SEO|Improving website structure, indexing, and crawlability|
 
-### **SEO and SSR**
+## SEO and SSR #card
 
 Remember SSR (Server-Side Rendering)?
 
@@ -55,7 +55,7 @@ For example:
 
 However, Google can process JavaScript too, so CSR doesn't automatically mean poor SEO.
 
-### **SEO vs. SEM**
+## SEO vs. SEM #card
 
 |SEO|SEM|
 |---|---|
@@ -66,7 +66,7 @@ However, Google can process JavaScript too, so CSR doesn't automatically mean po
 **In simple terms:** SEO is about making your website easier to find through search engines, so more people can discover it without you having to pay for every visit.
 
 
-## **How does SEO work?**
+## How does SEO work? (Crawling, Indexing, Ranking) #card
 
 **SEO (Search Engine Optimization)** helps search engines like Google discover, understand, and rank your website in search results.
 
@@ -79,11 +79,11 @@ It generally involves three stages:
 3. **Ranking:** When someone searches for something, Google selects and orders relevant pages based on many factors.
     
 
-## **Is SEO related to frontend or backend?**
+## Is SEO related to frontend or backend? #card
 
 **Both!** Each has different responsibilities.
 
-### **1. Frontend responsibilities**
+**1. Frontend responsibilities**
 
 The frontend affects how search engines understand your website's content.
 
@@ -119,7 +119,7 @@ Example:
 </body>
 ```
 
-### **2. Backend responsibilities**
+**2. Backend responsibilities**
 
 The backend helps search engines access and process your website correctly.
 
@@ -138,7 +138,7 @@ Examples:
 - **Performance:** Optimizing server response times and database queries.
     
 
-## **Frontend vs. Backend SEO**
+## Frontend vs. Backend SEO #card
 
 |Frontend|Backend|
 |---|---|
@@ -149,7 +149,7 @@ Examples:
 |Page content|URL redirects|
 |Browser performance|Server performance|
 
-## **How does this relate to Node.js and React?**
+## How SEO relates to Node.js and React #card
 
 Imagine you're developing a website using:
 

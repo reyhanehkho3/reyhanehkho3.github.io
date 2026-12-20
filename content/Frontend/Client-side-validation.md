@@ -5,6 +5,8 @@ date created: 2026-12-19
 tags:
   - frontend
 ---
+## Client-Side Validation #card
+
 **Client-Side Validation** is the process of checking user input in the browser before sending it to the server.
 
 It helps ensure that the data entered by a user meets certain requirements.
@@ -20,36 +22,35 @@ For example, when a user fills out a registration form, we might want to check t
 - Required fields are filled in.
     
 
-## **1. Example**
+> [!example] Example
+> Imagine a registration form with an email field and a password field.
+> 
+> ```
+> <form>
+>   <input type="email" required />
+> 
+>   <input
+>     type="password"
+>     minlength="8"
+>     required
+>   />
+> 
+>   <button type="submit">Register</button>
+> </form>
+> ```
+> 
+> Here:
+> 
+> - `type="email"` checks that the email has a valid format.
+>     
+> - `minlength="8"` requires at least 8 characters.
+>     
+> - `required` means the field cannot be empty.
+>     
+> 
+> The browser can perform these validations before submitting the form.
 
-Imagine a registration form with an email field and a password field.
-
-```
-<form>
-  <input type="email" required />
-
-  <input
-    type="password"
-    minlength="8"
-    required
-  />
-
-  <button type="submit">Register</button>
-</form>
-```
-
-Here:
-
-- `type="email"` checks that the email has a valid format.
-    
-- `minlength="8"` requires at least 8 characters.
-    
-- `required` means the field cannot be empty.
-    
-
-The browser can perform these validations before submitting the form.
-
-## **2. Client-Side Validation with JavaScript**
+## Client-Side Validation with JavaScript #card
 
 We can also implement validation using JavaScript or TypeScript.
 
@@ -68,7 +69,7 @@ if (password.length < 8) {
 
 The application checks the input and displays an error if it doesn't meet the requirements.
 
-## **3. Client-Side vs. Server-Side Validation**
+## Client-Side vs. Server-Side Validation #card
 
 There are two important types of validation:
 
@@ -79,7 +80,7 @@ There are two important types of validation:
 |Improves user experience.|Protects the application and its data.|
 |Can be bypassed by users.|Cannot be replaced by client-side checks.|
 
-## **4. Why do we need Both?**
+## Why do we need Both? #card
 
 Imagine a user submits a registration form.
 

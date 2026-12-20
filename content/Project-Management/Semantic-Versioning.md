@@ -5,6 +5,8 @@ date created: 2026-05-17
 tags:
   - git
 ---
+## Semantic Versioning #card
+
 Format: `MAJOR.MINOR.PATCH`
 
 - **MAJOR** version increments when you make breaking API changes.

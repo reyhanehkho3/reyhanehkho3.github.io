@@ -9,7 +9,7 @@ tags:
   - acid
 
 ---
-# Consistency — ACID
+## Consistency — ACID #card
 
 **Definition:** In ACID, consistency means a transaction moves the database from one valid state to another valid state while respecting defined rules and constraints.  
 **For example, a database constraint saying an account balance cannot be negative must remain satisfied after a successful transaction.**

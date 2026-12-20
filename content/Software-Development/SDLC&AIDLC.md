@@ -6,9 +6,9 @@ tags:
   - software-development
   - ai
 ---
-In software development, [[SDLC]] (Software Development Life Cycle) is the traditional, well-established framework for building software, while [[AIDLC]] (AI-Driven Development Life Cycle) is an emerging paradigm that reimagines this process with AI as a core participant, rather than just a helper.
+## SDLC vs. AIDLC #card
 
-### SDLC vs. AIDLC: A Paradigm Shift
+In software development, [[SDLC]] (Software Development Life Cycle) is the traditional, well-established framework for building software, while [[AIDLC]] (AI-Driven Development Life Cycle) is an emerging paradigm that reimagines this process with AI as a core participant, rather than just a helper.
 
 Here is a comparison of the key differences between the two approaches:
 

@@ -7,13 +7,15 @@ tags:
   - project-management
   - infrastructure
 ---
+## Kubernetes (K8s) #card
+
 Kubernetes (often shortened to **K8s**) is **infrastructure software**, but it is not the physical hardware itself. Instead, it is the **"operating system" for the cloud**—a piece of software that sits on top of your servers and actively *manages* your infrastructure for you.
 
 If your infrastructure is the kitchen, **Kubernetes is the head chef/robot that automatically decides which stove to use, cleans up spills, and instantly replaces a broken oven without you ever picking up the phone.**
 
 Here is exactly what Kubernetes is, what it does, and why it changed the software world.
 
-### The Official Definition
+**The Official Definition:**
 Kubernetes is an **open-source container orchestration platform**. 
 
 Let's break that down:
@@ -21,7 +23,7 @@ Let's break that down:
 - **Container:** A lightweight, portable package that holds your code and everything it needs to run (like a shipping container for software).
 - **Orchestration:** Automatically coordinating and managing hundreds (or thousands) of these containers across multiple machines.
 
-### What Does Kubernetes Actually DO? (The 4 Superpowers)
+## What Kubernetes Does (The 4 Superpowers) #card
 
 If you just run a container on one server, you don't need Kubernetes. You need Kubernetes when you have *a lot* of containers. Here is what it does for you automatically:
 
@@ -39,7 +41,7 @@ Every container gets its own internal IP address, but those addresses change con
 
 ---
 
-### Wait, is Kubernetes Infrastructure or Application?
+## Is Kubernetes Infrastructure or Application? #card
 
 This is where it gets interesting. It sits right in the middle:
 
@@ -48,7 +50,7 @@ This is where it gets interesting. It sits right in the middle:
 
 In the tech world, we call Kubernetes the **"Control Plane"** or **"Orchestration Layer."** It is the brain that directs the muscles (the servers).
 
-### The Golden Rule: You don't manage servers; you manage Kubernetes
+## The Declarative Model in Kubernetes #card
 
 In the old days (pre-2015), if a server crashed, a sysadmin had to log in, run commands, and fix it. 
 With Kubernetes, **you never log into a server**. You simply tell Kubernetes: *"I want 5 copies of my app running at all times."* Kubernetes looks at the current state (3 are running), compares it to your desired state (5 are running), and automatically creates 2 more to fix the gap. 
@@ -57,7 +59,7 @@ This is called a **Declarative Model**—you declare the *result* you want, and 
 
 ---
 
-### The Catch (Why it's hard)
+## Kubernetes Trade-Offs (Why It Is Hard) #card
 
 Kubernetes is incredibly powerful, but it is famously complex. 
 
@@ -65,7 +67,7 @@ Kubernetes is incredibly powerful, but it is famously complex.
 - You usually need a dedicated **Platform Engineer** just to manage the Kubernetes cluster itself.
 - Because of this, many companies don't install Kubernetes on raw servers; they use **Managed Kubernetes** from cloud providers, like **Amazon EKS**, **Google GKE**, or **Azure AKS**. In these cases, the cloud provider manages the "master" brain of Kubernetes, and you only pay for the worker servers your containers run on.
 
-### In Summary
+## In Summary
 
 | Question                        | Answer                                                                                                                                                                                                                        |
 | :------------------------------ | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

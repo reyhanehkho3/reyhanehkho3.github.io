@@ -8,7 +8,7 @@ tags:
 This is a Uni course and I'm gonna leave my notes here.
 
 
-#### Why study programming languages?
+## Why study programming languages? #card
 - Express Ideas
 مطالعه زبان‌ها باعث می‌شه بتونی الگوریتم‌ها و ایده‌های پیچیده‌تری رو بیان کنی.
 
@@ -34,14 +34,14 @@ This is a Uni course and I'm gonna leave my notes here.
 
 هدف اینه که بتونی با شناخت ویژگی‌های زبان‌ها، برای هر مسئله انتخاب مناسبی داشته باشی.
 
-#### Learn Faster
+## Learn Faster #card
 اگر مفاهیم بنیادی زبان‌ها رو بفهمی، یادگیری زبان‌های جدید راحت‌تر می‌شه.
 
 مثلاً اگر مفهوم Scope رو در یک زبان خوب یاد گرفته باشی، هنگام یادگیری زبان جدید لازم نیست از صفر بفهمی Scope چیست؛ فقط باید تفاوت نحوه پیاده‌سازی اون زبان رو یاد بگیری.
 
 به همین دلیل، مطالعه زبان‌های برنامه‌نویسی باعث می‌شه به‌جای حفظ کردن Syntax هر زبان، مفاهیم مشترک رو بشناسی.
 
-#### Understand Implementation
+## Understand Implementation #card
 مطالعه زبان‌ها کمک می‌کنه بفهمی پشت صحنه اجرای برنامه چه اتفاقی می‌افته.
 
 مثلاً:
@@ -58,7 +58,7 @@ This is a Uni course and I'm gonna leave my notes here.
 این دانش باعث می‌شه هنگام مواجهه با خطاهای پیچیده یا مشکلات عملکردی، بهتر بتونی علت رو پیدا کنی.
 
 
-#### Master Known Tools
+## Master Known Tools #card
 با شناخت بهتر مفاهیم زبان‌ها، می‌تونی از ابزارها و قابلیت‌های زبان‌هایی که از قبل می‌شناسی بهتر استفاده کنی.
 
 مثلاً اگر مفهوم Higher-order Function رو بفهمی، استفاده از `map`، `filter` و `reduce` در JavaScript یا Python برات منطقی‌تر می‌شه.
@@ -66,7 +66,7 @@ This is a Uni course and I'm gonna leave my notes here.
 به‌جای اینکه فقط بدونی یک قابلیت وجود داره، می‌فهمی چرا وجود داره و چه زمانی باید ازش استفاده کنی.
 
 
-#### Advance Computing
+## Advance Computing #card
 مطالعه زبان‌های برنامه‌نویسی باعث می‌شه با مدل‌های جدید محاسبات آشنا بشی.
 
 مثلاً:

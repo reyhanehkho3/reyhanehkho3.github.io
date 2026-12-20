@@ -6,11 +6,13 @@ tags:
   - frontend
   - basic
 ---
+## Performance #card
+
 Performance means making the application do **less unnecessary work** and load only what is needed.
 
 ---
 
-## Memoization
+## Memoization #card
 
 Memoization means:
 
@@ -46,7 +48,7 @@ depending on the framework.
 
 ---
 
-## Code splitting
+## Code splitting #card
 
 Instead of sending the entire application to the browser at once:
 
@@ -67,7 +69,7 @@ Then load `admin.js` only when the user visits the admin section.
 
 ---
 
-## Lazy loading
+## Lazy loading #card
 
 Lazy loading means:
 
@@ -98,7 +100,7 @@ This can significantly improve initial load performance for large applications.
 
 ---
 
-## Preventing extra computations
+## Preventing extra computations #card
 
 Suppose you have:
 
@@ -120,7 +122,7 @@ What actually needs to update?
 Do only that work.
 ```
 
-### Important warning
+**Important warning:**
 
 Don't blindly optimize everything.
 

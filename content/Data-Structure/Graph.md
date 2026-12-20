@@ -9,7 +9,7 @@ tags:
 
 ---
 Based on #Neapolitan.
-## Undirected
+## Undirected Graph #card
 - Edges have no direction.
 - An edge is between two vetices.
 - A path is a sequence of vertices such that there is an edge between each vertex and its successor. 

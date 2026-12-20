@@ -10,11 +10,13 @@ tags:
   - ai
 
 ---
+## Sprint #card
+
 A **sprint** is a fixed, time-boxed period (usually **1 to 4 weeks**) during which a development team completes a specific set of work and prepares it for release.
 
 Think of it like a **"mini-project"** that repeats every few weeks. At the start, the team picks a list of features to build. At the end of the sprint, they have a working, tested, and potentially shippable product increment.
 
-### The 5 Key Parts of a Sprint
+## The 5 Key Parts of a Sprint #card
 
 A sprint isn't just "coding for two weeks." It follows a strict rhythm:
 

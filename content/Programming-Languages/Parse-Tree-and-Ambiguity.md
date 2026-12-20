@@ -5,7 +5,7 @@ date created: 2026-11-27
 tags:
   - uni
 ---
-# **۱۰. Parse Tree**
+## Parse Tree #card
 
 
 Parse Tree یک نمایش سلسله‌مراتبی از Derivation است.
@@ -61,7 +61,7 @@ Parse Tree — ساختار مفهومی
 
 در واقع Parse Tree نشان می‌دهد هر قسمت از رشته‌ی نهایی از کدام Rule ساخته شده است.
 
-## **Ambiguity — ابهام در Grammar**
+## Ambiguity — ابهام در Grammar #card
 
 تعریف اسلاید:
 

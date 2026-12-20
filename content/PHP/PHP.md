@@ -3,7 +3,7 @@ title: PHP
 publish: true
 date created: 2026-06-03
 ---
-## Structure and variables
+## Structure and variables #card
 
 - Every piece of PHP code must live inside PHP tags. 
 ```php
@@ -40,7 +40,7 @@ echo $firstName . " " . $lastName;
 echo "Hello $name, you are $age.";
 ```
 
-## If/Else
+## If/Else #card
 same as java. Standard I guess.
 ```php
 $score = 85;
@@ -54,7 +54,7 @@ if ($score >= 90) {
 }
 ```
 
-## Arrays
+## Arrays #card
 ```php
 // An indexed array
 $fruits = ["Apple", "Banana", "Orange"];
@@ -68,7 +68,7 @@ $user = [
 echo $user["username"]; // Outputs: dev_mind
 ```
 
-## Functions
+## Functions #card
 
 Defined using `function` keyword.
 ```php
@@ -80,7 +80,7 @@ function greetUser($userName) {
 echo greetUser("Sarah");
 ```
 
-## PHP with HTML
+## PHP with HTML #card
 PHP is a server-side language, so we can drop it right into our HTML structure.
 ```html
 <!DOCTYPE html>
@@ -94,7 +94,7 @@ PHP is a server-side language, so we can drop it right into our HTML structure.
 </html>
 ```
 
-# List of contents:
+## List of contents:
 
 - [[Laravel]]
   

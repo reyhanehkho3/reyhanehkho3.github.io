@@ -8,66 +8,66 @@ tags:
 
   - Nitros
 ---
+## Decorator #card
+
 A **decorator** in TypeScript is a special piece of syntax that lets you **attach information or behavior to a class, method, property, or parameter**.
 
 You can think of it as a **label/instruction placed on code**.
 
-### Simple example
+> [!example] Simple example
+> ```typescript
+> @Controller('users')
+> export class UsersController {
+> }
+> ```
+>
+> Here:
+>
+> ```typescript
+> @Controller('users')
+> ```
+>
+> is a **decorator**.
+>
+> It tells NestJS:
+>
+> > "This class is a controller, and its routes start with `/users`."
+>
+> So:
+>
+> ```text
+> @Controller('users')
+>         ↓
+> UsersController
+>         ↓
+> GET /users
+> ```
 
-```typescript
-@Controller('users')
-export class UsersController {
-}
-```
+> [!example] Another NestJS example
+> ```typescript
+> @Get()
+> getUsers() {
+>   return this.usersService.getUsers();
+> }
+> ```
+>
+> `@Get()` is also a decorator.
+>
+> It tells NestJS:
+>
+> > "When someone sends a GET request to this route, call `getUsers()`."
+>
+> For example:
+>
+> ```text
+> GET /users
+>      ↓
+> @Get()
+>      ↓
+> getUsers()
+> ```
 
-Here:
-
-```typescript
-@Controller('users')
-```
-
-is a **decorator**.
-
-It tells NestJS:
-
-> "This class is a controller, and its routes start with `/users`."
-
-So:
-
-```text
-@Controller('users')
-        ↓
-UsersController
-        ↓
-GET /users
-```
-
-### Another NestJS example
-
-```typescript
-@Get()
-getUsers() {
-  return this.usersService.getUsers();
-}
-```
-
-`@Get()` is also a decorator.
-
-It tells NestJS:
-
-> "When someone sends a GET request to this route, call `getUsers()`."
-
-For example:
-
-```text
-GET /users
-     ↓
-@Get()
-     ↓
-getUsers()
-```
-
-### Decorators you will commonly see in NestJS
+## Common NestJS Decorators #card
 
 ```typescript
 @Controller('users')
@@ -144,7 +144,7 @@ results in:
 id = "42"
 ```
 
-### The easiest way to remember it
+**The easiest way to remember it:**
 
 Since you're learning NestJS, think of decorators as **instructions you attach to your code so NestJS knows what that code is supposed to do**.
 

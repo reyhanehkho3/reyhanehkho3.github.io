@@ -5,6 +5,8 @@ date created: 2026-05-24
 tags:
   - java
 ---
+## Constructor #card
+
 Inside the constructor of a class we can call another constructor of that class, using `this()`, and it will be called based on the parameters in gets as input. 
 
 ```java

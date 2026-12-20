@@ -6,6 +6,8 @@ tags:
   - frontend
   - basic
 ---
+## Data Fetching and Async States #card
+
 Frontend applications constantly communicate with APIs.
 
 For example:
@@ -24,7 +26,7 @@ But the response doesn't arrive immediately.
 
 Therefore, you have different states.
 
-## Loading
+## Loading State #card
 
 The request hasn't finished.
 
@@ -44,7 +46,7 @@ GET /api/tasks
 
 ---
 
-## Success
+## Success State #card
 
 The request worked.
 
@@ -58,7 +60,7 @@ display tasks
 
 ---
 
-## Error
+## Error State #card
 
 Something went wrong.
 
@@ -79,22 +81,21 @@ Request ┤
         └── Error
 ```
 
-### Example
+> [!example] Example
+> ```
+> TaskList
+> 
+> if loading:
+>     "Loading..."
+> 
+> else if error:
+>     "Failed to load tasks."
+> 
+> else:
+>     show tasks
+> ```
 
-```
-TaskList
-
-if loading:
-    "Loading..."
-
-else if error:
-    "Failed to load tasks."
-
-else:
-    show tasks
-```
-
-### Why fetching tools exist
+## Why fetching tools exist #card
 
 You can manually do:
 

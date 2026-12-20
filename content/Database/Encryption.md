@@ -6,6 +6,7 @@ tags:
   - database
   - dba-agent
 ---
+## Encryption #card
 Encryption protects database information.
 
 There are two important types:

@@ -5,9 +5,7 @@ date created: 2026-09-29
 tags:
   - frontend
 ---
-## 1. Core Design Systems & Rules
-
-### 🎨 Color & Visual Hierarchy
+## Color & Visual Hierarchy #card
 
 - **The 60–30–10 Rule:**
     
@@ -40,7 +38,7 @@ tags:
           
         
 
-### 🖋️ Typography Architecture
+## Typography Architecture #card
 
 - **The 4/2 Rule:** Limit any single interface to a maximum of **4 font sizes** and **2 font weights** (e.g., _Regular_ and _Bold_).
     
@@ -55,7 +53,7 @@ tags:
       
     
 
-### 📐 Spatial Alignment & Grids
+## Spatial Alignment & Grids #card
 
 - **8-Point Grid System:** Base all element dimensions, padding, margins, and gaps on multiples of **8** (or **4** for tight sub-component spatial density).
     
@@ -69,7 +67,7 @@ tags:
       
     
 
-## 2. Career Progression & Technical Maturity
+## UI/UX Career Progression & Technical Maturity #card
 
 ```
 [Beginner] ──► [Junior] ──► [Mid-Level] ──► [Senior] ──► [Mastery / Product Experience]
@@ -83,9 +81,7 @@ tags:
 |**Mid-Level** (3–6 yrs)|"Make it polished."|• Visual overworking (adding visual density purely because skills permit).<br><br>  <br>  <br><br>• Over-engineering visual details.|Leveraging monochromatic tint scales and rigid design systems.|
 |**Senior** (7+ yrs)|"Make it drive business outcomes."|• Over-focusing purely on static artboards rather than dynamic flows.|Reducing cognitive load, contextual micro-patterns, and minimalist UX copy.|
 
-## 3. Advanced UI Patterns & Paradigm Shifts
-
-### 🧠 Cognitive Load Reduction
+## Cognitive Load Reduction #card
 
 - **Visual Anchors:** Reuse functional visual metaphors (e.g., a pulsating status node) across related components to help users draw implicit connections between connected states.
     
@@ -96,7 +92,7 @@ tags:
       
     
 
-### 🎬 The "UI as a Movie" Paradigm (Standing Out in the AI Era)
+## The "UI as a Movie" Paradigm #card
 
 - **Beyond Static Screens:** With generative tools making static interface generation cheap, differentiation relies on **motion, state transitions, and interactive continuity**.
     

@@ -5,11 +5,13 @@ date created: 2026-12-19
 tags:
   - frontend
 ---
+## Event #card
+
 An **Event** is an action or occurrence that happens in a program or browser and can be detected and handled by JavaScript or TypeScript.
 
 In web development, events usually happen when a user interacts with a webpage or when the browser performs an action.
 
-## **1. Examples of Events**
+## Examples of Events #card
 
 Some common browser events are:
 
@@ -23,7 +25,7 @@ Some common browser events are:
 |`change`|When an input value changes|
 |`load`|When a page or resource finishes loading|
 
-## **2. How do we handle Events?**
+## How do we handle Events? #card
 
 We can use an **Event Listener** to listen for a specific event and execute some code when it happens.
 
@@ -48,7 +50,7 @@ What happens here?
 4. `"Button clicked!"` is printed in the console.
     
 
-## **3. What is an Event Object?**
+## Event Object #card
 
 When an event happens, the browser creates an **Event Object** containing information about that event.
 
@@ -69,7 +71,7 @@ For example, the event object can provide information about:
 - Where the mouse was when a click occurred.
     
 
-## **4. Important Terminology**
+## Important Event Terminology #card
 
 |Term|Meaning|
 |---|---|

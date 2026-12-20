@@ -6,6 +6,8 @@ tags:
   - java
   - springframework
 ---
+## Spring Bean #card
+
 In the [Spring Framework](https://docs.spring.io/spring-framework/reference/core/beans/introduction.html), a **bean** is simply a Java object that is instantiated, configured, and entirely managed by the **Spring Inversion of Control (IoC) container**.
 Instead of you manually creating an object using the `new` keyword, the Spring container takes over this responsibility, handling the object's entire lifecycle from creation to destruction. Beans form the foundational backbone of any Spring or Spring Boot application.
 

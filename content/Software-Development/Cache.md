@@ -9,18 +9,18 @@ tags:
 
 
 ---
-## Cache Vs. DB
+## Cache vs. DB #card
 This is one of the most fundamental trade-offs in software engineering. 
 
 The short answer: **A database is your source of truth (permanent storage). A cache is a speed-of-light shortcut (temporary storage).** 
 
 You don't choose *between* them; you choose *how* they work together. Here is the breakdown.
 
-### 1. The Core Definitions
+**The Core Definitions:**
 - **Database (DB)**: A persistent, durable, and usually authoritative storage system. Data is written to disk (SSD/HDD). It is optimized for **integrity, relationships, and complex queries** (ACID compliance, indexing, joins).
 - **Cache**: A temporary, high-speed storage layer (usually stored in RAM). It stores a subset of data so that future requests for that data are served **faster**. It is optimized for **speed and throughput**.
 
-### 2. The Head-to-Head Comparison
+## Cache vs. DB Comparison #card
 
 | Feature | Database (e.g., PostgreSQL, MySQL, MongoDB) | Cache (e.g., Redis, Memcached, CPU L1/L2) |
 | :--- | :--- | :--- |
@@ -34,7 +34,7 @@ You don't choose *between* them; you choose *how* they work together. Here is th
 
 ---
 
-### 3. The Golden Rule: "Cache Aside"
+## Cache-Aside Pattern #card
 In 95% of applications, you use the **Cache-Aside** strategy:
 
 1. When reading, **check the cache first**.
@@ -45,7 +45,7 @@ In 95% of applications, you use the **Cache-Aside** strategy:
 
 ---
 
-### 4. When to use a Cache (and when NOT to)
+## When to Use a Cache (and When Not To) #card
 
 **✅ USE a cache when:**
 
@@ -62,7 +62,7 @@ In 95% of applications, you use the **Cache-Aside** strategy:
 
 ---
 
-### 5. The Hardest Problem: Cache Invalidation
+## Cache Invalidation Strategies #card
 There are only two hard things in Computer Science: **cache invalidation** and naming things. 
 
 Because the cache is a copy, when you `UPDATE` or `DELETE` data in the Database, the cache now holds **stale (old) data**. 
@@ -75,7 +75,7 @@ You have three strategies to handle this:
 
 ---
 
-### 6. The Real-World Architecture
+## Real-World Cache Architecture #card
 In modern microservices, this looks like:
 
 ```
@@ -94,7 +94,7 @@ In modern microservices, this looks like:
 
 ---
 
-### The Ultimate Summary for Developers
+## Cache Summary for Developers #card
 
 | Scenario | What to do |
 | :--- | :--- |

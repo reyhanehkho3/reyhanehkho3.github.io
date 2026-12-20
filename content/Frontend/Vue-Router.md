@@ -6,7 +6,7 @@ tags:
   - frontend
   - Nitros
 ---
-# 12. Vue Router
+## Vue Router #card
 
 Now imagine your application has:
 

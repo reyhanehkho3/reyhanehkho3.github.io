@@ -5,7 +5,9 @@ date created: 2026-05-19
 tags:
   - database
 ---
-### **DDL (Data Definition Language)** - Define database structure
+## DDL (Data Definition Language) #card
+
+Define database structure
 
 | Command    | Purpose                           |
 | ---------- | --------------------------------- |
@@ -14,7 +16,10 @@ tags:
 | `DROP`     | Delete tables or databases        |
 | `TRUNCATE` | Remove all records from a table   |
 | `RENAME`   | Rename database objects           |
-### **DML (Data Manipulation Language)** - Manage data within tables
+
+## DML (Data Manipulation Language) #card
+
+Manage data within tables
 
 |Command|Purpose|
 |---|---|
@@ -23,21 +28,26 @@ tags:
 |`UPDATE`|Modify existing records|
 |`DELETE`|Remove records|
 
-### **DCL (Data Control Language)** - Manage permissions
+## DCL (Data Control Language) #card
+
+Manage permissions
 
 |Command|Purpose|
 |---|---|
 |`GRANT`|Give user privileges|
 |`REVOKE`|Take away user privileges|
 
-### **TCL (Transaction Control Language)** - Manage transactions
+## TCL (Transaction Control Language) #card
+
+Manage transactions
 
 |Command|Purpose|
 |---|---|
 |`COMMIT`|Save transaction changes|
 |`ROLLBACK`|Undo transaction changes|
 |`SAVEPOINT`|Set a rollback point|
-## Key Clauses Used with SELECT
+
+## Key Clauses Used with SELECT #card
 
 - `WHERE` - Filter results
 - `ORDER BY` - Sort results

@@ -6,6 +6,8 @@ tags:
   - database
   - dba-agent
 ---
+## Replication #card
+
 Replication means maintaining copies of database data on other servers.
 
 For example:

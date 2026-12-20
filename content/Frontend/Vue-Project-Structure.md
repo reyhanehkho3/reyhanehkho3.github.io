@@ -6,7 +6,7 @@ tags:
   - frontend
   - Nitros
 ---
-# 2. The basic Vue structure
+## The basic Vue structure #card
 
 A typical Vue project might look like this:
 
@@ -62,7 +62,7 @@ Let's go through them.
 
 ---
 
-# 15. `main.js`
+## `main.js` in Vue #card
 
 This is essentially where the Vue application starts.
 
@@ -100,7 +100,7 @@ main.js
 
 ---
 
-# 16. `App.vue`
+## `App.vue` #card
 
 `App.vue` is the root component.
 
@@ -132,7 +132,7 @@ RouterView
 
 ---
 
-# 17. Where Vite fits
+## Where Vite fits in Vue #card
 
 You asked about Vite earlier.
 
@@ -173,7 +173,7 @@ Vite builds the Vue application for production.
 
 ---
 
-# 18. Putting everything together
+## Putting Vue architecture together
 
 For the kind of **ChatGPT-like application** you're working on, you could mentally visualize the frontend like this:
 

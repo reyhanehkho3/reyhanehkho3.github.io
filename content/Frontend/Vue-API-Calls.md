@@ -6,7 +6,7 @@ tags:
   - frontend
   - Nitros
 ---
-# 14. API calls
+## API calls in Vue #card
 
 Your Vue frontend usually needs to communicate with your NestJS backend.
 

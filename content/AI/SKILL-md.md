@@ -9,43 +9,44 @@ tags:
 
 
 ---
+## SKILL.md #card
+
 `SKILL.md` is usually a **documentation/instruction file for an AI agent or coding tool**.
 
 Think of it as:
 
 > **“Here is how you should perform this particular type of task.”**
 
-### Example
+> [!example] Example
+> Suppose a project has:
+>
+> ```text
+> skills/
+> ├── testing/
+> │   └── SKILL.md
+> ├── database/
+> │   └── SKILL.md
+> └── frontend/
+>     └── SKILL.md
+> ```
+>
+> The `testing/SKILL.md` might contain instructions such as:
+>
+> ```md
+> # Testing Skill
+>
+> When adding a feature:
+>
+> 1. Write tests first.
+> 2. Run the existing tests.
+> 3. Implement the feature.
+> 4. Run the tests again.
+> 5. Add a regression test for fixed bugs.
+> ```
+>
+> An AI coding agent can read that file when it needs to perform testing-related work.
 
-Suppose a project has:
-
-```text
-skills/
-├── testing/
-│   └── SKILL.md
-├── database/
-│   └── SKILL.md
-└── frontend/
-    └── SKILL.md
-```
-
-The `testing/SKILL.md` might contain instructions such as:
-
-```md
-# Testing Skill
-
-When adding a feature:
-
-1. Write tests first.
-2. Run the existing tests.
-3. Implement the feature.
-4. Run the tests again.
-5. Add a regression test for fixed bugs.
-```
-
-An AI coding agent can read that file when it needs to perform testing-related work.
-
-### Why `SKILL.md`?
+**Why `SKILL.md`?**
 
 It lets you **teach an agent a reusable workflow** without putting all the instructions into every prompt.
 
@@ -68,7 +69,7 @@ Then you can tell the agent:
 
 The agent reads the relevant `SKILL.md` and follows its instructions.
 
-### `SKILL.md` vs `README.md`
+## SKILL.md vs. README.md #card
 
 They're different in purpose:
 
@@ -123,7 +124,7 @@ my-skill/
     └── validate.py
 ```
 
-### `SKILL.md`
+**SKILL.md with templates and scripts:**
 
 The skill instructions might say:
 
@@ -151,7 +152,7 @@ SKILL.md
           └── executable automation
 ```
 
-### Why use them together?
+**Why use them together?**
 
 It makes a skill more powerful and consistent.
 

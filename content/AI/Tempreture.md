@@ -6,11 +6,13 @@ tags:
   - ai
   - agent
 ---
+## Temperature in AI #card
+
 In AI, temperature is a setting that controls how random or predictable an AI model's responses are.
 
 Think of it as a creativity dial. 🎚️
 
-## How temperature works
+**How temperature works:**
 
 Low temperature (0–0.3)
 
@@ -38,22 +40,21 @@ Example: brainstorming story ideas, creative writing, or generating alternative 
 
 These ranges are illustrative. The meaning of a particular value depends on the model and API.
 
-## A simple example
+> [!example] Simple example
+> Imagine you ask an AI:
+>
+> > Suggest a name for a task management application.
+>
+> - Temperature = 0: `TaskFlow`
+>     
+> - Temperature = 0.7: `TaskFlow`, `PlanPilot`, or `DailySync`
+>     
+> - Temperature = 1.5: It might suggest more unusual names, such as `NebulaTasks` or `QuantumTodo`.
+>     
+>
+> These are illustrative outputs, not guaranteed results. Even at temperature 0, some models may not produce identical results every time.
 
-Imagine you ask an AI:
-
-> Suggest a name for a task management application.
-
-- Temperature = 0: `TaskFlow`
-    
-- Temperature = 0.7: `TaskFlow`, `PlanPilot`, or `DailySync`
-    
-- Temperature = 1.5: It might suggest more unusual names, such as `NebulaTasks` or `QuantumTodo`.
-    
-
-These are illustrative outputs, not guaranteed results. Even at temperature 0, some models may not produce identical results every time.
-
-## How does it work technically?
+**How it works technically:**
 
 An AI language model predicts the next token (a word or part of a word) by assigning probabilities to possible tokens.
 
@@ -89,7 +90,7 @@ Here:
 
 As \(T\) approaches zero, the distribution increasingly favors the highest-scoring token. At \(T=1\), the original softmax distribution is unchanged.
 
-## When should you use each temperature?
+## When to Use Each Temperature #card
 
 |Task|Suggested starting point|
 |---|---|
@@ -104,7 +105,6 @@ The best setting depends on the model, and some models ignore temperature or sup
 One important distinction: Temperature controls variation, not intelligence. A higher temperature doesn't make a model smarter or necessarily more creative in a useful way. It can also make answers less consistent or more prone to errors.
 
 If you're configuring an AI agent, a good default is a low temperature for database operations, tool calling, and structured outputs, and a moderate temperature for user-facing explanations.
-
 
 ---
 [[Agent]]

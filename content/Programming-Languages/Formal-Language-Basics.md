@@ -5,7 +5,7 @@ date created: 2026-11-27
 tags:
   - uni
 ---
-### **چرا باید Syntax و Semantics زبان را تعریف کنیم؟**
+## چرا باید Syntax و Semantics زبان را تعریف کنیم؟ #card
 
 اسلاید سه گروه را معرفی می‌کند:
 
@@ -21,9 +21,9 @@ tags:
 
 برنامه‌نویسان؛ کاربران زبان که باید بدانند چگونه کد معتبر بنویسند و کدشان چه معنایی دارد.
 
-# **۲. زبان چیست؟**
+## زبان چیست؟
 
-### **Language**
+## Language #card
 
 > A language is a set of sentences.
 
@@ -31,7 +31,7 @@ tags:
 
 در زبان برنامه‌نویسی، منظور از جمله، عبارت یا دستور معتبری است که طبق قواعد زبان ساخته شده باشد.
 
-### **Sentence**
+## Sentence #card
 
 > A sentence is a string of characters over some alphabet.
 
@@ -59,7 +59,7 @@ a++=b;
 
 ممکن است از کاراکترهای مجاز ساخته شده باشد، اما طبق قواعد زبان معتبر نباشد.
 
-### **Lexeme**
+## Lexeme #card
 
 > The lowest level syntactic unit of a language.
 
@@ -92,7 +92,7 @@ a
 
 یعنی هر بخش واقعی و مشخصی که در کد نوشته شده است.
 
-### **Token**
+## Token #card
 
 > A category of lexemes.
 

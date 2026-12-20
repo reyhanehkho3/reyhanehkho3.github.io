@@ -5,15 +5,22 @@ date created: 2026-08-28
 tags:
   - software-development
 ---
+## MVP (Minimum Viable Product) #card
+
 To put it simply, an **MVP (Minimum Viable Product)** is the **most basic version of your software that can actually be released to real users**. 
 
 It is not a "bad" product or a half-finished prototype. Instead, it is a strategically stripped-down version that contains **just enough features** to satisfy early customers and provide valuable feedback for future development.
 
 Think of it this way: If you were building a car, an MVP wouldn't be a luxury sedan with heated seats and a premium sound system. It would be a skateboard, then a scooter, then a bicycle, and finally a basic car. The skateboard gets you moving *immediately*, allowing you to test if people even want to get from Point A to Point B before you spend millions building the factory for the sedan.
 
+> [!example] Real-World Examples of MVPs
+> - **Airbnb:** Their first MVP was literally an air mattress in the founders' living room with a basic website to rent it out during a design conference. No reviews, no host verification, no instant booking—just a place to sleep and a way to pay.
+> - **Dropbox:** Instead of building the complex file-syncing software first, their MVP was a **3-minute video** demonstrating how it *would* work. The video went viral, and the massive spike in sign-ups proved people wanted it before they wrote a single line of sync code.
+> - **Uber:** Their MVP was a simple app that connected a few friends in San Francisco with a single black car. No multiple vehicle types, no fare-splitting, no ETA tracking—just a button to get a ride.
+
 ---
 
-### The 3 Core Principles of an MVP
+## The 3 Core Principles of an MVP #card
 
 To qualify as a true MVP, a product must hit these three marks:
 
@@ -23,7 +30,7 @@ To qualify as a true MVP, a product must hit these three marks:
 
 ---
 
-### Why Build an MVP? (The "Build-Measure-Learn" Loop)
+## Why Build an MVP? #card
 
 The MVP is the cornerstone of the **Lean Startup** methodology. Companies build MVPs for three major reasons:
 
@@ -33,7 +40,7 @@ The MVP is the cornerstone of the **Lean Startup** methodology. Companies build 
 
 ---
 
-### MVP vs. Prototype vs. Proof of Concept (PoC)
+## MVP vs. Prototype vs. Proof of Concept (PoC) #card
 
 People often confuse these. Here is the quick difference:
 
@@ -45,15 +52,7 @@ People often confuse these. Here is the quick difference:
 
 ---
 
-### Real-World Examples of MVPs
-
-- **Airbnb:** Their first MVP was literally an air mattress in the founders' living room with a basic website to rent it out during a design conference. No reviews, no host verification, no instant booking—just a place to sleep and a way to pay.
-- **Dropbox:** Instead of building the complex file-syncing software first, their MVP was a **3-minute video** demonstrating how it *would* work. The video went viral, and the massive spike in sign-ups proved people wanted it before they wrote a single line of sync code.
-- **Uber:** Their MVP was a simple app that connected a few friends in San Francisco with a single black car. No multiple vehicle types, no fare-splitting, no ETA tracking—just a button to get a ride.
-
----
-
-### How MVP fits into SDLC, AIDLC, and Sprints
+## How MVP Fits into SDLC, AIDLC, and Sprints #card
 
 Since you've been asking about development lifecycles, here is how the MVP fits in:
 

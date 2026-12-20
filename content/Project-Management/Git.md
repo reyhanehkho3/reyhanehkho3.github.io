@@ -5,17 +5,19 @@ date created: 2026-05-17
 tags:
   - git
 ---
+## Git #card
+
 Git keeps track of the snapshots of a project through commits. There are 3 important phases:
 - Working Tree -> Staging Area -> Commit History.
 
-## Definitions:
+## Git Definitions #card
 - A **Branch** is a separated path for making changes.
 - **Commit** is a change that you can't edit. But you can check previous commits and continue with them.
 - **Merge/Rebase** means combining histories with different trade-offs.
 - A **Conflict** is when git can't merge the changes all together. Solving it requires understanding the changes.
 - **Merge Request/ Pull Request** is the place for review, discussion, CI and confirmation before merging.
 
-### Suggested Workflow:
+## Suggested Git Workflow #card
 - Understanding the issue/requirements.
 - Making a little branch.
 - Keep track of the changes through commits.
@@ -24,7 +26,7 @@ Git keeps track of the snapshots of a project through commits. There are 3 impor
 - Make a pull request with short explanation(what and why), reason, ways to test.
 - Enable feedback and merge after review/CI. This means only merge your PR after the automated CI pipeline passes successfully and you've received a human code review approval.
 
-## Setup:
+## Setup
 ### Initialize:
 In order to initialize a repo in your system:
 

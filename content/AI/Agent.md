@@ -7,17 +7,17 @@ tags:
 
 
 ---
-## Agent — AI Agent
+## Agent (AI Agent) #card
 
 **Definition:** A system that uses a model to examine the current state, make decisions, use tools, and take multiple steps toward a goal.
 
 **Simply put:** A chatbot usually just answers; an Agent can **think → act → observe the result → act again**.
 
-**Examples:**
+> [!example] Examples
+> 1. A coding Agent that examines files and fixes code.
+> 2. A research Agent that performs web searches and creates a report.
+> 3. A support Agent that examines a ticket and generates an appropriate
 
-1. A coding Agent that examines files and fixes code.
-2. A research Agent that performs web searches and creates a report.
-3. A support Agent that examines a ticket and generates an appropriate 
 ---
 
 If an **LLM** (Large Language Model) is the **"brain"**—a powerful engine that processes information and generates text—then an **Agent** is the **"brain + hands + eyes + memory."**
@@ -27,7 +27,7 @@ An Agent is an AI system that uses an LLM as its core reasoning engine, but it i
 
 Official definition: **An AI Agent is a system that perceives its environment, uses an LLM to reason and plan, and takes actions to accomplish a goal without needing step-by-step human instructions.**
 
-### How does an Agent actually work? (The Loop)
+**How an Agent works (The Loop):**
 
 An Agent operates in a continuous **"Reasoning-Action-Observation" loop**:
 
@@ -39,7 +39,7 @@ An Agent operates in a continuous **"Reasoning-Action-Observation" loop**:
     
 4. **Repeat:** It looks at the result, updates its plan, and takes the _next_ action. It only stops when it decides the original goal has been successfully completed.
 
-### What "Tools" does an Agent use?
+**Tools an Agent uses:**
 
 This is the key to an Agent. Tools are functions or APIs that the Agent can call. Examples include:
 
@@ -53,34 +53,33 @@ This is the key to an Agent. Tools are functions or APIs that the Agent can call
     
 - **File System:** To read, write, or edit documents stored on your computer.
 
-### A Real-World Example
+> [!example] Real-World Example
+> Let's say you ask a plain **Chatbot**: _"What is the weather in Tokyo and should I pack an umbrella?"_ It will generate a text reply based on its training data (which is probably outdated) and stop.
+>
+> Now, let's say you ask an **Agent**: _"My flight to Tokyo lands at 3 PM tomorrow. Book me a car to my hotel, and if it's going to rain, email my boss to say I might be late."_
+>
+> Here is what the Agent does automatically:
+>
+> 1. **Thinks:** _"I need to know the time, the weather, and my boss's email."_
+>     
+> 2. **Action 1:** Calls the **Weather API** to get the forecast for 3 PM tomorrow in Tokyo. (Observation: _It will rain_).
+>     
+> 3. **Action 2:** Calls the **Calendar API** to find your boss's email address.
+>     
+> 4. **Action 3:** Calls the **Email API** to draft and send the email about possibly being late.
+>     
+> 5. **Action 4:** Calls the **Ride-Booking API** to reserve a car from the airport to your hotel.
+>     
+> 6. **Observes:** _"Reservation confirmed."_
+>     
+> 7. **Final Reply to you:** _"Done! I booked your car and emailed your boss about the rain."_
 
-Let's say you ask a plain **Chatbot**: _"What is the weather in Tokyo and should I pack an umbrella?"_ It will generate a text reply based on its training data (which is probably outdated) and stop.
 
-Now, let's say you ask an **Agent**: _"My flight to Tokyo lands at 3 PM tomorrow. Book me a car to my hotel, and if it's going to rain, email my boss to say I might be late."_
-
-Here is what the Agent does automatically:
-
-1. **Thinks:** _"I need to know the time, the weather, and my boss's email."_
-    
-2. **Action 1:** Calls the **Weather API** to get the forecast for 3 PM tomorrow in Tokyo. (Observation: _It will rain_).
-    
-3. **Action 2:** Calls the **Calendar API** to find your boss's email address.
-    
-4. **Action 3:** Calls the **Email API** to draft and send the email about possibly being late.
-    
-5. **Action 4:** Calls the **Ride-Booking API** to reserve a car from the airport to your hotel.
-    
-6. **Observes:** _"Reservation confirmed."_
-    
-7. **Final Reply to you:** _"Done! I booked your car and emailed your boss about the rain."_
-
-
-### Architecture of agent
+**Architecture of an Agent:**
 ‫Goal -> Inspect -> Plan -> Act with tools -> Observe -> Verify -> Repeat/Finish‬‬
 
 
-### How to run a project with agent:
+## Running a Project with an Agent #card
 - Declare the purpose and the acceptance criteria.
 - Ask the agent to inspect th environment and relevant files.
 - Ask for a short plan, not just implementation.
@@ -92,7 +91,7 @@ Here is what the Agent does automatically:
 Note: when using git via Agent, never confirm commit/push without reading the diff, checking the secrets and test. (diffs are the changes in the code)
 
 
-### Types of Agents
+## Types of Agents #card
 - tester.
 - reviewer.
 - implementer.
@@ -121,7 +120,7 @@ Among multiple possible paths, it selects the option with the highest utility—
 
 **Learning Agent**
 Improves its policy or choices over time through feedback or performance data. In production, one must be cautious about contaminated feedback, drift, and uncontrolled changes in behavior.
-### Some concepts
+## Key Agent Concepts #card
 
 - **Rule:** A permanent and mandatory project directive; for example, style guidelines, the test command, or a prohibition on modifying a certain part of the repo.
 
@@ -167,7 +166,7 @@ Improves its policy or choices over time through feedback or performance data. I
 
 Not every multi-step workflow is an "agent." If the path is fixed and predictable in advance, a pipeline or a machine state is usually cheaper, faster, and more reliable. An agent is valuable when the decision for the next step depends on the context and the results at runtime.
 
-### **Components of an Agentic System**
+## Components of an Agentic System #card
 
 **1. Engine / Reasoning Model:** Language-based decision-making, tool selection, and response generation.
 

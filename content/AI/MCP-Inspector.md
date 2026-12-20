@@ -9,6 +9,8 @@ tags:
 
 
 ---
+## MCP Inspector #card
+
 **MCP Inspector** is a **developer tool for testing and debugging MCP (Model Context Protocol) servers**.
 
 Think of it like **Postman, but for MCP servers**.
@@ -23,7 +25,7 @@ MCP Inspector
 Test MCP servers
 ```
 
-### What can you do with it?
+**What can you do with it?**
 
 Suppose you built an MCP server with tools:
 
@@ -52,39 +54,38 @@ MCP Inspector lets you connect to that server and inspect/test things like:
 - ❌ Errors and debugging information
     
 
-### Example
+> [!example] Example
+> Imagine your MCP tool is:
+>
+> ```text
+> calculate_sum
+> ```
+>
+> with:
+>
+> ```json
+> {
+>   "a": 10,
+>   "b": 20
+> }
+> ```
+>
+> You can use Inspector to call it manually:
+>
+> ```text
+> Tool: calculate_sum
+>
+> a: 10
+> b: 20
+>
+>         ↓
+>
+> Result: 30
+> ```
+>
+> This is useful because you can verify that **your MCP server works correctly before connecting it to Claude, Cursor, OpenCode, etc.**
 
-Imagine your MCP tool is:
-
-```text
-calculate_sum
-```
-
-with:
-
-```json
-{
-  "a": 10,
-  "b": 20
-}
-```
-
-You can use Inspector to call it manually:
-
-```text
-Tool: calculate_sum
-
-a: 10
-b: 20
-
-        ↓
-
-Result: 30
-```
-
-This is useful because you can verify that **your MCP server works correctly before connecting it to Claude, Cursor, OpenCode, etc.**
-
-### Mental model
+**Mental model:**
 
 ```text
              MCP Inspector
@@ -100,7 +101,6 @@ This is useful because you can verify that **your MCP server works correctly bef
 ```
 
 So if you're developing an MCP server, **Inspector is basically a debugging/testing UI for the MCP protocol**.
-
 
 ---
 [[MCP]]

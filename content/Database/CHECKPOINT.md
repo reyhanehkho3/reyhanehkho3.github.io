@@ -6,6 +6,7 @@ tags:
   - database
   - dba-agent
 ---
+## CHECKPOINT #card
 PostgreSQL changes data in memory before those changes are necessarily written to their final data-file locations.
 
 A CHECKPOINT ensures that modified data pages are flushed to disk and establishes a recovery point in the WAL sequence.

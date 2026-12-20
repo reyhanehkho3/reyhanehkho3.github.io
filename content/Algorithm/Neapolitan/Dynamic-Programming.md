@@ -3,7 +3,7 @@ title: Dynamic Programming
 publish: true
 date created: 2026-06-19
 ---
-# Floyd’s Algorithm for Shortest Paths
+## Floyd’s Algorithm for Shortest Paths #card
 - A common problem encountered by air travelers is the determination of the shortest way to fly from one city to another when a direct flight does not exist.
 
 - In a directed graph, a path is a sequence of vertices such that there is an edge from each vertex to its successor.
@@ -52,7 +52,7 @@ date created: 2026-06-19
 	Given the value of P in Figure 3.5, if the values of q and r were 5 and 3,
 	respectively, the output would be v1 v4.
 	
-# The Traveling Salesperson Problem
+## The Traveling Salesperson Problem (DP) #card
 - Suppose a salesperson is planning a sales trip that includes 20 cities. Each city is connected to some of the other cities by a road. To minimize travel time, we want to determine a shortest route that starts at the salesperson’s home city, visits each of the cities once, and ends up at the home city. This problem of determining a shortest route is called the Traveling Salesperson problem.
 
 - A tour (also called a Hamiltonian circuit) in a directed graph is a path from a vertex to itself that passes through each of the other vertices exactly once.

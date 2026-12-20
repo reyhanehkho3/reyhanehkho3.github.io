@@ -5,6 +5,8 @@ date created: 2026-08-29
 tags:
   - database
 ---
+## OLAP #card
+
 **Definition:** **OLAP = Online Analytical Processing**, designed for analyzing large amounts of data through aggregations, filtering, grouping, and reporting.  
 **Unlike OLTP, OLAP focuses on questions such as "What happened?" rather than frequent individual transactions.**
 

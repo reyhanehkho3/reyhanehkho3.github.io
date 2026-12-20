@@ -3,12 +3,14 @@ title: Readability
 publish: true
 date created: 2026-12-10
 ---
+## Readability #card
+
 the ease with which programs can be read and understood. Because ease of maintenance is determined in large part by the
 readability of programs, readability became an important measure of the quality of programs and programming languages.
 
 Readability must be considered in the context of the problem domain. For example, if a program that describes a computation is written in a language not designed for such use, the program may be unnatural and convoluted, making it unusually difficult to read.
 
-#### Overall Simplicity
+## Overall Simplicity #card
 
 The overall simplicity of a programming language strongly affects its readability. A language with a large number of basic constructs is more difficult to learn than one with a smaller number. Programmers who must use a large language often learn a subset of the language and ignore its other features. This learning pattern is sometimes used to excuse the large number
 of language constructs, but that argument is not valid. Readability problems occur whenever the program’s author has learned a different subset from that subset with which the reader is familiar.
@@ -22,7 +24,7 @@ Simplicity in languages can, of course, be carried too far. This very simplicity
 These same arguments apply to the less extreme case of high-level languages with inadequate control and data-structuring constructs.
 
 
-#### Orthogonality
+## Orthogonality #card
 Orthogonality in a programming language means that a relatively small set of primitive constructs can be combined in a relatively small number of ways to build the control and data structures of the language. Furthermore, every possible combination of primitives is legal and meaningful. For example, consider data types. Suppose a language has four primitive data types (integer, float, double, and character) and two type operators (array and
 pointer). If the two type operators can be applied to themselves and the four primitive data types, a large number of data structures can be defined.
 
@@ -43,11 +45,11 @@ Some believe that functional languages offer a good combination of simplicity an
 Functional languages offer potentially the greatest overall simplicity, because they can accomplish everything with a single construct, the function call, which can be combined simply with other function calls. This simple elegance is the reason why some language researchers are attracted to functional languages as the primary alternative to complex nonfunctional languages such as Java. Other factors, the most important of which is probably efficiency, however, have prevented functional languages from becoming more widely used.
 
 
-#### Data Types
+## Data Types #card
 The presence of adequate facilities for defining data types and data structures in a language is another significant aid to readability. Like boolean instead of 1 and 0.
 
 
-#### Syntax Design
+## Syntax Design #card
 The syntax, or form, of the elements of a language has a significant effect on the readability of programs.
 - special words.
 - Form and meaning.

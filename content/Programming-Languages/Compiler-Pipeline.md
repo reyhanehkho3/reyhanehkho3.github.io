@@ -5,9 +5,9 @@ date created: 2026-11-27
 tags:
   - uni
 ---
-### **کل خط تولید کامپایلر**
+## کل خط تولید کامپایلر
 
-## **Compiler Pipeline**
+## Compiler Pipeline #card
 
 **Source Code**
 
@@ -44,7 +44,7 @@ Symbol Table در مراحل مختلف مورد استفاده قرار می‌
 این ترتیب رو خوب یاد بگیر؛ چون هر مرحله وظیفه مشخصی داره.
 
 
-### **Three Paths to Execution**
+## Three Paths to Execution #card
 
 این اسلاید سه روش اصلی پیاده‌سازی و اجرای زبان‌های برنامه‌نویسی رو مقایسه می‌کنه:
 
@@ -57,7 +57,7 @@ Symbol Table در مراحل مختلف مورد استفاده قرار می‌
 
 برای فهم تفاوت‌ها، باید بدونیم هر کدوم چطور کد منبع رو به اجرا می‌رسونن.
 
-#### **روش اول: Ahead-of-Time Compilation (AOT)**
+## Ahead-of-Time Compilation (AOT) #card
 
 کامپایل پیش از اجرا
 
@@ -97,7 +97,7 @@ Symbol Table در مراحل مختلف مورد استفاده قرار می‌
 
 یعنی هزینه اولیه بالاست، اما سرعت اجرای برنامه می‌تونه بسیار بالا باشه.
 
-#### **روش دوم: Pure Interpretation**
+## Pure Interpretation #card
 
 تفسیر مستقیم
 
@@ -133,7 +133,7 @@ Symbol Table در مراحل مختلف مورد استفاده قرار می‌
 
 نکته: عبارت Pure Interpretation یک مدل مفهومی است. JavaScript امروزی معمولاً از موتورهای ترکیبی شامل تفسیر و JIT استفاده می‌کنه.
 
-#### **روش سوم: Hybrid Implementation (JIT)**
+## Hybrid Implementation (JIT) #card
 
 روش ترکیبی
 
@@ -182,7 +182,7 @@ Bytecode توسط JVM اجرا می‌شه و JVM می‌تونه بخش‌ها�
 - هزینه و تأخیر اولیه برای کامپایل JIT
     
 
-### **مقایسه سه روش**
+## مقایسه سه روش (AOT vs. Interpretation vs. JIT) #card
 
 | ویژگی       | AOT          | Pure Interpretation | Hybrid / JIT                       |
 | ----------- | ------------ | ------------------- | ---------------------------------- |

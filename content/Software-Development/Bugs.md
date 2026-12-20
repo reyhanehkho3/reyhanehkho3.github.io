@@ -5,6 +5,8 @@ date created: 2026-08-12
 tags:
   - software-development
 ---
+## Bug Fixing Process #card
+
 Bug fixing is scientific, not random code tweaking.
 
 **The process:**
@@ -20,7 +22,7 @@ Report → Reproduce → Isolate → Hypothesize → Observe → Fix → Test �
 5. A regression test must fail before the fix and pass after it.
 6. Verify that the fix doesn't break other behavior.
 
-### **Advanced Root Cause Analysis (RCA)**
+## Root Cause Analysis (RCA) #card
 
 A **symptom** is what we observe; a **root cause** is the mechanism that, if fixed, prevents the issue from recurring.
 

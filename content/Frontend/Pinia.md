@@ -6,9 +6,13 @@ tags:
   - frontend
   - Nitros
 ---
+## Pinia #card
+
 **Pinia** is the **state management library for Vue.js**. Think of it as a place where you keep data that needs to be shared between different components/pages of your Vue application.
 
-### Without Pinia
+## Without Pinia vs. With Pinia #card
+
+**Without Pinia:**
 
 Imagine your chatbot has:
 
@@ -36,7 +40,7 @@ and using `props` and `emit` everywhere.
 
 That becomes difficult when many unrelated components need the same data.
 
-### With Pinia
+**With Pinia:**
 
 You create a **store**:
 
@@ -104,7 +108,7 @@ So the architecture becomes:
        Sidebar        ChatView       UserMenu
 ```
 
-### What is Pinia actually useful for?
+## Pinia Use Cases #card
 
 Usually for **global/shared application state**, such as:
 
@@ -160,7 +164,7 @@ settingsStore
   └── updateSettings()
 ```
 
-### Pinia vs database
+## Pinia vs database #card
 
 An important distinction:
 

@@ -5,13 +5,17 @@ date created: 2026-09-11
 tags:
   - frontend
 ---
+## TanStack Query #card
+
 **TanStack Query** is a frontend library for managing **server state** — data that comes from an API/backend.
 
 The simplest mental model:
 
 > **TanStack Query = a smart manager for fetching, caching, updating, and synchronizing API data.**
 
-### Without TanStack Query
+## Without vs. With TanStack Query #card
+
+**Without TanStack Query:**
 
 Suppose you need users from your backend:
 
@@ -59,7 +63,7 @@ TanStack Query handles much of this for you.
 
 ---
 
-### With TanStack Query
+**With TanStack Query:**
 
 Conceptually:
 
@@ -86,7 +90,7 @@ Now TanStack Query manages the server data:
        Component
 ```
 
-### Why is the cache important?
+## Why is TanStack Query's cache important? #card
 
 Imagine two components need the same users:
 
@@ -111,7 +115,7 @@ TanStack Query can reuse the cached result when appropriate.
 
 ---
 
-### It also handles mutations
+## TanStack Query Mutations #card
 
 For example:
 
@@ -139,7 +143,7 @@ Invalidate/refetch tasks
 UI shows updated list
 ```
 
-### TanStack Query vs state management
+## TanStack Query vs. state management #card
 
 This distinction is **very important**.
 
@@ -175,7 +179,7 @@ Frontend State
       └── TanStack Query
 ```
 
-### Why you were hearing about it with "fetch libraries"
+## TanStack Query vs. `fetch()` #card
 
 You previously asked about **fetch libraries with caching, retry, etc.** TanStack Query is one of the major examples.
 

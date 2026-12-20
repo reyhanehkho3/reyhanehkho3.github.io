@@ -6,7 +6,7 @@ tags:
   - frontend
   - Nitros
 ---
-## 1. What is Vue?
+## Vue.js #card
 
 **Vue.js** is a JavaScript framework for building the **frontend/UI** of a web application.
 
@@ -42,7 +42,7 @@ Vue primarily handles the **frontend**.
 
 ---
 
-## The key concepts to learn in order
+## Key Vue concepts to learn in order #card
 
 If you're learning the Vue codebase you're working on, I'd go in this order:
 

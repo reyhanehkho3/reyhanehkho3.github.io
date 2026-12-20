@@ -3,7 +3,7 @@ title: Backtracking
 publish: true
 date created: 2026-06-19
 ---
-# The Backtracking Technique
+## The Backtracking Technique #card
 - Backtracking is used to solve problems in which a sequence of objects is chosen from a specified set so that the sequence satisfies some criterion. The classic example of the use of backtracking is in the n-Queens problem.
 
 - Backtracking is a modified depth-first search of a tree (here “tree” means a rooted tree)
@@ -30,7 +30,7 @@ date created: 2026-06-19
 
 - A more efficient algorithm:![[backtracking-pic2.png]]
 
-# The Sum-of-Subsets Problem
+## The Sum-of-Subsets Problem #card
 - Specifically, in the Sum-of-Subsets problem, there are n positive integers (weights) wi and a positive integer W. The goal is to find all subsets of the integers that sum to W. ![[backtracking-pic3.png]]
 - If we sort the weights in nondecreasing order before doing the search, there is an obvious sign telling us that a node is nonpromising. If the weights are sorted in this manner, then wi+1 is the lightest weight remaining when we are at the ith level. Let weight be the sum of the weights that have been included up to a node at level i. If There is another, less obvious sign telling us that a node is nonpromising. If, at a given node, adding all the weights of the remaining items to weight does not make weight at least equal to W, then weight could never become equal to W by expanding beyond the node. This means that if total is the total weight of the remaining weights, a node is nonpromising if $$weight \ + \ total \  < W$$
 - Each path from the root to a leaf is a candidate solution.
@@ -39,7 +39,7 @@ date created: 2026-06-19
 - some notes on page 245 which are worthy of consideration.
 
 - even though the worst case is exponential, the algorithm can be efficient for many large instances.
-# Graph Coloring
+## Graph Coloring #card
 - The m-Coloring problem concerns finding all ways to color an undirected graph using at most m different colors, so that no two adjacent vertices are the same color. We usually call the m-Coloring problem a unique problem for each value of m.
 
 - A graph is called planar if it can be drawn in a plane in such a way that no two edges cross each other.
@@ -49,8 +49,8 @@ date created: 2026-06-19
 - Algorithm: ![[backtracking-pic6.png]]
 - ![[backtracking-pic7.png]]
 
-# The 0-1 Knapsack Problem
-## A Backtracking Algorithm for the 0-1 Knapsack Problem
+## The 0-1 Knapsack Problem
+## A Backtracking Algorithm for the 0-1 Knapsack Problem #card
 - we back-track a little differently. If the items included up to a node have a greater total profit than the best solution so far, we change the value of the best solution so far. However, we may still find a better solution at one of the node’s descendants (by stealing more items). Therefore, for optimization problems we always visit a promising node’s children. ![[backtracking-pic5.png]]
 - Next we apply this technique to the 0-1 Knapsack problem. First let’s look for signs telling us that a node is nonpromising. An obvious sign that a node is nonpromising is that there is no capacity left in the knapsack for more items. Therefore, if weight is the sum of the weights of the items that have been included up to some node, the node is nonpromising if $weight \ \geq W$.
 

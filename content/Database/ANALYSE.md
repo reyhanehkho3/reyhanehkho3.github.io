@@ -6,6 +6,7 @@ tags:
   - database
   - dba-agent
 ---
+## ANALYSE #card
 Imagine PostgreSQL needs to execute:
 
 ```

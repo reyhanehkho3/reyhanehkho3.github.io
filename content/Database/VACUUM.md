@@ -6,6 +6,8 @@ tags:
   - database
   - dba-agent
 ---
+## VACUUM #card
+
 Very important in PostgreSQL
 
 Imagine you have this table:
@@ -57,7 +59,7 @@ One important distinction:
 - `VACUUM FULL` can shrink it, but requires an exclusive lock and can be disruptive.
     
 
-What is autovacuum?
+## Autovacuum #card
 
 PostgreSQL has an automatic background process called `autovacuum`.
 

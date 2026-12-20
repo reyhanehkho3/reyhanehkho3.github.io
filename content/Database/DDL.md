@@ -6,6 +6,7 @@ tags:
   - dba-agent
   - database
 ---
+## DDL (Data Definition Language) #card
 DDL stands for Data Definition Language.
 
 It's a category of SQL statements used to define or modify database structures.
@@ -20,55 +21,55 @@ Remember that SQL statements are commonly divided into categories:
 |DCL|Data Control Language|Manage permissions|
 |TCL|Transaction Control Language|Manage transactions|
 
-### Examples of DDL operations
+> [!example] Examples of DDL operations
+>
+> CREATE
+>
+> Creates database objects.
+>
+> ```
+> CREATE TABLE employees (
+>     id SERIAL PRIMARY KEY,
+>     name VARCHAR(100),
+>     salary NUMERIC
+> );
+> ```
+>
+> ALTER
+>
+> Modifies an existing database object.
+>
+> ```
+> ALTER TABLE employees
+> ADD COLUMN department VARCHAR(100);
+> ```
+>
+> DROP
+>
+> Deletes a database object.
+>
+> ```
+> DROP TABLE employees;
+> ```
+>
+> TRUNCATE
+>
+> Removes all rows from a table without dropping the table itself.
+>
+> ```
+> TRUNCATE TABLE employees;
+> ```
+>
+> CREATE INDEX
+>
+> Creates an index.
+>
+> ```
+> CREATE INDEX idx_employee_name
+> ON employees(name);
+> ```
 
-CREATE
-
-Creates database objects.
-
-```
-CREATE TABLE employees (
-    id SERIAL PRIMARY KEY,
-    name VARCHAR(100),
-    salary NUMERIC
-);
-```
-
-ALTER
-
-Modifies an existing database object.
-
-```
-ALTER TABLE employees
-ADD COLUMN department VARCHAR(100);
-```
-
-DROP
-
-Deletes a database object.
-
-```
-DROP TABLE employees;
-```
-
-TRUNCATE
-
-Removes all rows from a table without dropping the table itself.
-
-```
-TRUNCATE TABLE employees;
-```
-
-CREATE INDEX
-
-Creates an index.
-
-```
-CREATE INDEX idx_employee_name
-ON employees(name);
-```
-
-### Why are DDL operations important for a DBA?
+## Why DDL Operations Matter for a DBA #card
 
 Imagine an application developer wants to change the structure of a production database.
 

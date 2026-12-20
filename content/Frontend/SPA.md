@@ -5,13 +5,13 @@ date created: 2026-12-19
 tags:
   - frontend
 ---
-# **What is SPA (Single Page Application)?**
+## SPA (Single Page Application) #card
 
 **SPA (Single Page Application)** is a web application that loads a single HTML page initially and dynamically updates its content as the user navigates through the application.
 
 Instead of loading a completely new HTML page every time the user navigates to another section, the application updates the necessary parts of the existing page.
 
-## **1. How does it work?**
+## How does an SPA work? #card
 
 Imagine an application with three pages:
 
@@ -54,7 +54,7 @@ For example:
        during navigation
 ```
 
-## **2. SPA vs. Traditional Website (MPA)**
+## SPA vs. Traditional Website (MPA) #card
 
 **MPA (Multi-Page Application)** is a traditional approach where different pages are loaded from the server.
 
@@ -65,26 +65,25 @@ For example:
 |Uses JavaScript for dynamic navigation.|Navigation is commonly handled through server requests.|
 |Often provides smoother navigation.|Can involve more full-page reloads.|
 
-## **3. Example of an SPA**
+> [!example] Example of an SPA
+> Imagine using Gmail.
+> 
+> When you navigate between:
+> 
+> - Inbox
+>     
+> - Sent
+>     
+> - Drafts
+>     
+> - Settings
+>     
+> 
+> The application can update the content without reloading the entire webpage.
+> 
+> Gmail is an example of a web application that uses SPA techniques.
 
-Imagine using Gmail.
-
-When you navigate between:
-
-- Inbox
-    
-- Sent
-    
-- Drafts
-    
-- Settings
-    
-
-The application can update the content without reloading the entire webpage.
-
-Gmail is an example of a web application that uses SPA techniques.
-
-## **4. SPA and Client-Side Rendering (CSR)**
+## SPA and Client-Side Rendering (CSR) #card
 
 These concepts are related, but they are not the same.
 
@@ -95,7 +94,7 @@ These concepts are related, but they are not the same.
 
 Many SPAs use CSR, but SPA and CSR are not interchangeable concepts.
 
-## **5. Advantages and Disadvantages**
+## SPA Advantages and Disadvantages #card
 
 **Advantages:**
 

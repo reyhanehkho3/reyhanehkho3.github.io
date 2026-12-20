@@ -6,6 +6,8 @@ tags:
   - javascript
 
 ---
+## Next.js #card
+
 **Next.js is a web framework built around React.**
 
 This is where things get interesting.

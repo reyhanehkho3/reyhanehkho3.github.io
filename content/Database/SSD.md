@@ -5,6 +5,8 @@ date created: 2026-08-29
 tags:
   - database
 ---
+## SSD #card
+
 **Definition:** **SSD = Solid-State Drive**, a storage device that stores data using flash memory rather than spinning magnetic disks.  
 **SSDs generally provide much faster random access and lower latency than traditional HDDs.**
 

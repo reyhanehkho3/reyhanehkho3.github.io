@@ -3,6 +3,8 @@ title: Implementation Methods
 publish: true
 date created: 2026-12-11
 ---
+## Machine Language, OS, and Virtual Computers #card
+
 two of the primary components of a computer are its internal memory and its processor. The internal memory is used to store programs and data. The processor is a collection of circuits that provides a realization of a set of primitive operations, or machine instructions, such as those for arithmetic and logic operations.
 
 The machine language of the computer is its set of instructions. In the absence of other supporting software, its own machine language is the only language that most hardware computers “understand.” Theoretically, a computer could be designed and built with a particular high-level language as its machine language, but it would be very complex and expensive. Furthermore, it would be highly inflexible, because it would be difficult (but not impossible) to use it with other high-level languages. The more practical machine design choice implements in hardware a very low-level language that provides the most commonly needed primitive operations and requires system software to create an interface to programs in higher-level languages.
@@ -15,7 +17,7 @@ The operating system and language implementations are layered over the machine l
 ![[machine.png]]
 
 
-### Compilation
+## Compilation #card
 Programming languages can be implemented by any of three general methods. At one extreme, programs can be translated into machine language, which can be executed directly on the computer. This method is called a compiler implementation and has the advantage of very fast program execution, once the translation process is complete. Most production
 implementations of languages, such as C, COBOL, and C++, are by compilers.
 
@@ -44,7 +46,7 @@ In addition to systems programs, user programs must often be linked to previousl
 The speed of the connection between a computer’s memory and its processor often determines the speed of the computer, because instructions often can be executed faster than they can be moved to the processor for execution. This connection is called the von Neumann bottleneck; it is the primary limiting factor in the speed of von Neumann architecture computers. The von Neumann bottleneck has been one of the primary motivations for the research and development of parallel computers.
 
 
-### Pure Interpretation
+## Pure Interpretation #card
 Pure interpretation lies at the opposite end (from compilation) among implementation methods. With this approach, programs are interpreted by another program called an interpreter, with no translation whatever. The interpreter program acts as a software simulation of a machine whose fetch- execute cycle deals with high-level language program statements rather than machine instructions. This software simulation obviously provides a virtual machine for the language.
 
 Pure interpretation has the advantage of allowing easy implementation of
@@ -69,7 +71,7 @@ for minimal size.
 
 ![[interpreter.png]]
 
-### Hybrid Implementation
+## Hybrid Implementation #card
 Some language implementation systems are a compromise between compilers and pure interpreters; they translate high-level language programs to an intermediate language designed to allow easy interpretation. This method is faster than pure interpretation because the source language statements are decoded only once. Such implementations are called hybrid implementation systems.
 
 Instead of translating intermediate language code to machine code, it simply
@@ -83,7 +85,7 @@ A Just-in-Time (JIT) implementation system initially translates programs to an i
 
 Sometimes an implementor may provide both compiled and interpreted implementations for a language. In these cases, the interpreter is used to develop and debug programs. Then, after a (relatively) bug-free state is reached, the programs are compiled to increase their execution speed.
 
-### Preprocessors
+## Preprocessors #card
 Preprocessor instructions are embedded in programs. The preprocessor is essentially a macro expander. Preprocessor instructions are commonly used to specify that the code from another file is to be included.
 
 ---

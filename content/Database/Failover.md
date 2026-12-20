@@ -6,6 +6,7 @@ tags:
   - database
   - dba-agent
 ---
+## Failover #card
 
 Imagine your primary database server crashes.
 

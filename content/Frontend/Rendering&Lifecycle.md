@@ -6,6 +6,8 @@ tags:
   - frontend
   - basic
 ---
+## Component Lifecycle #card
+
 A component has a **lifecycle**.
 
 Conceptually:
@@ -22,7 +24,7 @@ Destroyed
 
 ---
 
-## Effects
+## Effects #card
 
 An effect is code that runs because something happened or something changed.
 
@@ -72,7 +74,7 @@ A watcher can run when a particular reactive value changes.
 
 ---
 
-## Preventing unnecessary re-renders
+## Preventing unnecessary re-renders #card
 
 Imagine:
 
@@ -96,7 +98,7 @@ You therefore learn techniques such as:
 
 ---
 
-## CSR
+## CSR #card
 
 **Client-Side Rendering**
 
@@ -118,7 +120,7 @@ Typical SPA applications use CSR heavily.
 
 ---
 
-## SSR
+## SSR #card
 
 **Server-Side Rendering**
 
@@ -142,7 +144,7 @@ Frameworks such as Next.js and Nuxt support SSR.
 
 ---
 
-## Hydration
+## Hydration #card
 
 With SSR, the server may send HTML like:
 

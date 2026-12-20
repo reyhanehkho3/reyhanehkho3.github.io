@@ -6,9 +6,7 @@ tags:
   - frontend
   - basic
 ---
-# Component Architecture and Composition
-
-### What is it?
+## Component Architecture and Composition #card
 
 **Component architecture** is about deciding **how to split your frontend into components** and how those components should communicate.
 
@@ -29,7 +27,7 @@ TaskPage
 
 Each component has a specific responsibility.
 
-### Presentational component
+## Presentational component #card
 
 A **presentational component** mainly displays data.
 
@@ -52,7 +50,7 @@ Think:
 Data → Component → UI
 ```
 
-### Component with logic
+## Component with logic #card
 
 A component with logic might fetch tasks:
 
@@ -81,7 +79,7 @@ TaskCard
   → displays one task
 ```
 
-### Composition
+## Composition #card
 
 **Composition** means building bigger components by combining smaller components.
 
@@ -100,53 +98,51 @@ For example:
 
 Instead of creating one enormous `TaskPage` containing everything.
 
-### Example 1
+> [!example] Example 1
+> Bad:
+> 
+> ```
+> Dashboard.vue
+>   1500 lines
+>   ├── sidebar
+>   ├── navbar
+>   ├── tasks
+>   ├── users
+>   ├── forms
+>   ├── API calls
+>   └── notifications
+> ```
+> 
+> Better:
+> 
+> ```
+> Dashboard.vue
+> ├── Sidebar.vue
+> ├── Navbar.vue
+> ├── TaskList.vue
+> ├── UserList.vue
+> ├── CreateTaskForm.vue
+> └── NotificationPanel.vue
+> ```
 
-Bad:
+> [!example] Example 2
+> A reusable button:
+> 
+> ```
+> <AppButton>
+>   Create Task
+> </AppButton>
+> ```
+> 
+> You can reuse it:
+> 
+> ```
+> <AppButton>Create Task</AppButton>
+> <AppButton>Delete Task</AppButton>
+> <AppButton>Save Changes</AppButton>
+> ```
 
-```
-Dashboard.vue
-  1500 lines
-  ├── sidebar
-  ├── navbar
-  ├── tasks
-  ├── users
-  ├── forms
-  ├── API calls
-  └── notifications
-```
-
-Better:
-
-```
-Dashboard.vue
-├── Sidebar.vue
-├── Navbar.vue
-├── TaskList.vue
-├── UserList.vue
-├── CreateTaskForm.vue
-└── NotificationPanel.vue
-```
-
-### Example 2
-
-A reusable button:
-
-```
-<AppButton>
-  Create Task
-</AppButton>
-```
-
-You can reuse it:
-
-```
-<AppButton>Create Task</AppButton>
-<AppButton>Delete Task</AppButton>
-<AppButton>Save Changes</AppButton>
-```
-
-### Main idea
+**Main idea:**
 
 > **Components should have clear responsibilities and be reusable where it makes sense.**
 

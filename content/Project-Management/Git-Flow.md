@@ -5,6 +5,8 @@ date created: 2026-09-11
 tags:
   - git
 ---
+## Git Flow #card
+
 **Git Flow** is a **Git branching strategy**. It defines how you create and use branches while developing features, fixing bugs, and releasing versions.
 
 The basic idea is:
@@ -21,7 +23,7 @@ main
   └── release / hotfix
 ```
 
-### Main branches
+## Main Branches in Git Flow #card
 
 **`main`**
 
@@ -43,7 +45,7 @@ develop
 next version
 ```
 
-### Feature branch
+## Feature Branch in Git Flow #card
 
 When implementing a feature:
 
@@ -66,7 +68,7 @@ feature/login
     develop
 ```
 
-### Release branch
+## Release Branch in Git Flow #card
 
 When you're preparing a new version:
 
@@ -88,7 +90,7 @@ release/1.2.0
 
 and usually also merge the fixes back into `develop`.
 
-### Hotfix branch
+## Hotfix Branch in Git Flow #card
 
 If production has a critical bug:
 
@@ -104,7 +106,7 @@ After fixing it, you also merge the fix into `develop`.
 
 ---
 
-### The complete flow
+## The Complete Git Flow #card
 
 ```text
                   feature/login
@@ -117,7 +119,7 @@ develop ────────────────→
                          hotfix/bug
 ```
 
-### Important
+## Git Flow vs. Other Workflows #card
 
 **Git Flow is not Git itself.**
 

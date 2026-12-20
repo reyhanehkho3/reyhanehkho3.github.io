@@ -8,6 +8,8 @@ tags:
   - oop
 
 ---
+## Polymorphism #card
+
 - Polymorphism doesn't exists on the attributes of an object in a class in the runtime.
 ```java
 class Shape{

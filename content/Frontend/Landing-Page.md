@@ -6,7 +6,7 @@ tags:
   - frontend
   - Sah
 ---
-## **What is a Landing Page?**
+## Landing Page #card
 
 A **Landing Page** is a web page that a user arrives at after clicking a link, advertisement, email, or search result.
 
@@ -23,22 +23,21 @@ Its main purpose is usually to encourage the visitor to take a specific action, 
 - Requesting a demo.
     
 
-### **Example**
+> [!example] Example
+> Imagine you see an advertisement for a project management application.
+> 
+> 1. You click the advertisement.
+>     
+> 2. You arrive at a page introducing the application.
+>     
+> 3. The page explains its features and benefits.
+>     
+> 4. You see a **Sign Up** button.
+>     
+> 
+> That page is the landing page.
 
-Imagine you see an advertisement for a project management application.
-
-1. You click the advertisement.
-    
-2. You arrive at a page introducing the application.
-    
-3. The page explains its features and benefits.
-    
-4. You see a **Sign Up** button.
-    
-
-That page is the landing page.
-
-### **Landing Page vs. Homepage**
+## Landing Page vs. Homepage #card
 
 |Landing Page|Homepage|
 |---|---|
@@ -46,7 +45,7 @@ That page is the landing page.
 |Often designed for marketing campaigns|Provides general website navigation|
 |Usually has a specific Call to Action (CTA)|May have multiple purposes and links|
 
-### **What is CTA?**
+## Call to Action (CTA) #card
 
 **CTA (Call to Action)** is an element that encourages users to take an action.
 

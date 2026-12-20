@@ -5,7 +5,7 @@ date created: 2026-05-28
 tags:
   - java
 ---
-## Optional
+## Optional #card
 - When using Streams, the stream might not have a result, e.x it might be empty. Java uses `Optional` to see if there any result.
 ```java
 Optional<Integer> max = numbers.stream()

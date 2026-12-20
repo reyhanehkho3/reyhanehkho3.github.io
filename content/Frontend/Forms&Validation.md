@@ -21,7 +21,7 @@ There are several concepts here.
 
 ---
 
-## Controlled Input
+## Controlled Input #card
 
 The frontend keeps the input's value in state.
 
@@ -51,7 +51,7 @@ The UI and state remain synchronized.
 
 ---
 
-## Client-side validation
+## Client-side validation #card
 
 Validation performed by the frontend **before sending the request**.
 
@@ -77,7 +77,7 @@ This gives the user immediate feedback.
 
 ---
 
-## Server-side validation
+## Server-side validation #card
 
 The backend **must validate again**.
 
@@ -111,7 +111,7 @@ Therefore:
 
 ---
 
-## Schema-based validation
+## Schema-based validation #card
 
 Instead of writing dozens of individual checks, you define a schema.
 
@@ -134,21 +134,20 @@ Common schema-validation libraries include:
 - Yup
 - Valibot
 
-### Example
-
-```
-Register Form
-     ↓
-Schema validation
-     ↓
-valid? ── No → show errors
-  │
- Yes
-  ↓
-POST /api/register
-  ↓
-Server validation
-```
+> [!example] Example
+> ```
+> Register Form
+>      ↓
+> Schema validation
+>      ↓
+> valid? ── No → show errors
+>   │
+>  Yes
+>   ↓
+> POST /api/register
+>   ↓
+> Server validation
+> ```
 
 ---
 [[Frontend]]

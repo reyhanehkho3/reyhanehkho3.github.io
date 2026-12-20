@@ -6,11 +6,13 @@ tags:
   - database
   - python
 ---
+## SQLAlchemy #card
+
 SQLAlchemy is a Python library that lets your Python application communicate with a database. It supports databases such as PostgreSQL, MySQL, and SQLite.
 
 In your Agno database expert project, SQLAlchemy acts as the connection between your Python code and the actual database.
 
-## 1. Where does SQLAlchemy fit?
+## Where does SQLAlchemy fit?
 
 Agno Expert Agent
 
@@ -30,7 +32,7 @@ Executes the query and returns the result
 
 For example, the agent might decide it needs to retrieve a customer's orders. SQLAlchemy helps your application send the corresponding SQL query to PostgreSQL and receive the results.
 
-## 2. How do you use SQLAlchemy?
+## How do you use SQLAlchemy?
 
 First, install it along with a PostgreSQL driver:
 
@@ -56,7 +58,7 @@ This executes SQL and prints the customer names returned by the database.
 
 Notice that you're still writing SQL yourself. SQLAlchemy doesn't require you to stop using SQL.
 
-## 3. Does SQLAlchemy replace SQL?
+## Does SQLAlchemy Replace SQL? #card
 
 No. It gives you two main ways to work with databases.
 
@@ -82,7 +84,7 @@ Useful when your application models database tables as Python classes.
 
 SQLAlchemy supports both approaches. The ORM is optional; you can use SQLAlchemy without defining any ORM models.
 
-## 4. Why does Agno use it?
+## Why does Agno use it?
 
 In the database context provider, you pass an engine such as:
 
@@ -97,7 +99,7 @@ One important distinction: SQLAlchemy itself does not decide whether a refund is
 In short: Agno gives your AI agent database tools, SQLAlchemy connects those tools to the database, and PostgreSQL stores and manages the actual data.
 
 
-## What is an Engine?
+## SQLAlchemy Engine #card
 
 An Engine is the object SQLAlchemy uses to manage connections to your database and execute SQL.
 
@@ -115,7 +117,7 @@ PostgreSQL
 
 Executes SQL and returns data
 
-### How do you create an engine?
+**How do you create an engine?**
 
 ```
 from sqlalchemy import create_engineengine = create_engine(    "postgresql+psycopg://user:password@localhost/mydb")
@@ -135,7 +137,7 @@ The engine also manages a connection pool. Rather than establishing a brand-new 
 
 One subtle detail: creating the engine usually doesn't immediately connect to the database. A connection is typically established when you first execute a query or otherwise request a connection.
 
-### Why does Agno have two engines?
+## Why does Agno have two engines?
 
 In your database expert project, you might see:
 

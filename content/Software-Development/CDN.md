@@ -9,13 +9,15 @@ tags:
 
 
 ---
+## CDN (Content Delivery Network) #card
+
 To understand a **CDN** (Content Delivery Network) in software development, it helps to think of it as **the global "skip-the-line" pass for the internet.**
 
 Instead of every user in the world downloading your app's files from a single server in one location (say, Virginia), a CDN stores copies of those files on thousands of servers scattered all over the globe. When a user requests your file, the CDN automatically delivers it from the **nearest** server to them.
 
 ---
 
-### The Technical Breakdown
+## How a CDN Works (Technical Breakdown) #card
 
 In software development, a CDN is not just a "place to store files." It is a **distributed network of proxy servers** that sits between the "Origin Server" (your cloud host) and the "End User" (the browser or app). 
 
@@ -27,7 +29,7 @@ Here is what it actually does under the hood:
 
 ---
 
-### Why Developers Use CDNs (The "Holy Trinity")
+## Why Developers Use CDNs #card
 
 | Benefit | What it means for your code |
 | :--- | :--- |
@@ -37,7 +39,7 @@ Here is what it actually does under the hood:
 
 ---
 
-### What Gets Stored on a CDN?
+## What Gets Stored on a CDN? #card
 
 In modern development, CDNs are split into two categories:
 
@@ -51,7 +53,7 @@ In modern development, CDNs are split into two categories:
 
 ---
 
-### A Critical Catch: The Cache Invalidation Nightmare
+## CDN Cache Invalidation & Cache-Busting #card
 
 The hardest part of using a CDN is **cache invalidation**—the problem of getting the CDN to stop serving an old file after you push a bug fix.
 
@@ -64,14 +66,13 @@ In your build pipeline (Webpack, Vite), you hash the file's contents:
 
 ---
 
-### A Real-World Analogy
-
-- **Without a CDN:** It’s like having one library in New York. Everyone in the world has to call that library and wait for a librarian to mail them a photocopy of the book.
-- **With a CDN:** It’s like that library secretly prints copies of popular books and stocks them in small local bookshops in Tokyo, London, and Sydney. When you ask for the book, you walk next door and grab it instantly.
+> [!example] A Real-World Analogy
+> - **Without a CDN:** It’s like having one library in New York. Everyone in the world has to call that library and wait for a librarian to mail them a photocopy of the book.
+> - **With a CDN:** It’s like that library secretly prints copies of popular books and stocks them in small local bookshops in Tokyo, London, and Sydney. When you ask for the book, you walk next door and grab it instantly.
 
 ---
 
-### Popular CDN Providers for Developers
+## Popular CDN Providers for Developers
 
 - **Cloudflare:** Best for security (DDoS protection) and edge workers.
 - **AWS CloudFront:** Tightly integrated with S3 buckets and Lambda functions.

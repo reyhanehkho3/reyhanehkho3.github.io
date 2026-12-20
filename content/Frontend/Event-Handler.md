@@ -5,40 +5,41 @@ date created: 2026-12-19
 tags:
   - frontend
 ---
+## Event Handler #card
+
 An **Event Handler** is a function that executes when a specific event happens in a webpage.
 
 In frontend development, users interact with elements such as buttons, forms, and input fields. Event handlers define what the application should do in response to these interactions.
 
-## **1. Example**
+> [!example] Example
+> Imagine a webpage with a button.
+> 
+> ```
+> <button id="myButton">Click me</button>
+> ```
+> 
+> We want to display a message when the user clicks the button.
+> 
+> ```
+> const button = document.querySelector("button");
+> 
+> button?.addEventListener("click", () => {
+>   console.log("Button clicked!");
+> });
+> ```
+> 
+> Here:
+> 
+> - `click` is the **Event**.
+>     
+> - `addEventListener()` registers an **Event Listener**.
+>     
+> - `() => { console.log(...) }` is the **Event Handler**.
+>     
+> 
+> When the user clicks the button, the handler function executes.
 
-Imagine a webpage with a button.
-
-```
-<button id="myButton">Click me</button>
-```
-
-We want to display a message when the user clicks the button.
-
-```
-const button = document.querySelector("button");
-
-button?.addEventListener("click", () => {
-  console.log("Button clicked!");
-});
-```
-
-Here:
-
-- `click` is the **Event**.
-    
-- `addEventListener()` registers an **Event Listener**.
-    
-- `() => { console.log(...) }` is the **Event Handler**.
-    
-
-When the user clicks the button, the handler function executes.
-
-## **2. Event vs. Event Listener vs. Event Handler**
+## Event vs. Event Listener vs. Event Handler #card
 
 These three concepts are related but different:
 
@@ -48,22 +49,21 @@ These three concepts are related but different:
 |Event Listener|Listens for a specific event.|
 |Event Handler|The function that executes in response to the event.|
 
-## **3. Other Examples**
+> [!example] Other Examples
+> ```
+> // Handle a button click
+> button?.addEventListener("click", handleClick);
+> 
+> // Handle keyboard input
+> document.addEventListener("keydown", handleKeyDown);
+> 
+> // Handle form submission
+> form?.addEventListener("submit", handleSubmit);
+> ```
+> 
+> In these examples, `handleClick`, `handleKeyDown`, and `handleSubmit` are event handlers.
 
-```
-// Handle a button click
-button?.addEventListener("click", handleClick);
-
-// Handle keyboard input
-document.addEventListener("keydown", handleKeyDown);
-
-// Handle form submission
-form?.addEventListener("submit", handleSubmit);
-```
-
-In these examples, `handleClick`, `handleKeyDown`, and `handleSubmit` are event handlers.
-
-## **4. Event Handler in React**
+## Event Handler in React #card
 
 In React, event handlers are commonly passed as props:
 

@@ -7,8 +7,9 @@ This section discusses the formal language-generation mechanisms, usually
 called grammars, that are commonly used to describe the syntax of
 programming languages.
 
-### Backus-Naur Form and Context-Free Grammars
-#### Context-Free Grammars
+## Backus-Naur Form and Context-Free Grammars
+
+## Context-Free Grammars #card
 Two of these grammar classes,
 named context-free and regular, turned out to be useful for describing the
 syntax of programming languages. The forms of the tokens of programming
@@ -23,7 +24,7 @@ for context-free languages, called context-free grammars. In the remainder
 of the chapter, we refer to context-free grammars simply as ​grammars. ​-
 Furthermore, the terms BNF and grammar are used interchangeably.
 
-#### Fundamentals
+## BNF Fundamentals #card
 A metalanguage is a language that is used to describe another language.
 BNF is a metalanguage for programming languages.
 
@@ -52,4 +53,4 @@ similar constructs, the order in which different constructs must appear, and
 nested structures to any depth, and even imply operator precedence and
 operator associativity.
 
-### Describing Lists
+## Describing Lists

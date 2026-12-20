@@ -3,6 +3,8 @@ title: Language Design Trade-Offs
 publish: true
 date created: 2026-12-11
 ---
+## Language Design Trade-Offs #card
+
 Two criteria that conflict are reliability and cost of execution.
 
 The designer of APL traded readability for writability.

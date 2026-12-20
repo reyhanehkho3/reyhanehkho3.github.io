@@ -6,13 +6,15 @@ tags:
   - frontend
   - basic
 ---
+## Composable #card
+
 In frontend, **composable** means:
 
 > **You can combine small pieces of logic or UI together to build something more complex.**
 
 Think **LEGO blocks** 🧱.
 
-### 1. Composable components
+## Composable components #card
 
 Instead of making one huge component:
 
@@ -49,7 +51,7 @@ That's **component composition**.
 
 ---
 
-### 2. Composable logic
+## Composable logic #card
 
 This is especially common with **Vue composables**.
 
@@ -85,7 +87,7 @@ Each component can use the same logic.
 
 That's **composable logic**.
 
-### Hook vs composable
+## Hook vs composable #card
 
 The concepts are very similar:
 
@@ -98,7 +100,7 @@ The concepts are very similar:
 
 The terminology differs, but the idea is similar: **extract reusable logic that can be combined and reused.**
 
-### The important idea
+**The important idea:**
 
 When frontend developers say:
 

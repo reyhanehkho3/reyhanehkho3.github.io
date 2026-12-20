@@ -9,6 +9,8 @@ tags:
 
 
 ---
+## Prisma #card
+
 **Prisma** is a **database toolkit for Node.js/TypeScript**. It is most commonly used as an **ORM**.
 
 Think of it like this:
@@ -21,33 +23,32 @@ Your Node.js / Express code
       PostgreSQL
 ```
 
-### Example
+> [!example] Example
+> Suppose your PostgreSQL database has:
+>
+> ```text
+> users
+> ----------------
+> id
+> name
+> email
+> ```
+>
+> With Prisma, you can write:
+>
+> ```js
+> const users = await prisma.user.findMany();
+> ```
+>
+> Instead of writing:
+>
+> ```sql
+> SELECT * FROM users;
+> ```
+>
+> Prisma handles the communication with PostgreSQL for you.
 
-Suppose your PostgreSQL database has:
-
-```text
-users
-----------------
-id
-name
-email
-```
-
-With Prisma, you can write:
-
-```js
-const users = await prisma.user.findMany();
-```
-
-Instead of writing:
-
-```sql
-SELECT * FROM users;
-```
-
-Prisma handles the communication with PostgreSQL for you.
-
-### Prisma has several parts
+## Prisma Parts (Client, Schema, Migrate) #card
 
 **1. Prisma Client**
 
@@ -91,7 +92,7 @@ Change email constraint
 
 Prisma can generate/apply migrations for these changes.
 
-### Prisma vs PostgreSQL
+## Prisma vs. PostgreSQL #card
 
 Don't confuse them:
 

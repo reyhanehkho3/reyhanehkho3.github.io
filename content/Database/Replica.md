@@ -5,6 +5,8 @@ date created: 2026-10-07
 tags:
   - database
 ---
+## Database Replica #card
+
 A **database replica** is basically a **copy of a database** that is kept synchronized with the original database.
 
 Imagine you have:
@@ -23,7 +25,7 @@ Imagine you have:
         Replica 1   Replica 2
 ```
 
-### Why do we need replicas?
+## Why Do We Need Replicas? #card
 
 The most common reason is **scaling reads**.
 
@@ -63,7 +65,9 @@ This allows you to handle many more read requests.
 
 ---
 
-### But a replica isn't necessarily up-to-date
+## Replication Lag #card
+
+A replica isn't necessarily up-to-date.
 
 This is an important concept.
 
@@ -102,7 +106,7 @@ Therefore, you shouldn't blindly assume that every replica always has exactly th
 
 ---
 
-### Replicas are also useful for availability
+## Replicas for Availability #card
 
 Suppose your primary database crashes:
 
@@ -123,7 +127,7 @@ So replicas can help with **high availability / disaster recovery** as well as r
 
 ---
 
-### One important distinction
+## Replica vs. Backup #card
 
 A **replica is not the same thing as a backup**.
 
@@ -152,7 +156,7 @@ that destructive operation can also replicate to the replica. So the replica doe
 
 ---
 
-### In simple terms
+## In simple terms
 
 Think of it like a Google Docs document:
 

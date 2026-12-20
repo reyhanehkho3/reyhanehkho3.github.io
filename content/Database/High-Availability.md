@@ -6,6 +6,7 @@ tags:
   - database
   - dba-agent
 ---
+## High Availability #card
 HA is the overall architecture that minimizes downtime.
 
 It can include:

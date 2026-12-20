@@ -3,6 +3,8 @@ title: Cost
 publish: true
 date created: 2026-12-10
 ---
+## Cost #card
+
 The total cost of a programming language is a function of many of its characteristics.
 
 First, there is the cost of training programmers to use the language, which is a function of the simplicity and orthogonality of the language and the experience of the programmers. Although more powerful languages are not necessarily more difficult to learn, they often are.

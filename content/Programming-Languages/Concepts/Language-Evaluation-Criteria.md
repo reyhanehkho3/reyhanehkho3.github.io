@@ -3,6 +3,7 @@ title: Language Evaluation Criteria
 publish: true
 date created: 2026-12-10
 ---
+## Language Evaluation Criteria #card
 
 | Characteristic          | Readability | Writability | Reliability |
 | ----------------------- | ----------- | ----------- | ----------- |

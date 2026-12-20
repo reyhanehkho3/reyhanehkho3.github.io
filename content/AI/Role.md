@@ -9,15 +9,16 @@ tags:
 
 
 ---
+## Role #card
+
 **Definition:** Specifies what responsibility an Agent or model has within a system.
 
 **Simply put:** Role answers the question: **“What is your job in this system?”**
 
-**Examples:**
-
-1. Developer.
-2. Tester.
-3. Security Reviewer.
+> [!example] Examples
+> 1. Developer.
+> 2. Tester.
+> 3. Security Reviewer.
 
 ---
 [[AI]]

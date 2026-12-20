@@ -9,15 +9,16 @@ tags:
 
 
 ---
+## Orchestrator #card
+
 **Definition:** A component that coordinates tasks, Agents, or different stages of a workflow.
 
 **Simply put:** An Orchestrator is like a **project manager** who decides who should do what and when.
 
-**Examples:**
-
-1. The Researcher works first, followed by the Writer.
-2. The Tester runs after the Developer finishes.
-3. If Agent 1 fails, the task is transferred to Agent 2.
+> [!example] Examples
+> 1. The Researcher works first, followed by the Writer.
+> 2. The Tester runs after the Developer finishes.
+> 3. If Agent 1 fails, the task is transferred to Agent 2.
 
 ---
 
@@ -41,10 +42,10 @@ Think of it like a **conductor of an orchestra**:
 
 A key insight from the text: **an orchestrator doesn't have to be an AI**. In practice, it's often better to keep the deterministic parts (lifecycle, policies, routing) as regular code, and only delegate the uncertain decisions to an LLM. This gives you more control, observability, and reliability.
 
-**Real-world examples:**
-- A CI/CD pipeline orchestrator (like GitHub Actions or Jenkins) that runs tests, builds, and deploys in sequence
-- A payment orchestrator that handles authorization, fraud checks, and settlement across multiple providers
-- A customer support workflow orchestrator that routes tickets, escalates, and sends follow-ups based on rules
+> [!example] Real-world examples
+> - A CI/CD pipeline orchestrator (like GitHub Actions or Jenkins) that runs tests, builds, and deploys in sequence
+> - A payment orchestrator that handles authorization, fraud checks, and settlement across multiple providers
+> - A customer support workflow orchestrator that routes tickets, escalates, and sends follow-ups based on rules
 
 ---
 [[AI]]

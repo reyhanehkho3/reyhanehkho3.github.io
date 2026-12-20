@@ -6,6 +6,8 @@ tags:
   - database
   - Nitros
 ---
+## TypeORM #card
+
 **TypeORM** is an **Object-Relational Mapper (ORM)** for **TypeScript and JavaScript**. It makes it easier to work with relational databases such as PostgreSQL, MySQL, SQLite, and SQL Server without writing SQL for every operation.
 
 Instead of writing SQL like:
@@ -22,7 +24,7 @@ const user = await userRepository.findOne({
 });
 ```
 
-### How it works
+## How TypeORM works
 
 You typically define an **Entity**, which represents a database table:
 

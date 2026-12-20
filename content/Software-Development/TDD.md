@@ -5,7 +5,7 @@ date created: 2026-08-23
 tags:
   - software-development
 ---
-### TDD (Test-Driven Development): "Test First, Code Later"
+## TDD (Test-Driven Development) #card
 
 **TDD** is a strict programming practice where developers write an **automated test** _before_ they write a single line of functional code.
 

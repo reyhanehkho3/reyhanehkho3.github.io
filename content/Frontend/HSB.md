@@ -5,9 +5,7 @@ date created: 2026-09-20
 tags:
   - frontend
 ---
-# The HSB Color System: A Practitioner's Primer
-
-## 1. Fundamentals of HSB vs. RGB
+## HSB vs. RGB #card
 
 - **RGB (Red, Green, Blue):** Designed for machine-level execution and digital displays. Highly unintuitive for human design adjustments.
     
@@ -18,9 +16,9 @@ tags:
       
     
 
-## 2. Core HSB Coordinates
+## Core HSB Coordinates #card
 
-### 🎨 Hue ($H$) — "Color of the Rainbow"
+**🎨 Hue ($H$) — "Color of the Rainbow"**
 
 - **Measurement:** $0^\circ \text{ to } 360^\circ$ around the standard color wheel.
     
@@ -46,7 +44,7 @@ tags:
       
     
 
-### 💧 Saturation ($S$) — "Richness"
+**💧 Saturation ($S$) — "Richness"**
 
 - **Measurement:** $0\% \text{ to } 100\%$.
     
@@ -68,7 +66,7 @@ tags:
       
     
 
-### 💡 Brightness ($B$) — "Lightbulb Intensity"
+**💡 Brightness ($B$) — "Lightbulb Intensity"**
 
 - **Measurement:** $0\% \text{ to } 100\%$.
     
@@ -86,9 +84,7 @@ tags:
           
         
 
-## 3. Practical Color Manipulation Tactics
-
-### ⚪ White vs. Black Asymmetry in HSB
+## White vs. Black Asymmetry in HSB #card
 
 In the HSB color space, **Black is not the geometric opposite of White**.
 
@@ -112,7 +108,7 @@ In the HSB color space, **Black is not the geometric opposite of White**.
      Dull Dark Shade                       Rich Dark Shade (0% B)
 ```
 
-### 🚫 The "Dull Dark" Trap vs. "Removing White"
+## The "Dull Dark" Trap vs. "Removing White" #card
 
 - **Adding White:** Simultaneously **decreases $S$** and **increases $B$** (moves up-left).
     
@@ -132,7 +128,7 @@ In the HSB color space, **Black is not the geometric opposite of White**.
     $$\text{Decrease Brightness } (B) \quad + \quad \text{Increase Saturation } (S)$$
     
 
-## 4. Technical Distinction: HSB vs. HSL
+## HSB vs. HSL #card
 
 | **Parameter**                    | **HSB (Hue, Saturation, Brightness / HSV)**                       | **HSL (Hue, Saturation, Lightness)**                                                |
 | -------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------------------- |

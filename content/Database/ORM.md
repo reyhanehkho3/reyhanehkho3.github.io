@@ -5,49 +5,52 @@ publish: true
 tags:
   - database
 ---
+## ORM (Object-Relational Mapping) #card
+
 **ORM** stands for **Object-Relational Mapping**.
 
 It's a tool/library that lets you work with a **database using programming-language objects instead of writing SQL for everything**.
 
-### Without an ORM
+> [!example] Without an ORM vs. With an ORM
+> **Without an ORM:**
+>
+> Suppose you have a `users` table:
+>
+> ```sql
+> SELECT * FROM users WHERE id = 5;
+> ```
+>
+> You write SQL directly and get database rows back.
+>
+> **With an ORM:**
+>
+> You might write something like:
+>
+> ```js
+> const user = await prisma.user.findUnique({
+>   where: { id: 5 }
+> });
+> ```
+>
+> The ORM translates this into the appropriate SQL behind the scenes.
+>
+> ```text
+> Your code
+>    ↓
+> ORM
+>    ↓
+> SQL
+>    ↓
+> PostgreSQL
+>    ↓
+> Rows
+>    ↓
+> ORM
+>    ↓
+> Your objects
+> ```
 
-Suppose you have a `users` table:
-
-```sql
-SELECT * FROM users WHERE id = 5;
-```
-
-You write SQL directly and get database rows back.
-
-### With an ORM
-
-You might write something like:
-
-```js
-const user = await prisma.user.findUnique({
-  where: { id: 5 }
-});
-```
-
-The ORM translates this into the appropriate SQL behind the scenes.
-
-```text
-Your code
-   ↓
-ORM
-   ↓
-SQL
-   ↓
-PostgreSQL
-   ↓
-Rows
-   ↓
-ORM
-   ↓
-Your objects
-```
-
-### Why use an ORM?
+## Why use an ORM? #card
 
 It makes common database operations easier:
 
@@ -62,32 +65,31 @@ Create project
 
 Instead of repeatedly writing SQL, you use the ORM's API.
 
-### Examples of ORMs
+> [!example] Examples of ORMs
+> For the technologies you've been working with:
+>
+> - **Prisma** → Node.js/TypeScript
+>     
+> - **Sequelize** → Node.js
+>     
+> - **TypeORM** → TypeScript/JavaScript
+>     
+> - **Hibernate** → Java
+>     
+>
+> For example, with Prisma:
+>
+> ```js
+> const users = await prisma.user.findMany();
+> ```
+>
+> instead of:
+>
+> ```sql
+> SELECT * FROM users;
+> ```
 
-For the technologies you've been working with:
-
-- **Prisma** → Node.js/TypeScript
-    
-- **Sequelize** → Node.js
-    
-- **TypeORM** → TypeScript/JavaScript
-    
-- **Hibernate** → Java
-    
-
-For example, with Prisma:
-
-```js
-const users = await prisma.user.findMany();
-```
-
-instead of:
-
-```sql
-SELECT * FROM users;
-```
-
-### ORM and relationships
+## ORM and Relationships #card
 
 This is one of the useful parts.
 
@@ -112,7 +114,7 @@ const user = await prisma.user.findUnique({
 
 Instead of manually writing the SQL joins.
 
-### But ORM ≠ database
+## ORM vs. Database #card
 
 This is important:
 

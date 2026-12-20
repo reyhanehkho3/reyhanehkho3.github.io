@@ -5,13 +5,13 @@ date created: 2026-12-19
 tags:
   - frontend
 ---
-# **What is Client-Side Rendering (CSR)?**
+## Client-Side Rendering (CSR) #card
 
 **Client-Side Rendering (CSR)** is a rendering approach where the browser uses JavaScript to generate and display the webpage's content.
 
 Instead of the server generating the complete HTML page and sending it to the browser, the server typically sends a basic HTML file and JavaScript files. The browser executes the JavaScript and builds the page.
 
-## **1. How does it work?**
+## How does CSR work? #card
 
 Imagine opening a website built with React.
 
@@ -47,33 +47,32 @@ The process usually looks like this:
       Display webpage
 ```
 
-## **2. Example**
-
-Imagine a React component:
-
-```
-function App() {
-  return (
-    <div>
-      <h1>Hello World!</h1>
-      <p>Welcome to my website.</p>
-    </div>
-  );
-}
-```
-
-In a typical CSR application:
-
-- The browser downloads the JavaScript containing this component.
+> [!example] Example
+> Imagine a React component:
+> 
+> ```
+> function App() {
+>   return (
+>     <div>
+>       <h1>Hello World!</h1>
+>       <p>Welcome to my website.</p>
+>     </div>
+>   );
+> }
+> ```
+> 
+> In a typical CSR application:
+> 
+> - The browser downloads the JavaScript containing this component.
+>     
+> - React executes the component.
+>     
+> - React creates and updates the DOM.
+>     
+> - The browser displays the result.
     
-- React executes the component.
-    
-- React creates and updates the DOM.
-    
-- The browser displays the result.
-    
 
-## **3. Client-Side Rendering vs. Server-Side Rendering**
+## Client-Side Rendering vs. Server-Side Rendering #card
 
 There are two common rendering approaches:
 
@@ -84,7 +83,7 @@ There are two common rendering approaches:
 |Initial display may be slower.|Initial content can appear sooner.|
 |Requires JavaScript to render the application content.|Initial HTML can be displayed before JavaScript executes.|
 
-## **4. Advantages and Disadvantages**
+## CSR Advantages and Disadvantages #card
 
 **Advantages:**
 
@@ -106,7 +105,7 @@ There are two common rendering approaches:
 - More work happens in the browser.
     
 
-## **5. Where is CSR commonly used?**
+## Where is CSR commonly used? #card
 
 CSR is commonly used in:
 

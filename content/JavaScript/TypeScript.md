@@ -8,13 +8,17 @@ tags:
 
   - Nitros
 ---
+## TypeScript #card
+
 **TypeScript (TS)** is a programming language developed by Microsoft. It is essentially **JavaScript with additional features, especially static typing**.
 
 The simplest way to think about it:
 
 > **TypeScript = JavaScript + types + better developer tooling**
 
-### JavaScript
+## TypeScript vs. JavaScript #card
+
+**JavaScript:**
 
 In JavaScript, you can write:
 
@@ -38,7 +42,7 @@ and JavaScript won't complain before running the code.
 
 ---
 
-### TypeScript
+**TypeScript:**
 
 With TypeScript, you can specify the types:
 
@@ -64,9 +68,7 @@ add("hello", 20);
 
 because `"hello"` is a string, not a number.
 
----
-
-### Why is this useful?
+## Why Use TypeScript? #card
 
 For small applications, types might seem unnecessary. But in a large project they become very useful.
 
@@ -99,7 +101,7 @@ It also helps your IDE give you better:
 
 ---
 
-### TypeScript doesn't run directly in the browser
+## How TypeScript Runs #card
 
 This is an important concept.
 
@@ -131,7 +133,7 @@ The browser ultimately runs **JavaScript**, not TypeScript.
 
 ---
 
-### TypeScript is a superset of JavaScript
+## TypeScript as a Superset of JavaScript #card
 
 This means normal JavaScript is generally valid TypeScript:
 
@@ -165,7 +167,7 @@ const user: User = {
 };
 ```
 
-### How this relates to your project
+## TypeScript in NestJS
 
 If you're working with **NestJS**, you'll see TypeScript everywhere:
 

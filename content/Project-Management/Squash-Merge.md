@@ -5,64 +5,60 @@ date created: 2026-11-23
 tags:
   - git
 ---
+## Squash Merge #card
+
 **Squash Merge** is a Git merging strategy that combines all commits from a feature branch into **one single commit** on the target branch.
 
 In simple terms, instead of bringing all the individual commits into `develop`, Git combines their changes and creates one clean commit.
 
-## **1. Example**
+> [!example] Example
+> Imagine you're working on a feature branch called `feature/user-auth`.
+>
+> During development, you make these commits:
+>
+> ```
+> feature/user-auth
+>
+> Commit 1: Add login endpoint
+> Commit 2: Fix login validation
+> Commit 3: Add password hashing
+> Commit 4: Fix authentication bug
+> Commit 5: Update login tests
+> ```
+>
+> Now you want to merge this branch into `develop`.
+>
+> **Normal Merge**
+>
+> All five commits are preserved in the `develop` branch history.
+>
+> `develop`
+>
+> - Commit 1: Add login endpoint
+>
+> - Commit 2: Fix login validation
+>
+> - Commit 3: Add password hashing
+>
+> - Commit 4: Fix authentication bug
+>
+> - Commit 5: Update login tests
+>
+> Five individual commits remain visible in history.
+>
+> **Squash Merge**
+>
+> All five commits are combined into one commit.
+>
+> `develop`
+>
+> **Add user authentication**
+>
+> Contains all five commits' changes
+>
+> One clean commit appears in history.
 
-Imagine you're working on a feature branch called `feature/user-auth`.
-
-During development, you make these commits:
-
-```
-feature/user-auth
-
-Commit 1: Add login endpoint
-Commit 2: Fix login validation
-Commit 3: Add password hashing
-Commit 4: Fix authentication bug
-Commit 5: Update login tests
-```
-
-Now you want to merge this branch into `develop`.
-
-### **Normal Merge**
-
-All five commits are preserved in the `develop` branch history.
-
-**Normal Merge**
-
-`develop`
-
-- Commit 1: Add login endpoint
-    
-- Commit 2: Fix login validation
-    
-- Commit 3: Add password hashing
-    
-- Commit 4: Fix authentication bug
-    
-- Commit 5: Update login tests
-    
-
-Five individual commits remain visible in history.
-
-### **Squash Merge**
-
-All five commits are combined into one commit.
-
-**Squash Merge**
-
-`develop`
-
-**Add user authentication**
-
-Contains all five commits' changes
-
-One clean commit appears in history.
-
-## **2. How to do a Squash Merge?**
+**How to do a Squash Merge?**
 
 Using Git command line:
 
@@ -84,7 +80,7 @@ Now your changes are in `develop` as one commit.
 
 Note: `git merge --squash` does not automatically create a commit. That's why you need the separate `git commit` command.
 
-## **3. Normal Merge vs Squash Merge**
+## Normal Merge vs. Squash Merge #card
 
 |Feature|Normal Merge|Squash Merge|
 |---|---|---|
@@ -93,7 +89,7 @@ Note: `git merge --squash` does not automatically create a commit. That's why yo
 |Original commit history|Preserved|Not preserved as individual commits|
 |Best for|Detailed development history|Clean feature-level history|
 
-## **4. When should you use Squash Merge?**
+## When to Use Squash Merge #card
 
 For example, suppose your team follows this workflow:
 

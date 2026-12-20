@@ -6,6 +6,8 @@ tags:
   - project-management
   - git
 ---
+## Git vs. GitHub vs. GitLab #card
+
 Git is the foundational version control system, while GitHub and GitLab are web-based platforms that build on it to help teams collaborate and manage their code. The main difference between GitHub and GitLab is their overall philosophy: GitHub acts as a central hub for code collaboration with a vast community, whereas GitLab is an all-in-one DevOps platform that integrates development, security, and operations tools into a single application .
 
 To make it clearer, here is a simple breakdown:
@@ -18,7 +20,7 @@ To make it clearer, here is a simple breakdown:
 | **Self-Hosting** | No (it's a local tool). | Only available with a paid **Enterprise** plan . | **Free** and open-source **Community Edition (CE)** that you can run on your own servers . |
 | **Community/Ecosystem** | The foundational tool used globally. | The largest developer community, the go-to place for open source . | Strong in enterprise and DevOps circles, with a growing community . |
 
-###  The Key Choice: GitHub vs. GitLab
+## GitHub vs. GitLab: How to Choose #card
 
 Your decision between GitHub and GitLab will likely come down to a few key priorities:
 

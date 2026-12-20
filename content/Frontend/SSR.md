@@ -6,13 +6,13 @@ tags:
   - Sah
   - frontend
 ---
-## **What is SSR?**
+## SSR (Server-Side Rendering) #card
 
 **SSR (Server-Side Rendering)** is a web development technique where the server generates the HTML of a web page and sends it to the browser.
 
 Instead of the browser generating the entire page using JavaScript, the server prepares the HTML before sending it.
 
-### **How does it work?**
+**How does it work?**
 
 1. You visit a website.
     
@@ -25,20 +25,18 @@ Instead of the browser generating the entire page using JavaScript, the server p
 5. The browser displays the page.
     
 
-### **Example**
+> [!example] Example
+> Imagine visiting an online store.
+> 
+> With SSR:
+> 
+> - The server retrieves the product information.
+>     
+> - It generates the HTML containing the product name, price, and description.
+>     
+> - Your browser receives the HTML and displays the page.
 
-Imagine visiting an online store.
-
-With SSR:
-
-- The server retrieves the product information.
-    
-- It generates the HTML containing the product name, price, and description.
-    
-- Your browser receives the HTML and displays the page.
-    
-
-### **SSR vs. CSR**
+## SSR vs. CSR #card
 
 **CSR (Client-Side Rendering)** means the browser generates most of the page using JavaScript.
 
@@ -49,7 +47,7 @@ With SSR:
 |Often improves initial content visibility|May require JavaScript execution before content appears|
 |Can help search engine indexing|Search engine indexing may require additional processing|
 
-### **What are the advantages of SSR?**
+## Advantages of SSR #card
 
 - **SEO:** Search engines can more easily access the initial page content.
     
@@ -58,7 +56,7 @@ With SSR:
 - **Performance:** Reduces some of the initial rendering work required from the browser.
     
 
-### **Which frameworks support SSR?**
+## Frameworks supporting SSR #card
 
 - Next.js (React)
     

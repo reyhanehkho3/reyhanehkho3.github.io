@@ -5,46 +5,47 @@ date created: 2026-12-19
 tags:
   - frontend
 ---
+## Props #card
+
 **Props (Properties)** are data passed from a parent component to a child component in React.
 
 They allow components to communicate with each other and make components reusable.
 
 The main idea is that a parent component can pass data to a child component, and the child can use that data.
 
-## **1. Simple Example**
+> [!example] Simple Example
+> Imagine we have a component that displays a user's name.
+> 
+> The parent component passes the name to the child component using props.
+> 
+> ```
+> function App() {
+>   return <User name="Reyhaneh" />;
+> }
+> 
+> function User(props) {
+>   return <h1>Hello, {props.name}!</h1>;
+> }
+> ```
+> 
+> Here:
+> 
+> - `App` is the parent component.
+>     
+> - `User` is the child component.
+>     
+> - `name="Reyhaneh"` is a prop.
+>     
+> - `props.name` accesses the value passed by the parent.
+>     
+> 
+> The result displayed on the webpage is:
+> 
+> ```
+> Hello, Reyhaneh!
+> ```
 
-Imagine we have a component that displays a user's name.
-
-The parent component passes the name to the child component using props.
-
-```
-function App() {
-  return <User name="Reyhaneh" />;
-}
-
-function User(props) {
-  return <h1>Hello, {props.name}!</h1>;
-}
-```
-
-Here:
-
-- `App` is the parent component.
-    
-- `User` is the child component.
-    
-- `name="Reyhaneh"` is a prop.
-    
-- `props.name` accesses the value passed by the parent.
-    
-
-The result displayed on the webpage is:
-
-```
-Hello, Reyhaneh!
-```
-
-## **2. Using Destructuring**
+## Props Destructuring #card
 
 Instead of writing `props.name`, we can use destructuring:
 
@@ -56,7 +57,7 @@ function User({ name }) {
 
 Both examples do the same thing.
 
-## **3. Props Can Have Different Types**
+## Props Can Have Different Types #card
 
 Props can contain different kinds of data:
 
@@ -88,7 +89,7 @@ function User({ name, age, isLoggedIn }: UserProps) {
 }
 ```
 
-## **4. Important Characteristics of Props**
+## Important Characteristics of Props #card
 
 - Props are passed from parent components to child components.
     
@@ -101,7 +102,7 @@ function User({ name, age, isLoggedIn }: UserProps) {
 - Different instances of the same component can receive different props.
     
 
-## **5. Props vs. State**
+## Props vs. State #card
 
 These two concepts are related but different.
 

@@ -5,11 +5,13 @@ date created: 2026-09-11
 tags:
   - database
 ---
- **VRAM** stands for **Video Random Access Memory**.
+## VRAM #card
+
+**VRAM** stands for **Video Random Access Memory**.
 
 It's the memory used primarily by your **GPU (graphics card)**.
 
-### RAM vs VRAM
+## RAM vs. VRAM #card
 
 ```text
 CPU
@@ -27,7 +29,7 @@ Graphics / GPU data
 
 For example, if you have a GPU with **8 GB VRAM**, that 8 GB is dedicated high-speed memory available to the GPU.
 
-### What uses VRAM?
+## What uses VRAM? #card
 
 Things like:
 
@@ -60,7 +62,7 @@ VRAM
  └── Frame data
 ```
 
-### Why does VRAM matter?
+## Why does VRAM matter? #card
 
 Suppose a game needs:
 
@@ -82,7 +84,7 @@ That's why you might see games saying:
 VRAM usage: 7.5 / 8 GB
 ```
 
-### VRAM vs RAM
+## VRAM vs. RAM Analogy #card
 
 A simple analogy:
 

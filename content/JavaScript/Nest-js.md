@@ -10,13 +10,15 @@ tags:
   - nodejs
 
 ---
+## NestJS #card
+
 **NestJS** is a **Node.js backend framework** used to build scalable, structured server-side applications, especially APIs and web services.
 
 Think of it like this:
 
 > **NestJS = a framework for building backends with Node.js + TypeScript**
 
-### Where does NestJS fit?
+**Where does NestJS fit?**
 
 If you're building a web application:
 
@@ -35,7 +37,7 @@ PostgreSQL / MySQL / MongoDB
 
 NestJS runs on the **server**, not in the browser.
 
-### Why use NestJS?
+## Why Use NestJS? #card
 
 NestJS gives you a predefined architecture for organizing your backend.
 
@@ -57,9 +59,7 @@ src/
 
 Instead of putting all your backend code into a few large files, NestJS encourages you to divide the application into **modules, controllers, services, DTOs, guards, pipes**, etc.
 
-### The main concepts
-
-**1. Controller**
+## Controller #card
 
 Handles incoming HTTP requests.
 
@@ -83,9 +83,7 @@ UsersController
 getUsers()
 ```
 
----
-
-**2. Service**
+## Service #card
 
 Contains the business logic.
 
@@ -110,9 +108,7 @@ Service
 Database
 ```
 
----
-
-**3. Module**
+## Module #card
 
 Groups related functionality.
 
@@ -132,9 +128,7 @@ UsersModule
  └── UsersService
 ```
 
----
-
-**4. DTO**
+## DTO #card
 
 A **Data Transfer Object** defines the structure of data being sent to your API.
 
@@ -160,9 +154,7 @@ A request might look like:
 
 NestJS can also validate DTOs.
 
----
-
-### NestJS vs Node.js
+## NestJS vs. Node.js #card
 
 This distinction is important:
 
@@ -186,7 +178,7 @@ JavaScript → Node.js → NestJS
 
 You can build a backend directly with Node.js, but NestJS gives you a lot of structure and tools.
 
-### NestJS vs Next.js
+## NestJS vs. Next.js #card
 
 The names are confusing:
 

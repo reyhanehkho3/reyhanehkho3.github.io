@@ -6,7 +6,7 @@ tags:
   - software-development
   - git
 ---
-### **Mental Model Discovery & Feature Implementation**
+## Mental Model Discovery & Feature Implementation #card
 
 **Turn the requirement into change points:**
 Requirement → Domain Logic → Validation → UI/API Contract → Persistence → Tests → Integration → Docs/Telemetry
@@ -23,7 +23,7 @@ Requirement → Domain Logic → Validation → UI/API Contract → Persistence 
 
 **Architectural fit principle:** Code that works but bypasses the project's conventions and boundaries does not count as a complete Feature.
 
-### **Implementing a Real Feature on an Existing Product**
+## Implementing a Real Feature on an Existing Product #card
 
 **The complete cycle:**
 Discovery → Problem Statement → Acceptance Criteria → Design → Implementation → Verification → Review → Release → Monitor → Feedback

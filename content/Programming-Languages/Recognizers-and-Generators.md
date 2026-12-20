@@ -5,7 +5,7 @@ date created: 2026-11-27
 tags:
   - uni
 ---
-# **۳. Recognizers و Generators**
+## Recognizers و Generators
 
 برای توصیف زبان نمی‌خواهیم از زبان انگلیسی معمولی استفاده کنیم، چون ممکن است:
 
@@ -20,7 +20,7 @@ tags:
 
 بنابراین دو رویکرد رسمی داریم.
 
-## **A. Recognizer — تشخیص‌دهنده**
+## Recognizer — تشخیص‌دهنده #card
 
 Recognizer یک رشته را دریافت می‌کند و مشخص می‌کند آیا این رشته عضو زبان \(L\) هست یا خیر.
 
@@ -50,7 +50,7 @@ x = + a;
 
 پس Recognizer **کد را بررسی می‌کند**؛ خودش الزاماً کد جدید تولید نمی‌کند.
 
-## **B. Generator — تولیدکننده**
+## Generator — تولیدکننده #card
 
 Generator برعکس Recognizer عمل می‌کند.
 
@@ -80,7 +80,7 @@ x = 5 - 2;
 
 در اسلاید، Grammar و BNF به‌عنوان نمونه‌هایی از توصیف ساختاری یا Blueprint معرفی شده‌اند.
 
-### **ارتباط Recognizer و Generator**
+## ارتباط Recognizer و Generator #card
 
 این دو رویکرد به هم مرتبط‌اند:
 

@@ -10,6 +10,8 @@ tags:
 
   - Nitros
 ---
+## Winston #card
+
 **Winston** is a **logging library for Node.js**. It is used to record what is happening inside your application.
 
 For example, instead of:
@@ -24,7 +26,7 @@ you can use Winston:
 logger.info("User logged in");
 ```
 
-### Why use Winston?
+## Why Use Winston? #card
 
 The main advantage is that Winston gives you a structured and configurable logging system.
 
@@ -40,7 +42,7 @@ Your application
        └── External logging system
 ```
 
-### Different log levels
+## Winston Log Levels #card
 
 Winston supports different severity levels:
 
@@ -53,7 +55,7 @@ logger.debug("Request payload: ...");
 
 This lets you distinguish between normal application activity and problems.
 
-### Logging to files
+## Logging to Files #card
 
 You can configure Winston to save logs:
 
@@ -74,7 +76,7 @@ new winston.transports.File({
 
 So errors can be persisted rather than disappearing when the terminal closes.
 
-### Winston vs `console.log`
+## Winston vs. console.log #card
 
 |`console.log`|Winston|
 |---|---|
@@ -84,7 +86,7 @@ So errors can be persisted rather than disappearing when the terminal closes.
 |Harder to manage in production|Designed for production logging|
 |Basic formatting|Structured/custom formatting|
 
-### In a NestJS application
+## Winston in a NestJS Application
 
 Since you've been working with **NestJS**, Winston is particularly relevant. You can use it as the application's logger:
 

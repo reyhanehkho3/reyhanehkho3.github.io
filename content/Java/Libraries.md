@@ -5,7 +5,7 @@ date created: 2026-08-01
 tags:
   - java
 ---
-## Lombok
+## Lombok #card
 
 - Reduces repeated codes by adding Annotations. Auto generating:
 	- Getter
@@ -23,7 +23,7 @@ tags:
     <scope>provided</scope>
 	</dependency>
 	```
-## Apache Commons Lang
+## Apache Commons Lang #card
 
 - Helper for working with strings and numbers and objects.
 - Examples:
@@ -40,7 +40,7 @@ tags:
 
 ```
 
-## Gson
+## Gson #card
 
 - Converting JSON into Java and vice versa.
 - Install in Maven
@@ -54,7 +54,7 @@ tags:
 ```
 - what is سریال سازی و دسریال سازی?
 
-## Logback
+## Logback #card
 
 - Advance Log. Like saving logs in file or database.
 - Install in Maven:
@@ -67,7 +67,7 @@ tags:
 
 ```
 
-## Picocli
+## Picocli #card
 - Creating CLI tools and auto-generating documents.
 - install in Maven:
 ```XML

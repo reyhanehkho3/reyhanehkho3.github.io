@@ -5,7 +5,7 @@ date created: 2026-07-06
 ---
 
 In this learning progress which was for my Design and Analysis of Algorithm's test, I studied Neapolitan's Fundamentals of Algorithms and CLRS, also watched [Abdul Bari's youtube videoes](https://www.youtube.com/@abdul_bari) and used AI. Here is a summery of the algorithms I needed to learn. Sorry if some parts don't make sense, it's a cheat sheet.
-## Strassen's Matrix Multiplication
+## Strassen's Matrix Multiplication #card
 - $O(n^{2.81})$
 
 - Divide and Conquer. We divide the matrixes in 4 parts each and we perform the strassen's additions and multiplications on these 8 elements and will solve it for the smaller instances. Strassen uses 7 phrases to claculate the elements and that's why it's faster.
@@ -17,7 +17,7 @@ In this learning progress which was for my Design and Analysis of Algorithm's te
 - With strassen: $7T(n/2) + n^2$ which is going to be $O(n^{2.81)}$
 ![[summery-3.png]]
 
-## Matrix Chain Multiplication
+## Matrix Chain Multiplication #card
 - $O(n^3)$
 
 - DP.
@@ -27,7 +27,7 @@ In this learning progress which was for my Design and Analysis of Algorithm's te
 - We have 2 tables, m and s. We will write the multiplications in the m table and the place of the parathesis in the s table. We will use s to determine the optimal place of the parathesis.
 
 - The formula: $m[i,j] = min \{m[i,k] + m[k+1, j] +d_{i-1} \times d_k \times d_j \}$ and $i \leq k < j$. $M[i][i] = 0$ 
-## Floyd's Algorithms with DP
+## Floyd's Algorithms with DP #card
 - $O(n^3)$
 
 - all pair shortest path
@@ -45,16 +45,16 @@ In this learning progress which was for my Design and Analysis of Algorithm's te
 - If $P[i][j] = 0$, there are no intermediate vertices (direct edge).
     
 - If $P[i][j] = k$, you recursively print the path from $i$ to $k$, then print $k$, then recursively print the path from $k$ to $j$.
-## TSP
+## TSP #card
 vising every city with the shortest path and we wanna go back to the city we came from.
-### TSP with DP:
+## TSP with DP #card
 - $O(n \times 2^n)$. n^2?
 
 -  formula: $g(i,S) = min_{k \in S}\{ c_{ik} + g(k, S - \{k\})\}$
 
 - bottom-up. 
 
-### TSP with Branch-and-Bound:
+## TSP with Branch-and-Bound #card
 - state space tree. (it's gonna look the same as the one in DP). The nodes are generated in level order. 
 
 - first we have a matrix for the distances, then we will try to reduce it. It means that in every column and every row, we find the minimum, subtract the values by that number and then we will add the minimums together. (at least the cost of tour will be this number). That would be the cost for the first node which is 1. Now we have the matrix for node 1.  We have an upper bound which is infinity at first. (it's the cost. once we reach a leaf, we'll update it.)
@@ -63,20 +63,20 @@ vising every city with the shortest path and we wanna go back to the city we cam
 
 - $O(n^2 2^n)$
 
-## Prim's Algorithm (Greedy)
+## Prim's Algorithm (Greedy) #card
 - $O(n^2)$
 
-- ### Spanning Tree:
-subgraph of a graph, includes all the vertices and doesn't create a cycle. has n -1 edges. Two ways to find the minimum spanning tree: Prim's and Kruskal's. We find the spanning tree for connected graphs.
+- **Spanning Tree:**
+  subgraph of a graph, includes all the vertices and doesn't create a cycle. has n -1 edges. Two ways to find the minimum spanning tree: Prim's and Kruskal's. We find the spanning tree for connected graphs.
 
 - We add nodes to our set, by taking the minimum edge connected to the vertices we have in our set. (we wouldn't create a cycle 'cuase we never look at the edges where both endpoints are already in the set.)
-## Kruskal's Algorithm (Greedy)
+## Kruskal's Algorithm (Greedy) #card
 - $O(E log E)$
 n^2 logn
 - In sparse trees: $O(n log n)$ (also using min heap)
 
 - We order the edges, start with the minimum, if it doesn't create a cycle we add it. 
-## Dijkstra
+## Dijkstra #card
 - $O(elogn)$ (binary heap) where e is the number of roads and n is the number of cities. or n^2 using an array.
 
 - Greedy.
@@ -97,12 +97,12 @@ n^2 logn
 
 2. From that node, **relax** all the edges to the nodes you can go to (its neighbors).
 ## Knapsack 0-1
-### Greedy:
+## Knapsack 0-1 (Greedy) #card
 - $O(nlogn)$
 
 - we order the items based on the profit/weight ratio. We take the biggest item each time.(the one with the highest profit by weight) The greedy method wouldn't always give us the optimal solution. We take an item as long as it doesn't exceed the weight. When we place an item, we subtrack it form the capacity and then we go to choose the next item.
 
-### DP:
+## Knapsack 0-1 (DP) #card
 If we want to check all the states, it's gonna be $O(2^n)$. 
 - $O(nW)$. n items and W is the number of columns. So nW.
 
@@ -112,29 +112,29 @@ If we want to check all the states, it's gonna be $O(2^n)$.
 - The formula: $V[i,w] = max\{V[i-1,w], V[i-1,w-w[i]] + P[i]\}$
 
 - how do we fill the bag at last? we check the max in the last row and see if it appeated in the previous row, if it was, it means we didn't have it in our kanpsack  and if it wasn't, we just take the profit of the last item and subtrack this mas from it. and so on.
-### Refined DP:
+## Knapsack 0-1 (Refined DP) #card
 - $\Theta(2^n)$
 
 - W can be as large as n!. So we want to improve the DP algorithm. We don't have to compute every entry. We go backward to see which entries we need and we stop when n =1 or $w \leq 0$. 
-###  Backtracking:
+## Knapsack 0-1 (Backtracking) #card
 - $O(2^n)$
 
 - we don't order the items. It's like brute force.
 
-- with pruning:  If that maximum possible profit **≤ current best profit**, stop exploring that branch immediately.
-### Branch-And-Bound
+- with pruning:  If that maximum possible profit **≤ current best profit**, stop exploring that branch immediately.
+## Knapsack 0-1 (Branch-and-Bound) #card
 - we order the items.
-#### BFS:
+**BFS:**
 - $O(n \times 2^n)$
 
-#### Best-First:
+**Best-First:**
 - $O(n \times 2^n \times log n)$
 
 - After reaching a leaf, do we update sth?
-#### Without pruning:
+**Without pruning:**
 - $O(n \times 2^n)$
 
-## n-queen with Backtracking
+## n-queen with Backtracking #card
 
 - state space tree.
 
@@ -142,7 +142,7 @@ If we want to check all the states, it's gonna be $O(2^n)$.
 
 - time complexity:$O(n!)$
 
-## The sum-of-subsets problem with backtracking
+## The sum-of-subsets problem with backtracking #card
 
 - if $weight \ + \ totalRemaining \  < W$ the node is nonpromising.
 
@@ -152,13 +152,13 @@ If we want to check all the states, it's gonna be $O(2^n)$.
 
 - time complexity? $O(2^n)$
 
-## Graph Coloring with Backtracking
+## Graph Coloring with Backtracking #card
 
 - We have a start and then the children will be the colors. Each level is for a vertex. We prune a branch if 2 adjacent nodes have the same colors. 
 
 - time compleixty? $O(k^n)$. k is the number of the colors. n is for vertices. 
 
-## Huffman Code
+## Huffman Code #card
 - Greedy.
 
 - $O(n logn)$

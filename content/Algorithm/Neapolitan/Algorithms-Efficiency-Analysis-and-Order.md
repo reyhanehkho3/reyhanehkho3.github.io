@@ -3,8 +3,8 @@ title: "Algorithms: Efficiency, Analysis, and Order"
 publish: true
 date created: 2026-06-14
 ---
-# Analysis Of Algorithms
-## Complexity Analysis
+## Analysis of Algorithms
+## Complexity Analysis #card
 - We analyze the algorithms efficiency by determining the number of times some basic operation is done as a function of the size of the input.
 
 - When the input to an algorithm is a graph, we often measure the size of the input i terms of both the number of vertices and the number of edges. (we can consider 2 parameters)
@@ -35,19 +35,19 @@ date created: 2026-06-14
 
 - The time complexity of an algorithm sometimes depends on the data structure used to implement
 
-## Applying the Theory
+## Applying the Theory #card
 - When applying the theory of algorithm analysis, one must sometimes be aware of the time it takes to execute the basic operation, the overhead instructions, and the control instructions on the actual computer on which the algorithm is implemented. By “overhead instructions” we mean instructions such as initialization instructions before a loop. The number of times these instructions execute does not increase with input size. By “control instructions” we mean instructions such as incrementing an index to control a loop. The number of times these instructions execute increases with input size. The basic operation, overhead instructions, and control instructions are all properties of an algorithm and the implementation of the algorithm. They are not properties of a problem. This means that they are usually different for two different algorithms for the same problem.
 
 ## Analysis of Correctness
 - analysis of an algorithm means an efficiency analysis in terms of either
 time or memory.
-# Order
+## Order #card
 - Linear-time-algorithms: like n and 100n. Their time complexities are linear in the input size n.
 
 - Quadratic-time-algorithms: like $n^2$, their time complexities are quadratic in the input size n.
 
 - any linear-time algorithm is eventually more efficient than any quadratic-time algorithm.
-## An Intuitive Introduction to Order
+## An Intuitive Introduction to Order #card
 - pure quadratic: contains no linear term.
 - complete quadratic: contains a linear term.
 
@@ -68,7 +68,7 @@ time or memory.
 - We stress that there is more information in knowing a time complexity exactly than in simply knowing its order. There are times when it is quite difficult to determine the time complexities exactly. Therefore, we are sometimes content to determine only the order.
 ## A Rigorous Introduction to Order
 asymptotic behavior of a function. (they are concerned only with eventual behavior.)
-### big O
+## Big O Notation #card
 - Definition: For a given complexity function f(n), O(f(n)) is the set of complexity functions g(n) for which there exists some positive real constant c and some nonnegative integer N such that for all n ≥ N,
 $$g(n) \leq c \times f(n)$$
 
@@ -84,18 +84,18 @@ $$g(n) \leq c \times f(n)$$
 
 ![[order-pic3.png]]
 
-### $\Omega$ 
+## $\Omega$ Notation #card
 - Definition: For a given complexity function f(n), Ω(f(n)) is the set of complexity functions g(n) for which there exists some positive real constant c and some nonnegative integer N such that, for all n ≥ N,
 $$g(n) \geq e \times f(n)$$
 
 - If a function is in Ω(n2), then eventually the function lies above some pure quadratic function on a graph.
 
 - For the purposes of analysis, this means that eventually it is at least as bad as a pure quadratic function.
-### $\Theta$ 
+## $\Theta$ Notation #card
 - Definition: For a given complexity function f(n), $$\Theta(f(n)= O(f(n)) \cap \Omega(f(n))$$This means that Θ(f(n)) is the set of complexity functions g(n) for which there exists some positive real constants c and d and some nonnegative integer N such that, for all n ≥ N,$$c \times f(n) \leq g(n) \leq d \times f(n)$$
 
 - If g(n) ∈ Θ(f(n)), we say that g(n) is order of f(n).
-### small o
+## Small o Notation #card
 - Definition: For a given complexity function f(n), o(f(n)) is the set of all complexity functions g(n) satisfying the following: For every positive real constant c there exists a nonnegative integer N such that, for all n ≥ N, $$g(n) \leq c \times f(n)$$
 - If g(n) ∈ o(f(n)), we say that g(n) is small o of f(n). Recall that “big O” means there must be some real positive constant c for which the bound holds. This definition says that the bound must hold for every real positive constant c. Because the bound holds for every positive c, it holds for arbitrarily small c.
 
@@ -104,7 +104,7 @@ $$g(n) \geq e \times f(n)$$
 ![[order-pic4.png]]
 
 - if $g(n) \in o(f(n))$ then $g(n) \in O(f(n)) - \Omega (f(n))$. proof in page 58.
-### other notes
+## Asymptotic Notation Properties #card
 - $g(n) \in \Theta(f(n))$ if and only if $f(n) \in \Theta(g(n))$. This means that Θ separates complexity functions into disjoint sets. We will call these sets complexity categories. Any function from a given category can represent the category. For convenience, we ordinarily represent a category by its simplest member. The previous complexity category is represented by Θ($n^2$).
 
 - $g(n) \in O(f(n))$ if and only if $f(n) \in \Omega(g(n))$.

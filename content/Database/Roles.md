@@ -6,6 +6,8 @@ tags:
   - database
   - dba-agent
 ---
+## Database Roles & Permissions #card
+
 - `admin`: full administrative privileges.
     
 - `monitor`: can inspect database statistics.

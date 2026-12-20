@@ -6,6 +6,7 @@ tags:
   - database
   - dba-agent
 ---
+## Index #card
 Imagine you have a table containing 10 million orders.
 
 ```
@@ -29,7 +30,7 @@ Think of an index like the index at the back of a book.
 
 Instead of reading every page to find a particular topic, you look up the topic in the index and go directly to the relevant page.
 
-### How do you create an index?
+**How do you create an index?**
 
 ```
 CREATE INDEX idx_orders_customer_id
@@ -56,7 +57,7 @@ You might see:
 - `Bitmap Index Scan`: PostgreSQL uses an index to identify matching rows, then accesses the table pages efficiently.
     
 
-### Types of indexes in PostgreSQL
+## Types of Indexes in PostgreSQL #card
 
 |Index type|Common use|
 |---|---|
@@ -66,7 +67,7 @@ You might see:
 |GiST|Geometric data, ranges, specialized searches|
 |BRIN|Very large tables with physically correlated data|
 
-### Are indexes always good?
+## Are Indexes Always Good? #card
 
 No!
 

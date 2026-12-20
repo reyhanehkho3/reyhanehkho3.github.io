@@ -5,10 +5,12 @@ date created: 2026-09-05
 tags:
   - database
 ---
+## Outbox Pattern #card
+
 **Definition:** The Outbox pattern solves the problem of needing to **update a database and publish a message reliably** without using a distributed transaction.  
 The application writes both the business change and an **outbox message in the same database transaction**, then a separate process publishes the message.
 
-### The problem
+**The problem:**
 
 Imagine:
 
@@ -34,7 +36,7 @@ OrderCreated
 
 Now your system is inconsistent.
 
-### Outbox solution
+**Outbox solution:**
 
 Instead:
 

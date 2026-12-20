@@ -5,16 +5,17 @@ date created: 2026-08-28
 tags:
   - software-development
 ---
+## Component #card
+
 **Definition:** A component is a **distinct, reusable part of a software system** that performs a specific responsibility.  
 A component usually has a defined interface through which other parts of the system interact with it.
 
-**Examples:**
+> [!example] Examples
+> 1. A `PaymentService` component processes payments.
+> 2. A React `LoginForm` component displays and handles login.
+> 3. A database component stores and retrieves customer information.
 
-1. A `PaymentService` component processes payments.
-2. A React `LoginForm` component displays and handles login.
-3. A database component stores and retrieves customer information.
-
-### Module vs Component
+## Module vs. Component #card
 
 A simple way to remember it:
 

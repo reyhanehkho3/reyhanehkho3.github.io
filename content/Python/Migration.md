@@ -6,7 +6,7 @@ tags:
   - python
   - django
 ---
-### What are Migrations?
+## Migrations #card
 
 In Django, your **Models** define the structure of your data (e.g., `User` has a `first_name` and an `email`). Your **Database** (PostgreSQL, MySQL, SQLite) needs to physically match that structure.
 
@@ -18,7 +18,7 @@ Migrations are the **bridge** between your Python code and your SQL database. In
 - They are **reversible** (you can apply a migration to change the DB, or roll it back to a previous state).
 - They are **database-agnostic** (the same migration works on PostgreSQL, MySQL, SQLite, etc., because Django translates the Python into the correct SQL for your specific database).
 
-### What are Migration Files?
+## Migration Files #card
 
 Migration files are actual **Python files** stored in your app's `migrations/` folder (e.g., `myapp/migrations/0001_initial.py`). 
 
@@ -52,7 +52,7 @@ class Migration(migrations.Migration):
 - **`dependencies`** – This tells Django the order to run the files. It lists the previous migration file that must be applied before this one.
 - **`operations`** – This is the actual change. It could be `AddField`, `CreateModel`, `RemoveField`, `RenameColumn`, etc.
 
-### The 3-Step Workflow
+## The 3-Step Workflow #card
 
 Every time you change your `models.py`, you follow this exact workflow:
 
@@ -62,7 +62,7 @@ Every time you change your `models.py`, you follow this exact workflow:
 | **2** | `python manage.py migrate` | Django takes the migration files and **executes** the SQL commands against your actual database. |
 | **3** | (Optional) `python manage.py showmigrations` | Shows you which migrations have been applied and which are pending. |
 
-### Why do we keep Migration Files in Git?
+## Why Keep Migration Files in Git #card
 
 Because they are Python files, you **must** commit them to your version control system (like Git). 
 
@@ -74,7 +74,7 @@ Here is why:
 
 *Never* delete a migration file unless you know exactly what you are doing, or your teammates' databases will break.
 
-### The "Fake" Migrations (Advanced)
+## Fake Migrations (Advanced) #card
 
 Sometimes, your database schema already matches the migrations (e.g., you manually added a column). In this case, you can "fake" a migration:
 

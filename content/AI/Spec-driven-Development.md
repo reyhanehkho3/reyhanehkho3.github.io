@@ -9,16 +9,16 @@ tags:
 
 
 ---
+## Spec-Driven Development #card
+
 **Definition:** A development approach in which the system's behavior and requirements are precisely defined in a Specification before implementation.
 
 **Simply put:** Instead of saying **“go write the code,”** you first specify exactly **what should be built and what requirements it must satisfy**.
 
-**Examples:**
-
-1. Write the API Contract first, then build the API.
-2. Write Acceptance Criteria first, then implement the feature.
-3. Define Login behavior first, then start coding.
-
+> [!example] Examples
+> 1. Write the API Contract first, then build the API.
+> 2. Write Acceptance Criteria first, then implement the feature.
+> 3. Define Login behavior first, then start coding.
 
 **STD = Spec-Driven Development / Specification-Driven Development**
 
@@ -40,41 +40,40 @@ Run tests
 Refine
 ```
 
-### Example
+> [!example] Example
+> Suppose you're building a login API.
+>
+> First, define the specification:
+>
+> ```text
+> POST /login
+>
+> Given:
+> - valid email
+> - valid password
+>
+> Then:
+> - return 200
+> - return an access token
+>
+> Given:
+> - wrong password
+>
+> Then:
+> - return 401
+> ```
+>
+> Then you can write tests for those requirements:
+>
+> ```text
+> ✓ valid credentials → 200
+> ✓ wrong password → 401
+> ✓ missing email → 400
+> ```
+>
+> Then implement the login functionality until the tests pass.
 
-Suppose you're building a login API.
-
-First, define the specification:
-
-```text
-POST /login
-
-Given:
-- valid email
-- valid password
-
-Then:
-- return 200
-- return an access token
-
-Given:
-- wrong password
-
-Then:
-- return 401
-```
-
-Then you can write tests for those requirements:
-
-```text
-✓ valid credentials → 200
-✓ wrong password → 401
-✓ missing email → 400
-```
-
-Then implement the login functionality until the tests pass.
-
-### STD vs TDD
+## Spec-Driven Development vs. TDD #card
 
 They're related but **not exactly the same**.
 

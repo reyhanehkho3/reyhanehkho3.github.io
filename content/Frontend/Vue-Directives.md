@@ -6,7 +6,7 @@ tags:
   - frontend
   - Nitros
 ---
-# 5. Vue directives
+## Vue directives #card
 
 Vue adds special attributes called **directives**.
 
@@ -30,7 +30,7 @@ It's shorthand for:
 
 You'll see directives everywhere in Vue.
 
-### `v-if`
+## `v-if` #card
 
 Conditional rendering:
 
@@ -40,7 +40,7 @@ Conditional rendering:
 </div>
 ```
 
-### `v-for`
+## `v-for` #card
 
 Looping:
 
@@ -50,7 +50,7 @@ Looping:
 </div>
 ```
 
-### `v-model`
+## `v-model` #card
 
 Two-way binding:
 

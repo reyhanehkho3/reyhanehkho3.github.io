@@ -9,6 +9,8 @@ tags:
 
 
 ---
+## CRM Agent #card
+
 A **CRM agent** usually means an **AI agent that works with a CRM (Customer Relationship Management) system**.
 
 A CRM stores information about customers and business interactions, such as:
@@ -26,35 +28,34 @@ Customer
 
 A **CRM agent** can use that information and perform actions automatically.
 
-### Example
+> [!example] Example
+> Imagine a sales team uses a CRM.
+>
+> A customer sends:
+>
+> > "I'm interested in your Pro plan. Can someone contact me?"
+>
+> A CRM agent could:
+>
+> ```text
+> Customer message
+>       ↓
+> CRM Agent
+>       ↓
+> Find customer
+>       ↓
+> Check previous interactions
+>       ↓
+> Create sales opportunity
+>       ↓
+> Assign it to a salesperson
+>       ↓
+> Schedule a follow-up
+>       ↓
+> Send confirmation
+> ```
 
-Imagine a sales team uses a CRM.
-
-A customer sends:
-
-> "I'm interested in your Pro plan. Can someone contact me?"
-
-A CRM agent could:
-
-```text
-Customer message
-      ↓
-CRM Agent
-      ↓
-Find customer
-      ↓
-Check previous interactions
-      ↓
-Create sales opportunity
-      ↓
-Assign it to a salesperson
-      ↓
-Schedule a follow-up
-      ↓
-Send confirmation
-```
-
-### What can a CRM agent do?
+**What can a CRM agent do?**
 
 Depending on the system, it might:
 
@@ -81,7 +82,7 @@ Depending on the system, it might:
 - Generate reports
     
 
-### CRM vs CRM agent
+## CRM vs. CRM Agent #card
 
 **CRM:**
 
@@ -104,7 +105,6 @@ For example, instead of a salesperson manually searching:
 > "Show me all customers who haven't been contacted in 30 days."
 
 they could ask the agent, and it could query the CRM and return the results—or even create follow-up tasks automatically.
-
 
 ---
 [[AI]]

@@ -6,6 +6,8 @@ tags:
   - frontend
   - basic
 ---
+## shadcn/ui #card
+
 **shadcn/ui** is a collection of **reusable UI components** for frontend applications.
 
 It gives you things like:
@@ -37,7 +39,9 @@ But there's an important distinction:
 
 Instead of installing a package containing components that you mostly treat as a black box, shadcn gives you **the component's source code**, which gets added to your project so you can modify it.
 
-### Traditional component library
+## Traditional component library vs. shadcn/ui #card
+
+**Traditional component library:**
 
 For example, conceptually:
 
@@ -59,7 +63,7 @@ You generally use its API:
 
 ---
 
-### shadcn/ui
+**shadcn/ui:**
 
 With shadcn:
 
@@ -89,7 +93,7 @@ So if you don't like how the button works, you can modify the component yourself
 
 ---
 
-## What does shadcn use?
+## What does shadcn use? #card
 
 shadcn/ui is built around technologies such as:
 
@@ -115,7 +119,7 @@ and get a nicely styled button without having to build all the accessibility and
 
 ---
 
-## Why do people like it?
+## Why do people like shadcn/ui? #card
 
 Imagine you're building your task manager.
 
@@ -150,7 +154,7 @@ So you get a **starting point**, rather than being locked into someone else's co
 
 ---
 
-## One important distinction
+## shadcn/ui vs. Tailwind CSS #card
 
 Don't confuse:
 
@@ -192,7 +196,7 @@ Your application
        CSS
 ```
 
-### In one sentence
+**In one sentence:**
 
 > **shadcn/ui is a set of well-designed, customizable UI component source code that you add directly to your project rather than treating as a black-box component library.**
 

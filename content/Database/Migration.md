@@ -6,38 +6,41 @@ tags:
   - dba-agent
   - database
 ---
+## Database Migration #card
+
 Migration means moving a database from one state or environment to another.
 
 There are two particularly important meanings of database migration.
 
-## A. Schema migration
+## Schema Migration #card
 
 This means changing the structure of an existing database over time.
 
-Imagine your application initially has:
-
-```
-CREATE TABLE users (
-    id SERIAL PRIMARY KEY,
-    name VARCHAR(100)
-);
-```
-
-Later, your application needs an email column.
-
-You create a migration:
-
-```
-ALTER TABLE users
-ADD COLUMN email VARCHAR(255);
-```
-
-Later, you want email to be unique:
-
-```
-ALTER TABLE users
-ADD CONSTRAINT unique_user_email UNIQUE(email);
-```
+> [!example] Example
+> Imagine your application initially has:
+>
+> ```
+> CREATE TABLE users (
+>     id SERIAL PRIMARY KEY,
+>     name VARCHAR(100)
+> );
+> ```
+>
+> Later, your application needs an email column.
+>
+> You create a migration:
+>
+> ```
+> ALTER TABLE users
+> ADD COLUMN email VARCHAR(255);
+> ```
+>
+> Later, you want email to be unique:
+>
+> ```
+> ALTER TABLE users
+> ADD CONSTRAINT unique_user_email UNIQUE(email);
+> ```
 
 Each change represents a migration step.
 
@@ -54,7 +57,7 @@ Popular tools:
 - Prisma Migrate
 
 
-### How does it work?
+**How does it work?**
 
 Imagine your application has three migration files:
 
@@ -91,7 +94,7 @@ For example:
 - Production database
     
 
-## B. Database migration between servers
+## Database Migration Between Servers #card
 
 This is a different meaning.
 
@@ -127,6 +130,8 @@ A migration might happen because:
     
 - The company is moving from one database engine to another.
     
+
+## Schema Migration vs. Server/Database Migration #card
 
 Important distinction:
 

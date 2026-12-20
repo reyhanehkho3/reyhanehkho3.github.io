@@ -3,6 +3,8 @@ title: The General Problem of Describing Syntax
 publish: true
 date created: 2026-12-11
 ---
+## Language, Lexemes, and Tokens #card
+
 A language, whether natural (such as English) or artificial (such as Java), is a
 set of strings of characters from some alphabet. The strings of a language are
 called sentences or statements. The syntax rules of a language specify which
@@ -30,7 +32,7 @@ some cases, a token has only a single possible lexeme. For example, the
 token for the arithmetic operator symbol + has just one possible lexeme.
 
 
-### Language Recognizer
+## Language Recognizer #card
 In general, languages can be formally defined in two distinct ways: by
 recognition and by generation (although neither provides a definition that is
 practical by itself for people trying to learn or use a programming language).
@@ -55,7 +57,7 @@ programs are syntactically correct. The structure of syntax analyzers, also
 known as parsers, is discussed in Chapter 4
 
 
-### Language Generators
+## Language Generators #card
 A language generator is a device that can be used to generate the sentences of
 a language. We can think of the generator as having a button that produces a
 sentence of the language every time it is pushed. Because the particular

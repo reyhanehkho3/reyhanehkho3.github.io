@@ -6,7 +6,7 @@ tags:
   - frontend
   - Nitros
 ---
-# 8. Components
+## Vue Components #card
 
 This is probably the most important architectural concept.
 
@@ -63,7 +63,7 @@ Then the parent can use it:
 
 ---
 
-# 9. Parent → Child communication
+## Parent → Child communication in Vue #card
 
 Vue components form a hierarchy:
 
@@ -107,7 +107,7 @@ const props = defineProps({
 
 ---
 
-# 10. Child → Parent communication
+## Child → Parent communication in Vue #card
 
 A child can communicate back to its parent using **events**.
 
@@ -151,7 +151,7 @@ This is a fundamental Vue pattern.
 
 ---
 
-# 11. `views/` vs `components/`
+## `views/` vs `components/` in Vue #card
 
 You'll commonly see:
 
@@ -170,7 +170,7 @@ src/
 
 A useful mental model:
 
-### View = page
+**View = page:**
 
 ```text
 LoginView
@@ -178,7 +178,7 @@ ChatView
 SettingsView
 ```
 
-### Component = reusable piece
+**Component = reusable piece:**
 
 ```text
 Button

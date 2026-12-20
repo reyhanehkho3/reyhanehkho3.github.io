@@ -6,7 +6,7 @@ tags:
   - frontend
   - Nitros
 ---
-# 7. Reactive state
+## Vue Reactive State #card
 
 One of the most important concepts in Vue is **reactivity**.
 

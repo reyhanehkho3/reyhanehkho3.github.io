@@ -6,7 +6,7 @@ tags:
   - python
   - syntax
 ---
-### Curly Braces
+## Indentation vs. Curly Braces #card
 ```python
 # Other languages:
 if (x > 5) {
@@ -20,7 +20,7 @@ if x > 5:
 print("done")           # Dedented = outside if block
 ```
 
-### For Loop and If condition
+## For Loop and If Condition #card
 ```python
 if x > 5:
 	for i in range(10):
@@ -50,16 +50,16 @@ for i, value in enumerate([10, 20, 30]):
     print(f"index {i}: {value}")
 ```
 
-### And, Or and Not
+## And, Or, and Not #card
 ```python
 `and`, `or`, `not`
 ```
 
-### Increment
+## Increment #card
 We don't have `x++` or `++x`. We have `x += 1` or just `x = x + 1`.
 
 
-### Everything is an Object
+## Everything is an Object #card
 
 ```python
 # You can assign functions to variables
@@ -70,7 +70,7 @@ say_hello = greet   # no parentheses!
 print(say_hello("Alice"))  # works
 ```
 
-### No `new` or `public/private/static`
+## No `new` or `public/private/static` #card
 ```python
 # Java: MyClass obj = new MyClass();
 # Python:
@@ -81,7 +81,7 @@ obj = MyClass()   # just call the class
 ```
 
 
-### Functions can return anything (or nothing)
+## Functions and Return Values #card
 ```python
 def add(a, b):
     return a + b   # returns int
@@ -105,6 +105,8 @@ greet(123)          #  works (no error!)
 greet(["list"])     #  works
 ```
 
+## f-strings (Formatted Strings) #card
+
 The `f` Before Strings = f-strings (Formatted Strings). **What it does:** Injects variables directly into strings.
 
 ```python
@@ -123,6 +125,8 @@ print(f"{x} squared is {x*x}")           # "5 squared is 25"
 print(f"Pi is {3.14159:.2f}")            # "Pi is 3.14" (formatting)
 print(f"{'hello'.upper()}")              # "HELLO" (call methods)
 ```
+
+## The `enumerate()` Function #card
 
 The `enumerate()` Function. **What it does:** Gives you both index AND value when looping.
 
@@ -152,7 +156,7 @@ for i, value in enumerate(my_list):
         print(f"Found at index {i}")
         break
 ```
-### The Data Types That Confuse Java/C People
+## Python Data Types (vs. Java/C) #card
 
 | C/Java concept   | Python equivalent           | Notes                                      |
 | ---------------- | --------------------------- | ------------------------------------------ |
@@ -174,7 +178,7 @@ print(a)     # [1, 2, 3, 4]  ← a changed!
 ```
 
 
-### List Comprehensions
+## List Comprehensions #card
 ```python
 # Java-style:
 squares = []
@@ -190,7 +194,7 @@ evens = [x for x in range(20) if x % 2 == 0]
 ```
 
 
-### The`with`Statement (Resource Management)
+## The `with` Statement (Resource Management) #card
 
 Instead of `try/finally` for files/sockets:
 ```python
@@ -202,7 +206,7 @@ with open("file.txt", "r") as f:
 ```
 
 
-### Classes
+## Classes #card
 ```python
 class Dog:
     # Constructor (__init__ = initialize)
@@ -227,7 +231,7 @@ print(Dog.info()) # Dogs are mammals
 
 - No interfaces, no abstract classes (unless you import `abc`).
 
-### Imports
+## Imports #card
 ```
 import math                    # math.sqrt(25)
 from math import sqrt          # sqrt(25) — no prefix
@@ -235,7 +239,7 @@ from collections import defaultdict  # very common
 import numpy as np             # alias (common for libraries)
 ```
 
-### The 3 Most Confusing Things (With Fixes)
+## The 3 Most Confusing Things (With Fixes) #card
 
 | Confusion            | Why                                                                        | Python way                                                                                 |
 | -------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
@@ -243,7 +247,7 @@ import numpy as np             # alias (common for libraries)
 | **Mutable defaults** | `def f(lst=[]):` reuses same list!                                         | Use `def f(lst=None):` and create new inside.                                              |
 | **Variable scope**   | Functions can read outer vars but can't assign without `global`/`nonlocal` | If you assign to a variable inside a function, it's local. Use `global x` to modify outer. |
 
-### Quick Cheat Sheet for Reading Python Code
+## Quick Cheat Sheet for Reading Python Code #card
 
 | What you see                 | What it means                                                |
 | ---------------------------- | ------------------------------------------------------------ |
@@ -254,7 +258,7 @@ import numpy as np             # alias (common for libraries)
 | `_` (single underscore)      | Convention: "I don't care about this value"                  |
 | `x: int = 5`                 | **Type hint** (optional, not enforced) — just documentation  |
 | `raise ValueError("msg")`    | Throws exception                                             |
-#### `*args` and `**kwargs` — Variable Arguments
+## `*args` and `**kwargs` — Variable Arguments #card
 **What they do:** Let your function accept any number of arguments.
 ```python
 # *args = "arguments" (tuple of positional args)
@@ -288,7 +292,7 @@ def greet(greeting, *names, **options):
 greet("Hello", "Alice", "Bob", excited=True)
 # Hello ('Alice', 'Bob') {'excited': True}
 ```
-### A simple example:
+## Simple Example
 ```python
 def main():
     numbers = [1, 2, 3, 4, 5]

@@ -5,7 +5,7 @@ date created: 2026-11-27
 tags:
   - uni
 ---
-# **۸. Derivations — اشتقاق**
+## Derivations — اشتقاق #card
 
 
 **Derivation** یعنی با استفاده‌ی مکرر از Ruleهای Grammar، از Start Symbol به یک رشته برسیم.
@@ -27,7 +27,7 @@ tags:
 
 بیاییم مسیر را مرحله‌به‌مرحله بخوانیم.
 
-### **مرحله ۱**
+**مرحله ۱:**
 
 ```
 <program>
@@ -35,7 +35,7 @@ tags:
 
 از Start Symbol شروع می‌کنیم.
 
-### **مرحله ۲**
+**مرحله ۲:**
 
 ```
 begin <stmt> end
@@ -43,7 +43,7 @@ begin <stmt> end
 
 ساختار Program را گسترش می‌دهیم.
 
-### **مرحله ۳**
+**مرحله ۳:**
 
 ```
 begin <var> = <expr> end
@@ -51,7 +51,7 @@ begin <var> = <expr> end
 
 دستور را به یک انتساب تبدیل می‌کنیم.
 
-### **مرحله ۴**
+**مرحله ۴:**
 
 ```
 begin a = <expr> end
@@ -59,7 +59,7 @@ begin a = <expr> end
 
 Nonterminal مربوط به متغیر را به `a` تبدیل می‌کنیم.
 
-### **مرحله ۵**
+**مرحله ۵:**
 
 ```
 begin a = <term> + <term> end
@@ -67,7 +67,7 @@ begin a = <term> + <term> end
 
 Expression را به جمع دو Term تبدیل می‌کنیم.
 
-### **مرحله ۶**
+**مرحله ۶:**
 
 ```
 begin a = <var> + <term> end
@@ -75,7 +75,7 @@ begin a = <var> + <term> end
 
 Term اول را به یک متغیر تبدیل می‌کنیم.
 
-### **مرحله ۷**
+**مرحله ۷:**
 
 ```
 begin a = b + <term> end
@@ -83,7 +83,7 @@ begin a = b + <term> end
 
 متغیر را به `b` تبدیل می‌کنیم.
 
-### **مرحله ۸**
+**مرحله ۸:**
 
 ```
 begin a = b + const end
@@ -101,15 +101,15 @@ begin a = b + const end
 
 یک **Sentence** است، چون تمام نمادهای آن Terminal هستند.
 
-### **نکته درباره‌ی اشتقاق اسلاید**
+**نکته درباره‌ی اشتقاق اسلاید:**
 
 در متن اسلاید، ابتدا `<program>` به `begin <stmt> end` تبدیل شده است؛ درحالی‌که Rule اسلاید ۹ برای Program از `<stmts>` استفاده می‌کند. همچنین یک مرحله‌ی تکراری در متن اشتقاق وجود دارد.
 
 بنابراین این مثال را به‌عنوان نمایش مفهوم Derivation یاد بگیر، ولی از نظر تطابق دقیق Ruleها با Grammar اسلاید، متن دارای ناهماهنگی است.
 
-# **۹. Sentential Forms و ترتیب اشتقاق**
+## Sentential Forms و ترتیب اشتقاق
 
-### **Sentential Form**
+## Sentential Form #card
 
 هر رشته‌ای از نمادها که در هر مرحله‌ی Derivation به دست می‌آید، یک **Sentential Form** است.
 
@@ -137,7 +137,7 @@ begin a = b + const end
 
 هم یک Sentential Form است.
 
-### **Sentence**
+## Sentence #card
 
 Sentence نوع خاصی از Sentential Form است که فقط Terminal دارد.
 
@@ -164,11 +164,11 @@ begin a = b + const end
 
 Sentence است؛ چون هیچ Nonterminalای در آن وجود ندارد.
 
-## **Derivation Order — ترتیب اشتقاق**
+## Derivation Order — ترتیب اشتقاق
 
 اسلاید دو نوع ترتیب اشتقاق را معرفی می‌کند.
 
-### **A. Leftmost Derivation**
+## Leftmost Derivation #card
 
 در Leftmost Derivation، در هر مرحله **چپ‌ترین Nonterminal** را گسترش می‌دهیم.
 
@@ -198,7 +198,7 @@ Sentence است؛ چون هیچ Nonterminalای در آن وجود ندارد.
 
 در هر مرحله، چپ‌ترین Nonterminal انتخاب شده است.
 
-### **B. Rightmost Derivation**
+## Rightmost Derivation #card
 
 در Rightmost Derivation، در هر مرحله **راست‌ترین Nonterminal** را گسترش می‌دهیم.
 
@@ -214,7 +214,7 @@ Sentence است؛ چون هیچ Nonterminalای در آن وجود ندارد.
 
 در اینجا ابتدا Term سمت راست را گسترش داده‌ایم.
 
-### **Derivationهای دیگر**
+## Derivationهای دیگر #card
 
 اسلاید می‌گوید بعضی Derivationها نه Leftmost هستند و نه Rightmost.
 

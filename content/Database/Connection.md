@@ -6,6 +6,7 @@ tags:
   - database
   - dba-agent
 ---
+## Connection #card
 Each database connection consumes resources.
 
 Imagine an application accidentally opens 1,000 connections.

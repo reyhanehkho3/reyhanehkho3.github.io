@@ -6,6 +6,8 @@ tags:
   - frontend
   - basic
 ---
+## Routing #card
+
 Routing determines:
 
 > **Which UI should appear for a particular URL?**
@@ -37,7 +39,7 @@ SettingsPage
 
 ---
 
-## Dynamic routes
+## Dynamic routes #card
 
 A route where part of the URL changes.
 
@@ -71,7 +73,7 @@ You can use that ID to fetch:
 GET /api/users/123
 ```
 
-## Protected routes
+## Protected routes #card
 
 Some pages should only be accessible to authenticated users.
 
@@ -107,7 +109,7 @@ might require:
 role = ADMIN
 ```
 
-## State through the URL
+## State through the URL #card
 
 The URL can contain useful application state.
 

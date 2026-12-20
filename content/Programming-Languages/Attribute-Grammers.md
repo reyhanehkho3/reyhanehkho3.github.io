@@ -9,9 +9,9 @@ tags:
 
 موضوع اصلی این جلسه **Attribute Grammar** است.
 
-# **Session — Attribute Grammars**
+# Session — Attribute Grammars
 
-## **Attribute Grammars**
+## Attribute Grammars #card
 
 عنوان اسلاید:
 
@@ -28,7 +28,7 @@ tags:
 
 بیاییم ارتباط این سه بخش را روشن کنیم.
 
-### **۱. Syntax — ساختار زبان**
+## Syntax — ساختار زبان #card
 
 در بخش Syntax از Context-Free Grammar استفاده می‌کنیم.
 
@@ -60,7 +60,7 @@ T → num | ( E )
 
 اما Grammar به‌تنهایی مشخص نمی‌کند که نوع `5` و `3` چیست یا آیا عمل جمع از نظر نوع داده مجاز است.
 
-### **۲. Static Semantics — معنای ایستا**
+## Static Semantics — معنای ایستا #card
 
 Static Semantics قواعدی را بررسی می‌کند که معمولاً در زمان کامپایل بررسی می‌شوند و فراتر از ساختار ظاهری Grammar هستند.
 
@@ -99,7 +99,7 @@ x = 10;
 - برخی عملیات فقط روی نوع‌های خاصی مجاز هستند.
     
 
-### **۳. Parse Tree Decoration — تزئین درخت تجزیه**
+## Parse Tree Decoration — تزئین درخت تجزیه #card
 
 در جلسه‌ی قبل یاد گرفتیم Parse Tree ساختار یک عبارت را به شکل درخت نمایش می‌دهد.
 
@@ -139,7 +139,7 @@ x = 10;
 
 یعنی Attribute Grammar ابزاری است که می‌تواند بخش‌های بیشتری از قواعد یک زبان برنامه‌نویسی را نسبت به Context-Free Grammar توصیف کند.
 
-### **چرا Context-Free Grammar کافی نیست؟**
+## چرا Context-Free Grammar کافی نیست؟ #card
 
 فرض کن Grammar ما این باشد:
 
@@ -160,7 +160,7 @@ x = 10;
 
 برای توصیف این قواعد، Attribute Grammar را گسترش Context-Free Grammar در نظر می‌گیریم.
 
-### **Static Semantics**
+## Static Semantics #card
 
 اسلاید دو مثال از قواعد Static Semantics آورده است:
 
@@ -185,7 +185,7 @@ x = 10;
 
 اگر `x` قبلاً تعریف نشده باشد، ممکن است از نظر Static Semantics نامعتبر باشد.
 
-### **نکته‌ی مهم اسلاید**
+**نکته‌ی مهم اسلاید:**
 
 اسلاید می‌گوید Static Semantics به‌طور غیرمستقیم با معنای برنامه هنگام اجرا مرتبط است و بیشتر درباره‌ی شکل‌های قانونی برنامه است.
 
@@ -200,7 +200,7 @@ x = 10;
 
 اسلاید همچنین تأکید می‌کند که بسیاری از قواعد Static Semantics مربوط به **Type Constraints** هستند؛ یعنی محدودیت‌هایی که نوع داده‌ها باید رعایت کنند.
 
-# ** The Architecture of an Attribute Grammar**
+## The Architecture of an Attribute Grammar
 
 اسلاید یک فرمول مهم دارد:
 
@@ -208,7 +208,7 @@ $$\text{Context-Free Grammar} + \text{3 Semantic Extensions} = \text{Attribute G
 
 یعنی Attribute Grammar از Context-Free Grammar به‌علاوه‌ی سه بخش معنایی تشکیل می‌شود.
 
-## **بخش اول: Attributes**
+## Attributes #card
 
 Attributeها به Grammar Symbolها متصل می‌شوند؛ هم به Terminalها و هم به Nonterminalها.
 
@@ -237,7 +237,7 @@ E.val = 8
 - `8` مقدار Attribute است.
     
 
-## **بخش دوم: Attribute Computation Functions**
+## Attribute Computation Functions #card
 
 این توابع که Semantic Functions هم نامیده می‌شوند، به Grammar Ruleها متصل می‌شوند.
 
@@ -269,7 +269,7 @@ $$E.val=5+3=8 $$
 
 این رابطه به ما می‌گوید مقدار گره والد چگونه از مقدار گره‌های فرزند به دست می‌آید.
 
-## **بخش سوم: Predicate Functions**
+## Predicate Functions #card
 
 Predicate Functionها قواعد و محدودیت‌های Static Semantics را به‌صورت صریح بیان می‌کنند.
 
@@ -303,7 +303,7 @@ false
 |Attribute Computation Functions|محاسبه‌ی Attributeها|
 |Predicate Functions|بررسی محدودیت‌ها و قواعد|
 
-# Attribute Directionality and Dependency Constraints
+## Attribute Directionality and Dependency Constraints
 
 این اسلاید یکی از مهم‌ترین بخش‌های Attribute Grammar است.
 
@@ -318,7 +318,7 @@ false
 - \(I(X)\): مجموعه‌ی Inherited Attributes
     
 
-## **۱. Synthesized Attributes**
+## Synthesized Attributes #card
 
 Synthesized Attributeها اطلاعات را از پایین درخت به سمت بالا منتقل می‌کنند.
 
@@ -358,7 +358,7 @@ $$E.val=8 $$
 
 بنابراین اطلاعات از فرزندان به والد می‌رود.
 
-### **قانون رسمی اسلاید**
+**قانون رسمی اسلاید:**
 
 برای Rule زیر:
 
@@ -372,7 +372,7 @@ $$S(X_0)=f(A(X_1),\ldots,A(X_n)) $$
 
 **مقدار Synthesized در والد، از اطلاعات فرزندان محاسبه می‌شود.**
 
-## **۲. Inherited Attributes**
+## Inherited Attributes #card
 
 Inherited Attributeها اطلاعات را از والد یا گره‌های خواهر و برادر منتقل می‌کنند.
 
@@ -395,7 +395,7 @@ T.env := E.env
 
 در این مثال، `env` یک Attribute است که اطلاعات محیط را نگهداری می‌کند.
 
-### **قانون رسمی اسلاید**
+**قانون رسمی اسلاید:**
 
 برای Rule زیر:
 
@@ -413,7 +413,7 @@ $$I(X_j)=f(A(X_0),\ldots,A(X_{j-2})) $$
 
 طبق محدودیت نوشته‌شده در اسلاید، Inherited Attribute فقط می‌تواند به Attributeهای سمت چپ خودش وابسته باشد و نباید به خودش یا Attributeهای سمت راست وابسته شود.
 
-### **چرا Circularity مشکل ایجاد می‌کند؟**
+## چرا Circularity مشکل ایجاد می‌کند؟ #card
 
 فرض کن مقدار یک Attribute برای محاسبه شدن به خودش وابسته باشد:
 
@@ -427,7 +427,7 @@ $$x=x+1 $$
 
 نکته: فرمول محدودیت Inherited در این اسلاید به شکل خاصی نوشته شده است. در این توضیح، همان محدودیت اسلاید را دنبال کردیم؛ تعریف عمومی Attribute Grammarها می‌تواند وابستگی‌های Inherited را با جزئیات متفاوتی بیان کند.
 
-# ** Enforcing Constraints and Binding External Data**
+## Enforcing Constraints and Binding External Data
 
 این اسلاید دو مفهوم مهم دارد:
 
@@ -436,7 +436,7 @@ $$x=x+1 $$
 2. Intrinsic Attributes
     
 
-## **۱. Predicate Functions — بررسی محدودیت‌ها**
+## Predicate Functions — بررسی محدودیت‌ها #card
 
 اسلاید Predicate را یک عبارت Boolean تعریف می‌کند که می‌تواند به Attributeهای Grammar Symbolها و مقادیر ثابت وابسته باشد.
 
@@ -448,7 +448,7 @@ CHECK(T.type == INTEGER)
 
 این Predicate بررسی می‌کند که نوع `T` برابر Integer باشد.
 
-### **قانون اصلی اسلاید**
+**قانون اصلی اسلاید:**
 
 اسلاید می‌گوید تنها Derivationهایی مجاز هستند که تمام Predicateهای مرتبط با تمام Nonterminalها مقدار `true` داشته باشند.
 
@@ -481,7 +481,7 @@ INTEGER == STRING
 
 توجه کن که این یک مثال آموزشی برای توضیح Predicate است؛ عبارت دقیق Predicate در اسلاید ۵ به همین شکل نوشته نشده است.
 
-## **۲. Intrinsic Attributes — ویژگی‌های ذاتی**
+## Intrinsic Attributes — ویژگی‌های ذاتی #card
 
 اسلاید تعریف می‌کند:
 
@@ -489,7 +489,7 @@ INTEGER == STRING
 
 یعنی Intrinsic Attribute یک Synthesized Attribute مربوط به یک Leaf Node است که مقدار آن از خارج Parse Tree تعیین می‌شود.
 
-### **مثال Symbol Table**
+**مثال Symbol Table:**
 
 اسلاید مثال می‌زند که نوع واقعی یک متغیر ممکن است از Symbol Table دریافت شود.
 
@@ -519,7 +519,7 @@ Symbol Table ممکن است اطلاعات زیر را داشته باشد:
 
 این نوع از Attribute در اسلاید به‌عنوان Intrinsic Attribute معرفی شده است.
 
-### **ارتباط Intrinsic Attribute با Attribute Computation**
+**ارتباط Intrinsic Attribute با Attribute Computation:**
 
 ابتدا مقدارهای اولیه‌ی لازم از بیرون Parse Tree به گره‌ها داده می‌شوند.
 
@@ -543,7 +543,7 @@ Symbol Table ممکن است اطلاعات زیر را داشته باشد:
 
 پس Intrinsic Attribute نقطه‌ی شروعی برای محاسبه‌ی Attributeهای دیگر فراهم می‌کند.
 
-# **اسلاید ۶: Simple Assignment Statements**
+## Simple Assignment Statements
 
 متن ارسالی از این اسلاید در قسمت تعریف `actual_type` قطع شده است؛ بنابراین فقط بخش قابل‌مشاهده را توضیح می‌دهم.
 
@@ -563,7 +563,7 @@ x = 10;
 
 در چنین دستوری باید بررسی کنیم که نوع متغیر سمت چپ با نوع عبارت سمت راست سازگار باشد.
 
-## **Attribute:** `actual_type`
+## Attribute: `actual_type` #card
 
 در متن اسلاید آمده است:
 
@@ -600,7 +600,7 @@ x = 10;
 
 اما تعریف کامل جدول Attributeها و Ruleهای این اسلاید در متن ارسالی موجود نیست؛ بنابراین هنوز نمی‌توانیم فرمول دقیق Attribute Grammar این مثال را از روی اسلاید مشخص کنیم.
 
-## **جمع‌بندی این اسلایدها**
+## جمع‌بندی Attribute Grammars #card
 
 این بخش ادامه‌ی طبیعی مبحث Grammar است:
 

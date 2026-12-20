@@ -6,6 +6,8 @@ tags:
   - frontend
   - Nitros
 ---
+## Vite #card
+
 **Vite** is a **build tool and development server** commonly used with modern frontend frameworks like Vue, React, and Svelte.
 
 If you're working with **Vue**, you can think of it like this:
@@ -27,7 +29,7 @@ Vue application
  Browser
 ```
 
-### 1. Development server
+## Vite Development Server #card
 
 When you run:
 
@@ -43,7 +45,7 @@ http://localhost:5173
 
 You can then open your Vue application in the browser.
 
-### 2. Hot Module Replacement (HMR)
+## Hot Module Replacement (HMR) #card
 
 This is one of Vite's most useful features.
 
@@ -71,7 +73,7 @@ Vite detects change
 Browser updates immediately
 ```
 
-### 3. Build your application
+## Vite Build #card
 
 When you're ready to deploy:
 
@@ -101,7 +103,7 @@ dist/
 
 Those files can then be served by a web server.
 
-### 4. Vite is NOT Vue
+## Vite vs. Vue vs. Pinia #card
 
 This distinction is important:
 

@@ -6,7 +6,7 @@ tags:
   - frontend
   - Nitros
 ---
-# 3. `.vue` files — the heart of Vue
+## Vue Single-File Components (`.vue`) #card
 
 A Vue component normally looks like this:
 
@@ -56,7 +56,7 @@ This is called a **Single File Component (SFC)**.
 
 ---
 
-# 4. `<template>`
+## `<template>` in Vue #card
 
 The template describes **what the user sees**.
 
@@ -73,7 +73,7 @@ It looks like HTML, but Vue adds special features.
 
 For example:
 
-### Display data
+**Display data (interpolation):**
 
 ```vue
 <template>
@@ -97,7 +97,7 @@ Hello Reyhaneh
 
 ---
 
-# 6. `<script setup>`
+## `<script setup>` in Vue #card
 
 This is where your **JavaScript/TypeScript logic** lives.
 

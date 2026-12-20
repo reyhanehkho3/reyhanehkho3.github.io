@@ -5,6 +5,8 @@ date created: 2026-10-06
 tags:
   - ai
 ---
+## Perplexity #card
+
 it’s basically an **AI-powered search engine**. Think of it as something between **Google and ChatGPT**.
 
 ![Image](https://images.openai.com/static-rsc-4/D7qdXj7NJKhIZR3hws1e27jP32HXbTinP_qO1SDQLvfMtVAU2PBTByjKxxly7B3aqCl3th1nHxDsoDQIRy0iZMQ0Wtn-MuYnIj4feGowjc9TphIqhMreAg3_NGReTdmgtEhma98XfJQy80P7xGXtc43iWAD_5OEeQ3VycalDTQSlFIein2sIuMphxeiJlD3H?purpose=fullsize)
@@ -17,7 +19,7 @@ it’s basically an **AI-powered search engine**. Think of it as something betwe
 
 ![Image](https://images.openai.com/static-rsc-4/lQCyOlvdnIaOVJ9pz062dRWqDhSlcCyyKV0ICrEbflS1Uyg-IxAggy9S2kHzNBWRWaRl3J1ZxEd22Bnr2kikXdEHxW5Xl498ZitzQsCSniqKZvTI3lApQ9tSo0Dddiy2bSg5L7mB3tCtrss0sa5WO2H0eTwTiC3SFqRSobdMC5xBAKAWLf922goQgqGKtGzh?purpose=fullsize)
 
-### The simple idea
+**The simple idea:**
 
 With Google, you ask:
 
@@ -35,7 +37,7 @@ So its main strength is:
 
 **Search → read sources → summarize → show sources**
 
-### Is it another AI model?
+**Is it another AI model?**
 
 Not exactly.
 
@@ -43,7 +45,7 @@ Perplexity is more like an **AI search/research platform**. It can use different
 
 For example, depending on the feature/plan, it can work with models from companies such as OpenAI and Anthropic, alongside Perplexity's own models.
 
-### Perplexity vs ChatGPT
+## Perplexity vs. ChatGPT #card
 
 A rough comparison:
 
@@ -61,7 +63,7 @@ A rough comparison:
 
 Perplexity itself describes its product as an **“AI answer engine”** that researches the open web and returns cited answers. ([Perplexity AI](https://www.perplexity.ai/hub?utm_source=chatgpt.com "Perplexity | AI for the Curious"))
 
-### When would _you_ use it?
+## When to Use Perplexity #card
 
 For example, if you're doing a **CS research assignment** and ask:
 
@@ -82,7 +84,6 @@ So I'd summarize it as:
 > Perplexity researches the web and gives you a cited answer.**
 
 And there's quite a bit of overlap now—ChatGPT itself also has web search/research capabilities.
-
 
 ---
 [[AI]]

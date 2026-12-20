@@ -5,54 +5,54 @@ date created: 2026-09-11
 tags:
   - software-development
 ---
+## Boy Scout Rule #card
+
 The **Boy Scout Rule** in software development is:
 
 > **“Leave the code cleaner than you found it.”**
 
 It comes from the idea that Boy Scouts should leave a campsite cleaner than they found it.
 
-### In programming
+> [!example] In programming
+> Suppose you open a file to fix a bug:
+>
+> ```js
+> function calculateTotal(price,tax){
+>  return price+tax;
+> }
+> ```
+>
+> You fix the bug **and** notice the formatting is messy, so you improve it:
+>
+> ```js
+> function calculateTotal(price, tax) {
+>   return price + tax;
+> }
+> ```
+>
+> You didn't do a huge refactor. You just made the code **slightly better while you were already there**.
 
-Suppose you open a file to fix a bug:
+> [!example] Another example
+> You find:
+>
+> ```text
+> user.js
+> ```
+>
+> and notice:
+>
+> ```js
+> function getUserData() { ... }
+> function doStuff() { ... }
+> ```
+>
+> You might rename `doStuff()` to something meaningful:
+>
+> ```js
+> function updateUserProfile() { ... }
+> ```
 
-```js
-function calculateTotal(price,tax){
- return price+tax;
-}
-```
-
-You fix the bug **and** notice the formatting is messy, so you improve it:
-
-```js
-function calculateTotal(price, tax) {
-  return price + tax;
-}
-```
-
-You didn't do a huge refactor. You just made the code **slightly better while you were already there**.
-
-### Another example
-
-You find:
-
-```text
-user.js
-```
-
-and notice:
-
-```js
-function getUserData() { ... }
-function doStuff() { ... }
-```
-
-You might rename `doStuff()` to something meaningful:
-
-```js
-function updateUserProfile() { ... }
-```
-
-### Important
+**Important:**
 
 The Boy Scout Rule **doesn't mean**:
 

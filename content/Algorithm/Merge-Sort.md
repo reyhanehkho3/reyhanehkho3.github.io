@@ -3,6 +3,8 @@ title: Merge Sort
 publish: true
 date created: 2026-05-17
 ---
+## Merge Sort #card
+
 It follows the divide and conquer approach. It divides the input array into 2 halves, recursively sorting the 2 halves and finally merging them back together.
 ```java
 import java.util.Scanner;

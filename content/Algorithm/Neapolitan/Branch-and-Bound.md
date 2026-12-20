@@ -3,6 +3,8 @@ title: Branch and Bound
 publish: true
 date created: 2026-06-19
 ---
+## Branch and Bound #card
+
 - The differences are that the branch-and-bound method (1) does not limit us to any particular way of traversing the tree and (2) is used only for optimization problems.
 
 - the branch-and-bound algorithm developed here is an improvement on the backtracking algorithm.
@@ -13,9 +15,9 @@ date created: 2026-06-19
 
 - The implementation of the approach is a simple modification of another methodical approach called breadth-first search with branch-and-bound pruning.best-first search with branch-and-bound pruning.
 
-# Illustrating Branch-and-Bound with the 0-1 Knapsack Problem
+## Branch-and-Bound with the 0-1 Knapsack Problem
 I couldn't understand the book on this part so I used AI to teach myself. 
-### Knapsack 0-1 using backtracking
+## Knapsack 0-1 Using Backtracking #card
 **Without Pruning/Bounding**:
 First we make the state space tree. We will try to find the best solution which is the maximum profit. In the tree, for each object, we have 2 options. 1 is for choosing the object and 0 is for not choosing the object (to put it in the knapsack). If we choose the object, we write down the sum of the profits so far.(current object's profit plus the profits of the previous objects.) We do the same for the weight as well. When we want to choose an object, if the total weight exceeds the weight of the knapsack, we can't choose this object and we cross this node. We continue by choosing the 0 branch and try to consider other objects. If we reach a leaf, and total weight isn't more than the weight of the knapsack, we have a solution. We do a depth-first-search. We explore the include branch first. We continue searching all the branches to find the maximum profit among all feasible solutions. 
 
@@ -40,7 +42,7 @@ Without pruning, the backtracking method would check all the $2^n$ nodes. Theref
 
 - Items should be sorted by **profit/weight ratio** (descending) for the bound calculation! This ordering ensures the algorithm can get a tight upper bound on the potential profit of a node, which is key to effective pruning.
 
-### Knapsack 0-1 using Branch-and-Bound
+## Knapsack 0-1 Using Branch-and-Bound #card
 We consider 2 strategies. 
 1. **BFS (breadth-First-Search) with branch and bound pruning:**
 	Explore the tree **level by level** (like BFS), but **prune** any node whose upper bound can't beat the best solution found so far.
@@ -58,7 +60,7 @@ So for Knapsack problem we had several solutions:
 - DP $(O(n \times w)$)
 - Greedy $O(nlogn)$
 
-# The Traveling Salesperson Problem
+## Traveling Salesperson Problem (Branch-and-Bound) #card
 - An obvious state space tree for this problem is one in which each vertex other than the starting one is tried as the first vertex (after the starting one) at level 1, each vertex other than the starting one and the one chosen at level 1 is tried as the second vertex at level 2, and so on.
 - I watched Abdul Bari for this.
 

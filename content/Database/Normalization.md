@@ -5,42 +5,43 @@ date created: 2026-09-05
 tags:
   - database
 ---
+## Normalization #card
+
 **Definition:** Normalization is the process of **organizing data into separate, related tables** to reduce unnecessary duplication and keep data consistent. 
 
 It uses a set of rules called **normal forms** (such as 1NF, 2NF, and 3NF) to decide how the data should be structured. 
 
-### Simple example
+> [!example] Simple example
+> Suppose you start with this:
+>
+> |Order|Customer|Customer Email|Product|
+> |---|---|---|---|
+> |1|Ali|[ali@mail.com](mailto:ali@mail.com)|Laptop|
+> |2|Ali|[ali@mail.com](mailto:ali@mail.com)|Mouse|
+> |3|Sara|[sara@mail.com](mailto:sara@mail.com)|Phone|
+>
+> Notice that **Ali's email is stored twice**.
+>
+> With normalization, you separate the data:
+>
+> **Customers**
+>
+> |id|name|email|
+> |---|---|---|
+> |1|Ali|[ali@mail.com](mailto:ali@mail.com)|
+> |2|Sara|[sara@mail.com](mailto:sara@mail.com)|
+>
+> **Orders**
+>
+> |id|customer_id|product|
+> |---|---|---|
+> |1|1|Laptop|
+> |2|1|Mouse|
+> |3|2|Phone|
+>
+> Now Ali's email is stored **only once**, and `customer_id` connects the order to the customer. This reduces redundancy and helps prevent update, insertion, and deletion anomalies. ([IBM](https://www.ibm.com/think/topics/database-normalization?utm_source=chatgpt.com "What Is Database Normalization? | IBM"))
 
-Suppose you start with this:
-
-|Order|Customer|Customer Email|Product|
-|---|---|---|---|
-|1|Ali|[ali@mail.com](mailto:ali@mail.com)|Laptop|
-|2|Ali|[ali@mail.com](mailto:ali@mail.com)|Mouse|
-|3|Sara|[sara@mail.com](mailto:sara@mail.com)|Phone|
-
-Notice that **Ali's email is stored twice**.
-
-With normalization, you separate the data:
-
-**Customers**
-
-|id|name|email|
-|---|---|---|
-|1|Ali|[ali@mail.com](mailto:ali@mail.com)|
-|2|Sara|[sara@mail.com](mailto:sara@mail.com)|
-
-**Orders**
-
-|id|customer_id|product|
-|---|---|---|
-|1|1|Laptop|
-|2|1|Mouse|
-|3|2|Phone|
-
-Now Ali's email is stored **only once**, and `customer_id` connects the order to the customer. This reduces redundancy and helps prevent update, insertion, and deletion anomalies. ([IBM](https://www.ibm.com/think/topics/database-normalization?utm_source=chatgpt.com "What Is Database Normalization? | IBM"))
-
-### The main normal forms
+## The Main Normal Forms (1NF, 2NF, 3NF) #card
 
 You don't need to memorize the formal definitions yet. Think of them progressively:
 
@@ -51,16 +52,14 @@ You don't need to memorize the formal definitions yet. Think of them progressive
 - **3NF:** Non-key fields should depend on the **key, not on another non-key field**. ([IBM](https://www.ibm.com/think/topics/database-normalization?utm_source=chatgpt.com "What Is Database Normalization? | IBM"))
     
 
-### 3 good examples
+> [!example] 3 good examples
+> 1. **E-commerce:** Instead of storing a customer's name and address in every order, have `Customers` and `Orders` tables connected by `customer_id`.
+>     
+> 2. **University:** Instead of putting course information into every student's record, have `Students`, `Courses`, and `Enrollments` tables.
+>     
+> 3. **Company:** Instead of storing `"Engineering"` repeatedly for every employee, create a `Departments` table and store `department_id` in `Employees`.
 
-1. **E-commerce:** Instead of storing a customer's name and address in every order, have `Customers` and `Orders` tables connected by `customer_id`.
-    
-2. **University:** Instead of putting course information into every student's record, have `Students`, `Courses`, and `Enrollments` tables.
-    
-3. **Company:** Instead of storing `"Engineering"` repeatedly for every employee, create a `Departments` table and store `department_id` in `Employees`.
-    
-
-### Easy way to remember
+**Easy way to remember:**
 
 > **Normalization = Don't repeat information unnecessarily; store it once and connect it with keys.**
 

@@ -3,6 +3,8 @@ title: Insertion Sort
 publish: true
 date created: 2026-05-17
 ---
+## Insertion Sort #card
+
 By iteration, we insert each element of an unsorted list into its correct position in a sorted portion of the list.
 ```java
 import java.util.Scanner;

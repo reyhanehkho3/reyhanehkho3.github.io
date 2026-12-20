@@ -6,7 +6,7 @@ tags:
   - java
   - springframework
 ---
-### 🏗️ The Foundation: Spring Framework
+## Spring Framework #card
 
 The Spring Framework is a comprehensive, modular platform for building enterprise-level Java applications. Its core feature is **Inversion of Control (IoC)** and **Dependency Injection (DI)**, which help manage the various components of your application.
 

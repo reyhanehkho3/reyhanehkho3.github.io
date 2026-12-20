@@ -6,6 +6,8 @@ tags:
   - frontend
   - basic
 ---
+## State Management #card
+
 **State** is information that can change while your application is running.
 
 For example:
@@ -21,7 +23,7 @@ There are three important categories.
 
 ---
 
-## Local State
+## Local State #card
 
 State that belongs to one component.
 
@@ -40,19 +42,18 @@ UserMenu
 
 You don't need a global state system for this.
 
-### Example
-
-```
-Button clicked
-     ↓
-isDropdownOpen = true
-     ↓
-dropdown appears
-```
+> [!example] Example
+> ```
+> Button clicked
+>      ↓
+> isDropdownOpen = true
+>      ↓
+> dropdown appears
+> ```
 
 ---
 
-## Global State
+## Global State #card
 
 State shared by many unrelated components.
 
@@ -81,7 +82,7 @@ In Vue, for example, **Pinia** is commonly used.
 
 ---
 
-## Server State
+## Server State #card
 
 This is slightly different.
 
@@ -125,7 +126,7 @@ That's why server state often needs things like:
 - invalidation
 - retrying
 
-### Simple comparison
+## Local vs. Global vs. Server State #card
 
 |Type|Example|Usually belongs to|
 |---|---|---|
@@ -133,7 +134,7 @@ That's why server state often needs things like:
 |Global state|Current user|Frontend|
 |Server state|List of tasks|Backend/database|
 
-### Very important idea
+**Very important idea:**
 
 Don't put **everything** into global state.
 

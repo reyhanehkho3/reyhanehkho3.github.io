@@ -6,6 +6,7 @@ tags:
   - database
   - dba-agent
 ---
+## Lock Management #card
 Imagine transaction A updates a row but doesn't commit.
 
 Transaction B tries to update the same row.

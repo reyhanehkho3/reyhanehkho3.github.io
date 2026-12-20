@@ -5,6 +5,8 @@ date created: 2026-08-29
 tags:
   - database
 ---
+## OLTP #card
+
 **Definition:** **OLTP = Online Transaction Processing**, designed for frequent, fast operational transactions such as inserts, updates, and individual lookups.  
 **Examples include orders, payments, account updates, and inventory changes.**
 
