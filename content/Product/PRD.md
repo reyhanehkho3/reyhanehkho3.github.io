@@ -6,7 +6,7 @@ flashcards:
   q-zjmy: { nid: 1797765402020, hash: aqnx4dmm, sync: n54jpfsy }
   q-hkkc: { nid: 1797765402072, hash: yehdgzw3, sync: 4tqknyti }
   q-bf2x: { nid: 1797765402135, hash: wy3bh2wf, sync: 4yxndtgp }
-  q-pchn: { nid: 1797765402212, hash: s8348jdi, sync: 54f8ftdv }
+  q-pchn: { nid: 1797765402212, hash: s8348jdi, sync: 3eav5cjq }
 ---
 ## PRD (Product Requirements Document) #card
 

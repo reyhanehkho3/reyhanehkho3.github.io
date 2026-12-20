@@ -4,7 +4,7 @@ publish: true
 date created: 2026-12-10
 flashcards:
   q-4bb3: { nid: 1797765398298, hash: 7kqck82j, sync: 6iqj754q }
-  q-uj8r: { nid: 1797765398361, hash: c9yj4fum, sync: 5r9tvwkk }
+  q-uj8r: { nid: 1797765398361, hash: c9yj4fum, sync: a5jz67yc }
 ---
 ## Computer Architecture (von Neumann) #card
 Most of the popular languages of the past 60 years have been designed around the prevalent computer architecture, called the **von Neumann ​architecture**. These languages are called imperative languages. In a von Neumann computer, both data and programs are stored in the same memory. The central processing unit (CPU), which executes instructions, is separate from the memory. Therefore, instructions and data must be transmitted, or piped, from memory to the CPU. Results of operations in the CPU must be moved back to memory. Nearly all digital computers built since the 1940s have been based on the von Neumann architecture.

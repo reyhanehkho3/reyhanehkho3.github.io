@@ -3,7 +3,7 @@ title: Long-term Memory
 publish: true
 date created: 2026-08-25
 flashcards:
-  q-vee4: { nid: 1797765445552, hash: 94h9wmhi, sync: 895cxuqq }
+  q-vee4: { nid: 1797765445552, hash: 94h9wmhi, sync: wn8bsjjp }
 ---
 ## Long-term Memory #card
 

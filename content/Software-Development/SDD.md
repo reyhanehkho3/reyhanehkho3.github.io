@@ -3,7 +3,7 @@ title: SDD
 publish: true
 date created: 2026-08-23
 flashcards:
-  q-iva3: { nid: 1797765384134, hash: ny58udwk, sync: 52vnpt3m }
+  q-iva3: { nid: 1797765384134, hash: ny58udwk, sync: 5ca3dzj2 }
 ---
 ## SDD / SOA (Service-Oriented Development/Architecture) #card
 

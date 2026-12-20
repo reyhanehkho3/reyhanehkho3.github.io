@@ -3,7 +3,7 @@ title: Single Point Of Failure
 publish:
 date created: 2026-08-27
 flashcards:
-  q-xj8b: { nid: 1797764578778, hash: xib6b39e, sync: 8t8zxycr }
+  q-xj8b: { nid: 1797764578778, hash: xib6b39e, sync: 5e8xa6wr }
 ---
 ## Single Point of Failure (SPOF) #card
 

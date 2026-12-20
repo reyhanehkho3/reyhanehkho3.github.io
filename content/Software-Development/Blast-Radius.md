@@ -4,7 +4,7 @@ publish: true
 date created: 2026-09-11
 flashcards:
   q-4ubf: { nid: 1797765387285, hash: iknv95ic, sync: k6yy8cek }
-  q-bwn4: { nid: 1797765387350, hash: 34ziyapn, sync: 7y4isk56 }
+  q-bwn4: { nid: 1797765387350, hash: 34ziyapn, sync: npecsw7f }
 ---
 ## Blast Radius #card
 

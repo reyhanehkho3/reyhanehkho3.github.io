@@ -1375,7 +1375,7 @@ Database
 
 ### Other architectures
 
-- [[Monolithic-Architecture|Monolith]]
+- [[Monolithic|Monolith]]
 
 - [[Architecture/Modular-Architecture|Modular monolith]]
     

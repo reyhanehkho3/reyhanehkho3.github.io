@@ -35,7 +35,7 @@ date created: 2026-05-29
 - [[Middleware]]
 - [[Modular-Architecture]]
 - [[Module]]
-- [[Monolithic-Architecture]]
+- [[Monolithic]]
 - [[MVC]]
 - [[OOP]]
 - [[OTP]]

@@ -5,11 +5,11 @@ date created: 2026-12-19
 tags:
   - software-architecture-patterns
 flashcards:
-  q-tw69: { nid: 1797764600313, hash: 27fjum2q, sync: 927g3jbu }
-  q-r5q2: { nid: 1797764600379, hash: aggvgrpn, sync: 5yug6is8 }
-  q-fm78: { nid: 1797764600460, hash: bvdp7ppy, sync: san5gk4k }
-  q-sqhm: { nid: 1797764600528, hash: 4pqhpwyv, sync: b8cgxpfs }
-  q-9p4m: { nid: 1797764600578, hash: grn4zea6, sync: sejpuuau }
+  q-tw69: { nid: 1797764600313, hash: 27fjum2q, sync: fskfv7bp }
+  q-r5q2: { nid: 1797764600379, hash: aggvgrpn, sync: hfxwyrvy }
+  q-fm78: { nid: 1797764600460, hash: bvdp7ppy, sync: z3dvjrt9 }
+  q-sqhm: { nid: 1797764600528, hash: 4pqhpwyv, sync: isc2kqur }
+  q-9p4m: { nid: 1797764600578, hash: grn4zea6, sync: 8m5ukwvu }
 ---
 ## Big Ball of Mud #card
 

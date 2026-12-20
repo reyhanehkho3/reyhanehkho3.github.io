@@ -3,7 +3,7 @@ title: Microservice Architecture
 publish:
 date created: 2026-08-29
 flashcards:
-  q-9u7j: { nid: 1797764587414, hash: sjpeu2m8, sync: xjti4cpc }
+  q-9u7j: { nid: 1797764587414, hash: sjpeu2m8, sync: 8d6954qu }
 ---
 ## Microservice Architecture #card
 

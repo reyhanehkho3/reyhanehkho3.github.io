@@ -5,12 +5,12 @@ date created: 2026-11-29
 tags:
   - Sah
 flashcards:
-  q-hqk5: { nid: 1797764598514, hash: 4x8rrhba, sync: hhrmsnxj }
-  q-rm28: { nid: 1797764598576, hash: thsv8qr7, sync: eccqiqgc }
-  q-3tsg: { nid: 1797764598665, hash: dpq6x5hs, sync: rbx3dfbm }
-  q-fzft: { nid: 1797764598725, hash: skdufncr, sync: ahizqba2 }
-  q-h4j2: { nid: 1797764598775, hash: 3qdmjx9p, sync: 56fgeeis }
-  q-xe9q: { nid: 1797764598828, hash: 2ynq5438, sync: djnyn86g }
+  q-hqk5: { nid: 1797764598514, hash: 4x8rrhba, sync: cqxzct7t }
+  q-rm28: { nid: 1797764598576, hash: thsv8qr7, sync: hgzgfrz6 }
+  q-3tsg: { nid: 1797764598665, hash: dpq6x5hs, sync: nvxcyjgd }
+  q-fzft: { nid: 1797764598725, hash: skdufncr, sync: c28atwpw }
+  q-h4j2: { nid: 1797764598775, hash: 3qdmjx9p, sync: bxmsvkwf }
+  q-xe9q: { nid: 1797764598828, hash: 2ynq5438, sync: nrdzjpxb }
 ---
 ## Clean Architecture #card
 

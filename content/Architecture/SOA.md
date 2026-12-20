@@ -3,11 +3,11 @@ title: SOA
 publish: true
 date created: 2026-10-20
 flashcards:
-  q-krey: { nid: 1797764579380, hash: ffpzenvk, sync: mkp775gb }
-  q-cvpf: { nid: 1797764579428, hash: pu3w32z6, sync: dwivkdkn }
-  q-trsb: { nid: 1797764579476, hash: f7tunayu, sync: eahd6fic }
-  q-aggi: { nid: 1797764579530, hash: 8wkp2zjy, sync: 6g8psk6n }
-  q-ey88: { nid: 1797764579577, hash: fq9rf5nu, sync: snn88wyq }
+  q-krey: { nid: 1797764579380, hash: ffpzenvk, sync: w8qs3krw }
+  q-cvpf: { nid: 1797764579428, hash: pu3w32z6, sync: rtsxv9vf }
+  q-trsb: { nid: 1797764579476, hash: f7tunayu, sync: 5vw8x4d8 }
+  q-aggi: { nid: 1797764579530, hash: 8wkp2zjy, sync: v3rt287y }
+  q-ey88: { nid: 1797764579577, hash: fq9rf5nu, sync: advbjs3e }
 ---
 ## SOA (Service-Oriented Architecture) #card
 

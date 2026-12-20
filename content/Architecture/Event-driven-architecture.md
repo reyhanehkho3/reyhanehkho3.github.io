@@ -5,11 +5,11 @@ date created: 2026-12-19
 tags:
   - software-architecture-patterns
 flashcards:
-  q-5bed: { nid: 1797764594331, hash: xuuswu7n, sync: jqqim55w }
-  q-rumv: { nid: 1797764594402, hash: uavph6ce, sync: iatpi5xj }
-  q-ewbf: { nid: 1797764594478, hash: ct3ugccr, sync: 4ie3ew25 }
-  q-a8b8: { nid: 1797764594562, hash: eibs3bpd, sync: rb6emf2h }
-  q-2f4h: { nid: 1797764594626, hash: pvrc6gyk, sync: pu77e97v }
+  q-5bed: { nid: 1797764594331, hash: xuuswu7n, sync: 6u5mknzm }
+  q-rumv: { nid: 1797764594402, hash: uavph6ce, sync: my8fu3mf }
+  q-ewbf: { nid: 1797764594478, hash: ct3ugccr, sync: ifj3xwny }
+  q-a8b8: { nid: 1797764594562, hash: eibs3bpd, sync: xe8a4qaa }
+  q-2f4h: { nid: 1797764594626, hash: pvrc6gyk, sync: 6wgpdczp }
 ---
 ## Event-Driven Architecture (EDA) #card
 

@@ -3,7 +3,7 @@ title: Key Takeway
 publish: true
 date created: 2026-09-05
 flashcards:
-  q-bn3w: { nid: 1797764590840, hash: 5d3nc5vg, sync: gvw76du2 }
+  q-bn3w: { nid: 1797764590840, hash: 5d3nc5vg, sync: 3bt66sus }
 ---
 ## AI Coding Agent Scope & Guardrails #card
 

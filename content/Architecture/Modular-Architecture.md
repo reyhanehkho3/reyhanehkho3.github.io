@@ -3,9 +3,9 @@ title: Modular Architecture
 publish: true
 date created: 2026-09-11
 flashcards:
-  q-fpim: { nid: 1797764587219, hash: u9b47q92, sync: dmvj2mv5 }
-  q-teqw: { nid: 1797764587278, hash: fzc2q2zr, sync: hhfwwigs }
-  q-s62s: { nid: 1797764587326, hash: s9fjizte, sync: pkijmcr7 }
+  q-fpim: { nid: 1797764587219, hash: u9b47q92, sync: nxca4uyq }
+  q-teqw: { nid: 1797764587278, hash: fzc2q2zr, sync: du22s49f }
+  q-s62s: { nid: 1797764587326, hash: s9fjizte, sync: 5j2qb4qj }
 ---
 ## Modular Architecture #card
 

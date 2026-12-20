@@ -10,7 +10,7 @@ flashcards:
   q-w84x: { nid: 1797764593427, hash: atbazk7a, sync: nw9fjdr6 }
   q-krmh: { nid: 1797764593483, hash: 87jxqivg, sync: 83cuwfhy }
   q-mk3z: { nid: 1797764593530, hash: kpevwis8, sync: xejx883u }
-  q-t9mr: { nid: 1797764593583, hash: ac2pvn6v, sync: sp86cvyd }
+  q-t9mr: { nid: 1797764593583, hash: ac2pvn6v, sync: yni9hu98 }
 ---
 ## Gateway vs. Reverse Proxy #card
 

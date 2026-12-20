@@ -3,10 +3,10 @@ title: Separation of concerns
 publish: true
 date created: 2026-10-07
 flashcards:
-  q-b8wm: { nid: 1797764577499, hash: j747nrj5, sync: vp7p6xrj }
-  q-nda5: { nid: 1797764577549, hash: dt6sjxfm, sync: 3tr27kfy }
-  q-c3g5: { nid: 1797764577632, hash: svcgjjuq, sync: iy7qg5ib }
-  q-dvum: { nid: 1797764577711, hash: 23ehjp97, sync: 78suy2u7 }
+  q-b8wm: { nid: 1797764577499, hash: j747nrj5, sync: z64v7b89 }
+  q-nda5: { nid: 1797764577549, hash: dt6sjxfm, sync: wkihd8jd }
+  q-c3g5: { nid: 1797764577632, hash: svcgjjuq, sync: 3kmankpz }
+  q-dvum: { nid: 1797764577711, hash: 23ehjp97, sync: s8uvxiay }
 ---
 ## Separation of Concerns #card
 

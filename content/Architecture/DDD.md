@@ -5,14 +5,14 @@ date created: 2026-12-19
 tags:
   - software-architecture-patterns
 flashcards:
-  q-yzbb: { nid: 1797764596510, hash: 9pgppvt2, sync: mgpt3u2y }
-  q-m9dv: { nid: 1797764596579, hash: nkbxii94, sync: dbcrmrvt }
-  q-vdt8: { nid: 1797764596627, hash: 6i4yr39n, sync: nuurpqea }
-  q-9udu: { nid: 1797764596705, hash: zv3gr4bq, sync: ezqj9bfc }
-  q-5mik: { nid: 1797764596776, hash: ih4c3cy6, sync: srjmn9pk }
-  q-4m2h: { nid: 1797764596826, hash: vxnhnqri, sync: vyf3dzyi }
-  q-qjtr: { nid: 1797764596898, hash: d447muxw, sync: 9sw5f7a6 }
-  q-cvgq: { nid: 1797764596959, hash: q8mqb5ai, sync: xvrnj5k4 }
+  q-yzbb: { nid: 1797764596510, hash: 9pgppvt2, sync: 5ka4gnyk }
+  q-m9dv: { nid: 1797764596579, hash: nkbxii94, sync: 9vc3zgfw }
+  q-vdt8: { nid: 1797764596627, hash: 6i4yr39n, sync: vqdmpjx6 }
+  q-9udu: { nid: 1797764596705, hash: zv3gr4bq, sync: kjhumdku }
+  q-5mik: { nid: 1797764596776, hash: ih4c3cy6, sync: bivd2f7c }
+  q-4m2h: { nid: 1797764596826, hash: vxnhnqri, sync: xqsbbv4q }
+  q-qjtr: { nid: 1797764596898, hash: d447muxw, sync: 2q4g5qii }
+  q-cvgq: { nid: 1797764596959, hash: d9hiyexf, sync: qec5z34i }
 ---
 ## Domain-Driven Design (DDD) #card
 

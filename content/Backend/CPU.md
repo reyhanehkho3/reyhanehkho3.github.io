@@ -11,7 +11,7 @@ flashcards:
   q-e5gb: { nid: 1797764599580, hash: t2zx5gpz, sync: 6gtgshbg }
   q-jfs5: { nid: 1797764599673, hash: rbmf2ttt, sync: qbmbsr8d }
   q-i9a3: { nid: 1797764599731, hash: ti8d6xwg, sync: fnwc3fi6 }
-  q-3atb: { nid: 1797764599791, hash: sicc35rn, sync: q8e4icvn }
+  q-3atb: { nid: 1797764599791, hash: sicc35rn, sync: 9bktynyx }
 ---
 ## CPU Architectures #card
 

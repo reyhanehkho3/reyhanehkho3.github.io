@@ -9,7 +9,7 @@ flashcards:
   q-bzp7: { nid: 1797764581425, hash: t66kunyu, sync: bdzecrb6 }
   q-6rpz: { nid: 1797769789226, hash: sm8uenja, sync: 59grdy7m }
   q-6zvr: { nid: 1797764581528, hash: yz5bj5az, sync: ufcqpw7k }
-  q-rmir: { nid: 1797764581579, hash: 4jwc5x26, sync: gznka95u }
+  q-rmir: { nid: 1797764581579, hash: 4jwc5x26, sync: gdxpcgae }
 ---
 ## REST API #card
 

@@ -13,7 +13,7 @@ flashcards:
   q-852p: { nid: 1797769785574, hash: 9q9d47th, sync: 6zyzzg5u }
   q-rik3: { nid: 1797765406360, hash: xb3qgsah, sync: t9nmn9z7 }
   q-qkjc: { nid: 1797765406432, hash: i7xsivqx, sync: wic2gxu6 }
-  q-bxag: { nid: 1797765406479, hash: qdfyykfg, sync: 2v3mykf4 }
+  q-bxag: { nid: 1797765406479, hash: qdfyykfg, sync: cszu3hau }
 ---
 ## NestJS #card
 

@@ -3,7 +3,7 @@ title: Trade Off
 publish:
 date created: 2026-08-29
 flashcards:
-  q-r54b: { nid: 1797764574547, hash: gpeferuw, sync: yujcchrc }
+  q-r54b: { nid: 1797764574547, hash: gpeferuw, sync: 367nqmd7 }
 ---
 ## Trade-Off #card
 

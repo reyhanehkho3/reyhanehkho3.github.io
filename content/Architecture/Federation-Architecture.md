@@ -5,10 +5,10 @@ date created: 2026-11-28
 tags:
   - Sah
 flashcards:
-  q-skmg: { nid: 1797764593835, hash: 8agwerx4, sync: nug598kg }
-  q-hcc4: { nid: 1797764593902, hash: dmjeg5jf, sync: buv78bah }
-  q-jfd9: { nid: 1797764593959, hash: hkuvrang, sync: 7du6y6ry }
-  q-nemb: { nid: 1797764594032, hash: j7mjniyq, sync: rqppsz7i }
+  q-skmg: { nid: 1797764593835, hash: 8agwerx4, sync: f954quyq }
+  q-hcc4: { nid: 1797764593902, hash: dmjeg5jf, sync: fkpbhhw9 }
+  q-jfd9: { nid: 1797764593959, hash: hkuvrang, sync: 7abygfhj }
+  q-nemb: { nid: 1797764594032, hash: j7mjniyq, sync: y6h42fqm }
 ---
 ## Federation Architecture #card
 

@@ -9,7 +9,7 @@ flashcards:
   q-s78h: { nid: 1797764586106, hash: 2sxbabtz, sync: k24phagr }
   q-xnzz: { nid: 1797764586153, hash: ewmusu7q, sync: tg3axabu }
   q-z5tc: { nid: 1797764586206, hash: sc6ft746, sync: 42ab5jcd }
-  q-bacp: { nid: 1797764586254, hash: ja9epn6c, sync: 4zde543k }
+  q-bacp: { nid: 1797764586254, hash: ja9epn6c, sync: d9gh6y9f }
 ---
 ## Nginx #card
 

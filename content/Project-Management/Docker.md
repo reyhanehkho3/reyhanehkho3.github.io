@@ -5,7 +5,7 @@ date created: 2026-07-31
 flashcards:
   q-hmre: { nid: 1797765390866, hash: uw9g5mvw, sync: igax9yda }
   q-v6yv: { nid: 1797765390931, hash: dwmxpq78, sync: a2dziaip }
-  q-bg9f: { nid: 1797765390999, hash: k76dqmvg, sync: ck9r7zep }
+  q-bg9f: { nid: 1797765390999, hash: k76dqmvg, sync: bepubigb }
 ---
 ## Docker #card
 

@@ -3,7 +3,7 @@ title: ADR
 publish: true
 date created: 2026-08-29
 flashcards:
-  q-zy46: { nid: 1797764602304, hash: v2w2spmg, sync: 42m4v23q }
+  q-zy46: { nid: 1797764602304, hash: v2w2spmg, sync: 8tevyy7d }
 ---
 ## ADR #card
 

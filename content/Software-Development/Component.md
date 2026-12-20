@@ -4,7 +4,7 @@ publish: true
 date created: 2026-08-28
 flashcards:
   q-y8zc: { nid: 1797765385868, hash: k2x3ytad, sync: ih2ti2xa }
-  q-ecd8: { nid: 1797765385936, hash: 3qcj7j38, sync: sk73zy9z }
+  q-ecd8: { nid: 1797765385936, hash: 3qcj7j38, sync: v2ehh47d }
 ---
 ## Component #card
 

@@ -3,7 +3,7 @@ title: Architecture
 publish: true
 date created: 2026-08-12
 flashcards:
-  q-5twh: { nid: 1797765387440, hash: kbpchvjh, sync: eze44w53 }
+  q-crp4: { hash: kbpchvjh }
 ---
 ## Architecture #card
 
@@ -33,6 +33,7 @@ In a large system, the path may also include a search engine, object storage, ev
 [[CDN]]
 [[DNS]]
 [[Middleware]]
+^q-crp4
 
 ## Related Notes
 
@@ -50,8 +51,10 @@ In a large system, the path may also include a search engine, object storage, ev
 - [[MVC]]
 - [[Microservice-Architecture]]
 - [[Modular-Architecture]]
-- [[Monolithic-Architecture]]
+- [[Monolithic]]
 - [[SOA]]
 - [[Separation-Of-Concerns]]
 - [[Tight-Coupling]]
 ^q-5twh
+- [[Architecture-Pattern]]
+- [[Distributed Architectural Structure]]

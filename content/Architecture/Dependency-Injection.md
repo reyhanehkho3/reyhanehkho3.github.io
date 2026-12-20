@@ -6,12 +6,12 @@ tags:
   - Sah
   - design-pattern
 flashcards:
-  q-h48c: { nid: 1797764595691, hash: qzj77xai, sync: wkmwnwqv }
-  q-35ft: { nid: 1797764595758, hash: eyaqz4w2, sync: 8rvxbrgs }
-  q-cuyx: { nid: 1797764595808, hash: ai68i75n, sync: 9ai5igk3 }
-  q-xfsy: { nid: 1797764595862, hash: qhe893ki, sync: swbtb7ra }
-  q-pxud: { nid: 1797764595930, hash: j24whcsm, sync: 8p8kp5ta }
-  q-a7q5: { nid: 1797764595976, hash: 8svvjt8p, sync: gny8gn6c }
+  q-h48c: { nid: 1797764595691, hash: qzj77xai, sync: 9ecu6858 }
+  q-35ft: { nid: 1797764595758, hash: eyaqz4w2, sync: 76b8m5rp }
+  q-cuyx: { nid: 1797764595808, hash: ai68i75n, sync: qf4cz2fy }
+  q-xfsy: { nid: 1797764595862, hash: qhe893ki, sync: h4b328vi }
+  q-pxud: { nid: 1797764595930, hash: j24whcsm, sync: pjmy792y }
+  q-a7q5: { nid: 1797764595976, hash: kqrdjh78, sync: rrfmiyzi }
 ---
 ## Dependency Injection (DI) #card
 

@@ -5,11 +5,11 @@ date created: 2026-11-29
 tags:
   - Sah
 flashcards:
-  q-wk5x: { nid: 1797764592086, hash: 6bdf3taq, sync: 2anqbzfw }
-  q-x8ck: { nid: 1797764592149, hash: r29pse49, sync: d2zqfmqk }
-  q-kpzc: { nid: 1797764592199, hash: 64vdq6nz, sync: v5ykuebi }
-  q-ybw9: { nid: 1797764592250, hash: t9tctnsr, sync: 3ruswden }
-  q-f4mc: { nid: 1797764592309, hash: v3b3574p, sync: haza9mjf }
+  q-wk5x: { nid: 1797764592086, hash: 6bdf3taq, sync: qjx2irbi }
+  q-x8ck: { nid: 1797764592149, hash: r29pse49, sync: y7ca5h7h }
+  q-kpzc: { nid: 1797764592199, hash: 64vdq6nz, sync: h7vcwksq }
+  q-ybw9: { nid: 1797764592250, hash: t9tctnsr, sync: 5qwziqq9 }
+  q-f4mc: { nid: 1797764592309, hash: v3b3574p, sync: acg7snes }
 ---
 ## Hexagonal Architecture (Ports & Adapters) #card
 

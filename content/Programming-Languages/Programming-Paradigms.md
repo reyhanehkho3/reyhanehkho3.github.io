@@ -17,7 +17,7 @@ flashcards:
   q-2r3h: { nid: 1797765392856, hash: dusgxjvq, sync: 7rqh92tp }
   q-5x2v: { nid: 1797765392908, hash: iufcftr4, sync: wbxh6n2t }
   q-nhud: { nid: 1797765392983, hash: ctqzu9q9, sync: hiujpsdg }
-  q-amwd: { nid: 1797765393066, hash: j4p4j5pv, sync: mx5naq4q }
+  q-amwd: { nid: 1797765393066, hash: j4p4j5pv, sync: s5dg2c3u }
 ---
 ## The Paradigm Comparison Matrix
 

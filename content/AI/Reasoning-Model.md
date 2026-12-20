@@ -3,7 +3,7 @@ title: Reasoning Model
 publish:
 date created: 2026-08-25
 flashcards:
-  q-d785: { nid: 1797765443625, hash: inxa6pyg, sync: kpghrds8 }
+  q-d785: { nid: 1797765443625, hash: inxa6pyg, sync: mtefmt48 }
 ---
 ## Reasoning Model #card
 

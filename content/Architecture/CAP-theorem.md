@@ -5,8 +5,8 @@ date created: 2026-09-05
 tags:
   - cap
 flashcards:
-  q-fhj7: { nid: 1797764599907, hash: fvujex9s, sync: uph8pbx3 }
-  q-h3ir: { nid: 1797764599961, hash: e4bvqyjs, sync: qcgkn77k }
+  q-fhj7: { nid: 1797764599907, hash: fvujex9s, sync: bh97yzfw }
+  q-h3ir: { nid: 1797764599961, hash: r9ggi4zh, sync: y5ncwv7u }
 ---
 ## CAP Theorem #card
 

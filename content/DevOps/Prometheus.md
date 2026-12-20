@@ -6,7 +6,7 @@ flashcards:
   q-gyyu: { hash: dzu3cnvs }
   q-xw9e: { nid: 1797764582228, hash: qfwc5ukt, sync: 2idnambt }
   q-qeeu: { nid: 1797764582276, hash: i9dia7df, sync: d7gpkt4a }
-  q-3csn: { nid: 1797764582377, hash: nw5f6qa8, sync: 63256c3e }
+  q-3csn: { nid: 1797764582377, hash: nw5f6qa8, sync: hxffwgin }
   q-b435: { nid: 1797768965548, hash: 222w46xz, sync: 8tqd9i7y }
   q-vepj: { hash: 3pfaiexx }
   q-59vc: { hash: nym3imyz }

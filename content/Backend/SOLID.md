@@ -9,7 +9,7 @@ flashcards:
   q-w52s: { nid: 1797764579083, hash: cqu9qtfd, sync: 7xt7schh }
   q-6qww: { nid: 1797764579159, hash: jb88dyci, sync: 9r5cz5vw }
   q-pu9u: { nid: 1797764579231, hash: fwqpdavg, sync: gywzcxed }
-  q-kjh9: { nid: 1797764579277, hash: ah5w9fk9, sync: trsn5nvj }
+  q-kjh9: { nid: 1797764579277, hash: ah5w9fk9, sync: xhqkfegs }
 ---
 
 ## SOLID #card
