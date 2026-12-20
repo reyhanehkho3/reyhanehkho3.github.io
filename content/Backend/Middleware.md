@@ -7,7 +7,11 @@ tags:
 
 
   - Nitros
+flashcards:
+  q-wcw2: { nid: 1797747619469, hash: nanaxzxu, sync: qwgubn8b }
 ---
+### What is a Middleware? #card
+
 A **middleware** is a piece of code that runs **between an incoming request and the final request handler**.
 
 Think of it as a checkpoint in the request pipeline:
@@ -26,6 +30,7 @@ Controller / Route Handler
   ▼
 Response
 ```
+^q-wcw2
 
 ### A simple example
 

@@ -70,7 +70,7 @@ The frontend is the application the user interacts with.
 - [[JavaScript/React|React]]
 
 
-- [[Frontend/Pinia|Pinia]] / state management
+- [[Frontend/Pinia|Pinia]] / [[State-management]]
 
 - [[WebSocket|WebSockets]]
 
