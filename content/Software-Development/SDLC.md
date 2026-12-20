@@ -15,4 +15,5 @@ A typical SDLC includes phases like **Planning**, **Design**, **Implementation (
 [[Software-Development]]
 [[SDLC&AIDLC]]
 [[My-Journey-In-Codeless]]
+[[Deployment]]
 ^q-54ph

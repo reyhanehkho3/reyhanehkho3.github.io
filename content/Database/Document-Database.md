@@ -70,4 +70,6 @@ Each document can have a different structure, which makes it useful when your da
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[Relational-Database]]
+[[SQL]]
 ^q-vphy

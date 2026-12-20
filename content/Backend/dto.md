@@ -167,5 +167,7 @@ you can read it as:
 
 
 ---
-[[Database]]
+[[Backend]]
 [[My-Journey-In-Codeless]]
+[[API]]
+[[TypeORM]]

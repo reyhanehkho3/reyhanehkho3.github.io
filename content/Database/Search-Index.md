@@ -104,4 +104,5 @@ Elasticsearch itself can store documents and act as a data store, but in many ar
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[Elasticsearch]]
 ^q-3r3v

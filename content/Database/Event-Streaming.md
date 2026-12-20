@@ -246,3 +246,5 @@ These concepts will give you a good foundation for understanding event streaming
 
 ---
 [[Database]]
+[[Architecture]]
+[[PostgreSQL]]

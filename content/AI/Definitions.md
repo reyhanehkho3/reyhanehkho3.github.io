@@ -15,4 +15,5 @@ flashcards:
 
 ---
 [[AI]]
+[[Hallucination]]
 ^q-r8px

@@ -19,4 +19,6 @@ flashcards:
 [[Backend]]
 [[My-Journey-In-Codeless]]
 [[Architecture]]
+[[Availability]]
+[[Scalability]]
 ^q-r54b

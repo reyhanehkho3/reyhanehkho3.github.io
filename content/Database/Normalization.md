@@ -71,4 +71,5 @@ One important point: **normalization isn't simply "make as many tables as possib
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[Denormalization]]
 ^q-72ff

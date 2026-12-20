@@ -100,4 +100,5 @@ Preprocessor instructions are embedded in programs. The preprocessor is essentia
 
 ---
 [[Concepts]]
+[[Architecture]]
 ^q-bfkb

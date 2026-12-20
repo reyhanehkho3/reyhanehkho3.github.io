@@ -45,4 +45,6 @@ A prompt usually has:
 ---
 [[AI]]
 [[Agent]]
+[[API]]
+[[Regression-Test]]
 ^q-rcpp

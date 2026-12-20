@@ -897,3 +897,4 @@ Structured Programming تلاش کرد با ساختارهایی مثل:
 
 ---
 [[Programming-Languages]]
+[[Architecture]]

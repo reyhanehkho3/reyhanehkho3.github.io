@@ -28,7 +28,7 @@ date created: 2026-05-17
 - [[OLTP]]
 - [[ORM]]
 - [[Out-Box-Pattern]]
-- [[Outbox]]
+- [[Out-Box-Pattern|Outbox]]
 - [[PostgreSQL]]
 - [[Prisma]]
 - [[Database/Race-Condition|Race-Condition]]
@@ -47,3 +47,6 @@ date created: 2026-05-17
 - [[dto]]
 
 [[Backend]]
+- [[Cursor]]
+- [[Keyset-pagination]]
+- [[Pool]]

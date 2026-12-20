@@ -39,4 +39,5 @@ You don't test the whole application.
 [[Backend]]
 [[Test]]
 [[My-Journey-In-Codeless]]
+[[Vue]]
 ^q-8tmj

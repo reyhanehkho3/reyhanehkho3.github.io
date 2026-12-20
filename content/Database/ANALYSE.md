@@ -44,4 +44,5 @@ If statistics are outdated, PostgreSQL might choose a poor execution plan.
 
 ---
 [[Database]]
+[[PostgreSQL]]
 ^q-738n

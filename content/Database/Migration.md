@@ -151,4 +151,6 @@ Important distinction:
 
 ---
 [[Database]]
+[[PostgreSQL]]
+[[Prisma]]
 ^q-gtrw

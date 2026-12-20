@@ -135,4 +135,11 @@ This is where monitoring becomes particularly useful: your agent can use histori
 
 
 ---
-[[Backend]]
+[[DevOps]]
+[[Architecture]]
+[[Grafana]]
+[[Observability]]
+[[OpenTelemetry]]
+[[PostgreSQL]]
+[[Prometheus]]
+[[Redis]]

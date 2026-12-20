@@ -92,3 +92,7 @@ In your build pipeline (Webpack, Vite), you hash the file's contents:
 [[Software-Development]]
 [[My-Journey-In-Codeless]]
 [[Backend]]
+[[API]]
+[[HTTP]]
+[[Scalability]]
+[[Vite]]

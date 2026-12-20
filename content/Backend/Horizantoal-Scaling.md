@@ -124,4 +124,7 @@ Redis might hold shared sessions/cache, while PostgreSQL holds persistent applic
 [[Backend]]
 [[My-Journey-In-Codeless]]
 [[Architecture]]
+[[Load-Balancer]]
+[[PostgreSQL]]
+[[Redis]]
 ^q-8xgj

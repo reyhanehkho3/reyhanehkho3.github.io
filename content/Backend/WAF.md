@@ -68,4 +68,9 @@ In short, a WAF is an essential security tool for any organization that operates
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+[[CSRF]]
+[[HTTP]]
+[[Rate-Limiting]]
+[[SQL]]
+[[XSS]]
 ^q-s9uv

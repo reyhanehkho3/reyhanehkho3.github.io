@@ -110,4 +110,8 @@ Authorization must be applied *before* retrieval (or with metadata filtering). R
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+[[API]]
+[[Hallucination]]
+[[Prompt-Injection]]
+[[SQL]]
 ^q-ysda

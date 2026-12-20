@@ -127,7 +127,9 @@ So a common combination is:
 
 
 ---
-[[Backend]]
+[[JavaScript]]
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+[[API]]
+[[TypeScript]]
 ^q-29cs

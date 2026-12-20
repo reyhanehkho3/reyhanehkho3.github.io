@@ -91,5 +91,7 @@ Instead of constantly creating and destroying connections, we reuse them.
 
 
 ---
-[[Backend]]
+[[Database]]
+[[PostgreSQL]]
+[[TypeScript]]
 ^q-y9sg

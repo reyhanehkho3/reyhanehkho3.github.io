@@ -19,4 +19,6 @@ flashcards:
 ---
 [[My-Journey-In-Codeless]]
 [[Database]]
+[[PostgreSQL]]
+[[SQL]]
 ^q-n476

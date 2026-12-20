@@ -142,4 +142,8 @@ Remember it this way: SOA means organizing software around services that provide
 ---
 [[Backend]]
 [[Architecture]]
+[[API]]
+[[Deployment]]
+[[HTTP]]
+[[REST-API]]
 ^q-ey88

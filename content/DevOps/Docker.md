@@ -178,3 +178,4 @@ localhost:5432  →  postgres container :5432
 
 ---
 [[DevOps]]
+[[PostgreSQL]]

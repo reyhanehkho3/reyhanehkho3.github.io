@@ -22,4 +22,6 @@ For example, PostgreSQL can use TLS to encrypt client connections.
 
 ---
 [[Database]]
+[[PostgreSQL]]
+[[TLS]]
 ^q-crd2

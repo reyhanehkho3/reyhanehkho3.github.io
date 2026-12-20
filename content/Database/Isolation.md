@@ -19,4 +19,5 @@ flashcards:
 [[Database]]
 [[My-Journey-In-Codeless]]
 [[ACID]]
+[[Isolation-Level]]
 ^q-4z3b

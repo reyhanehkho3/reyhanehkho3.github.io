@@ -132,4 +132,9 @@ Service A ---> Event Broker
 
 ---
 [[Backend]]
+[[Architecture]]
+[[Event-Streaming]]
+[[Eventual-Consistency]]
+[[Redis]]
+[[Scalability]]
 ^q-2f4h

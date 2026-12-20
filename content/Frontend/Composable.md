@@ -146,4 +146,5 @@ So the mental model is:
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+[[Vue]]
 ^q-cxfn

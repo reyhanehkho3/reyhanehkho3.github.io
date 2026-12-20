@@ -104,4 +104,6 @@ One detail: DDL is a classification of SQL operations, not a guarantee that ever
 
 ---
 [[Database]]
+[[PostgreSQL]]
+[[SQL]]
 ^q-z5g7

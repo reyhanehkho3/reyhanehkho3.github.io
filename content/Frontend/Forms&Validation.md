@@ -159,4 +159,5 @@ Common schema-validation libraries include:
 ---
 [[Frontend]]
 [[Forms&Validation]]
+[[Zod]]
 ^q-vsab

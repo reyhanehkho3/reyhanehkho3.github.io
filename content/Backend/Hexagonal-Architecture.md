@@ -253,4 +253,9 @@ You can replace an adapter without having to redesign the core of your applicati
 
 ---
 [[Backend]]
+[[API]]
+[[Architecture]]
+[[Dependency-Injection]]
+[[HTTP]]
+[[PostgreSQL]]
 ^q-f4mc

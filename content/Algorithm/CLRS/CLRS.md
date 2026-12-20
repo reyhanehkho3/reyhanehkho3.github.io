@@ -16,3 +16,4 @@ List of the things to be read:
 - 4.5 Master Theorem
 ---
 [[Algorithm]]
+[[Dynamic-Programming]]

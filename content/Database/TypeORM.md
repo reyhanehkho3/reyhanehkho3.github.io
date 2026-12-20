@@ -105,3 +105,7 @@ It's especially common in **Node.js + TypeScript** applications and is often use
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[ORM]]
+[[PostgreSQL]]
+[[SQL]]
+[[TypeScript]]

@@ -101,4 +101,8 @@ Some common practices help prevent it:
 
 ---
 [[Backend]]
+[[Architecture]]
+[[HTTP]]
+[[Hexagonal-Architecture]]
+[[Technical-Debt]]
 ^q-9p4m

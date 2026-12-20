@@ -94,4 +94,7 @@ These systems are specifically optimized around search and indexing rather than 
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[Elasticsearch]]
+[[Relational-Database]]
+[[SQL]]
 ^q-7x7t

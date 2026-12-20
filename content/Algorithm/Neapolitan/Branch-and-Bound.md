@@ -74,4 +74,5 @@ So for Knapsack problem we had several solutions:
 
 ---
 [[Neapolitan|Neapolitan]]
+[[Backtracking]]
 ^q-yz5x

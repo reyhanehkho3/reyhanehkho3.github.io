@@ -16,6 +16,8 @@ flashcards:
 > 3. Deploying `v2.5` of a Payment Service without deploying the other microservices.
 
 ---
-[[Backend]]
+[[DevOps]]
 [[My-Journey-In-Codeless]]
+[[Docker]]
+[[Kubernetes]]
 ^q-3rs8

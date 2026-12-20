@@ -63,4 +63,6 @@ These concepts are related but not exactly the same.
 
 ---
 [[Backend]]
+[[Availability]]
+[[High-Availability]]
 ^q-mqrq

@@ -18,4 +18,6 @@ flashcards:
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+[[Architecture]]
+[[PostgreSQL]]
 ^q-zy46

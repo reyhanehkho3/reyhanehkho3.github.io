@@ -28,4 +28,6 @@ New roles are also emerging to manage this new paradigm:
 [[Software-Development]]
 [[SDLC&AIDLC]]
 [[My-Journey-In-Codeless]]
+[[Deployment]]
+[[Prompt-Injection]]
 ^q-6c4k

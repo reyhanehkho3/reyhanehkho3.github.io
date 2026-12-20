@@ -108,5 +108,6 @@ A Monorepo is the project structure, while a pnpm Workspace is one way to manage
 
 
 ---
-[[Backend]]
+[[JavaScript]]
+[[API]]
 ^q-hvvi

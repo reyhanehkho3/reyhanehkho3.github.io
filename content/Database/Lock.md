@@ -43,4 +43,5 @@ FROM pg_locks;
 
 ---
 [[Database]]
+[[PostgreSQL]]
 ^q-w89u

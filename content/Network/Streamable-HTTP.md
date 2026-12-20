@@ -116,5 +116,7 @@ So when you see **“MCP server using Streamable HTTP”**, think:
 ---
 [[My-Journey-In-Codeless]]
 [[HTTP-HTTPS-SSL]]
-[[Backend]]
+[[Network]]
+[[HTTP]]
+[[MCP]]
 ^q-sz58

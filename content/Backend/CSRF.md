@@ -57,4 +57,7 @@ Common protection mechanisms include:
 
 ---
 [[Backend]]
+[[Cookie]]
+[[HTTP]]
+[[XSS]]
 ^q-ucvs

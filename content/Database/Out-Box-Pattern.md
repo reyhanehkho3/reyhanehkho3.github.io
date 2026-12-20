@@ -64,6 +64,34 @@ So:
 
 > **Outbox = “Save my database change and the message I need to publish in the same transaction, then publish the message afterward.”**
 
+> [!example] Without Outbox vs. With Outbox (Kafka)
+> **Without Outbox:**
+>
+> ```
+> Update DB ✅
+> Publish Kafka message ❌
+> ```
+>
+> Now the database changed but nobody knows about it.
+>
+> **With Outbox:**
+>
+> ```
+> DB transaction:
+>     Update Order
+>     Insert Outbox Event
+>           ↓
+>     Commit ✅
+>           ↓
+> Outbox Publisher
+>           ↓
+> Kafka
+> ```
+>
+> **Common examples:**
+> 1. Create order + `OrderCreated` event.
+> 2. Register user + `UserRegistered` event.
+> 3. Change payment status + `PaymentCompleted` event.
 
 ---
 [[Database]]

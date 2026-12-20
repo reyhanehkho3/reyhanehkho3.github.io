@@ -348,4 +348,6 @@ That's when you'd start thinking about **multi-tenant architecture**.
 
 ---
 [[Backend]]
+[[Architecture]]
+[[PostgreSQL]]
 ^q-f8ur

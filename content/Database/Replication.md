@@ -24,4 +24,5 @@ PostgreSQL supports streaming replication.
 
 ---
 [[Database]]
+[[PostgreSQL]]
 ^q-7g99

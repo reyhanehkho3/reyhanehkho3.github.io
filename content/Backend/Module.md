@@ -96,4 +96,6 @@ And **modular architecture** simply means building the application out of these 
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+[[Architecture]]
+[[Modular-Architecture]]
 ^q-2yhg

@@ -164,4 +164,5 @@ The `@` symbol is the giveaway: **`@Something` is usually a decorator.**
 ---
 [[JavaScript]]
 [[My-Journey-In-Codeless]]
+[[TypeScript]]
 ^q-33sg

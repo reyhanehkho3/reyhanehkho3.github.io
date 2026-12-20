@@ -110,4 +110,5 @@ If you're configuring an AI agent, a good default is a low temperature for datab
 ---
 [[Agent]]
 [[AI]]
+[[API]]
 ^q-xjhh

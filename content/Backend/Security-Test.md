@@ -37,4 +37,7 @@ Checks vulnerabilities.
 [[Backend]]
 [[Test]]
 [[My-Journey-In-Codeless]]
+[[CSRF]]
+[[SQL]]
+[[XSS]]
 ^q-pg5n

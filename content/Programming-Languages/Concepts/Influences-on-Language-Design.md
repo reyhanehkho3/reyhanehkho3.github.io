@@ -42,4 +42,5 @@ Procedure-oriented programming is, in a sense, the opposite of data-​oriented 
 
 ---
 [[Concepts]]
+[[Architecture]]
 ^q-uj8r

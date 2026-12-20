@@ -58,4 +58,5 @@ Before high-risk actions, when confidence is low, when evidence conflicts, when 
 [[AI]]
 [[Agent]]
 [[RAG]]
+[[Idempotency]]
 ^q-asdx

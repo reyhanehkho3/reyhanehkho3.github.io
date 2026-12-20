@@ -27,4 +27,5 @@ Replication alone does not guarantee HA. You also need a way to detect failures 
 
 ---
 [[Database]]
+[[Architecture]]
 ^q-ux5n

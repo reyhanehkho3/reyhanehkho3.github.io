@@ -129,4 +129,11 @@ This keeps product requirements independent of technology choices.
 
 ---
 [[Product]]
+[[Architecture]]
+[[Deployment]]
+[[Grafana]]
+[[PostgreSQL]]
+[[Prometheus]]
+[[SQL]]
+[[Scalability]]
 ^q-pchn

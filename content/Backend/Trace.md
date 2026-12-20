@@ -143,4 +143,6 @@ This is commonly implemented with **OpenTelemetry** and is one of the three majo
 ---
 [[My-Journey-In-Codeless]]
 [[Backend]]
+[[Observability]]
+[[OpenTelemetry]]
 ^q-av4x

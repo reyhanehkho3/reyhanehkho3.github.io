@@ -95,6 +95,14 @@ Nginx often sits in front of an application, serving frontend files and forwardi
 
 
 ---
-[[Backend]]
+[[DevOps]]
 [[API-GW]]
+[[API]]
+[[Architecture]]
+[[Docker]]
+[[HTTP]]
+[[Load-Balancer]]
+[[PostgreSQL]]
+[[Reverse-Proxy]]
+[[Vue]]
 ^q-bacp

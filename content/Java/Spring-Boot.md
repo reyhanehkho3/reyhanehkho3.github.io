@@ -34,4 +34,6 @@ In almost all cases today, Spring Boot is the default and recommended way to sta
 
 ---
 [[Java]]
+[[Deployment]]
+[[Spring-Framework]]
 ^q-u4xi

@@ -72,4 +72,5 @@ You generally shouldn't need to run VACUUM manually all the time.
 
 ---
 [[Database]]
+[[PostgreSQL]]
 ^q-gxmk

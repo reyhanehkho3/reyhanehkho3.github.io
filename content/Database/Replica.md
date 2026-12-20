@@ -186,3 +186,6 @@ it usually means:
 
 ---
 [[Database]]
+[[Availability]]
+[[High-Availability]]
+[[PostgreSQL]]

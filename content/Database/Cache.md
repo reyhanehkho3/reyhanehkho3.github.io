@@ -70,4 +70,5 @@ Its main purpose is to **reduce response time and reduce load** on slower system
 ---
 [[My-Journey-In-Codeless]]
 [[Database]]
+[[PostgreSQL]]
 ^q-huqj

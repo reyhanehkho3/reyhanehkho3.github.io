@@ -168,5 +168,6 @@ The cursor doesn't have to be just an ID. It can contain one or multiple values 
 
 ---
 [[Keyset-pagination]]
-[[Backend]]
+[[Database]]
+[[API]]
 ^q-9h6h

@@ -141,4 +141,5 @@ If you're onboarding onto a software project, understanding CRM concepts will he
 
 ---
 [[Backend]]
+[[MCP]]
 ^q-ivue

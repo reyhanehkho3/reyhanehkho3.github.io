@@ -90,4 +90,6 @@ You can use Google Search inside Chrome, but Chrome itself is not a search engin
 
 ---
 [[Frontend]]
+[[HTTP]]
+[[TypeScript]]
 ^q-8gnj

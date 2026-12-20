@@ -23,4 +23,5 @@ A strong engineer is **T-shaped:** depth in one area and sufficient breadth in t
 ---
 [[AI]]
 [[Soft-Skills]]
+[[Architecture]]
 ^q-9uqd

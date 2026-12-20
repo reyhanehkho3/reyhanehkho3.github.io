@@ -156,4 +156,6 @@ Also, **MVC is an architectural pattern**, not a requirement for REST APIs. You 
 [[Backend]]
 [[My-Journey-In-Codeless]]
 [[Architecture]]
+[[API]]
+[[REST-API]]
 ^q-28jh

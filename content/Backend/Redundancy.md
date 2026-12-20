@@ -78,4 +78,8 @@ No. Redundancy can introduce:
 
 ---
 [[Backend]]
+[[Availability]]
+[[Fault-Tolerance]]
+[[High-Availability]]
+[[PostgreSQL]]
 ^q-ruch

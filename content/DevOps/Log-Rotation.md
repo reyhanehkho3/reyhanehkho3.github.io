@@ -103,6 +103,6 @@ If someone said **"rotate the logs so OpenSearch can read them"**, they may actu
 
 
 ---
-[[Backend]]
+[[DevOps]]
 [[My-Journey-In-Codeless]]
 ^q-dbmj

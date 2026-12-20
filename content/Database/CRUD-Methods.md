@@ -20,4 +20,5 @@ flashcards:
 
 ---
 [[Database]]
+[[SQL]]
 ^q-37uc

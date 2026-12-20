@@ -18,4 +18,6 @@ flashcards:
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[Availability]]
+[[Scalability]]
 ^q-az9u

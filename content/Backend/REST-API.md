@@ -328,4 +328,7 @@ So you shouldn't choose WebSockets simply because they're "faster." **Use them w
 [[Backend]]
 [[My-Journey-In-Codeless]]
 [[WebSocket]]
+[[Architecture]]
+[[HTTP]]
+[[Scalability]]
 ^q-rmir

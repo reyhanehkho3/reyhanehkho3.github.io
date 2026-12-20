@@ -120,4 +120,6 @@ Important distinction:
 
 ---
 [[Database]]
+[[PostgreSQL]]
+[[SQL]]
 ^q-cd6w

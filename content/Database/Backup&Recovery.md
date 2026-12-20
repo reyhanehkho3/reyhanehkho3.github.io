@@ -89,4 +89,5 @@ Instead of restoring only the last backup, you replay WAL records until the desi
 
 ---
 [[Database]]
+[[PostgreSQL]]
 ^q-83am

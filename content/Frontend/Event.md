@@ -92,4 +92,5 @@ For example, the event object can provide information about:
 
 ---
 [[Frontend]]
+[[TypeScript]]
 ^q-5k3r

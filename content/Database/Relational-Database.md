@@ -73,4 +73,6 @@ Common relational databases include **PostgreSQL, MySQL, Microsoft SQL Server, a
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[PostgreSQL]]
+[[SQL]]
 ^q-9ymm

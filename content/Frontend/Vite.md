@@ -154,4 +154,6 @@ A typical Vue project's `package.json` might contain:
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+[[Pinia]]
+[[Vue]]
 ^q-226t

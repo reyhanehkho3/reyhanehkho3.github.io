@@ -83,5 +83,6 @@ Important: TLS is not the same as authentication.
 - Authorization determines what the connected user is allowed to do.
 
 ---
-[[Backend]]
+[[Network]]
+[[PostgreSQL]]
 ^q-2izi

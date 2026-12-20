@@ -53,3 +53,4 @@ public class QuickSort {
 [[Algorithm]]
 ^q-ecnr
 # [Source](https://www.geeksforgeeks.org/dsa/quick-sort-algorithm/)
+[[Divide-and-Conquer]]

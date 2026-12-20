@@ -23,4 +23,6 @@ flashcards:
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+[[Availability]]
+[[Kubernetes]]
 ^q-qkk4

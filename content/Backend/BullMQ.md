@@ -155,4 +155,6 @@ BullMQ is basically the **traffic manager for background jobs**: it decides what
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+[[LLM]]
+[[Redis]]
 ^q-arcm

@@ -81,4 +81,6 @@ You can also hear it in security: _“If this account is compromised, what's its
 ---
 [[Software-Development]]
 [[My-Journey-In-Codeless]]
+[[Architecture]]
+[[Modular-Architecture]]
 ^q-bwn4

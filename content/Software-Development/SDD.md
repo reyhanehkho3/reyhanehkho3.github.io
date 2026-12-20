@@ -34,4 +34,6 @@ _(Note: Today, this concept has evolved into **Microservices**, which is essent
 ---
 [[Software-Development]]
 [[My-Journey-In-Codeless]]
+[[Architecture]]
+[[Scalability]]
 ^q-iva3

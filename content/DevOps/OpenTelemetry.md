@@ -127,5 +127,6 @@ Telemetry Collector
 
 
 ---
-[[Backend]]
+[[DevOps]]
+[[Observability]]
 ^q-mzee

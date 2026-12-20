@@ -47,4 +47,6 @@ A **container** is a standalone, executable package that includes everything n
 
 ---
 [[Project-Management]]
+[[Architecture]]
+[[Deployment]]
 ^q-bg9f

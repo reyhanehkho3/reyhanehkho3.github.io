@@ -145,4 +145,8 @@ JIT provisioning behavior depends on the application receiving the authenticatio
 
 ---
 [[Backend]]
+[[Keycloak]]
+[[OIDC]]
+[[SCIM]]
+[[SSO]]
 ^q-3f5y

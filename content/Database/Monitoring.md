@@ -66,4 +66,10 @@ For example, Prometheus might detect that CPU usage is 100%, but you need to inv
 
 ---
 [[Database]]
+[[Alloy]]
+[[Availability]]
+[[Grafana]]
+[[PostgreSQL]]
+[[Prometheus]]
+[[pg_stat_statements]]
 ^q-r9yh

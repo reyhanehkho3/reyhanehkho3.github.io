@@ -142,4 +142,5 @@ Different VLANs are separate Layer 2 broadcast domains. Communication between th
 In one sentence: A VLAN lets you create multiple logically separate networks using the same physical network equipment.
 
 ---
-[[Backend]]
+[[Network]]
+[[EXPLAIN]]

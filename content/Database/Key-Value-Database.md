@@ -81,4 +81,6 @@ It is especially useful when you already know the key and need to **retrieve dat
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[PostgreSQL]]
+[[Redis]]
 ^q-xw82

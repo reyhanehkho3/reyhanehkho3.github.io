@@ -108,4 +108,5 @@ Imagine a user submits a registration form.
 
 ---
 [[Frontend]]
+[[TypeScript]]
 ^q-89uc

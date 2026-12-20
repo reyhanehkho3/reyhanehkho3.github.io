@@ -23,4 +23,6 @@ The Spring Framework is a comprehensive, modular platform for building enterpris
 
 ---
 [[Java]]
+[[Dependency-Injection]]
+[[Deployment]]
 ^q-wbfr

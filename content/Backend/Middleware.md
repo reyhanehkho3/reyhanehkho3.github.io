@@ -168,3 +168,4 @@ One important NestJS distinction: **middleware isn't the only mechanism for thin
 ---
 [[My-Journey-In-Codeless]]
 [[Backend]]
+[[CHECKPOINT]]

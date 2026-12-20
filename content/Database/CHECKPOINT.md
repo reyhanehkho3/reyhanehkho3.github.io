@@ -21,4 +21,5 @@ PostgreSQL performs checkpoints automatically. Manual checkpoints are mainly use
 
 ---
 [[Database]]
+[[PostgreSQL]]
 ^q-micu

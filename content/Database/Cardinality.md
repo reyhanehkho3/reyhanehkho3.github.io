@@ -23,4 +23,5 @@ In ClickHouse, understanding cardinality is important because it affects storage
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[Clickhouse]]
 ^q-6yu5

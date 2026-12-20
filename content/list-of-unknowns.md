@@ -209,7 +209,7 @@ Learn these first:
 - [[HTTP-HTTPS-SSL|TLS]]
 
     
-- [[Backend/Pool|Connection pooling]]
+- [[Database/Pool|Connection pooling]]
     
 
 ---
@@ -303,7 +303,7 @@ DELETE /users/42
 - [[Rate-Limiting|Rate limiting]]
 
     
-- [[Backend/Keyset-pagination|Pagination]]
+- [[Database/Keyset-pagination|Pagination]]
     
 - Filtering
     
@@ -511,7 +511,7 @@ Learn:
     
 - HTTP status handling
     
-- [[Database/dto|DTO]]
+- [[Backend/dto|DTO]]
 
     
 - Serialization
@@ -644,7 +644,7 @@ Since you're using PostgreSQL:
 - [[Database/Atomic-Transaction|Transaction]]
 
     
-- [[Backend/Pool|Connection pool]]
+- [[Database/Pool|Connection pool]]
     
 - [[Python/Migration|Migration]]
 
@@ -1332,13 +1332,13 @@ Later, learn:
     
 - [[Backend/Load-Test|Load testing]]
     
-- [[Backend/Pool|Connection pooling]]
+- [[Database/Pool|Connection pooling]]
     
 - [[Database/Index|Database indexing]]
     
 - N+1 query problem
     
-- [[Backend/Keyset-pagination|Pagination]]
+- [[Database/Keyset-pagination|Pagination]]
     
 - Caching
     

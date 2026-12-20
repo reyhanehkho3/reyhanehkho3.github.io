@@ -65,4 +65,5 @@ It's mainly a **database-level concurrency technique**, not a solution for coord
 [[My-Journey-In-Codeless]]
 [[Database]]
 [[Distributed-Consistency-Patterns]]
+[[PostgreSQL]]
 ^q-k25r

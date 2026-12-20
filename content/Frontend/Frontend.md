@@ -57,3 +57,4 @@ The frontend is responsible for things like:
 - [[UI-UX]]
 - [[Vite]]
 - [[Vue]]
+- [[Playwright]]

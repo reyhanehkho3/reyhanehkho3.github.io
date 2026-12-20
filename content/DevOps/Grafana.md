@@ -134,6 +134,9 @@ For the monitoring concepts you've been asking about:
 
 
 ---
-[[Backend]]
+[[DevOps]]
 [[My-Journey-In-Codeless]]
+[[API]]
+[[OpenTelemetry]]
+[[Prometheus]]
 ^q-q57p

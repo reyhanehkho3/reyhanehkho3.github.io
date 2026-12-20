@@ -19,4 +19,5 @@ flashcards:
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[Observability]]
 ^q-7atz

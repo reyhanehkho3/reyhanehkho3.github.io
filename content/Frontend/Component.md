@@ -160,4 +160,5 @@ Don't split components just for the sake of having many files. Split them when d
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+[[Architecture]]
 ^q-zgrc

@@ -132,4 +132,5 @@ For example, a parent component can pass a user's name to a child using props, w
 
 ---
 [[Frontend]]
+[[TypeScript]]
 ^q-2dhg

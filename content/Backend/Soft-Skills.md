@@ -49,3 +49,6 @@ Application developers must collaborate with other colleagues, such as designers
 # [Source](https://www.uplers.com/blog/hiring-backend-developers-key-skills-and-qualities-to-look-for/)
 
 [[Backend]]
+
+---
+[[EXPLAIN]]

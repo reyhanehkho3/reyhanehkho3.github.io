@@ -78,4 +78,5 @@ That's why Pinia is called a **state management library**.
 [[Vue]]
 [[Pinia]]
 [[Frontend]]
+[[State-Management]]
 ^q-dizy

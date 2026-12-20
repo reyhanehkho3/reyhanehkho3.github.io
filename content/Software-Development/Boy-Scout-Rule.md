@@ -84,4 +84,5 @@ This helps prevent **technical debt from continuously accumulating**.
 ---
 [[Software-Development]]
 [[My-Journey-In-Codeless]]
+[[Technical-Debt]]
 ^q-7nzx

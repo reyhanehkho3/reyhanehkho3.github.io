@@ -148,4 +148,12 @@ Express application
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[API]]
+[[Hibernate]]
+[[PostgreSQL]]
+[[Prisma]]
+[[Relational-Database]]
+[[SQL]]
+[[TypeORM]]
+[[TypeScript]]
 ^q-nkbk

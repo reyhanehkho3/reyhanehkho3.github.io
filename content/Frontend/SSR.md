@@ -79,4 +79,6 @@ Instead of the browser generating the entire page using JavaScript, the server p
 
 ---
 [[Frontend]]
+[[HTTP]]
+[[Vue]]
 ^q-b3up

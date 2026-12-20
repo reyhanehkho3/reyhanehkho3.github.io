@@ -249,4 +249,11 @@ You should be able to change the database or framework without having to rewrite
 
 ---
 [[Backend]]
+[[API]]
+[[Architecture]]
+[[Dependency-Injection]]
+[[HTTP]]
+[[Hexagonal-Architecture]]
+[[PostgreSQL]]
+[[Spring-Boot]]
 ^q-xe9q

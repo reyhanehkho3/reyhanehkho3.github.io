@@ -121,4 +121,8 @@ In modern microservices, this looks like:
 [[My-Journey-In-Codeless]]
 [[Database]]
 [[Software-Development]]
+[[ACID]]
+[[PostgreSQL]]
+[[Redis]]
+[[SQL]]
 ^q-dumf

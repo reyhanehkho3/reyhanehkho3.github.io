@@ -37,4 +37,6 @@ Statistics are cumulative until reset, so the **measurement interval matters** w
 
 ---
 [[Database]]
+[[PostgreSQL]]
+[[SQL]]
 ^q-293e

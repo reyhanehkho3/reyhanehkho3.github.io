@@ -139,4 +139,6 @@ CAP's **Consistency** is not the same thing as the **C in ACID**. In the formal 
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+[[ACID]]
+[[Availability]]
 ^q-h3ir

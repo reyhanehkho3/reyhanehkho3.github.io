@@ -97,4 +97,6 @@ This tells Django, *"Don't run the SQL, just mark this migration as already appl
 ---
 [[Python]]
 [[Django]]
+[[PostgreSQL]]
+[[SQL]]
 ^q-j8sw

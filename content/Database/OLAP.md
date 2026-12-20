@@ -20,4 +20,5 @@ flashcards:
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[OLTP]]
 ^q-p5av

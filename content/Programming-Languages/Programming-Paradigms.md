@@ -432,4 +432,5 @@ float score = 18.5;
 ---
 [[Evaluation-Criteria]]
 [[Programming-Languages]]
+[[Architecture]]
 ^q-amwd

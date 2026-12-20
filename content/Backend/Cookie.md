@@ -132,4 +132,9 @@ One important distinction: These attributes improve cookie security, but they do
 
 ---
 [[Backend]]
+[[CSRF]]
+[[HTTP]]
+[[PostgreSQL]]
+[[Redis]]
+[[XSS]]
 ^q-mz96

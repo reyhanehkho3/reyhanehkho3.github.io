@@ -66,4 +66,5 @@ And importantly, **denormalization doesn't mean bad database design**. You norma
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[Normalization]]
 ^q-9wyk

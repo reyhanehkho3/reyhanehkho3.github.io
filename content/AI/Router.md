@@ -20,4 +20,5 @@ flashcards:
 [[AI]]
 [[Agent]]
 [[My-Journey-In-Codeless]]
+[[Reasoning-Model]]
 ^q-ka4t

@@ -127,5 +127,7 @@ However, it can test both frontend behavior and the backend functionality that a
 Playwright can also make API requests directly, so the two tools have some overlapping capabilities.
 
 ---
-[[Backend]]
+[[Frontend]]
+[[API]]
+[[HTTP]]
 ^q-2j29

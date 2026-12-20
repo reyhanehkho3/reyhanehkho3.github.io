@@ -117,4 +117,7 @@ These concepts are related but not identical.
 
 ---
 [[Backend]]
+[[Architecture]]
+[[OIDC]]
+[[SSO]]
 ^q-nemb

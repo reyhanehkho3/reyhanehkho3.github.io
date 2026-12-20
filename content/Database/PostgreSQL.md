@@ -23,4 +23,6 @@ PostgreSQL is built for extensibility and advanced features, while MySQL is buil
 
 ---
 [[Database]]
+[[Relational-Database]]
+[[SQL]]
 ^q-t9j9

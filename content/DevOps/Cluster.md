@@ -16,6 +16,9 @@ Clusters are commonly used to improve scalability, availability, or both.
 > 3. A database cluster uses multiple database servers to handle failures and traffic.
 
 ---
-[[Backend]]
+[[DevOps]]
 [[My-Journey-In-Codeless]]
+[[Availability]]
+[[Kubernetes]]
+[[Scalability]]
 ^q-ndm2

@@ -57,3 +57,6 @@ public class MergeSort {
 [[Algorithm]]
 ^q-fz7x
 # [Source](https://www.geeksforgeeks.org/dsa/merge-sort/)
+
+---
+[[Divide-and-Conquer]]

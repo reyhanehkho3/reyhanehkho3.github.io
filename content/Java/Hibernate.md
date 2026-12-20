@@ -15,4 +15,6 @@ Hibernate ORM (or simply Hibernate) is **an object–relational mapping tool fo
 ---
 [[Java]]
 [[Database]]
+[[ORM]]
+[[Relational-Database]]
 ^q-fpwf

@@ -119,4 +119,6 @@ One important thing to remember: AMD64 doesn't mean you must have an AMD process
 
 ---
 [[Backend]]
+[[Architecture]]
+[[Docker]]
 ^q-3atb

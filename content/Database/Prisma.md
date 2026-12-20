@@ -128,4 +128,6 @@ it means **PostgreSQL is the database, and Prisma is the tool your Node.js backe
 [[Database]]
 [[ORM]]
 [[My-Journey-In-Codeless]]
+[[PostgreSQL]]
+[[TypeScript]]
 ^q-fzwd

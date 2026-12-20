@@ -20,4 +20,6 @@ A bean isÂ **an object that is instantiated, assembled, and managed by a SpringÂ
 
 ---
 [[Java]]
+[[Spring-Boot]]
+[[Spring-Framework]]
 ^q-pab4

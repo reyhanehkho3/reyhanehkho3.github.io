@@ -48,3 +48,5 @@ List of the things to be read:
 
 ---
 [[Algorithm]]
+[[Backtracking]]
+[[Dynamic-Programming]]

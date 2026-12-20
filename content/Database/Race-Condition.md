@@ -86,6 +86,10 @@ You need to make the critical operation **atomic or properly synchronized**. Com
 
 > 🏎️ **Race condition = two things are racing to change the same thing, and whoever gets there first affects the result.**
 
+> [!example] More real-world examples
+> 1. Two customers buy the **last product** simultaneously.
+> 2. Two users receive the **last available discount code**.
+> 3. Two bank withdrawals happen simultaneously and both read the same account balance.
 
 ---
 [[Database]]

@@ -97,4 +97,5 @@ In short: A namespace is a naming and organizational boundary that helps disting
 
 ---
 [[Database]]
+[[PostgreSQL]]
 ^q-bj6v

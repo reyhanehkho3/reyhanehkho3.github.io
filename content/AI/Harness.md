@@ -20,4 +20,5 @@ flashcards:
 [[Agent]]
 [[AI]]
 [[My-Journey-In-Codeless]]
+[[LLM]]
 ^q-i2qy

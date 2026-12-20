@@ -118,7 +118,10 @@ So if you're learning MCP, you may encounter **SSE as an older MCP HTTP transpor
 
 
 ---
-[[Backend]]
+[[Network]]
 [[HTTP-HTTPS-SSL]]
 [[My-Journey-In-Codeless]]
+[[HTTP]]
+[[MCP]]
+[[WebSocket]]
 ^q-5b5s

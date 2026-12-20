@@ -47,4 +47,6 @@ A key insight from the text: **an orchestrator doesn't have to be an AI**. In pr
 [[AI]]
 [[Agent]]
 [[Orchestrator]]
+[[LLM]]
+[[Observability]]
 ^q-s64w

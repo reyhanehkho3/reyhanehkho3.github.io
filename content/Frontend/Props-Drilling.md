@@ -132,4 +132,5 @@ flashcards:
 ---
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+[[Vue]]
 ^q-cgyf

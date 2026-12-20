@@ -52,4 +52,10 @@ It's important to note that while ACID  is a cornerstone of traditional relation
 
 [[Database]]
 [[My-Journey-In-Codeless]]
+
+---
+[[Eventual-Consistency]]
+[[PostgreSQL]]
+[[Relational-Database]]
+[[Scalability]]
 ^q-uu4q
