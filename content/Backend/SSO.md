@@ -5,32 +5,36 @@ date created: 2026-11-28
 tags:
   - Sah
   - backend
+flashcards:
+  q-f8ed: { nid: 1797764578316, hash: eg5w7ra8, sync: u7zju3jm }
+  q-32yh: { nid: 1797764578378, hash: gy3i2qqr, sync: yqkehiwu }
+  q-7b2n: { nid: 1797764578428, hash: j2phwwc8, sync: f6v4jbkv }
+  q-cp5a: { nid: 1797764578477, hash: zd6d97up, sync: 3mxkku72 }
 ---
-# What is SSO (Single Sign-On)?
+## SSO (Single Sign-On) #card
 
 **SSO (Single Sign-On)** is an authentication method that allows you to log in to multiple applications using **one account and one login session**.
 
 Instead of entering your username and password separately for every application, you authenticate once and access multiple applications.
 
-## 1. Example
+> [!example] Example
+> Imagine your company has three applications:
+>
+> - Email
+> - Project Management System
+> - Internal Dashboard
+>
+> Without SSO:
+>
+> - You need separate login credentials for each application.
+> - You have to log in to each application individually.
+>
+> With SSO:
+>
+> - You log in once using your company account.
+> - You can access all three applications without logging in again.
 
-Imagine your company has three applications:
-
-- Email
-- Project Management System
-- Internal Dashboard
-
-Without SSO:
-
-- You need separate login credentials for each application.
-- You have to log in to each application individually.
-
-With SSO:
-
-- You log in once using your company account.
-- You can access all three applications without logging in again.
-
-## 2. How does SSO work?
+**How does SSO work?**
 
 SSO usually involves three main components:
 
@@ -38,7 +42,7 @@ SSO usually involves three main components:
 - **Identity Provider (IdP):** The system responsible for authenticating the user.
 - **Application (Service Provider):** The application the user wants to access.
 
-### Authentication flow
+**Authentication flow:**
 
 1. You open Application A.
 2. Application A redirects you to the Identity Provider (IdP).
@@ -47,8 +51,9 @@ SSO usually involves three main components:
 5. The IdP sends an authentication response (usually a token or assertion) to Application A.
 6. You open Application B.
 7. Application B trusts the same IdP, so you don't need to log in again.
+^q-f8ed
 
-## 3. Important terms
+## Important SSO Terms #card
 
 |Term|Meaning|
 |---|---|
@@ -58,8 +63,9 @@ SSO usually involves three main components:
 |Authentication|Verifying who you are|
 |Authorization|Determining what you are allowed to do|
 |Token|Digital information used to communicate authentication or authorization information|
+^q-32yh
 
-## 4. Technologies used for SSO
+## Technologies Used for SSO #card
 
 SSO is a concept, not a specific protocol. Different protocols can implement it.
 
@@ -75,20 +81,20 @@ For example:
 - Enterprise applications commonly use SAML.
 - Keycloak can act as an Identity Provider and support both SAML and OIDC.
 
-## 5. Real-world example
+> [!example] Real-world example
+> Suppose your company uses Microsoft Entra ID.
+>
+> You log in once using your company account and can access:
+>
+> - Microsoft Teams
+> - Outlook
+> - SharePoint
+> - Other company applications
+>
+> You don't need to enter your password every time because these applications trust the same Identity Provider.
+^q-7b2n
 
-Suppose your company uses Microsoft Entra ID.
-
-You log in once using your company account and can access:
-
-- Microsoft Teams
-- Outlook
-- SharePoint
-- Other company applications
-
-You don't need to enter your password every time because these applications trust the same Identity Provider.
-
-## 6. SSO vs. OAuth vs. OIDC
+## SSO vs. OAuth vs. OIDC #card
 
 These concepts are related but different:
 
@@ -102,3 +108,4 @@ These concepts are related but different:
 
 ---
 [[Backend]]
+^q-cp5a

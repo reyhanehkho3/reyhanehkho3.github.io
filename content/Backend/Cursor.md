@@ -5,12 +5,19 @@ date created: 2026-12-16
 tags:
   - backend
   - Sah
+flashcards:
+  q-sfca: { nid: 1797764597068, hash: swvcxvv4, sync: svxe88hh }
+  q-hqn4: { nid: 1797764597128, hash: y44z5sg9, sync: t57vmk4i }
+  q-icnm: { nid: 1797764597179, hash: 7pd5xwrq, sync: uxr3anmt }
+  q-9h6h: { nid: 1797764597266, hash: zbjzt27x, sync: 8v73gpjj }
 ---
+## Cursor (Keyset Pagination) #card
+
 In **Keyset Pagination**, a **cursor** is a value (or set of values) that identifies the position of the last record you've received. It tells the database where to continue fetching records from the next time you request a page.
 
 Let's break it down.
 
-## **1. Why do we need a cursor?**
+**1. Why do we need a cursor?**
 
 Imagine we have a `users` table:
 
@@ -45,7 +52,7 @@ Now, how does the database know where to continue?
 
 We use the last record's `id` (`3`) as the **cursor**.
 
-## **2. How does the cursor work?**
+**2. How does the cursor work?**
 
 The next request includes the cursor:
 
@@ -71,8 +78,9 @@ It tells the database:
 > Give me the next records after the record whose ID is 3.
 
 The next cursor will be `6`, because Frank is the last record returned.
+^q-sfca
 
-## **3. What does the cursor look like in an API?**
+## Cursor in an API Response #card
 
 A typical API response might look like this:
 
@@ -95,8 +103,9 @@ GET /users?limit=3&cursor=3
 ```
 
 The backend uses that cursor to construct the next database query.
+^q-hqn4
 
-## **4. What if we sort by multiple columns?**
+## Multi-Column Cursor Sorting #card
 
 Sometimes, one column isn't enough to identify a unique position.
 
@@ -127,8 +136,9 @@ LIMIT 3;
 ```
 
 We use both values to make sure pagination continues from exactly the right position.
+^q-icnm
 
-## **5. Cursor vs Offset**
+## Cursor vs. Offset #card
 
 |Offset Pagination|Keyset Pagination|
 |---|---|
@@ -137,7 +147,7 @@ We use both values to make sure pagination continues from exactly the right posi
 |Can become slower for large offsets|Generally more efficient for large datasets|
 |Can be affected by inserted/deleted records between pages|More stable when records are inserted or deleted|
 
-## **Key takeaway**
+**Key takeaway:**
 
 **A cursor is a bookmark that remembers where you stopped in a dataset.**
 
@@ -160,3 +170,4 @@ The cursor doesn't have to be just an ID. It can contain one or multiple values 
 ---
 [[Keyset-pagination]]
 [[Backend]]
+^q-9h6h

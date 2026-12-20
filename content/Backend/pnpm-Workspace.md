@@ -5,14 +5,20 @@ date created: 2026-11-29
 tags:
   - Sah
   - backend
+flashcards:
+  q-7scs: { nid: 1797764572172, hash: dnpvcinm, sync: 9diz2ras }
+  q-p7ib: { nid: 1797764572224, hash: x9dzyh2d, sync: jk3ckukr }
+  q-hvvi: { nid: 1797764572273, hash: tt8427jd, sync: 276fti8b }
 ---
+## pnpm Workspace #card
+
 A **pnpm Workspace** allows you to manage multiple related projects or packages inside a single repository.
 
 Instead of having a separate repository for each project, you can keep several projects together and manage their dependencies using `pnpm`.
 
 This approach is commonly used in **Monorepos**.
 
-## **1. Why do we need it?**
+**Why we need it:**
 
 Imagine you are developing an application with three separate parts:
 
@@ -34,37 +40,37 @@ Without a workspace, each project manages its dependencies independently.
 
 With a pnpm Workspace, you can manage all three projects together.
 
-## **2. How does it work?**
+**How it works:**
 
 pnpm uses a file called `pnpm-workspace.yaml` to identify which directories belong to the workspace.
 
-Example:
+> [!example] Example
+> ```
+> packages:
+>   - "frontend"
+>   - "backend"
+>   - "shared"
+> ```
+>
+> Your project structure would look like this:
+>
+> ```
+> my-project/
+> ├── pnpm-workspace.yaml
+> ├── package.json
+> ├── pnpm-lock.yaml
+> ├── frontend/
+> │   └── package.json
+> ├── backend/
+> │   └── package.json
+> └── shared/
+>     └── package.json
+> ```
+>
+> Each package can have its own `package.json` and dependencies.
+^q-7scs
 
-```
-packages:
-  - "frontend"
-  - "backend"
-  - "shared"
-```
-
-Your project structure would look like this:
-
-```
-my-project/
-├── pnpm-workspace.yaml
-├── package.json
-├── pnpm-lock.yaml
-├── frontend/
-│   └── package.json
-├── backend/
-│   └── package.json
-└── shared/
-    └── package.json
-```
-
-Each package can have its own `package.json` and dependencies.
-
-## **3. What are its advantages?**
+## Advantages of pnpm Workspace #card
 
 - **Shared dependencies:** Manage dependencies across multiple packages.
     
@@ -75,9 +81,10 @@ Each package can have its own `package.json` and dependencies.
 - **One lockfile:** Dependencies are tracked in a single `pnpm-lock.yaml`.
     
 - **Easier maintenance:** Manage related projects in one repository.
+^q-p7ib
     
 
-## **4. Useful commands**
+## Useful pnpm Workspace Commands
 
 |Command|Purpose|
 |---|---|
@@ -86,7 +93,7 @@ Each package can have its own `package.json` and dependencies.
 |`pnpm --filter backend test`|Run tests in the backend package|
 |`pnpm add lodash --filter frontend`|Add lodash to the frontend package|
 
-## **5. Relationship between pnpm Workspace and Monorepo**
+## pnpm Workspace vs. Monorepo #card
 
 These two concepts are related but not identical:
 
@@ -103,3 +110,4 @@ A Monorepo is the project structure, while a pnpm Workspace is one way to manage
 
 ---
 [[Backend]]
+^q-hvvi

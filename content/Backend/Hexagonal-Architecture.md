@@ -5,8 +5,14 @@ date created: 2026-11-29
 tags:
   - Sah
   - backend
+flashcards:
+  q-wk5x: { nid: 1797764592086, hash: 6bdf3taq, sync: 2anqbzfw }
+  q-x8ck: { nid: 1797764592149, hash: r29pse49, sync: d2zqfmqk }
+  q-kpzc: { nid: 1797764592199, hash: 64vdq6nz, sync: v5ykuebi }
+  q-ybw9: { nid: 1797764592250, hash: t9tctnsr, sync: 3ruswden }
+  q-f4mc: { nid: 1797764592309, hash: nqniuxrg, sync: esgw3vep }
 ---
-# **What is Hexagonal Architecture (Ports & Adapters)?**
+## Hexagonal Architecture (Ports & Adapters) #card
 
 **Hexagonal Architecture**, also known as **Ports & Adapters**, is a software architecture pattern that separates the core business logic of an application from external technologies and services.
 
@@ -15,8 +21,9 @@ The main idea is:
 > Your business logic should not depend directly on databases, APIs, frameworks, or other external systems.
 
 Instead, external systems communicate with the application through clearly defined interfaces.
+^q-wk5x
 
-## **1. Why do we need it?**
+## Why Do We Need Hexagonal Architecture? #card
 
 Imagine you are building an application that manages users.
 
@@ -58,12 +65,13 @@ For example:
     
 
 Hexagonal Architecture helps prevent these problems.
+^q-x8ck
 
-## **2. How does it work?**
+## How Hexagonal Architecture Works #card
 
 It divides the application into three main concepts:
 
-### **A. Core (Business Logic)**
+**A. Core (Business Logic)**
 
 The center of the application.
 
@@ -80,7 +88,7 @@ It contains:
 
 The core should not depend on external technologies.
 
-### **B. Ports**
+**B. Ports**
 
 Ports are interfaces that define how the application communicates with the outside world.
 
@@ -105,7 +113,7 @@ Outbound Port:
 
 `UserRepository` defines an operation that the application needs to store or retrieve users.
 
-### **C. Adapters**
+**C. Adapters**
 
 Adapters are implementations that connect external technologies to the ports.
 
@@ -118,7 +126,7 @@ Examples:
 - External API Client: Communicates with an external service.
     
 
-## **3. Architecture diagram**
+**Architecture diagram:**
 
 ```
           External World
@@ -152,8 +160,9 @@ Examples:
 ```
 
 The important point is that the core communicates through ports, not directly with external technologies.
+^q-kpzc
 
-## **4. Practical example**
+## Practical Example
 
 Imagine a `UserService` that needs to save users.
 
@@ -205,7 +214,7 @@ If we decide to use MongoDB instead, we can create a `MongoUserRepository` witho
 
 This is also where **Dependency Injection** becomes useful.
 
-## **5. Advantages**
+## Advantages of Hexagonal Architecture #card
 
 - **Loose coupling:** Business logic is independent of external technologies.
     
@@ -214,9 +223,10 @@ This is also where **Dependency Injection** becomes useful.
 - **Flexibility:** You can replace databases, frameworks, and external services more easily.
     
 - **Maintainability:** Changes in external systems have less impact on the application core.
+^q-ybw9
     
 
-## **6. Relationship with Dependency Injection**
+## Relationship with Dependency Injection #card
 
 These concepts are related but different:
 
@@ -244,3 +254,4 @@ You can replace an adapter without having to redesign the core of your applicati
 
 ---
 [[Backend]]
+^q-f4mc

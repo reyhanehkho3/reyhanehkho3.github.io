@@ -4,7 +4,16 @@ publish: true
 date created: 2026-10-07
 tags:
   - backend
+flashcards:
+  q-4hf4: { nid: 1797764586344, hash: hk9fzand, sync: ub97qg4n }
+  q-573y: { nid: 1797764586401, hash: 3vpsgesi, sync: 3jwehcgx }
+  q-2jvm: { nid: 1797764586490, hash: yra3vj5f, sync: 6i53xtz4 }
+  q-pcez: { nid: 1797764586581, hash: px9uux9e, sync: gm7qaz29 }
+  q-zwp2: { nid: 1797764586701, hash: zfpsibnw, sync: qdz6dum5 }
+  q-f8ur: { nid: 1797764586792, hash: ccw5gzwu, sync: gg3k4gxn }
 ---
+## Multi-Tenant Architecture #card
+
 A **multi-tenant architecture** is an architecture where **one application serves multiple separate customers (tenants)** while keeping their data and access isolated.
 
 The easiest example is something like **Slack**.
@@ -32,8 +41,9 @@ All three companies use the **same application**, but:
 Each company is a **tenant**.
 
 ---
+^q-4hf4
 
-## The simplest database example
+## The Simplest Database Example
 
 Suppose you have:
 
@@ -84,7 +94,7 @@ Sara
 
 ---
 
-# Why is it called "multi-tenant"?
+## Why Is It Called "Multi-Tenant"? #card
 
 Think of an apartment building:
 
@@ -112,12 +122,13 @@ but have separate spaces:
 That's the basic idea.
 
 ---
+^q-573y
 
-# There are several ways to implement it
+## Ways to Implement Multi-Tenancy #card
 
 This is where things get interesting.
 
-### 1. Shared database + shared tables
+**1. Shared database + shared tables**
 
 Probably the simplest:
 
@@ -161,7 +172,7 @@ could accidentally expose data from every tenant.
 
 ---
 
-### 2. Shared database + separate schemas
+**2. Shared database + separate schemas**
 
 You could have:
 
@@ -187,7 +198,7 @@ This gives stronger separation, but managing lots of tenants becomes more compli
 
 ---
 
-### 3. Separate database per tenant
+**3. Separate database per tenant**
 
 You could even do:
 
@@ -202,8 +213,9 @@ Now Company A's data is physically separate from Company B's.
 This provides stronger isolation, but is much more expensive and operationally complicated.
 
 ---
+^q-2jvm
 
-# So what's the trade-off?
+## Multi-Tenancy Architecture Trade-offs #card
 
 |Architecture|Isolation|Complexity|Cost|
 |---|---|---|---|
@@ -218,8 +230,9 @@ For example, a SaaS startup with **10,000 small customers** probably doesn't wan
 But a company handling highly sensitive enterprise data might prefer stronger isolation.
 
 ---
+^q-pcez
 
-## One REALLY important part: authentication
+## Tenant Isolation and Authentication #card
 
 Imagine this request:
 
@@ -278,8 +291,9 @@ WHERE id = 123
 ```
 
 ---
+^q-zwp2
 
-## And multi-tenant ≠ multi-user
+## Multi-Tenant vs. Multi-User #card
 
 These are easy to confuse.
 
@@ -336,3 +350,4 @@ That's when you'd start thinking about **multi-tenant architecture**.
 
 ---
 [[Backend]]
+^q-f8ur

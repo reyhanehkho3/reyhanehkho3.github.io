@@ -5,13 +5,18 @@ date created: 2026-09-11
 tags:
   - backend
 
-
+flashcards:
+  q-x5aw: { nid: 1797764576366, hash: diayfpnz, sync: 24xqtusa }
+  q-s82x: { nid: 1797764576511, hash: xg6ygr2z, sync: bmc3fpyy }
+  q-sz58: { nid: 1797764576576, hash: i4za7md9, sync: am5natac }
 ---
+## Streamable HTTP #card
+
 **Streamable HTTP** is a way for a client and server to communicate over **HTTP while allowing the server to send data progressively as it becomes available**.
 
 You’ll especially see this term in the **MCP (Model Context Protocol)** world.
 
-### First: normal HTTP
+**First: normal HTTP**
 
 With a traditional request:
 
@@ -22,7 +27,7 @@ Client <─ response ── Server
 
 The server processes the request and returns a response.
 
-### Streaming HTTP
+**Streaming HTTP**
 
 With streaming:
 
@@ -48,8 +53,9 @@ For example, an AI server might produce:
 instead of waiting until the entire response is finished.
 
 ---
+^q-x5aw
 
-## What does "Streamable HTTP" mean in MCP?
+## Streamable HTTP in MCP #card
 
 MCP originally had different transport approaches, including **stdio** and older HTTP-based approaches.
 
@@ -80,8 +86,9 @@ Claude / OpenCode
 ```
 
 This is particularly useful when the MCP server is **remote**, rather than running as a local process.
+^q-s82x
 
-### Streamable HTTP vs stdio
+## Streamable HTTP vs. stdio #card
 
 | |stdio|Streamable HTTP|
 |---|---|---|
@@ -92,7 +99,7 @@ This is particularly useful when the MCP server is **remote**, rather than runni
 |Streaming|Through stdio|Through HTTP|
 |Example|Agent launches server process|Agent connects to server URL|
 
-### Simple mental model
+**Simple mental model:**
 
 Think of:
 
@@ -113,3 +120,4 @@ So when you see **“MCP server using Streamable HTTP”**, think:
 [[My-Journey-In-Codeless]]
 [[HTTP-HTTPS-SSL]]
 [[Backend]]
+^q-sz58

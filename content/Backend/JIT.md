@@ -5,14 +5,36 @@ date created: 2026-11-28
 tags:
   - backend
   - Sah
+flashcards:
+  q-i4mk: { nid: 1797764591036, hash: khm4g6z2, sync: 7xkj6h95 }
+  q-99sw: { nid: 1797764591112, hash: ne3xbixc, sync: zcuniak4 }
+  q-xg47: { nid: 1797764591176, hash: fwgg7ek4, sync: vm7anrvj }
+  q-cqgw: { nid: 1797764591226, hash: tr4e67gy, sync: pk8z9e9r }
+  q-3f5y: { nid: 1797764591280, hash: 6aghmt3p, sync: 8b8cgsnw }
 ---
-# **What is Just-in-Time (JIT) Provisioning?**
+## Just-in-Time (JIT) Provisioning #card
 
 **Just-in-Time (JIT) Provisioning** is a user account creation method in which an application automatically creates a user's account **the first time they successfully log in**.
 
 Instead of creating user accounts in advance, the application creates them when they are needed.
 
-## **1. Why do we need JIT Provisioning?**
+**How it works:**
+
+```mermaid
+flowchart TD
+    A[User Opens Application] --> B[Redirect to Identity Provider]
+    B --> C[User Authenticated]
+    C --> D[Send Token with User Information]
+    D --> E[Application Checks User Account]
+    E --> F{Does Account Exist?}
+    F -->|Yes| G[Log User In]
+    F -->|No| H[Create User Account]
+    H --> G
+    G --> I[Grant Access Based on Permissions]
+```
+^q-i4mk
+
+## Why Do We Need JIT Provisioning? #card
 
 Imagine a company uses:
 
@@ -45,24 +67,10 @@ With JIT Provisioning:
 6. If the account doesn't exist, Jira automatically creates one.
     
 7. The employee gets access to Jira.
+^q-99sw
     
 
-## **2. How does JIT Provisioning work?**
-
-```mermaid
-flowchart TD
-    A[User Opens Application] --> B[Redirect to Identity Provider]
-    B --> C[User Authenticated]
-    C --> D[Send Token with User Information]
-    D --> E[Application Checks User Account]
-    E --> F{Does Account Exist?}
-    F -->|Yes| G[Log User In]
-    F -->|No| H[Create User Account]
-    H --> G
-    G --> I[Grant Access Based on Permissions]
-```
-
-## **3. What information can be created?**
+## What Information Can Be Created by JIT Provisioning? #card
 
 When the application receives the user's identity information, it can use it to create an account.
 
@@ -78,8 +86,9 @@ For example:
 |Groups|Developers|
 
 The application can also assign default roles or permissions, depending on its configuration.
+^q-xg47
 
-## **4. JIT Provisioning vs. SCIM**
+## JIT Provisioning vs. SCIM #card
 
 Both are used for user provisioning, but they work differently.
 
@@ -90,33 +99,25 @@ Both are used for user provisioning, but they work differently.
 |Usually creates accounts on demand.|Can create accounts before the user logs in.|
 |Usually happens during SSO authentication.|Works independently of the login process.|
 
-### **Example**
+> [!example] Example
+> Imagine a new employee joins your company.
+>
+> **With SCIM:**
+>
+> 1. The employee is created in Keycloak.
+> 2. Keycloak sends a SCIM request to Jira.
+> 3. Jira creates the employee's account.
+> 4. The employee can log in later.
+>
+> **With JIT Provisioning:**
+>
+> 1. The employee is created in Keycloak.
+> 2. No account is created in Jira yet.
+> 3. The employee tries to log in to Jira using SSO.
+> 4. Jira automatically creates the account during the login process.
+^q-cqgw
 
-Imagine a new employee joins your company.
-
-**With SCIM:**
-
-1. The employee is created in Keycloak.
-    
-2. Keycloak sends a SCIM request to Jira.
-    
-3. Jira creates the employee's account.
-    
-4. The employee can log in later.
-    
-
-**With JIT Provisioning:**
-
-1. The employee is created in Keycloak.
-    
-2. No account is created in Jira yet.
-    
-3. The employee tries to log in to Jira using SSO.
-    
-4. Jira automatically creates the account during the login process.
-    
-
-## **5. JIT Provisioning and Keycloak**
+## JIT Provisioning and Keycloak
 
 Keycloak can participate in JIT Provisioning workflows.
 
@@ -131,7 +132,7 @@ For example:
 
 JIT provisioning behavior depends on the application receiving the authentication response.
 
-## **6. Quick comparison**
+## Quick Comparison of Identity Concepts #card
 
 |Concept|Main responsibility|
 |---|---|
@@ -145,3 +146,4 @@ JIT provisioning behavior depends on the application receiving the authenticatio
 
 ---
 [[Backend]]
+^q-3f5y

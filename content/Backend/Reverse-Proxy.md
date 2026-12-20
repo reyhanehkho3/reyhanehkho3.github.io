@@ -5,8 +5,13 @@ date created: 2026-08-23
 tags:
   - backend
 
-
+flashcards:
+  q-vsyk: { nid: 1797764580102, hash: 58xnb2kc, sync: 5wtbzbex }
+  q-ypxr: { nid: 1797764580162, hash: 2d9d88bw, sync: x98syvd9 }
+  q-5dkq: { nid: 1797764580230, hash: u75ekepd, sync: pwx8mcr4 }
 ---
+## Reverse Proxy #card
+
 To understand a **reverse proxy**, it helps to first understand a **forward proxy** (the kind you probably use every day).
 
 Here is the simplest breakdown:
@@ -15,17 +20,13 @@ Here is the simplest breakdown:
 - **Forward Proxy (You):** You are at a restaurant. You tell the waiter, "Bring me the steak from the kitchen." The waiter goes to the kitchen, gets the steak, and brings it to you. **You** are hiding your identity from the kitchen (the kitchen doesn't know *you* are eating it, just that the waiter took it). 
 - **Reverse Proxy (The Restaurant):** You call the restaurant's main phone number. A receptionist answers. You say, "I need to speak to Accounting." The receptionist transfers you to Accounting. You never actually call Accounting directly; you call the main number, and the receptionist routes you. **The restaurant** is hiding its internal structure from you (you don't know Accounting's direct line).
 
----
-
-### The Technical Definition
+**The Technical Definition:**
 
 A **reverse proxy** is a server that sits **in front** of one or more web servers (backend servers) and intercepts all client requests. 
 
 Instead of a client (like your web browser) connecting directly to a website's server, the client connects to the reverse proxy. The reverse proxy then decides which backend server should handle the request, fetches the response, and delivers it back to the client as if it came directly from the proxy itself.
 
----
-
-### How it works step-by-step:
+**How it works step-by-step:**
 
 1. You type `www.example.com` into your browser.
 2. Your DNS resolves to the **Reverse Proxy's** IP address (not the actual web server).
@@ -36,8 +37,9 @@ Instead of a client (like your web browser) connecting directly to a website's s
 7. The proxy sends the response back to your browser. **You never know Server A or B even exist.**
 
 ---
+^q-vsyk
 
-### Why do companies use Reverse Proxies? (The Benefits)
+## Why Companies Use Reverse Proxies (The Benefits) #card
 
 Reverse proxies are absolutely critical to the modern internet. Here is why:
 
@@ -56,17 +58,15 @@ The proxy can compress large files (like images or HTML) into smaller sizes befo
 **5. A/B Testing and Canary Releases**
 The proxy can be programmed to send 5% of users to a new beta version of your website (Server B) and 95% of users to the stable version (Server A). If the beta crashes, only 5% of users are affected.
 
----
-
-### Real-World Examples
-
-- **NGINX** and **HAProxy** are the most popular open-source reverse proxy software.
-- **Cloudflare** is a massive reverse proxy network. When you use Cloudflare, your website's DNS points to Cloudflare, which proxies your traffic, caches it, and protects you from DDoS attacks before sending the "clean" traffic to your actual web host.
-- **Amazon's ELB (Elastic Load Balancer)** is a cloud-based reverse proxy.
+> [!example] Real-World Examples
+> - **NGINX** and **HAProxy** are the most popular open-source reverse proxy software.
+> - **Cloudflare** is a massive reverse proxy network. When you use Cloudflare, your website's DNS points to Cloudflare, which proxies your traffic, caches it, and protects you from DDoS attacks before sending the "clean" traffic to your actual web host.
+> - **Amazon's ELB (Elastic Load Balancer)** is a cloud-based reverse proxy.
 
 ---
+^q-ypxr
 
-### Reverse Proxy vs. Forward Proxy (Quick Recap)
+## Reverse Proxy vs. Forward Proxy #card
 
 | Feature | Forward Proxy | Reverse Proxy |
 | :--- | :--- | :--- |
@@ -74,9 +74,7 @@ The proxy can be programmed to send 5% of users to a new beta version of your we
 | **What does it hide?** | Hides the **client's** identity (IP address) from the server. | Hides the **server's** internal structure from the client. |
 | **Common use** | Bypassing geo-blocks, corporate internet filtering, privacy. | Load balancing, security, caching, hosting multiple websites on one IP. |
 
----
-
-### One very common misconception
+**One very common misconception:**
 
 People often confuse a **Reverse Proxy** with a **VPN** or a **Forward Proxy**. 
 Remember: If you *pay for it* to hide your own browsing (like NordVPN), you are using a **Forward Proxy**. If a *website* pays for it to handle millions of visitors (like using Cloudflare), they are using a **Reverse Proxy**.
@@ -84,3 +82,4 @@ Remember: If you *pay for it* to hide your own browsing (like NordVPN), you are 
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-5dkq

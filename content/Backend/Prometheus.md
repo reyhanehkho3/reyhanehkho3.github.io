@@ -5,43 +5,49 @@ date created: 2026-09-11
 tags:
   - backend
 
-
+flashcards:
+  q-gyyu: { hash: dzu3cnvs }
+  q-xw9e: { nid: 1797764582228, hash: qfwc5ukt, sync: e54kdxar }
+  q-qeeu: { nid: 1797764582276, hash: i9dia7df, sync: v94yaku4 }
+  q-3csn: { nid: 1797764582377, hash: huacvqnv, sync: wmtnyw5f }
 ---
+## Prometheus #card
+
 **Prometheus** is a system for **collecting and storing metrics** from your applications and infrastructure.
 
 The easiest mental model:
 
 > **Prometheus = a database + monitoring system for numbers over time.**
 
-### Example
+> [!example] Example
+> Your backend might expose metrics like:
+>
+> ```text
+> http_requests_total 152340
+> http_errors_total 342
+> http_request_duration_seconds 0.18
+> active_users 57
+> ```
+>
+> Prometheus periodically collects these metrics and stores them.
+>
+> ```text
+> Your application
+>       │
+>       │ metrics
+>       ▼
+>   Prometheus
+>       │
+>       │ query
+>       ▼
+>    Grafana
+>       │
+>       ▼
+>    Dashboard
+> ```
+^q-gyyu
 
-Your backend might expose metrics like:
-
-```text
-http_requests_total 152340
-http_errors_total 342
-http_request_duration_seconds 0.18
-active_users 57
-```
-
-Prometheus periodically collects these metrics and stores them.
-
-```text
-Your application
-      │
-      │ metrics
-      ▼
-  Prometheus
-      │
-      │ query
-      ▼
-   Grafana
-      │
-      ▼
-   Dashboard
-```
-
-### What is a metric?
+## Metric #card
 
 A **metric** is a measurable number.
 
@@ -63,8 +69,9 @@ Prometheus is particularly good at storing these **time-series data**:
 10:02 → 190 requests/sec
 10:03 → 850 requests/sec  ← something happened
 ```
+^q-xw9e
 
-### Prometheus + Grafana
+## Prometheus + Grafana #card
 
 They're often used together:
 
@@ -94,8 +101,9 @@ For example, Grafana might ask Prometheus:
 ```
 
 using **PromQL** (Prometheus Query Language).
+^q-qeeu
 
-### Prometheus vs OpenSearch
+## Prometheus vs. OpenSearch #card
 
 This distinction is important:
 
@@ -140,3 +148,4 @@ So your monitoring stack could look like:
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-3csn

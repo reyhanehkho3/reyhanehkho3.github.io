@@ -4,14 +4,20 @@ publish: true
 date created: 2026-11-23
 tags:
   - backend
+flashcards:
+  q-rnv3: { nid: 1797764599181, hash: xzt9ppti, sync: qa3wqdrf }
+  q-zemf: { nid: 1797764599253, hash: j8jq2hh3, sync: x2q5ty3k }
+  q-ivue: { nid: 1797764599310, hash: ew9iqszi, sync: djiraeex }
 ---
+## CRM #card
+
 **CRM** stands for **Customer Relationship Management**.
 
 CRM is a system or software that helps businesses manage their relationships and interactions with customers, from the first contact to sales, support, and long-term customer retention.
 
 In simple words, CRM helps a company keep all its customer information and communication in one place.
 
-## **1. What does a CRM system do?**
+**What a CRM system does:**
 
 Imagine you're working at a company that sells software to other businesses.
 
@@ -35,8 +41,9 @@ A CRM system organizes all this information.
 [CRM Dashboard UI Design – SaaS Analytics Admin Panel by Meo Studio ⭐ on Dribbble](https://images.openai.com/static-rsc-4/U6ZUAup31-zYQF81D1oskv51HkTHMrq55HEsekbE_DlOkzf4HgWkd8wqcjlu_3Lc7cgf86iW-1nZY3E_shNkSxLbFysCCZZsxbFB5WR7BEZ3InF15yIcBqt-J05nvPvLlHQOdK5l41hkuZb6JTbCKMn4MLtmkv4PAwdrpWomVmw?purpose=inline)
 
 [dribbble.com](https://dribbble.com/shots/27184118-CRM-Dashboard-UI-Design-SaaS-Analytics-Admin-Panel?utm_source=chatgpt.com)
+^q-rnv3
 
-## **2. Main features of CRM**
+## Main Features of CRM #card
 
 |Feature|Description|
 |---|---|
@@ -47,33 +54,33 @@ A CRM system organizes all this information.
 |Task Management|Schedules calls, meetings, and follow-ups|
 |Reporting|Analyzes sales and customer activity|
 
-## **3. Example of how CRM works**
+> [!example] Example of how CRM works
+> Imagine a customer visits your company's website and requests a demo.
+>
+> The CRM workflow might look like this:
+>
+> **1. Customer visits website**
+>
+> Submits a demo request
+>
+> **2. CRM creates a Lead**
+>
+> Stores customer information
+>
+> **3. Sales team contacts customer**
+>
+> Records calls and meetings
+>
+> **4. Deal is tracked**
+>
+> Negotiation → Proposal → Closed
+>
+> **5. Customer becomes a client**
+>
+> Purchase and support history are maintained
+^q-zemf
 
-Imagine a customer visits your company's website and requests a demo.
-
-The CRM workflow might look like this:
-
-**1. Customer visits website**
-
-Submits a demo request
-
-**2. CRM creates a Lead**
-
-Stores customer information
-
-**3. Sales team contacts customer**
-
-Records calls and meetings
-
-**4. Deal is tracked**
-
-Negotiation → Proposal → Closed
-
-**5. Customer becomes a client**
-
-Purchase and support history are maintained
-
-## **4. Popular CRM software**
+## Popular CRM Software
 
 [Salesforce](https://images.openai.com/static-rsc-4/SOe9L4XkF2mgJ2vtSEiIh7DYxwBk-5Qmz8Uf_2cetCbkOetsBvAkYu08P6QkD1jULUMLrL9896W6ODTZIQPqEOOPRhgL94Om5Rzwxz3J0FDELfLS_Z3JSyaCefPkCxlZDjr4QyeveMZLX0pTjlWxSYfcIjlLGtNA7AqFoIPGwI4?purpose=inline)
 
@@ -99,7 +106,7 @@ CRM platform for managing sales and customer relationships.
 
 [Website](https://www.zoho.com/crm/?utm_source=chatgpt.com)
 
-## **5. CRM from a software development perspective**
+## CRM from a Software Development Perspective #card
 
 If you're a developer working on a CRM project, you might encounter these concepts:
 
@@ -136,3 +143,4 @@ If you're onboarding onto a software project, understanding CRM concepts will he
 
 ---
 [[Backend]]
+^q-ivue

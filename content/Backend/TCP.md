@@ -5,12 +5,22 @@ date created: 2026-11-24
 tags:
   - backend
   - Sah
+flashcards:
+  q-bint: { nid: 1797764575358, hash: 5v26vaag, sync: vzkdyntt }
+  q-553g: { nid: 1797764575427, hash: trkvgzaz, sync: 8fgs97hd }
+  q-f6pn: { nid: 1797764575494, hash: biq3tr8u, sync: 2b6j5y62 }
+  q-y6in: { nid: 1797764575558, hash: agfj9sra, sync: 8z7jet3p }
+  q-eu6b: { nid: 1797764575608, hash: hce8veqb, sync: abe9qkss }
+  q-pwyj: { nid: 1797764575671, hash: txsq3anf, sync: s9hzzrgm }
 ---
+## TCP #card
+
 **TCP (Transmission Control Protocol)** is a communication protocol that allows two devices to exchange data reliably over a network, such as the Internet or a local network.
 
 In simple terms, TCP makes sure that when one device sends data to another, the data arrives **correctly, completely, and in the right order**.
+^q-bint
 
-## **1. Why do we need TCP?**
+## Why Do We Need TCP? #card
 
 Imagine you're sending a message consisting of 3 parts:
 
@@ -28,8 +38,9 @@ When data travels through a network, packets might:
     
 
 TCP handles these problems to make communication reliable.
+^q-553g
 
-## **2. How does TCP work?**
+## How TCP Works (Three-Way Handshake) #card
 
 [TCP 3-Way Handshake](https://images.openai.com/static-rsc-4/6gwA6gBGeNzuFPpuXdmiAs-vlhGCbPmLWBgI_4xJCZxasydLAwYwM8FCbvaLpPhutfzcMhfoVnohyupfP_Nzx5KP3BexROJjP8T2Ai6setOQ53pzUai8U3spaoDWIONhaiEVa9wLnsHUh8d2wIsoUNo_L2cSoErWphUHRcaQFPA?purpose=inline)
 
@@ -47,8 +58,9 @@ There are three steps:
     
 
 Now the connection is established, and they can exchange data.
+^q-f6pn
 
-## **3. Main characteristics of TCP**
+## Main Characteristics of TCP #card
 
 |Feature|Explanation|
 |---|---|
@@ -58,8 +70,9 @@ Now the connection is established, and they can exchange data.
 |Error detection|Detects corrupted data.|
 |Retransmission|Resends lost data.|
 |Flow control|Prevents overwhelming the receiver.|
+^q-y6in
 
-## **4. TCP vs UDP**
+## TCP vs. UDP #card
 
 You might also hear about UDP (User Datagram Protocol).
 
@@ -78,9 +91,10 @@ Examples:
 - **TCP:** Web browsing (HTTP/HTTPS), SSH, database connections.
     
 - **UDP:** Online gaming, live video streaming, DNS queries.
+^q-eu6b
     
 
-## **5. Where does TCP fit in networking?**
+## Where TCP Fits in Networking #card
 
 Think of network communication as layers:
 
@@ -132,3 +146,4 @@ A useful next concept to learn is **the difference between an IP address, a port
 
 ---
 [[Backend]]
+^q-pwyj

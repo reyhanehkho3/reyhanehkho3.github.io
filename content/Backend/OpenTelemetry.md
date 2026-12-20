@@ -4,8 +4,13 @@ publish: true
 date created: 2026-09-11
 tags:
   - backend
-
+flashcards:
+  q-4pr3: { nid: 1797764583834, hash: vmiu44kn, sync: 6m6m2vv8 }
+  q-dp52: { nid: 1797764583906, hash: 7udgkmh5, sync: 9u6i27vp }
+  q-mzee: { nid: 1797764583981, hash: eazrbfka, sync: 7u6jebvq }
 ---
+## OpenTelemetry #card
+
 **OpenTelemetry (OTel)** is a standard/toolset for **observability**. It helps your application collect **traces, metrics, and logs** and send them to monitoring systems.
 
 It's a collector for traces.
@@ -28,45 +33,45 @@ Observability system
 (OpenSearch, Jaeger, Grafana, etc.)
 ```
 
-### For your tracing example
+> [!example] Tracing Example
+> Suppose:
+>
+> ```text
+> POST /orders
+> ```
+>
+> OpenTelemetry can automatically create a trace:
+>
+> ```text
+> Trace ID: abc123
+>
+> POST /orders
+>    │
+>    ├── authenticate user
+>    │
+>    ├── create order
+>    │     └── PostgreSQL query
+>    │
+>    ├── call payment API
+>    │
+>    └── publish notification
+> ```
+>
+> Each operation can become a **span**:
+>
+> ```text
+> Trace abc123
+> │
+> ├── HTTP POST /orders       ← span
+> ├── PostgreSQL INSERT       ← span
+> ├── Payment API request     ← span
+> └── RabbitMQ publish        ← span
+> ```
+>
+> The important part is that OpenTelemetry can **propagate the trace context** between these operations/services, so you can connect them back to the original request.
+^q-4pr3
 
-Suppose:
-
-```text
-POST /orders
-```
-
-OpenTelemetry can automatically create a trace:
-
-```text
-Trace ID: abc123
-
-POST /orders
-   │
-   ├── authenticate user
-   │
-   ├── create order
-   │     └── PostgreSQL query
-   │
-   ├── call payment API
-   │
-   └── publish notification
-```
-
-Each operation can become a **span**:
-
-```text
-Trace abc123
-│
-├── HTTP POST /orders       ← span
-├── PostgreSQL INSERT       ← span
-├── Payment API request     ← span
-└── RabbitMQ publish        ← span
-```
-
-The important part is that OpenTelemetry can **propagate the trace context** between these operations/services, so you can connect them back to the original request.
-
-### Why use it?
+## Why Use OpenTelemetry? #card
 
 Without tracing, you might have:
 
@@ -87,8 +92,9 @@ trace_id = abc123
 ```
 
 you can see that all those operations belong to the same request.
+^q-dp52
 
-### OpenTelemetry vs OpenSearch
+## OpenTelemetry vs. OpenSearch #card
 
 They are **not the same thing**:
 
@@ -124,3 +130,4 @@ Telemetry Collector
 
 ---
 [[Backend]]
+^q-mzee

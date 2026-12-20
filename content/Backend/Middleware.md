@@ -8,9 +8,11 @@ tags:
 
   - Nitros
 flashcards:
-  q-wcw2: { nid: 1797747619469, hash: nanaxzxu, sync: qwgubn8b }
+  q-wcw2: { nid: 1797747619469, hash: 88udm8vt, sync: mqk56iku }
+  q-vwsi: { nid: 1797761549342, hash: xk6he8bk, sync: y7iiztj9 }
+  q-a8pz: { nid: 1797761549410, hash: v7w876su, sync: zu48h86q }
 ---
-### What is a Middleware? #card
+## Middleware #card
 
 A **middleware** is a piece of code that runs **between an incoming request and the final request handler**.
 
@@ -30,49 +32,38 @@ Controller / Route Handler
   ▼
 Response
 ```
+
+> [!example] A simple example
+> Suppose a user sends:
+>
+> ```http
+> GET /users
+> Authorization: Bearer abc123
+> ```
+>
+> You might have middleware that logs the request:
+>
+> ```typescript
+> function logger(req, res, next) {
+>   console.log(req.method, req.url);
+>   next();
+> }
+> ```
+>
+> The important part is `next()` — it means: *"I'm finished; continue to the next step."*
+>
+> ```text
+> GET /users
+>     ↓
+> Logger middleware
+>     ↓
+> UsersController
+>     ↓
+> Response
+> ```
 ^q-wcw2
 
-### A simple example
-
-Suppose a user sends:
-
-```http
-GET /users
-Authorization: Bearer abc123
-```
-
-You might have middleware that logs the request:
-
-```typescript
-function logger(req, res, next) {
-  console.log(req.method, req.url);
-  next();
-}
-```
-
-The important part is:
-
-```typescript
-next();
-```
-
-It means:
-
-> "I'm finished; continue to the next step."
-
-So:
-
-```text
-GET /users
-    ↓
-Logger middleware
-    ↓
-UsersController
-    ↓
-Response
-```
-
-### What is middleware commonly used for?
+## Common Middleware Uses #card
 
 Middleware can do things **before the request reaches your controller**:
 
@@ -114,8 +105,9 @@ Then the controller can access:
 ```typescript
 req.requestId
 ```
+^q-vwsi
 
-### Middleware vs Controller
+## Middleware vs. Controller #card
 
 A useful distinction:
 
@@ -144,8 +136,9 @@ UsersService
      ↓
 Database
 ```
+^q-a8pz
 
-### In NestJS
+## Middleware in NestJS
 
 NestJS supports middleware too:
 

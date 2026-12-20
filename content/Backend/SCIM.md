@@ -5,14 +5,22 @@ date created: 2026-11-28
 tags:
   - backend
   - Sah
+flashcards:
+  q-6d6c: { nid: 1797764579678, hash: 4cjq96p2, sync: pei2q725 }
+  q-hueh: { nid: 1797764579761, hash: e2if34k3, sync: vsnh8dvt }
+  q-q2v3: { nid: 1797764579833, hash: ywq2tmbz, sync: uh89rhak }
+  q-m5xh: { nid: 1797764579915, hash: c5gfk26w, sync: daaibd33 }
+  q-2mx6: { nid: 1797764579975, hash: 9i3rpi98, sync: pz47emyv }
 ---
+## SCIM #card
+
 **SCIM (System for Cross-domain Identity Management)** is a standard protocol used to automatically manage user identities and groups across different applications and systems.
 
 In simple words, **SCIM allows systems to automatically create, update, and delete user accounts in other systems.**
 
 It is mainly used for user provisioning and deprovisioning.
 
-## **1. Why do we need SCIM?**
+**Why do we need SCIM?**
 
 Imagine a company has 100 employees who need access to:
 
@@ -43,7 +51,7 @@ With SCIM:
 - Accounts can be disabled or deleted automatically.
     
 
-## **2. How does SCIM work?**
+**How does SCIM work?**
 
 SCIM usually works between two systems:
 
@@ -63,7 +71,7 @@ flowchart TD
     E --> F[User Account Available in Jira]
 ```
 
-### **Step-by-step**
+**Step-by-step:**
 
 1. An administrator creates a new employee account in Keycloak.
     
@@ -76,9 +84,10 @@ flowchart TD
 5. If the employee's information changes, Keycloak sends an update request.
     
 6. If the employee leaves the company, Keycloak can send a request to deactivate their account.
+^q-6d6c
     
 
-## **3. What operations does SCIM support?**
+## SCIM Operations #card
 
 SCIM provides standard operations for managing identities.
 
@@ -91,8 +100,9 @@ SCIM provides standard operations for managing identities.
 |Group Management|Manage user groups|Add an employee to the Developers group|
 
 SCIM uses REST APIs and JSON to exchange identity information.
+^q-hueh
 
-## **4. Important SCIM concepts**
+## Important SCIM Concepts #card
 
 |Term|Meaning|
 |---|---|
@@ -102,8 +112,9 @@ SCIM uses REST APIs and JSON to exchange identity information.
 |SCIM Server|System that receives and processes SCIM requests|
 |User Resource|Information about a user|
 |Group Resource|Information about a group of users|
+^q-q2v3
 
-## **5. SCIM vs. SSO**
+## SCIM vs. SSO #card
 
 These two concepts are related but solve different problems.
 
@@ -113,27 +124,26 @@ These two concepts are related but solve different problems.
 |Allows users to log in once.|Automatically creates, updates, and deactivates accounts.|
 |Answers: Who are you?|Answers: Which user accounts should exist in this application?|
 
-### **Example**
+> [!example] Example
+> Imagine a new employee joins your company.
+>
+> **Without SCIM:**
+>
+> 1. An administrator manually creates their accounts in Slack, Jira, and GitLab.
+>     
+> 2. The employee uses SSO to log in to these applications.
+>     
+>
+> **With SCIM + SSO:**
+>
+> 1. The administrator creates the employee in the central identity system.
+>     
+> 2. SCIM automatically provisions their accounts in Slack, Jira, and GitLab.
+>     
+> 3. The employee uses SSO to access those applications.
+^q-m5xh
 
-Imagine a new employee joins your company.
-
-**Without SCIM:**
-
-1. An administrator manually creates their accounts in Slack, Jira, and GitLab.
-    
-2. The employee uses SSO to log in to these applications.
-    
-
-**With SCIM + SSO:**
-
-1. The administrator creates the employee in the central identity system.
-    
-2. SCIM automatically provisions their accounts in Slack, Jira, and GitLab.
-    
-3. The employee uses SSO to access those applications.
-    
-
-## **6. SCIM and Keycloak**
+## SCIM and Keycloak #card
 
 Keycloak is an Identity and Access Management (IAM) solution.
 
@@ -163,3 +173,4 @@ Think of it this way:
   
 ---
 [[Backend]]
+^q-2mx6

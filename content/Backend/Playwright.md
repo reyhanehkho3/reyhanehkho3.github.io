@@ -5,12 +5,19 @@ date created: 2026-12-02
 tags:
   - backend
   - Sah
+flashcards:
+  q-na27: { nid: 1797764582712, hash: zfr6uqbx, sync: veu729rh }
+  q-v7xi: { nid: 1797764582778, hash: n97fs3fe, sync: wz7wtwg9 }
+  q-u6sc: { nid: 1797764582838, hash: ksegtpx2, sync: sufidn3n }
+  q-2j29: { nid: 1797764582897, hash: yvw576ng, sync: 7nvqejrr }
 ---
+## Playwright #card
+
 **Playwright is an open-source browser automation and testing tool.** It allows developers to control a web browser using code instead of manually clicking, typing, and navigating.
 
 It is commonly used to test web applications automatically.
 
-## **1. What can Playwright do?**
+**What can Playwright do?**
 
 Playwright can:
 
@@ -29,7 +36,7 @@ Playwright can:
 - Test websites in different browsers, such as Chromium, Firefox, and WebKit.
     
 
-## **2. How does it work?**
+**How does it work?**
 
 Imagine you have a website with a login page.
 
@@ -46,37 +53,39 @@ Normally, you would:
 
 With Playwright, you can write a script that performs these steps automatically and checks the result.
 
-For example, if you are testing a login page:
+> [!example] Example
+> For example, if you are testing a login page:
+>
+> ```
+> import { test, expect } from '@playwright/test';
+>
+> test('user can log in', async ({ page }) => {
+>   await page.goto('http://localhost:3000/login');
+>
+>   await page.getByLabel('Email').fill('user@example.com');
+>   await page.getByLabel('Password').fill('password123');
+>
+>   await page.getByRole('button', { name: 'Login' }).click();
+>
+>   await expect(page).toHaveURL('http://localhost:3000/dashboard');
+> });
+> ```
+>
+> This test:
+>
+> 1. Opens the login page.
+>     
+> 2. Fills in the email and password fields.
+>     
+> 3. Clicks the Login button.
+>     
+> 4. Checks whether the user is redirected to the dashboard.
+>     
+>
+> If the expected result does not happen, the test fails.
+^q-na27
 
-```
-import { test, expect } from '@playwright/test';
-
-test('user can log in', async ({ page }) => {
-  await page.goto('http://localhost:3000/login');
-
-  await page.getByLabel('Email').fill('user@example.com');
-  await page.getByLabel('Password').fill('password123');
-
-  await page.getByRole('button', { name: 'Login' }).click();
-
-  await expect(page).toHaveURL('http://localhost:3000/dashboard');
-});
-```
-
-This test:
-
-1. Opens the login page.
-    
-2. Fills in the email and password fields.
-    
-3. Clicks the Login button.
-    
-4. Checks whether the user is redirected to the dashboard.
-    
-
-If the expected result does not happen, the test fails.
-
-## **3. What is Playwright used for?**
+## What is Playwright Used For? #card
 
 Playwright is especially useful for **End-to-End (E2E) testing**.
 
@@ -94,16 +103,18 @@ For example, in an API Store application, you could use Playwright to test:
     
 
 These tests can run automatically whenever you make changes to your application.
+^q-v7xi
 
-## **4. Is Playwright a frontend or backend tool?**
+## Is Playwright a Frontend or Backend Tool? #card
 
 Playwright is primarily a testing and browser automation tool.
 
 It is not a frontend framework like React, and it is not a backend framework like Express.
 
 However, it can test both frontend behavior and the backend functionality that a user interacts with through the browser.
+^q-u6sc
 
-## **5. Playwright vs. Postman**
+## Playwright vs. Postman #card
 
 |Playwright|Postman|
 |---|---|
@@ -118,3 +129,4 @@ Playwright can also make API requests directly, so the two tools have some overl
 
 ---
 [[Backend]]
+^q-2j29

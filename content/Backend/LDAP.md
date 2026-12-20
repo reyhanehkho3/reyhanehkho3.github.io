@@ -4,12 +4,21 @@ publish: true
 date created: 2026-10-21
 tags:
   - backend
+flashcards:
+  q-i729: { nid: 1797764589536, hash: hu2zyaqk, sync: ji2ac348 }
+  q-vk3q: { nid: 1797764589603, hash: td76v7wp, sync: 2k8r7t5a }
+  q-hpy9: { nid: 1797764589649, hash: nc5hvpjk, sync: cewtfs27 }
+  q-7bkp: { nid: 1797764589709, hash: is3jd4x4, sync: 6x9ty3n7 }
+  q-iw7q: { nid: 1797764589754, hash: 9avgnqfj, sync: reme6nqg }
 ---
+## LDAP #card
+
 LDAP (Lightweight Directory Access Protocol) is a protocol used to access and manage directory information over a network. In companies, it's commonly used to store employee accounts and verify users when they log in.
 
 Think of it as a company-wide phonebook that stores not only names and phone numbers, but also usernames, groups, departments, and other account information.
+^q-i729
 
-## 1. Why do companies use LDAP?
+## Why Do Companies Use LDAP? #card
 
 Imagine your company has 1,000 employees and several internal systems:
 
@@ -37,8 +46,9 @@ Linux servers
 Internal apps
 
 Multiple systems can use the same centralized directory.
+^q-vk3q
 
-## 2. How does LDAP login work?
+## How LDAP Login Works #card
 
 Suppose you want to log in to an internal company application.
 
@@ -51,20 +61,22 @@ Suppose you want to log in to an internal company application.
 4. The application grants or denies access based on the result and its authorization rules.
     
 
-For example, the directory might contain an entry like this:
-
-```
-uid=reyhaneh
-cn=Reyhaneh Khosravi
-department=Engineering
-memberOf=Backend-Developers
-```
-
-This is a simplified illustration of directory information, not necessarily the exact format your company uses.
+> [!example] Example
+> For example, the directory might contain an entry like this:
+>
+> ```
+> uid=reyhaneh
+> cn=Reyhaneh Khosravi
+> department=Engineering
+> memberOf=Backend-Developers
+> ```
+>
+> This is a simplified illustration of directory information, not necessarily the exact format your company uses.
 
 The application can use group membership to help decide whether a user is allowed to access a resource.
+^q-hpy9
 
-## 3. LDAP vs. other authentication technologies
+## LDAP vs. Other Authentication Technologies #card
 
 |Technology|Main purpose|
 |---|---|
@@ -75,8 +87,9 @@ The application can use group membership to help decide whether a user is allowe
 |JWT|A token format that can carry claims about a user|
 
 Important distinction: LDAP is not the same as JWT. LDAP can verify credentials against a directory, while a backend may issue a JWT after successful login to authenticate subsequent API requests.
+^q-7bkp
 
-## 4. What are LDAP and LDAPS?
+## LDAP vs. LDAPS #card
 
 - LDAP: Commonly uses port `389`.
     
@@ -86,8 +99,9 @@ Important distinction: LDAP is not the same as JWT. LDAP can verify credentials 
 These are standard ports, although a particular environment may use different configurations.
 
 Never send passwords over an unencrypted LDAP connection across an untrusted network.
+^q-iw7q
 
-## 5. Where might you encounter LDAP?
+## Where You Might Encounter LDAP
 
 In a company development environment, LDAP may be involved when:
 

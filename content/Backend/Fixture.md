@@ -5,16 +5,20 @@ date created: 2026-12-08
 tags:
   - backend
   - Sah
+flashcards:
+  q-cvn6: { nid: 1797764593694, hash: wqds5gdg, sync: qisp8zrc }
+  q-bb83: { nid: 1797764593760, hash: 7cgdnbtd, sync: 6x58iu35 }
 ---
-# **What is a fixture in code?**
+## Fixture #card
 
 A **fixture** is a predefined piece of data or a setup that you can reuse in your code, especially when writing tests.
 
 Instead of creating the same data or setting up the same environment repeatedly, you define it once and reuse it wherever you need it.
 
 The exact meaning depends on the context, but fixtures are most commonly used in testing.
+^q-cvn6
 
-## **1. Fixtures in testing**
+## Fixtures in Testing
 
 Imagine you are developing an API that manages users.
 
@@ -56,7 +60,7 @@ test("should return user email", () => {
 
 Here, `userFixture` is a reusable test data fixture.
 
-## **2. Fixtures in Playwright**
+## Fixtures in Playwright
 
 Since you may encounter fixtures while working with Playwright, here's a practical example.
 
@@ -91,7 +95,7 @@ Other built-in Playwright fixtures include:
 
 You can also create your own custom fixtures.
 
-## **3. Fixtures in pytest (Python)**
+## Fixtures in pytest (Python)
 
 Fixtures are also a major feature of `pytest`, a popular Python testing framework.
 
@@ -122,7 +126,7 @@ Here's what happens:
 
 You can also use fixtures to set up a database connection, create temporary files, or prepare test data.
 
-## **4. Fixture vs. mock**
+## Fixture vs. Mock #card
 
 These two concepts are related, but they serve different purposes.
 
@@ -139,3 +143,4 @@ For example, a fixture might provide a test user, while a mock might simulate an
 
 ---
 [[Backend]]
+^q-bb83

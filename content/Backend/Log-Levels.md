@@ -7,8 +7,20 @@ tags:
 
   - log
 
-
+flashcards:
+  q-nnfn: { nid: 1797764588427, hash: j7v8cz5n, sync: fv6sb4th }
+  q-uri4: { nid: 1797764588480, hash: ag8c3i92, sync: n3ib2f2g }
+  q-cxh5: { nid: 1797764588561, hash: cye7azg5, sync: gpgyktrj }
+  q-tw78: { nid: 1797764588630, hash: fkj42795, sync: xwb69y8p }
+  q-2s3j: { nid: 1797764588683, hash: atcrdjz9, sync: nv8v4r4q }
+  q-i9b7: { nid: 1797764588749, hash: c237vpdr, sync: ja8jrg8q }
+  q-e6tq: { nid: 1797764588799, hash: 3im8tiq8, sync: zmhxv7vm }
+  q-xnm3: { nid: 1797764588859, hash: et9srrjf, sync: rpvdd48i }
+  q-3g95: { nid: 1797764588911, hash: qgww6b2v, sync: 98qfejeb }
+  q-u9j8: { nid: 1797764588989, hash: jdz9ggu4, sync: 2jfcp8y4 }
 ---
+## Log Levels #card
+
 **Log levels** tell you how important or severe a log message is.
 
 Think of them as a way to classify what your backend is reporting.
@@ -32,52 +44,52 @@ FATAL
 Not every logging library supports all of these.
 
 ---
+^q-nnfn
 
-## 1. TRACE
+## TRACE Log Level #card
 
 **Very detailed information for tracing exactly what the program is doing.**
 
-Example:
-
-```text
-TRACE Entering TaskService.createTask()
-TRACE taskId = 42
-TRACE Checking project membership
-TRACE Query completed in 12ms
-```
+> [!example] Example
+> ```text
+> TRACE Entering TaskService.createTask()
+> TRACE taskId = 42
+> TRACE Checking project membership
+> TRACE Query completed in 12ms
+> ```
 
 Usually only useful when debugging complicated problems.
 
 ---
+^q-uri4
 
-## 2. DEBUG
+## DEBUG Log Level #card
 
 Information useful to **developers while debugging**.
 
-Example:
-
-```text
-DEBUG User 42 requested project 10
-DEBUG Querying tasks for project 10
-DEBUG Found 15 tasks
-```
+> [!example] Example
+> ```text
+> DEBUG User 42 requested project 10
+> DEBUG Querying tasks for project 10
+> DEBUG Found 15 tasks
+> ```
 
 You generally don't want huge amounts of DEBUG logs in production.
 
 ---
+^q-cxh5
 
-## 3. INFO
+## INFO Log Level #card
 
 Normal, meaningful events that show that the system is working.
 
-Examples:
-
-```text
-INFO Server started on port 3000
-INFO User 42 logged in
-INFO Task 15 created
-INFO Database connection established
-```
+> [!example] Examples
+> ```text
+> INFO Server started on port 3000
+> INFO User 42 logged in
+> INFO Task 15 created
+> INFO Database connection established
+> ```
 
 Think:
 
@@ -86,19 +98,19 @@ Think:
 This is often your default production log level.
 
 ---
+^q-tw78
 
-## 4. WARN
+## WARN Log Level #card
 
 Something unusual or potentially problematic happened, **but the application can continue working**.
 
-Examples:
-
-```text
-WARN Login failed for user 42
-WARN API request took 2.5 seconds
-WARN Database connection pool is 80% full
-WARN Refresh token is close to expiration
-```
+> [!example] Examples
+> ```text
+> WARN Login failed for user 42
+> WARN API request took 2.5 seconds
+> WARN Database connection pool is 80% full
+> WARN Refresh token is close to expiration
+> ```
 
 Think:
 
@@ -107,19 +119,19 @@ Think:
 A warning isn't necessarily an error.
 
 ---
+^q-2s3j
 
-## 5. ERROR
+## ERROR Log Level #card
 
 Something failed and an operation couldn't be completed correctly.
 
-Examples:
-
-```text
-ERROR Failed to create task
-ERROR Database query failed
-ERROR Payment processing failed
-ERROR Unable to send notification
-```
+> [!example] Examples
+> ```text
+> ERROR Failed to create task
+> ERROR Database query failed
+> ERROR Payment processing failed
+> ERROR Unable to send notification
+> ```
 
 The application might still be running.
 
@@ -134,17 +146,17 @@ Request C → works
 One operation failed, but the entire server isn't necessarily dead.
 
 ---
+^q-i9b7
 
-## 6. FATAL
+## FATAL Log Level #card
 
 A **critical error that prevents the application from continuing**.
 
-Example:
-
-```text
-FATAL Database connection cannot be established
-FATAL Application configuration is invalid
-```
+> [!example] Example
+> ```text
+> FATAL Database connection cannot be established
+> FATAL Application configuration is invalid
+> ```
 
 For example:
 
@@ -163,8 +175,9 @@ Process exits
 Some logging libraries don't use `FATAL` and simply use `ERROR`.
 
 ---
+^q-e6tq
 
-# How filtering works
+## How Log Level Filtering Works #card
 
 This is one of the most useful things to understand.
 
@@ -222,8 +235,9 @@ FATAL  ✅
 ```
 
 ---
+^q-xnm3
 
-# In a backend
+## In a Backend
 
 Imagine your API receives:
 
@@ -250,7 +264,7 @@ ERROR Failed to insert task into database
 
 ---
 
-# Log level vs log message
+## Log Level vs. Log Message #card
 
 These are different things.
 
@@ -287,8 +301,9 @@ A structured logger might produce:
 This is called **structured logging**, and it's very useful in production.
 
 ---
+^q-3g95
 
-# The levels I'd focus on
+## Core Log Levels to Focus On #card
 
 For your backend projects, you don't need to worry about every possible level initially.
 
@@ -315,3 +330,4 @@ A simple rule:
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-u9j8

@@ -6,14 +6,22 @@ tags:
   - backend
   - Sah
   - design-pattern
+flashcards:
+  q-h48c: { nid: 1797764595691, hash: qzj77xai, sync: wkmwnwqv }
+  q-35ft: { nid: 1797764595758, hash: eyaqz4w2, sync: 8rvxbrgs }
+  q-cuyx: { nid: 1797764595808, hash: ai68i75n, sync: 9ai5igk3 }
+  q-xfsy: { nid: 1797764595862, hash: qhe893ki, sync: swbtb7ra }
+  q-pxud: { nid: 1797764595930, hash: j24whcsm, sync: 8p8kp5ta }
+  q-a7q5: { nid: 1797764595976, hash: wkpu74bz, sync: 2zawvwdx }
 ---
-# **What is Dependency Injection (DI)?**
+## Dependency Injection (DI) #card
 
 **Dependency Injection (DI)** is a design pattern in which an object receives the dependencies it needs from outside instead of creating those dependencies itself.
 
 Let's understand it with an example.
+^q-h48c
 
-## **1. What is a dependency?**
+## Dependency #card
 
 Imagine you have a `UserService` that needs a database connection to retrieve user information.
 
@@ -36,8 +44,9 @@ Here, `UserService` creates its own `Database` object.
 This creates a problem: `UserService` is tightly coupled to the `Database` implementation.
 
 If you want to replace the database or use a mock database for testing, you have to change the `UserService` code.
+^q-35ft
 
-## **2. How does Dependency Injection solve this?**
+## How Dependency Injection Works #card
 
 Instead of creating the database inside `UserService`, we pass it to the service from outside.
 
@@ -69,8 +78,9 @@ Notice the difference:
     
 
 This is Dependency Injection.
+^q-cuyx
 
-## **3. Why is it useful?**
+## Why Use Dependency Injection? #card
 
 1. **Loose coupling:** Components don't need to know how their dependencies are created.
     
@@ -79,9 +89,10 @@ This is Dependency Injection.
 3. **Flexibility:** You can replace one implementation with another without changing the dependent component.
     
 4. **Reusability:** The same component can work with different dependencies.
+^q-xfsy
     
 
-## **4. Types of Dependency Injection**
+## Types of Dependency Injection #card
 
 There are three common approaches:
 
@@ -92,8 +103,9 @@ There are three common approaches:
 |Property Injection|Dependencies are assigned directly to properties.|
 
 **Constructor Injection** is commonly preferred because it makes required dependencies explicit.
+^q-pxud
 
-## **5. What is a Dependency Injection Container?**
+## Dependency Injection Container #card
 
 In larger applications, manually creating and passing dependencies can become complicated.
 
@@ -118,3 +130,4 @@ This makes applications easier to test, maintain, and modify.
 
 ---
 [[Backend]]
+^q-a7q5

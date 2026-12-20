@@ -5,7 +5,16 @@ date created: 2026-11-29
 tags:
   - backend
   - Sah
+flashcards:
+  q-hqk5: { nid: 1797764598514, hash: 4x8rrhba, sync: hhrmsnxj }
+  q-rm28: { nid: 1797764598576, hash: thsv8qr7, sync: eccqiqgc }
+  q-3tsg: { nid: 1797764598665, hash: dpq6x5hs, sync: rbx3dfbm }
+  q-fzft: { nid: 1797764598725, hash: skdufncr, sync: ahizqba2 }
+  q-h4j2: { nid: 1797764598775, hash: 3qdmjx9p, sync: 56fgeeis }
+  q-xe9q: { nid: 1797764598828, hash: bypyzif7, sync: ic6bvdmp }
 ---
+## Clean Architecture #card
+
 **Clean Architecture** is an architectural pattern that organizes an application into separate layers, keeping business logic independent of external technologies such as databases, frameworks, and APIs.
 
 Its main principle is:
@@ -13,8 +22,9 @@ Its main principle is:
 > Business logic should not depend on external technologies. External technologies should depend on business logic.
 
 This makes applications easier to test, maintain, and modify.
+^q-hqk5
 
-## **1. Why do we need it?**
+## Why Do We Need Clean Architecture? #card
 
 Imagine you are building an application that manages users.
 
@@ -34,12 +44,13 @@ For example, your business logic might directly depend on PostgreSQL.
 If you change PostgreSQL to MongoDB, you may need to modify your business logic.
 
 Clean Architecture helps prevent this by separating responsibilities into layers.
+^q-rm28
 
-## **2. The four main layers**
+## Four Main Layers of Clean Architecture #card
 
 Clean Architecture is commonly represented using four concentric layers.
 
-### **A. Entities (Enterprise Business Rules)**
+**A. Entities (Enterprise Business Rules)**
 
 The innermost layer.
 
@@ -58,7 +69,7 @@ For example:
 
 These rules should be independent of databases, frameworks, and APIs.
 
-### **B. Use Cases (Application Business Rules)**
+**B. Use Cases (Application Business Rules)**
 
 Defines what the application does.
 
@@ -75,7 +86,7 @@ For example:
 
 Use cases coordinate entities to perform specific application operations.
 
-### **C. Interface Adapters**
+**C. Interface Adapters**
 
 Connects the inner layers to external systems.
 
@@ -92,7 +103,7 @@ Examples:
 
 For example, a REST Controller receives an HTTP request and converts it into data that a use case understands.
 
-### **D. Frameworks & Drivers**
+**D. Frameworks & Drivers**
 
 The outermost layer.
 
@@ -112,8 +123,9 @@ Examples:
     
 
 These are implementation details and should not control the business logic.
+^q-3tsg
 
-## **3. The Dependency Rule**
+## Dependency Rule #card
 
 This is the most important principle of Clean Architecture.
 
@@ -144,8 +156,9 @@ This means:
     
 
 The inner layers should never depend on the outer layers.
+^q-fzft
 
-## **4. Practical example**
+## Practical example
 
 Imagine you have a `CreateUser` use case.
 
@@ -201,7 +214,7 @@ Notice that `CreateUser` doesn't know anything about PostgreSQL.
 
 You could replace PostgreSQL with MongoDB without changing the use case.
 
-## **5. Advantages**
+## Advantages of Clean Architecture #card
 
 - **Maintainability:** Changes in external technologies have less impact on business logic.
     
@@ -212,9 +225,10 @@ You could replace PostgreSQL with MongoDB without changing the use case.
 - **Separation of concerns:** Each layer has a specific responsibility.
     
 - **Reusability:** Business logic can be reused across different interfaces, such as REST APIs and CLI applications.
+^q-h4j2
     
 
-## **6. Clean Architecture vs. Hexagonal Architecture**
+## Clean Architecture vs. Hexagonal Architecture #card
 
 Both architectures have a similar goal: keeping business logic independent of external technologies.
 
@@ -236,3 +250,4 @@ You should be able to change the database or framework without having to rewrite
 
 ---
 [[Backend]]
+^q-xe9q

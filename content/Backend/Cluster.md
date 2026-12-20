@@ -5,19 +5,20 @@ date created: 2026-08-27
 tags:
   - backend
 
-
+flashcards:
+  q-ndm2: { nid: 1797764598297, hash: 4i74t5kf, sync: gytfk99e }
 ---
-## Cluster
+## Cluster #card
 
 **Definition:** A cluster is a **group of connected computers/servers that work together** as one system or service.  
 Clusters are commonly used to improve scalability, availability, or both.
 
-**Examples:**
-
-1. Three servers running the same web application form a cluster.
-2. A Kubernetes cluster contains many machines running containers.
-3. A database cluster uses multiple database servers to handle failures and traffic.
+> [!example] Examples
+> 1. Three servers running the same web application form a cluster.
+> 2. A Kubernetes cluster contains many machines running containers.
+> 3. A database cluster uses multiple database servers to handle failures and traffic.
 
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-ndm2

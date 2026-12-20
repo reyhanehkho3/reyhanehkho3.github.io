@@ -4,12 +4,22 @@ publish:
 date created: 2026-10-20
 tags:
   - backend
+flashcards:
+  q-sqjs: { nid: 1797764596089, hash: tescu2qf, sync: mkdrtisr }
+  q-7mc3: { nid: 1797764596152, hash: 8b7hvibw, sync: pi2ra4su }
+  q-swpj: { nid: 1797764596229, hash: 2b5bsx6i, sync: ay65ka4m }
+  q-62fe: { nid: 1797764596277, hash: 7xefqeek, sync: ehv8qkie }
+  q-pbyf: { nid: 1797764596327, hash: m65gv47m, sync: p46rdjhw }
+  q-47kk: { nid: 1797764596387, hash: xtdcgumg, sync: wgvhiy75 }
 ---
+## DNS #card
+
 DNS (Domain Name System) translates domain names, such as `google.com`, into IP addresses that computers use to communicate.
 
 Think of DNS as the phone book of the internet. You remember a person's name, and the phone book helps you find their phone number. Similarly, you type a website name, and DNS helps your computer find its IP address.
+^q-sqjs
 
-## 1. Why do we need DNS?
+## Why Do We Need DNS? #card
 
 Computers communicate using IP addresses, for example:
 
@@ -19,8 +29,9 @@ Computers communicate using IP addresses, for example:
     
 
 It's easier for humans to remember names than IP addresses. DNS connects those names to the addresses computers need.
+^q-7mc3
 
-## 2. How does DNS work?
+## How DNS Works #card
 
 Imagine you want to open `google.com`.
 
@@ -42,7 +53,7 @@ Uses the IP address to reach the website
 
 Your browser can now connect to the server. DNS finds the address; it does not normally deliver the website content itself.
 
-## 3. What happens behind the scenes?
+**What happens behind the scenes:**
 
 If the resolver doesn't already have the answer cached, it may query several DNS servers:
 
@@ -78,8 +89,9 @@ In simple terms:
     
 
 This is a simplified flow; caching can allow DNS to skip most of these steps.
+^q-swpj
 
-## 4. Common DNS record types
+## Common DNS Record Types #card
 
 DNS stores different kinds of records, not just IP addresses.
 
@@ -91,8 +103,9 @@ DNS stores different kinds of records, not just IP addresses.
 |`MX`|Specifies mail servers|Email delivery|
 |`TXT`|Stores text information|Domain verification, SPF|
 |`NS`|Identifies authoritative name servers|Domain DNS management|
+^q-62fe
 
-## 5. What is a DNS server?
+## DNS Server #card
 
 A DNS server helps resolve domain names. You might use a public DNS resolver, such as:
 
@@ -102,8 +115,9 @@ A DNS server helps resolve domain names. You might use a public DNS resolver, su
     
 
 Your computer usually gets its DNS resolver settings from your router or network configuration.
+^q-pbyf
 
-## 6. DNS vs. IP vs. VLAN
+## DNS vs. IP vs. VLAN #card
 
 Since you're learning networking concepts, here's how they differ:
 
@@ -120,3 +134,4 @@ Remember: DNS answers "What IP address belongs to this domain name?" It doesn't 
 
 ---
 [[Backend]]
+^q-47kk

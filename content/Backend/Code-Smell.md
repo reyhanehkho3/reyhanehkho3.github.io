@@ -5,31 +5,36 @@ date created: 2026-09-11
 tags:
   - backend
 
-
+flashcards:
+  q-5i8y: { nid: 1797764598113, hash: 9bsntqt9, sync: ez9ept7h }
+  q-4nyr: { nid: 1797764598178, hash: wpjjktgh, sync: 5mn255k7 }
+  q-g264: { nid: 1797764598225, hash: tde7a44m, sync: 2c567dhi }
 ---
+## Code Smell #card
+
 A **code smell** is a sign in code that **something might be poorly designed or difficult to maintain**.
 
 It doesn't necessarily mean the code is **wrong** or has a bug. It means: **“This code deserves a closer look.”**
 
-### Simple example
+> [!example] Simple example
+> ```js
+> function createUser(name, email, age, address, phone, role, country) {
+>     // ...
+> }
+> ```
+>
+> Having **too many parameters** can be a code smell. It might indicate that the function is doing too much or that the data should be grouped into an object.
+>
+> For example:
+>
+> ```js
+> function createUser(userData) {
+>     // ...
+> }
+> ```
+^q-5i8y
 
-```js
-function createUser(name, email, age, address, phone, role, country) {
-    // ...
-}
-```
-
-Having **too many parameters** can be a code smell. It might indicate that the function is doing too much or that the data should be grouped into an object.
-
-For example:
-
-```js
-function createUser(userData) {
-    // ...
-}
-```
-
-### Common code smells
+## Common Code Smells #card
 
 |Code smell|Example|
 |---|---|
@@ -43,8 +48,9 @@ function createUser(userData) {
 |**God object/class**|One object knows and controls almost everything|
 |**Long conditional**|Huge `if/else if/else if` chain|
 |**Dead code**|Code that is never used|
+^q-4nyr
 
-### Important distinction
+## Code Smell vs. Bug #card
 
 **Code smell ≠ bug**
 
@@ -66,7 +72,7 @@ function calculatePrice(price) {
 }
 ```
 
-### Mental model
+**Mental model:**
 
 Think of a code smell like a **bad smell in a room**.
 
@@ -81,3 +87,4 @@ Code smells are one reason practices like **refactoring** and the **Boy Scout Ru
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-g264

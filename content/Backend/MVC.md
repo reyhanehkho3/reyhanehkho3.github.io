@@ -7,8 +7,12 @@ tags:
 
   - architecture
 
-
+flashcards:
+  q-z5jt: { nid: 1797764587587, hash: ne7pxmrj, sync: 2qunemuy }
+  q-28jh: { nid: 1797764587660, hash: 67sxf4ic, sync: ukpxk8j9 }
 ---
+## MVC (Model–View–Controller) #card
+
 **MVC** stands for **Model–View–Controller**. It is a way to organize an application by separating responsibilities into three parts.
 
 ```text
@@ -21,7 +25,7 @@ tags:
 Database    User sees UI
 ```
 
-### 1. Model
+**1. Model**
 
 The **Model** handles the application's **data and business rules**.
 
@@ -40,9 +44,7 @@ It might communicate with the database:
 Model → PostgreSQL
 ```
 
----
-
-### 2. View
+**2. View**
 
 The **View** is what the user sees.
 
@@ -64,9 +66,7 @@ For example:
 └─────────────────────┘
 ```
 
----
-
-### 3. Controller
+**3. Controller**
 
 The **Controller** handles the request/action and coordinates the other parts.
 
@@ -101,10 +101,9 @@ async function getUser(req, res) {
     res.json(user);
 }
 ```
+^q-z5jt
 
----
-
-## In a backend application
+## MVC in a Backend Application #card
 
 You might have:
 
@@ -137,7 +136,7 @@ HTTP Request
  HTTP Response
 ```
 
-### Important distinction
+**Important distinction:**
 
 MVC is mainly about **separation of responsibilities**.
 
@@ -161,3 +160,4 @@ Also, **MVC is an architectural pattern**, not a requirement for REST APIs. You 
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-28jh

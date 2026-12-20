@@ -5,13 +5,18 @@ date created: 2026-09-11
 tags:
 
   - backend
-
+flashcards:
+  q-qgeu: { nid: 1797764592382, hash: 636fvbr7, sync: spzp3zgs }
+  q-e3yi: { nid: 1797764592432, hash: xe3j83ur, sync: tnun9ic8 }
+  q-5b5s: { nid: 1797764592482, hash: ke3cssfs, sync: rzqqwr6a }
 ---
+## HTTP SSE (Server-Sent Events) #card
+
 If you mean **HTTP SSE**, it stands for **HTTP Server-Sent Events (SSE)**.
 
 It is a way for a **server to continuously send updates to a client over a normal HTTP connection**.
 
-### Normal HTTP
+**Normal HTTP:**
 
 ```text
 Client ── request ──> Server
@@ -19,7 +24,7 @@ Client <─ response ── Server
        connection ends
 ```
 
-### SSE
+**SSE:**
 
 ```text
 Client ── request ──> Server
@@ -49,8 +54,9 @@ Browser
   ↓
 Browser
 ```
+^q-qgeu
 
-### SSE vs WebSocket
+## SSE vs. WebSocket #card
 
 The important difference is **direction**:
 
@@ -68,8 +74,9 @@ Server <─────────> Client
 ```
 
 With SSE, the **client doesn't send messages back through the SSE connection**. It normally uses regular HTTP requests for that.
+^q-e3yi
 
-### Example SSE endpoint
+## Example SSE Endpoint
 
 Server:
 
@@ -92,7 +99,7 @@ events.onmessage = (event) => {
 };
 ```
 
-### SSE vs Streamable HTTP
+## SSE vs. Streamable HTTP #card
 
 They're related, but **not the same thing**.
 
@@ -117,3 +124,4 @@ So if you're learning MCP, you may encounter **SSE as an older MCP HTTP transpor
 [[Backend]]
 [[HTTP-HTTPS-SSL]]
 [[My-Journey-In-Codeless]]
+^q-5b5s

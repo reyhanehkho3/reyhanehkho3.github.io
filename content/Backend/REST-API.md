@@ -7,35 +7,54 @@ tags:
   - backend
 
   - websocket
-
+flashcards:
+  q-sxzd: { nid: 1797764581275, hash: fe98q34y, sync: 5z8edayw }
+  q-3qjs: { nid: 1797764581326, hash: zwgkxc3x, sync: 7446b85x }
+  q-p79v: { nid: 1797764581376, hash: 8hrkmn7j, sync: bj65b5w2 }
+  q-bzp7: { nid: 1797764581425, hash: t66kunyu, sync: bdzecrb6 }
+  q-6rpz: { hash: yhq4jkuw }
+  q-6zvr: { nid: 1797764581528, hash: s4rdr2ir, sync: k83uxgmr }
+  q-rmir: { nid: 1797764581579, hash: qygd4hjg, sync: 5u75pxns }
 ---
+## REST API #card
+
 - REpresentational State Transfer
 -  An **architectural style** for designing networked applications. A **REST API** (or RESTful API) is an [[API]] that conforms to the constraints of the REST architecture.
 -  **HTTP** as its protocol.    
 - **URLs/URIs** to identify resources (like `/users`).
 - **HTTP Methods** (GET, POST, PUT, DELETE) to define actions.
 - **Data formats** like **JSON** to send and receive data.
+^q-sxzd
 
-## REST
+## REST Guiding Principles #card
+
 For an API to be truly "RESTful," it must follow these six guiding principles:
-#### client-server
+
+**Client-Server:**
 The client and the server are separate.
-#### Stateless
+
+**Stateless:**
 Each request must contain the info the server needs to process the request. 
-#### Cacheable
+
+**Cacheable:**
 Responses from the server must explicitly state whether they can be cached or not.
 It means that when a server sends a response back to a client, it must **clearly indicate** whether that response can be stored ("cached") and reused later, or if it must be fetched fresh every time.
-#### Uniform Interface
+
+**Uniform Interface:**
 The most fundamental principle.
 - **Resource-Based**: Everything is a **resource** (e.g., a user, a product, an order), identified by a URI (like `/users/123`).
 - **Manipulation of Resources through Representations**: Clients interact with resources using a **representation** of that resource (like JSON or XML), not the actual resource on the server.
 - **Self-descriptive Messages**: Each request and response contains enough information to describe how to process it.
 - **HATEOAS (Hypermedia as the Engine of Application State)**: The response from the server should include hyperlinks to other related actions the client can take. (This is an advanced constraint that is often relaxed in simpler APIs).
-#### Layered System
+
+**Layered System:**
  The client doesn't know if it's connected directly to the end server or to an intermediary.
-#### Code On Demand
+
+**Code On Demand:**
  The server can send executable code to the client (like JavaScript). 
-## why is REST so popular?
+^q-3qjs
+
+## Why Is REST So Popular? #card
 - **Simplicity & Standardization**: It uses well-known HTTP standards that every developer understands.
 - **Scalability**: The stateless and layered nature makes it easy to scale applications.
 - **Flexibility & Independence**: The client and server can be written in different programming languages (JavaScript, Python, Java, etc.) and can be developed and deployed independently.
@@ -99,7 +118,7 @@ src/
 
 Both can implement the **same REST API**.
 
-### The important distinction
+**The important distinction:**
 
 ```text
 REST API
@@ -125,14 +144,15 @@ So:
 > **REST affects what your API looks like, but your chosen architecture affects how your folders and files are organized.**
 
 A **modular REST API** often organizes folders around resources/features (`users`, `tasks`, `auth`), but that's an architectural choice—not a REST requirement.
+^q-p79v
 
 
-## why WebSockets/Socket.IO rather than traditional REST APIs?
+## Why WebSockets/Socket.IO Rather Than Traditional REST APIs? #card
 
 
 The main reason is **how the data needs to move**.
 
-### REST API
+**REST API:**
 
 With traditional REST, the **client asks the server** for data.
 
@@ -165,8 +185,9 @@ Server: "Yes!"
 This is called **polling** if you repeatedly make requests.
 
 ---
+^q-bzp7
 
-## WebSocket
+## WebSocket #card
 
 A WebSocket creates a **persistent connection** between the client and server.
 
@@ -187,15 +208,14 @@ User B immediately receives message
 
 No need for User B to repeatedly ask.
 
-### Example: chat
-
-```text
-User A: "Hello!"
-       ↓
-     Server
-       ↓
-User B: receives "Hello!" immediately
-```
+> [!example] Example: chat
+> ```text
+> User A: "Hello!"
+>        ↓
+>      Server
+>        ↓
+> User B: receives "Hello!" immediately
+> ```
 
 This is why WebSockets are useful for:
 
@@ -215,8 +235,9 @@ This is why WebSockets are useful for:
     
 
 ---
+^q-6rpz
 
-# Where does Socket.IO fit?
+## Where Does Socket.IO Fit? #card
 
 **Socket.IO is a library built around real-time communication.**
 
@@ -262,8 +283,9 @@ library providing a higher-level real-time system
 ```
 
 ---
+^q-6zvr
 
-## REST vs WebSocket
+## REST vs. WebSocket #card
 
 |                            | REST                        | WebSocket             |
 | -------------------------- | --------------------------- | --------------------- |
@@ -275,7 +297,7 @@ library providing a higher-level real-time system
 | Good for real-time updates | Less ideal                  | ✅                     |
 | Complexity                 | Lower                       | Higher                |
 
-### Important: WebSockets don't replace REST
+**Important: WebSockets don't replace REST**
 
 You often use **both**.
 
@@ -310,3 +332,4 @@ So you shouldn't choose WebSockets simply because they're "faster." **Use them w
 
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-rmir

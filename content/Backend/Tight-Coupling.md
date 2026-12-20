@@ -5,49 +5,52 @@ date created: 2026-09-11
 tags:
   - backend
 
-
+flashcards:
+  q-a6qa: { nid: 1797764574866, hash: x2bvxhb3, sync: p592i58d }
+  q-rckh: { nid: 1797764574930, hash: c3pc5gc9, sync: i8z5tyvv }
+  q-fwex: { nid: 1797764574978, hash: dqf6vccs, sync: zntbtgbh }
 ---
+## Tight Coupling #card
+
 **Tight coupling** means that **one part of your code depends heavily on another part**.
 
 If you change one part, you often have to change the other part too.
 
-### Simple example
+> [!example] Simple example
+> ```js
+> class OrderService {
+>     constructor() {
+>         this.mysqlDatabase = new MySQLDatabase();
+>     }
+>
+>     createOrder(order) {
+>         this.mysqlDatabase.save(order);
+>     }
+> }
+> ```
+>
+> `OrderService` is **tightly coupled** to `MySQLDatabase`.
+>
+> Why?
+>
+> Because it directly creates and depends on a specific database implementation:
+>
+> ```text
+> OrderService
+>      ↓
+> MySQLDatabase
+> ```
+>
+> If you want to switch to PostgreSQL:
+>
+> ```text
+> MySQL → PostgreSQL
+> ```
+>
+> you probably need to modify `OrderService`.
+^q-a6qa
 
-```js
-class OrderService {
-    constructor() {
-        this.mysqlDatabase = new MySQLDatabase();
-    }
-
-    createOrder(order) {
-        this.mysqlDatabase.save(order);
-    }
-}
-```
-
-`OrderService` is **tightly coupled** to `MySQLDatabase`.
-
-Why?
-
-Because it directly creates and depends on a specific database implementation:
-
-```text
-OrderService
-     ↓
-MySQLDatabase
-```
-
-If you want to switch to PostgreSQL:
-
-```text
-MySQL → PostgreSQL
-```
-
-you probably need to modify `OrderService`.
-
----
-
-### Loose coupling
+## Loose Coupling #card
 
 Instead, you can depend on an abstraction:
 
@@ -72,8 +75,9 @@ OrderService ┤
 ```
 
 `OrderService` doesn't care which database it receives.
+^q-rckh
 
-### Why tight coupling is usually bad
+## Why Tight Coupling Is Usually Bad #card
 
 It makes code:
 
@@ -102,7 +106,7 @@ OrderService → FakeDatabase
 
 and test the service without a real database.
 
-### Mental model
+**Mental model:**
 
 Think of it like two objects being **glued together**:
 
@@ -115,3 +119,4 @@ Think of it like two objects being **glued together**:
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-fwex

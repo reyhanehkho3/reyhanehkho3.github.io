@@ -5,13 +5,18 @@ date created: 2026-09-05
 tags:
 
   - backend
-
+flashcards:
+  q-ysrd: { nid: 1797764575770, hash: 4pq4yyu7, sync: sk9ssg6e }
+  q-3b35: { nid: 1797764575834, hash: uurnkqg6, sync: ciqdxujg }
+  q-r8t7: { nid: 1797764575909, hash: kx45bqup, sync: i7kcmasr }
+  q-43wc: { nid: 1797764575979, hash: sq7v88rn, sync: t7nzb6ce }
 ---
-### Sync vs Async Communication
+## Sync vs. Async Communication #card
 
 This describes **whether the sender has to wait for the receiver to respond before continuing**.
+^q-ysrd
 
-### 1. Synchronous (Sync)
+## Synchronous (Sync) Communication #card
 
 The sender **waits for a response** before continuing.
 
@@ -24,14 +29,13 @@ Client <── response ── Server
    continue working
 ```
 
-Example:
-
-```text
-Frontend → GET /users → Backend
-Frontend ← user data ← Backend
-```
-
-The frontend waits for the response before it can use that data.
+> [!example] Example
+> ```text
+> Frontend → GET /users → Backend
+> Frontend ← user data ← Backend
+> ```
+>
+> The frontend waits for the response before it can use that data.
 
 **Common examples:**
 
@@ -43,8 +47,9 @@ The frontend waits for the response before it can use that data.
     
 
 ---
+^q-3b35
 
-### 2. Asynchronous (Async)
+## Asynchronous (Async) Communication #card
 
 The sender **doesn't have to wait**. It can continue doing other work while the operation happens.
 
@@ -60,25 +65,25 @@ continue working
 Server ── result/event ──> Client
 ```
 
-Example:
-
-```text
-User uploads a video
-        ↓
-Backend puts job in RabbitMQ
-        ↓
-Backend immediately says "Upload accepted"
-        ↓
-Worker processes video in background
-        ↓
-Worker sends notification when finished
-```
-
-The user doesn't have to keep waiting for the video processing to finish.
+> [!example] Example
+> ```text
+> User uploads a video
+>         ↓
+> Backend puts job in RabbitMQ
+>         ↓
+> Backend immediately says "Upload accepted"
+>         ↓
+> Worker processes video in background
+>         ↓
+> Worker sends notification when finished
+> ```
+>
+> The user doesn't have to keep waiting for the video processing to finish.
 
 ---
+^q-r8t7
 
-### Quick comparison
+## Sync vs. Async Quick Comparison #card
 
 | |Sync|Async|
 |---|---|---|
@@ -88,7 +93,7 @@ The user doesn't have to keep waiting for the video processing to finish.
 |Example|REST API|RabbitMQ job|
 |Mental model|Phone call|Email|
 
-### Important distinction
+**Important distinction:**
 
 **Async doesn't necessarily mean "no response."**  
 It means the sender **doesn't block while waiting for the response**.
@@ -112,3 +117,4 @@ WebSocket → asynchronous real-time notification
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-43wc

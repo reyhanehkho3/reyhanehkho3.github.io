@@ -5,8 +5,12 @@ date created: 2026-09-11
 tags:
   - backend
 
-
+flashcards:
+  q-xg2f: { nid: 1797764587062, hash: 3agjytcs, sync: saudifbr }
+  q-2yhg: { nid: 1797764587124, hash: irg58xut, sync: mmibbeci }
 ---
+## Module #card
+
 A **module** is a **self-contained part of a program that handles one specific responsibility**.
 
 Think of it as a small box inside your application:
@@ -22,36 +26,35 @@ Application
 
 Each module contains the code needed for its particular feature.
 
-### Example
+> [!example] Example
+> Suppose you have a task manager.
+>
+> The **Task module** might contain:
+>
+> ```text
+> tasks/
+> ├── task.controller.js
+> ├── task.service.js
+> ├── task.routes.js
+> └── task.validation.js
+> ```
+>
+> Together, these files form the **Task module**.
+>
+> It might be responsible for:
+>
+> - creating tasks
+>     
+> - deleting tasks
+>     
+> - updating tasks
+>     
+> - getting tasks
+>     
+> - validating task data
+>     
 
-Suppose you have a task manager.
-
-The **Task module** might contain:
-
-```text
-tasks/
-├── task.controller.js
-├── task.service.js
-├── task.routes.js
-└── task.validation.js
-```
-
-Together, these files form the **Task module**.
-
-It might be responsible for:
-
-- creating tasks
-    
-- deleting tasks
-    
-- updating tasks
-    
-- getting tasks
-    
-- validating task data
-    
-
-### Why call it a "module"?
+**Why call it a "module"?**
 
 Because you can think about it independently:
 
@@ -62,8 +65,9 @@ Task Module
 ```
 
 instead of having task-related code scattered throughout the entire application.
+^q-xg2f
 
-### Module vs file
+## Module vs. File #card
 
 They're not necessarily the same thing.
 
@@ -95,3 +99,4 @@ And **modular architecture** simply means building the application out of these 
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-2yhg

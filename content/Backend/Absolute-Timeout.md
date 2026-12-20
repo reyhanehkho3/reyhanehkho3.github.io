@@ -5,14 +5,18 @@ date created: 2026-11-25
 tags:
   - backend
   - Sah
+flashcards:
+  q-6b4p: { nid: 1797764601588, hash: 8c3c64uc, sync: inx8hdb4 }
+  q-9vnr: { nid: 1797764601664, hash: 4hrwbadd, sync: j2ncg9pi }
+  q-snj9: { nid: 1797764601741, hash: dpfvjixm, sync: ph54uud4 }
 ---
-## **What is Absolute Timeout (Max Session Lifetime)?**
+## Absolute Timeout (Max Session Lifetime) #card
 
 **Absolute Timeout**, also called **Maximum Session Lifetime**, is the maximum amount of time a session can remain valid, regardless of whether the user is active or inactive.
 
 Once this time expires, the user must authenticate again.
 
-### **How does it work?**
+**How does it work?**
 
 Imagine an application has an Absolute Timeout of 8 hours.
 
@@ -27,17 +31,17 @@ Imagine an application has an Absolute Timeout of 8 hours.
 5. You must log in again.
     
 
-### **Example**
+> [!example] Example
+> |Time|Activity|Result|
+> |---|---|---|
+> |09:00|User logs in|Session starts|
+> |11:00|User is active|Session remains valid|
+> |14:00|User is active|Session remains valid|
+> |16:30|User is active|Session remains valid|
+> |17:00|8 hours have passed|Session expires|
+^q-6b4p
 
-|Time|Activity|Result|
-|---|---|---|
-|09:00|User logs in|Session starts|
-|11:00|User is active|Session remains valid|
-|14:00|User is active|Session remains valid|
-|16:30|User is active|Session remains valid|
-|17:00|8 hours have passed|Session expires|
-
-### **Absolute Timeout vs. Idle Timeout**
+## Absolute Timeout vs. Idle Timeout #card
 
 |Idle Timeout|Absolute Timeout|
 |---|---|
@@ -45,8 +49,9 @@ Imagine an application has an Absolute Timeout of 8 hours.
 |Resets after qualifying activity|Does not reset with activity|
 |Example: 15 minutes|Example: 8 hours|
 |Prevents misuse of unattended sessions|Limits how long a session can remain valid|
+^q-9vnr
 
-### **Why is it important?**
+## Why Is Absolute Timeout Important? #card
 
 - **Security:** Limits the lifetime of potentially compromised sessions.
     
@@ -60,3 +65,4 @@ Imagine an application has an Absolute Timeout of 8 hours.
 
 ---
 [[Backend]]
+^q-snj9

@@ -7,8 +7,12 @@ tags:
 
   - architecture
 
-
+flashcards:
+  q-bhnu: { nid: 1797764591885, hash: 3jgdb8x2, sync: ymyv4j58 }
+  q-8xgj: { nid: 1797764591959, hash: qtm9dw5s, sync: aw8ji62f }
 ---
+## Horizontal Scaling #card
+
 Also called **scaling out**.
 
 Instead of making one server bigger, you add more servers.
@@ -44,8 +48,9 @@ Usually you'd put a **load balancer** in front:
 ```
 
 The load balancer decides where requests go.
+^q-bhnu
 
-# Why would you use horizontal scaling?
+## Why Use Horizontal Scaling? #card
 
 Imagine you have:
 
@@ -123,3 +128,4 @@ Redis might hold shared sessions/cache, while PostgreSQL holds persistent applic
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-8xgj

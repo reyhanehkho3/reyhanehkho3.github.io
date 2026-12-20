@@ -5,22 +5,28 @@ date created: 2026-09-11
 tags:
   - backend
   - test
+flashcards:
+  q-edk4: { nid: 1797764576090, hash: v39q6gkg, sync: 8m6zukrk }
+  q-ksu3: { nid: 1797764576158, hash: r62qjcjs, sync: w35vueit }
+  q-mj9s: { nid: 1797764576226, hash: 3rvx45ut, sync: txxi4m8v }
+  q-m4um: { nid: 1797764576278, hash: ac4b7z5k, sync: s7jecnch }
 ---
+## Stress Test #card
+
 Pushes the system beyond normal limits.
 
 Question:
 
 > "When does it break?"
 
-Example:
-
-```text
-Expected:
-10,000 users
-
-Test:
-100,000 users
-```
+> [!example] Example
+> ```text
+> Expected:
+> 10,000 users
+>
+> Test:
+> 100,000 users
+> ```
 
 You learn:
 
@@ -50,45 +56,41 @@ The goal is not only "does it work?" but:
 - Does it fail gracefully?
     
 
----
+> [!example] Example
+> Imagine your API normally handles:
+>
+> ```text
+> 1000 requests/minute
+> ```
+>
+> A pressure test might push it:
+>
+> ```text
+> 5000 requests/minute
+> 10000 requests/minute
+> 50000 requests/minute
+> ```
+>
+> You observe:
+>
+> ```text
+> Requests increase
+>         ↓
+> Response time increases
+>         ↓
+> CPU reaches 100%
+>         ↓
+> Errors start appearing
+>         ↓
+> System crashes
+> ```
+>
+> You find the breaking point.
+^q-edk4
 
-## Example
+## Load Test vs. Stress/Pressure Test #card
 
-Imagine your API normally handles:
-
-```text
-1000 requests/minute
-```
-
-A pressure test might push it:
-
-```text
-5000 requests/minute
-10000 requests/minute
-50000 requests/minute
-```
-
-You observe:
-
-```text
-Requests increase
-        ↓
-Response time increases
-        ↓
-CPU reaches 100%
-        ↓
-Errors start appearing
-        ↓
-System crashes
-```
-
-You find the breaking point.
-
----
-
-## Load test vs stress/pressure test
-
-### Load test
+**Load test**
 
 Tests **expected usage**.
 
@@ -106,9 +108,7 @@ Test:
 10,000 users
 ```
 
----
-
-### Stress / pressure test
+**Stress / pressure test**
 
 Tests **beyond normal limits**.
 
@@ -126,48 +126,44 @@ Test:
 100,000 users
 ```
 
----
+> [!example] Example for an API
+> Suppose you have:
+>
+> ```http
+> POST /api/login
+> ```
+>
+> Normal:
+>
+> ```text
+> 100 login requests/sec
+> ```
+>
+> Pressure test:
+>
+> ```text
+> 5000 login requests/sec
+> ```
+>
+> You measure:
+>
+> ```
+> Response time:
+> 100ms → 2s → 10s
+>
+> CPU:
+> 40% → 95%
+>
+> Errors:
+> 0% → 30%
+> ```
+>
+> Now you know the limit.
+^q-ksu3
 
-## Example for an API
+## Things Pressure Tests Reveal #card
 
-Suppose you have:
-
-```http
-POST /api/login
-```
-
-Normal:
-
-```text
-100 login requests/sec
-```
-
-Pressure test:
-
-```text
-5000 login requests/sec
-```
-
-You measure:
-
-```
-Response time:
-100ms → 2s → 10s
-
-CPU:
-40% → 95%
-
-Errors:
-0% → 30%
-```
-
-Now you know the limit.
-
----
-
-## Things pressure tests reveal
-
-### 1. Bottlenecks
+**1. Bottlenecks**
 
 Example:
 
@@ -181,9 +177,7 @@ Database becomes slow
 
 The problem is not the API server; it's the database.
 
----
-
-### 2. Resource limits
+**2. Resource limits**
 
 Example:
 
@@ -194,9 +188,7 @@ Memory:
 
 Your app may have a memory leak.
 
----
-
-### 3. Failure behavior
+**3. Failure behavior**
 
 A good system should fail gracefully:
 
@@ -217,10 +209,9 @@ Some requests rejected
      ↓
 System stays alive
 ```
+^q-mj9s
 
----
-
-## Related terms
+## Related Performance Testing Terms #card
 
 |Term|Meaning|
 |---|---|
@@ -257,3 +248,4 @@ So when someone says **"pressure test the system"**, they usually mean:
 [[Backend]]
 [[Test]]
 [[My-Journey-In-Codeless]]
+^q-m4um

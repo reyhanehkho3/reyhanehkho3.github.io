@@ -4,56 +4,61 @@ publish: true
 date created: 2026-10-07
 tags:
   - backend
+flashcards:
+  q-b8wm: { nid: 1797764577499, hash: j747nrj5, sync: vp7p6xrj }
+  q-nda5: { nid: 1797764577549, hash: dt6sjxfm, sync: 3tr27kfy }
+  q-c3g5: { nid: 1797764577632, hash: svcgjjuq, sync: iy7qg5ib }
+  q-dvum: { nid: 1797764577711, hash: t3gsugds, sync: 2jnkyrsk }
 ---
+## Separation of Concerns #card
+
 It means:
 
 > **Keep different responsibilities of a system separate from each other.**
 
 Instead of putting everything in one giant piece of code, you divide it into parts where each part has a clear responsibility.
 
-### A simple example
+> [!example] A simple example
+> Imagine you have an online shop.
+>
+> A bad design might have one function doing all of this:
+>
+> ```text
+> handleOrder()
+>  ├── validate user
+>  ├── calculate price
+>  ├── save order to database
+>  ├── charge credit card
+>  ├── send email
+>  └── create log
+> ```
+>
+> That's a lot of different concerns mixed together.
+>
+> With **Separation of Concerns**, you might have:
+>
+> ```text
+> OrderController
+>       ↓
+> OrderService
+>       ↓
+> OrderRepository
+>       ↓
+> Database
+> ```
+>
+> And separately:
+>
+> ```text
+> PaymentService → Payment Provider
+> EmailService   → Email Provider
+> Logger         → Logging system
+> ```
+>
+> Each part has a job.
+^q-b8wm
 
-Imagine you have an online shop.
-
-A bad design might have one function doing all of this:
-
-```text
-handleOrder()
- ├── validate user
- ├── calculate price
- ├── save order to database
- ├── charge credit card
- ├── send email
- └── create log
-```
-
-That's a lot of different concerns mixed together.
-
-With **Separation of Concerns**, you might have:
-
-```text
-OrderController
-      ↓
-OrderService
-      ↓
-OrderRepository
-      ↓
-Database
-```
-
-And separately:
-
-```text
-PaymentService → Payment Provider
-EmailService   → Email Provider
-Logger         → Logging system
-```
-
-Each part has a job.
-
----
-
-### In a backend
+## Separation of Concerns in a Backend #card
 
 For example, in a NestJS/Express application:
 
@@ -88,10 +93,9 @@ So:
 > "How do I get/save the data?"
 
 This is Separation of Concerns.
+^q-nda5
 
----
-
-### Why is it useful?
+## Why Is Separation of Concerns Useful? #card
 
 Imagine you put database code directly inside your controller:
 
@@ -141,11 +145,10 @@ That makes the code easier to:
 - maintain
     
 - reuse
+^q-c3g5
     
 
----
-
-### One important distinction
+## Separation of Concerns vs. Architecture #card
 
 **Separation of Concerns is a principle, not a specific architecture.**
 
@@ -174,3 +177,4 @@ A useful rule of thumb is:
 
 ---
 [[Backend]]
+^q-dvum

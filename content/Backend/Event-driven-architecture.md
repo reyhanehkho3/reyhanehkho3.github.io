@@ -5,14 +5,20 @@ date created: 2026-12-19
 tags:
   - backend
   - software-architecture-patterns
+flashcards:
+  q-5bed: { nid: 1797764594331, hash: xuuswu7n, sync: jqqim55w }
+  q-rumv: { nid: 1797764594402, hash: uavph6ce, sync: iatpi5xj }
+  q-ewbf: { nid: 1797764594478, hash: ct3ugccr, sync: 4ie3ew25 }
+  q-a8b8: { nid: 1797764594562, hash: eibs3bpd, sync: rb6emf2h }
+  q-2f4h: { nid: 1797764594626, hash: seq33uvk, sync: 8kya87a2 }
 ---
-# **What is Event-Driven Architecture (EDA)?**
+## Event-Driven Architecture (EDA) #card
 
 **Event-Driven Architecture (EDA)** is a software architectural pattern in which different components communicate with each other through **Events**.
 
 Instead of one component directly calling another component to tell it what to do, a component publishes an event when something happens. Other components can listen for that event and react to it.
 
-## **1. How does it work?**
+**How it works:**
 
 Event-Driven Architecture usually involves three main concepts:
 
@@ -23,46 +29,46 @@ Event-Driven Architecture usually involves three main concepts:
 3. **Event Consumer:** A component that listens for events and performs an action when it receives one.
     
 
-## **2. Example: Online Shopping Application**
+> [!example] Example: Online Shopping Application
+> Imagine a user places an order on an online shopping application.
+>
+> When the order is placed, the application publishes an event:
+>
+> `OrderPlaced`
+>
+> Other components can listen for this event:
+>
+> - **Payment Service:** Processes the payment.
+>     
+> - **Inventory Service:** Updates product stock.
+>     
+> - **Notification Service:** Sends an order confirmation email.
+>     
+>
+> The flow looks like this:
+>
+> ```
+>               User places an order
+>                        |
+>                        v
+>                  Order Service
+>                        |
+>                        v
+>               Publish OrderPlaced
+>                        |
+>                        v
+>                   Event Broker
+>                  /      |      \
+>                 /       |       \
+>                v        v        v
+>           Payment   Inventory  Notification
+>            Service   Service    Service
+> ```
+>
+> The Order Service doesn't need to know how the other services work. It simply publishes the event.
+^q-5bed
 
-Imagine a user places an order on an online shopping application.
-
-When the order is placed, the application publishes an event:
-
-`OrderPlaced`
-
-Other components can listen for this event:
-
-- **Payment Service:** Processes the payment.
-    
-- **Inventory Service:** Updates product stock.
-    
-- **Notification Service:** Sends an order confirmation email.
-    
-
-The flow looks like this:
-
-```
-              User places an order
-                       |
-                       v
-                 Order Service
-                       |
-                       v
-              Publish OrderPlaced
-                       |
-                       v
-                  Event Broker
-                 /      |      \
-                /       |       \
-               v        v        v
-          Payment   Inventory  Notification
-           Service   Service    Service
-```
-
-The Order Service doesn't need to know how the other services work. It simply publishes the event.
-
-## **3. Important Characteristics**
+## Important Characteristics #card
 
 - **Loose Coupling:** Components don't need direct dependencies on each other.
     
@@ -71,9 +77,10 @@ The Order Service doesn't need to know how the other services work. It simply pu
 - **Scalability:** Consumers can be scaled independently.
     
 - **Extensibility:** New consumers can be added without changing the event producer.
+^q-rumv
     
 
-## **4. Advantages and Disadvantages**
+## Advantages and Disadvantages #card
 
 |Advantages|Disadvantages|
 |---|---|
@@ -81,8 +88,9 @@ The Order Service doesn't need to know how the other services work. It simply pu
 |Independent scaling|Event ordering can be challenging|
 |Easy to add new consumers|Events can sometimes be duplicated|
 |Asynchronous processing|Requires handling eventual consistency|
+^q-ewbf
 
-## **5. Common Technologies**
+## Common Technologies #card
 
 Some technologies used to implement Event-Driven Architecture:
 
@@ -93,9 +101,10 @@ Some technologies used to implement Event-Driven Architecture:
 - **Redis Pub/Sub:** Messaging mechanism based on publishing and subscribing.
     
 - **AWS EventBridge:** Managed event bus.
+^q-a8b8
     
 
-## **6. Event-Driven vs. Traditional Architecture**
+## Event-Driven vs. Traditional Architecture #card
 
 **Traditional approach (Request-Response):**
 
@@ -124,3 +133,4 @@ Service A ---> Event Broker
 
 ---
 [[Backend]]
+^q-2f4h

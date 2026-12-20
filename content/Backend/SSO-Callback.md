@@ -5,8 +5,12 @@ date created: 2026-11-25
 tags:
   - backend
   - Sah
+flashcards:
+  q-zjxe: { nid: 1797764578551, hash: jevmgdye, sync: 3u97vh4x }
+  q-q7ks: { nid: 1797764578606, hash: ktbiv85e, sync: 9wexwyvc }
+  q-v7er: { nid: 1797764578675, hash: xjmsn5ej, sync: 6q97unci }
 ---
-## **What is an SSO Callback?**
+## SSO Callback #card
 
 **SSO (Single Sign-On)** allows users to log in to multiple applications using one authentication provider, such as Google, Microsoft, or an organization's identity provider.
 
@@ -14,7 +18,7 @@ An **SSO Callback** is a URL in your application where the authentication provid
 
 Your application uses this callback to receive the authentication response and complete the login.
 
-### **How does it work?**
+**How it works:**
 
 Imagine you're logging in to an application using your Google account.
 
@@ -31,23 +35,23 @@ Imagine you're logging in to an application using your Google account.
 6. Your application validates the authentication response and creates a login session.
     
 
-### **Example**
+> [!example] Example
+> Your application might register this callback URL with Google:
+>
+> ```
+> https://myapp.com/auth/callback
+> ```
+>
+> After successful authentication, Google redirects the browser to that URL, typically with an authorization code:
+>
+> ```
+> https://myapp.com/auth/callback?code=abc123
+> ```
+>
+> Your backend receives the code and exchanges it for tokens through the authentication provider.
+^q-zjxe
 
-Your application might register this callback URL with Google:
-
-```
-https://myapp.com/auth/callback
-```
-
-After successful authentication, Google redirects the browser to that URL, typically with an authorization code:
-
-```
-https://myapp.com/auth/callback?code=abc123
-```
-
-Your backend receives the code and exchanges it for tokens through the authentication provider.
-
-### **Why is it needed?**
+## Why Is an SSO Callback Needed? #card
 
 The callback allows your application to:
 
@@ -60,9 +64,10 @@ The callback allows your application to:
 - Create a user session.
     
 - Redirect the user to the application after login.
+^q-q7ks
     
 
-### **Important concepts**
+## Important Concepts #card
 
 |Term|Meaning|
 |---|---|
@@ -78,3 +83,4 @@ The callback allows your application to:
 
 ---
 [[Backend]]
+^q-v7er

@@ -5,23 +5,30 @@ date created: 2026-10-20
 tags:
   - backend
   - gateway
+flashcards:
+  q-ztmt: { nid: 1797764593313, hash: 4bcmtnqd, sync: svptj645 }
+  q-esu3: { hash: kihmr276 }
+  q-w84x: { nid: 1797764593427, hash: vpzfag46, sync: xuqpi8me }
+  q-krmh: { nid: 1797764593483, hash: s33racqr, sync: u7nrisxa }
+  q-mk3z: { nid: 1797764593530, hash: kpevwis8, sync: xejx883u }
+  q-t9mr: { nid: 1797764593583, hash: en9a5nkw, sync: n3n9bypt }
 ---
-# Gateway vs. Reverse Proxy
+## Gateway vs. Reverse Proxy #card
 
 A **gateway** describes a broader role of connecting systems and controlling traffic. A **reverse proxy** receives requests on behalf of backend servers and forwards them to the appropriate destination.
 
 They overlap: an API gateway often uses reverse-proxy functionality.
 
-## 1. Simple Analogy
+> [!example] Simple Analogy
+> Imagine a company building:
+>
+> - **Reverse proxy:** A receptionist directs visitors to the right department.
+> - **API gateway:** A receptionist who also checks IDs, enforces access rules, and manages visitor permissions.
+>
+> This is an analogy, not a strict technical distinction. Reverse proxies can also perform security checks.
+^q-ztmt
 
-Imagine a company building:
-
-- **Reverse proxy:** A receptionist directs visitors to the right department.
-- **API gateway:** A receptionist who also checks IDs, enforces access rules, and manages visitor permissions.
-
-This is an analogy, not a strict technical distinction. Reverse proxies can also perform security checks.
-
-## 2. Reverse Proxy
+## Reverse Proxy #card
 
 A reverse proxy sits in front of backend servers and forwards incoming requests.
 
@@ -37,8 +44,9 @@ flowchart TD
 - Load balancing
 - TLS termination (handling HTTPS encryption)
 - Caching
+^q-esu3
 
-## 3. API Gateway
+## API Gateway #card
 
 An API gateway manages API requests and applies API-specific policies.
 
@@ -57,8 +65,9 @@ flowchart TD
 - Request validation
 - Analytics and monitoring
 - API routing
+^q-w84x
 
-## 4. Key Differences
+## Reverse Proxy vs. API Gateway Key Differences #card
 
 | Feature | Reverse Proxy | API Gateway |
 |---|---|---|
@@ -72,8 +81,9 @@ flowchart TD
 | Typical scope | Web traffic and server routing | APIs and API consumers |
 
 These are typical use cases, not strict rules. A reverse proxy can offer gateway-like features, and an API gateway commonly includes reverse-proxy functionality.
+^q-krmh
 
-## 5. Can You Use Both Together?
+## Using Reverse Proxy and API Gateway Together #card
 
 Yes. For example, Nginx can handle incoming traffic while Kong manages API-specific policies.
 
@@ -96,15 +106,16 @@ In this example:
 - **Backend APIs:** Execute the application's business logic.
 
 This is one possible architecture. Nginx and Kong have overlapping capabilities, so you don't always need both.
+^q-mk3z
 
-## 6. Which Should You Use?
+## When to Use Reverse Proxy vs. API Gateway #card
 
 - **One backend application:** A reverse proxy such as Nginx is often enough.
 - **Multiple APIs with centralized authentication, API keys, and quotas:** Consider an API gateway.
 - **Multiple backend servers needing traffic distribution:** A reverse proxy or load balancer may be enough.
 - **Multiple AI providers:** An AI gateway can centralize model selection, provider credentials, usage tracking, and fallback logic.
 
-## Key Takeaway
+**Key Takeaway:**
 
 A **reverse proxy** forwards requests on behalf of backend servers. A **gateway** provides an entry point between systems and may add broader control and policy features.
 
@@ -113,3 +124,4 @@ An **API gateway** is commonly implemented using reverse-proxy mechanisms, which
 ---
 [[Backend]]
 [[API-GW]]
+^q-t9mr

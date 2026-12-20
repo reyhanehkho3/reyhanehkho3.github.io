@@ -6,8 +6,12 @@ tags:
   - backend
 
   - test
-
+flashcards:
+  q-pwbt: { nid: 1797764580763, hash: uidvcmkw, sync: wfdrviuu }
+  q-y9z8: { nid: 1797764580824, hash: mkcvk4bt, sync: n6yqzum5 }
 ---
+
+## Red–Green–Refactor (TDD Cycle) #card
 
 The **Red → Green → Refactor** cycle is the core cycle of **TDD (Test-Driven Development)**.
 
@@ -30,7 +34,7 @@ The **Red → Green → Refactor** cycle is the core cycle of **TDD (Test-Driven
                └────────→ RED
 ```
 
-### 1. 🔴 Red — Write a failing test
+**1. 🔴 Red — Write a failing test**
 
 First, write a test for something that **doesn't exist yet**.
 
@@ -53,7 +57,7 @@ That's **Red**.
 
 ---
 
-### 2. 🟢 Green — Make the test pass
+**2. 🟢 Green — Make the test pass**
 
 Now write the **simplest code possible** to make the test pass.
 
@@ -77,7 +81,7 @@ The goal here isn't beautiful code. It's simply:
 
 ---
 
-### 3. 🔵 Refactor — Improve the code
+**3. 🔵 Refactor — Improve the code**
 
 Now that you have a passing test, you can improve the implementation:
 
@@ -110,7 +114,7 @@ The important rule is:
 
 ---
 
-### Then repeat
+**Then repeat**
 
 Once you're done:
 
@@ -125,8 +129,9 @@ Once you're done:
         ↓
 ...
 ```
+^q-pwbt
 
-### Why is it useful?
+## Why Is Red–Green–Refactor Useful? #card
 
 It gives you a controlled development loop:
 
@@ -148,3 +153,4 @@ That's why the cycle is often summarized as:
 ---
 [[Backend]]
 [[Test]]
+^q-y9z8

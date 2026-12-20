@@ -5,52 +5,56 @@ date created: 2026-08-27
 tags:
 
   - backend
-
+flashcards:
+  q-9rcw: { nid: 1797764591354, hash: vs6x632j, sync: 8qi8cqqy }
+  q-rwbg: { nid: 1797764591407, hash: t4hxi8eb, sync: f5hy9mc2 }
+  q-pd6u: { nid: 1797764591456, hash: bwaeang4, sync: xmv44krs }
+  q-48tm: { nid: 1797764591528, hash: 5j7z74ci, sync: i6hkcdh8 }
 ---
+## Interceptor #card
+
 **Definition:** An interceptor is code that **automatically runs before, after, or around another operation** without changing the operation itself.  
 It is commonly used for things such as authentication, logging, validation, and error handling.
 
-**Examples:**
-
-1. Every API request passes through an interceptor that checks the user's token.
-2. An interceptor records how long every HTTP request takes.
-3. An interceptor catches exceptions and converts them into standard error responses.
-
+> [!example] Examples
+> 1. Every API request passes through an interceptor that checks the user's token.
+> 2. An interceptor records how long every HTTP request takes.
+> 3. An interceptor catches exceptions and converts them into standard error responses.
 
 **Interceptor can be considered a design pattern/concept**, but it depends on the context.
 
 An **interceptor** is mainly a way to **run code before, after, or around another operation without changing the operation itself**.
 
-### Simple example
+> [!example] Simple example
+> Imagine every API request needs logging:
+>
+> ```text
+> Request
+>    ↓
+> Interceptor
+>    ↓
+> Controller
+>    ↓
+> Response
+> ```
+>
+> The interceptor can do:
+>
+> ```text
+> before:
+>   log "request started"
+>
+> controller:
+>   handle request
+>
+> after:
+>   log "request finished"
+> ```
+>
+> The controller doesn't need to contain the logging code.
+^q-9rcw
 
-Imagine every API request needs logging:
-
-```text
-Request
-   ↓
-Interceptor
-   ↓
-Controller
-   ↓
-Response
-```
-
-The interceptor can do:
-
-```text
-before:
-  log "request started"
-
-controller:
-  handle request
-
-after:
-  log "request finished"
-```
-
-The controller doesn't need to contain the logging code.
-
-### Common uses
+## Common Interceptor Uses #card
 
 Interceptors are often used for:
 
@@ -88,8 +92,9 @@ Service
     ↓
 Database
 ```
+^q-rwbg
 
-### Is it a GoF design pattern?
+## Is Interceptor a GoF Design Pattern? #card
 
 **Not exactly.**
 
@@ -106,9 +111,10 @@ It's closely related to concepts like:
 - **Proxy**
     
 - **Aspect-Oriented Programming (AOP)**
+^q-pd6u
     
 
-### Interceptor vs middleware
+## Interceptor vs. Middleware #card
 
 They're very similar.
 
@@ -184,8 +190,9 @@ Authorization: Bearer <token>
 ```
 
 to each request.
+^q-48tm
 
-### Axios example
+## Axios Example
 
 ```js
 const api = axios.create({
@@ -205,7 +212,7 @@ api.interceptors.request.use((config) => {
 
 Now every request made through `api` automatically gets the token.
 
-### Important distinction
+**Important distinction:**
 
 The **interceptor doesn't store the token by itself**.
 

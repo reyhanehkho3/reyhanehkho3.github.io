@@ -5,36 +5,41 @@ date created: 2026-09-11
 tags:
   - backend
 
-
+flashcards:
+  q-vk4t: { nid: 1797764572349, hash: x2yt6xa9, sync: awevdat6 }
+  q-2969: { nid: 1797764572407, hash: n2vwpsa6, sync: hru7n3a5 }
+  q-8x2s: { nid: 1797764572471, hash: u5wip4tk, sync: petqwvb6 }
 ---
+## Metadata #card
+
 **Metadata** means **data about other data**.
 
 It's extra information that describes something, rather than being the main content itself.
 
-### Simple example
-
-Suppose you have a photo:
-
-```text
-Photo = the actual data
-```
-
-Its metadata could be:
-
-```text
-filename: vacation.jpg
-size: 3.2 MB
-type: image/jpeg
-created_at: 2026-09-11
-width: 1920
-height: 1080
-```
-
-The photo is the main data. The information **about the photo** is metadata.
+> [!example] Simple example
+> Suppose you have a photo:
+>
+> ```text
+> Photo = the actual data
+> ```
+>
+> Its metadata could be:
+>
+> ```text
+> filename: vacation.jpg
+> size: 3.2 MB
+> type: image/jpeg
+> created_at: 2026-09-11
+> width: 1920
+> height: 1080
+> ```
+>
+> The photo is the main data. The information **about the photo** is metadata.
 
 ---
+^q-vk4t
 
-## In your backend
+## Metadata in Backend (Audit Logs) #card
 
 Suppose you have an audit log:
 
@@ -75,10 +80,11 @@ For example, another audit event could have:
 Different actions can have different metadata.
 
 ---
+^q-2969
 
-## Metadata appears everywhere
+## Where Metadata Appears #card
 
-### HTTP
+**HTTP**
 
 A response:
 
@@ -106,7 +112,7 @@ Cache-Control
 
 ---
 
-### Database
+**Database**
 
 A database record:
 
@@ -128,7 +134,7 @@ These describe the record rather than being the core user information.
 
 ---
 
-### Logs
+**Logs**
 
 ```json
 {
@@ -153,7 +159,7 @@ The metadata tells you **where, when, and in what context** it happened.
 
 ---
 
-### The easiest definition
+**The easiest definition:**
 
 > **Data = the thing.**  
 > **Metadata = information about the thing.**
@@ -176,3 +182,4 @@ This concept is useful throughout backend development because you'll see **metad
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-8x2s

@@ -5,28 +5,36 @@ date created: 2026-10-20
 tags:
   - gateway
   - backend
+flashcards:
+  q-n3sr: { nid: 1797764586056, hash: kbcd87iu, sync: wxy9gvit }
+  q-s78h: { nid: 1797764586106, hash: 2sxbabtz, sync: ga7kmmnb }
+  q-xnzz: { nid: 1797764586153, hash: ewmusu7q, sync: smxutw6m }
+  q-z5tc: { nid: 1797764586206, hash: sc6ft746, sync: 5zshsug4 }
+  q-bacp: { nid: 1797764586254, hash: zm3eg72t, sync: 4hxncszm }
 ---
-# What is Nginx?
+## Nginx #card
 
 Nginx (pronounced "Engine-X") is a web server that can also act as a reverse proxy, load balancer, and HTTPS termination point.
 
 Think of it as a receptionist for your application: it receives incoming requests and decides where to send them.
+^q-n3sr
 
-## 1. What does Nginx do?
+## What Nginx Does #card
 
-### Web server
+**Web server**
 Serves static files such as HTML, CSS, JavaScript, and images to users' browsers.
 
-### Reverse proxy
+**Reverse proxy**
 Receives requests from users and forwards them to your backend application, such as an Express.js API.
 
-### Load balancer
+**Load balancer**
 Distributes requests across multiple backend instances to help handle more traffic.
 
-### HTTPS termination
+**HTTPS termination**
 Handles HTTPS connections and can forward requests to backend services over HTTP or HTTPS.
+^q-s78h
 
-## 2. How does Nginx work with a backend?
+## How Nginx Works with a Backend #card
 
 Imagine you have a web application with a Vue frontend and an Express backend.
 
@@ -51,8 +59,9 @@ For example:
 - Express communicates with PostgreSQL when necessary.
 
 The browser can use one public domain even though the frontend and backend are separate services.
+^q-xnzz
 
-## 3. Nginx vs. reverse proxy
+## Nginx vs. Reverse Proxy #card
 
 Nginx is software; a reverse proxy is a role.
 
@@ -63,8 +72,9 @@ Nginx is software; a reverse proxy is a role.
 | API gateway | A component that routes API requests and may add authentication, rate limits, and other API-specific policies |
 
 Nginx can act as a reverse proxy. It can also handle some API gateway responsibilities, depending on its configuration and modules.
+^q-z5tc
 
-## 4. Nginx with Docker
+## Nginx with Docker #card
 
 For a typical Docker application, the architecture might look like this:
 
@@ -80,7 +90,7 @@ Nginx receives public traffic and routes it to the appropriate container over a 
 
 The backend and database usually don't need to be exposed directly to the public internet.
 
-## Key takeaway
+**Key takeaway:**
 
 Nginx often sits in front of an application, serving frontend files and forwarding API requests to the backend. It is especially useful when deploying applications to a server.
 
@@ -88,3 +98,4 @@ Nginx often sits in front of an application, serving frontend files and forwardi
 ---
 [[Backend]]
 [[API-GW]]
+^q-bacp

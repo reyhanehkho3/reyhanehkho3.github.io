@@ -4,8 +4,16 @@ publish: true
 date created: 2026-11-28
 tags:
   - backend
+flashcards:
+  q-xakz: { nid: 1797764594964, hash: ni2rv3k2, sync: e78mf4ys }
+  q-styj: { nid: 1797764595028, hash: me59344q, sync: xq83mc7k }
+  q-xhaw: { nid: 1797764595110, hash: k56myg2m, sync: pqy5r66s }
+  q-6fye: { nid: 1797764595175, hash: u2er3hfv, sync: kfidbtix }
+  q-kngz: { nid: 1797764595233, hash: rwcyr9pe, sync: js5s4msf }
+  q-gmr6: { nid: 1797764595282, hash: zuucr88i, sync: tgyjvr7m }
+  q-dyp2: { nid: 1797764595365, hash: 2tgdx6hk, sync: xqi4g95q }
 ---
-## **1. What is a Domain?**
+## Domain #card
 
 A **domain name** is the human-readable address of a website.
 
@@ -29,8 +37,9 @@ google.com → 142.250.x.x
 ```
 
 **DNS (Domain Name System)** translates domain names into IP addresses.
+^q-xakz
 
-## **2. What is a Subdomain?**
+## Subdomain #card
 
 A **subdomain** is an additional part of a domain used to organize different sections or services of a website.
 
@@ -58,9 +67,10 @@ Here:
 - `example.com` is the main domain.
     
 - `blog`, `api`, `admin`, `docs`, and `shop` are subdomains.
+^q-styj
     
 
-## **3. Anatomy of a URL**
+## Anatomy of a URL #card
 
 Consider this URL:
 
@@ -78,8 +88,9 @@ Each part has a different meaning:
 |`:8080`|Port|Identifies the server application or service.|
 |`/users`|Path|Identifies a resource or endpoint.|
 |`?id=10`|Query string|Provides additional parameters.|
+^q-xhaw
 
-## **4. Can a Domain Have Multiple Subdomains?**
+## Can a Domain Have Multiple Subdomains? #card
 
 Yes!
 
@@ -108,9 +119,10 @@ Here:
 - `dev.example.com` is a subdomain.
     
 - `api.dev.example.com` is a subdomain of `dev.example.com`.
+^q-6fye
     
 
-## **5. Are Subdomains Separate Websites?**
+## Are Subdomains Separate Websites? #card
 
 Not necessarily, but they can be.
 
@@ -128,8 +140,9 @@ Each subdomain can point to a different server or application.
 They can also point to the same server.
 
 This is configured through DNS.
+^q-kngz
 
-## **6. Domain vs. Subdomain vs. URL vs. IP**
+## Domain vs. Subdomain vs. URL vs. IP #card
 
 |Term|Meaning|Example|
 |---|---|---|
@@ -140,8 +153,9 @@ This is configured through DNS.
 |DNS|Translates domain names into IP addresses|Domain → IP|
 
 **Important:** A domain is not necessarily a website. It is an address that can point to a website, backend API, mail server, or another service.
+^q-gmr6
 
-## **7. What Should You Learn Next?**
+## DNS Records #card
 
 A useful next topic is **DNS Records**.
 
@@ -157,3 +171,4 @@ The most important types are:
   
   ---
 [[Backend]]
+^q-dyp2

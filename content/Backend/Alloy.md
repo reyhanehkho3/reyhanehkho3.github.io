@@ -4,7 +4,13 @@ publish: true
 date created: 2026-11-09
 tags:
   - backend
+flashcards:
+  q-rav7: { nid: 1797764601301, hash: cxuy5c4k, sync: 4pr92rht }
+  q-udsd: { nid: 1797764601349, hash: wbaiy8wq, sync: yj4gp585 }
+  q-pa2b: { nid: 1797764601398, hash: 5b7dg6nb, sync: wczj4kst }
 ---
+## Grafana Alloy #card
+
 Grafana Alloy is an observability collector. Its job is to collect monitoring data from different sources and send that data to systems such as Prometheus, Loki, and Tempo.
 
 In simple words:
@@ -18,7 +24,7 @@ In simple words:
 - Grafana: Visualizes metrics.
     
 
-## 1. What exactly does Alloy do?
+**What Alloy does:**
 
 Imagine you have PostgreSQL running on Ubuntu.
 
@@ -35,7 +41,7 @@ Alloy can collect information from different sources:
 
 It can then forward those metrics to Prometheus.
 
-## 2. How Alloy fits into your architecture
+**How Alloy fits into your architecture:**
 
 [Grafana Alloy | OpenTelemetry Collector distribution](https://images.openai.com/static-rsc-4/mhn3MlakS03sOrDEmM99m-pOXIULSP-5H2H4WldtccBqk4RKXDJ4cGbahno4SFhxz8g4Kdcb3zH1OAxkVAmKY2-NR4tri_zOIoGdhZ1X_fKW0mYqsuxWA_Yt5nVfTdWT-j4O0jBFjPF7OayIK-JbFVpwxvOSSesrYcaB9UnhWw0?purpose=inline)
 
@@ -58,8 +64,9 @@ Your architecture looks approximately like this:
                         |
                  Monitoring UI
 ```
+^q-rav7
 
-## 3. Is Alloy the same as Prometheus?
+## Alloy vs. Prometheus #card
 
 No. They have different responsibilities.
 
@@ -74,8 +81,9 @@ No. They have different responsibilities.
 |Alerting|Can participate in pipelines|Yes|
 
 One important distinction: Prometheus can scrape exporters directly. Alloy is not mandatory.
+^q-udsd
 
-## 4. Why are you using Alloy instead of connecting everything directly to Prometheus?
+## Why Use Alloy Instead of Connecting Directly to Prometheus? #card
 
 Alloy gives you a centralized collection layer.
 
@@ -95,8 +103,9 @@ For example, suppose later you want to monitor:
 Instead of configuring every monitoring source independently in multiple systems, Alloy can collect and route telemetry from different sources.
 
 It also supports processing, filtering, relabeling, and forwarding telemetry.
+^q-pa2b
 
-## 5. What does each component do in your current Docker setup?
+## Component Roles in Your Docker Setup
 
 Based on your monitoring project:
 

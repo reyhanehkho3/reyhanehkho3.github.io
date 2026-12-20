@@ -4,29 +4,35 @@ publish:
 date created: 2026-11-16
 tags:
   - backend
+flashcards:
+  q-kfs9: { nid: 1797764580428, hash: pju3fhqq, sync: 5jpjgz6i }
+  q-6p58: { nid: 1797764580476, hash: hkfb268p, sync: j3cnxyi4 }
+  q-n7tj: { nid: 1797764580563, hash: c8pubfxx, sync: ur9jw2t6 }
+  q-cni2: { nid: 1797764580633, hash: xfe9sf6d, sync: thx2kmbp }
+  q-ruch: { nid: 1797764580696, hash: w4nsmvpx, sync: 97pmtksm }
 ---
+## Redundancy #card
+
 **Redundancy** means having extra or duplicate components in a system so that if one fails, another can take its place.
 
 The main goal is to **improve reliability and prevent system failures**.
+^q-kfs9
 
-## **1. Redundancy in Engineering**
+## Redundancy in Engineering #card
 
 Adding backup components to prevent a system from failing.
 
-**Example: Airplanes**
+> [!example] Example: Airplanes
+> - An airplane has two engines.
+> - If one engine fails, the other can keep the airplane flying.
+> - The second engine provides redundancy.
+^q-6p58
 
-- An airplane has two engines.
-    
-- If one engine fails, the other can keep the airplane flying.
-    
-- The second engine provides redundancy.
-    
-
-## **2. Redundancy in Computer Science**
+## Redundancy in Computer Science #card
 
 Having duplicate hardware, data, or systems to keep a computer system running if something fails.
 
-### **Types of Redundancy**
+**Types of Redundancy:**
 
 - **Hardware Redundancy:** Having extra hardware components, such as backup power supplies or servers.
     
@@ -37,7 +43,16 @@ Having duplicate hardware, data, or systems to keep a computer system running if
 - **Software Redundancy:** Running multiple instances of an application so another can take over if one crashes.
     
 
-## **3. Related Concepts**
+> [!example] Example: Database Redundancy
+> Imagine having two PostgreSQL servers:
+>
+> - **Primary:** Handles database operations.
+> - **Standby:** Receives replicated data and acts as a backup.
+>
+> If the primary server fails, the standby can take over.
+^q-n7tj
+
+## Redundancy Related Concepts #card
 
 |Term|Meaning|
 |---|---|
@@ -45,19 +60,9 @@ Having duplicate hardware, data, or systems to keep a computer system running if
 |Single Point of Failure (SPOF)|One component whose failure can bring down the entire system|
 |Fault Tolerance|Ability to continue operating despite failures|
 |High Availability (HA)|Designing systems to minimize downtime|
+^q-cni2
 
-## **4. Example: Database Redundancy**
-
-Imagine having two PostgreSQL servers:
-
-- **Primary:** Handles database operations.
-    
-- **Standby:** Receives replicated data and acts as a backup.
-    
-
-If the primary server fails, the standby can take over.
-
-## **5. Is Redundancy Always Good?**
+## Is Redundancy Always Good? #card
 
 No. Redundancy can introduce:
 
@@ -75,3 +80,4 @@ No. Redundancy can introduce:
 
 ---
 [[Backend]]
+^q-ruch

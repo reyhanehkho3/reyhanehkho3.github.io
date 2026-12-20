@@ -7,42 +7,47 @@ tags:
 
   - log
 
-
+flashcards:
+  q-ux3b: { nid: 1797764584061, hash: 2caifzrq, sync: f8aag75s }
+  q-s3j2: { nid: 1797764584128, hash: mwxninjm, sync: rfhwh275 }
+  q-ftbt: { nid: 1797764584175, hash: 3abqgqbb, sync: 2mgxe39a }
 ---
+## OpenSearch #card
+
 **OpenSearch** is a system for **storing, searching, and analyzing large amounts of data**, especially logs.
 
 Think of it as a **search engine + database for logs and events**.
 
-### Simple example
+> [!example] Simple example
+> Your backend produces:
+>
+> ```json
+> {
+>   "level": "ERROR",
+>   "message": "Database connection failed",
+>   "service": "auth",
+>   "timestamp": "2026-09-11T10:30:00Z"
+> }
+> ```
+>
+> You send these logs to OpenSearch.
+>
+> Then you can search:
+>
+> ```text
+> level: ERROR
+> ```
+>
+> or:
+>
+> ```text
+> service: auth AND level: ERROR
+> ```
+>
+> and quickly find all matching logs.
+^q-ux3b
 
-Your backend produces:
-
-```json
-{
-  "level": "ERROR",
-  "message": "Database connection failed",
-  "service": "auth",
-  "timestamp": "2026-09-11T10:30:00Z"
-}
-```
-
-You send these logs to OpenSearch.
-
-Then you can search:
-
-```text
-level: ERROR
-```
-
-or:
-
-```text
-service: auth AND level: ERROR
-```
-
-and quickly find all matching logs.
-
-### Typical architecture
+## Typical OpenSearch Architecture #card
 
 ```text
 Your application
@@ -68,8 +73,9 @@ Errors today:       152
 Failed logins:       43
 Slow requests:       27
 ```
+^q-s3j2
 
-### Why not just use log files?
+## Why Use OpenSearch Instead of Log Files? #card
 
 With a normal file:
 
@@ -89,8 +95,9 @@ Find all errors between 10:00 and 11:00
 ```
 
 can be performed efficiently.
+^q-ftbt
 
-### In your previous question
+## Log Rotation and OpenSearch Pipeline
 
 When someone talks about:
 

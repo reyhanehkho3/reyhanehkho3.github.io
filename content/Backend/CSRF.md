@@ -5,15 +5,19 @@ date created: 2026-11-25
 tags:
   - backend
   - Sah
+flashcards:
+  q-b32z: { nid: 1797764598913, hash: p78imu6j, sync: mf4iay5n }
+  q-pcad: { nid: 1797764598982, hash: bp9t83mz, sync: ztbvryc4 }
+  q-ucvs: { nid: 1797764599058, hash: ztthfu8n, sync: zirua4gt }
 ---
 
-## **What is CSRF?**
+## CSRF #card
 
 **CSRF (Cross-Site Request Forgery)** is a web security attack where an attacker tricks a logged-in user into performing an unwanted action on a website without their knowledge.
 
 It takes advantage of the fact that browsers automatically send cookies (including session cookies) with matching requests.
 
-### **How does it work?**
+**How it works:**
 
 Imagine you're logged in to your bank's website:
 
@@ -26,9 +30,10 @@ Imagine you're logged in to your bank's website:
 4. Your browser automatically attaches your bank's session cookie to the request.
     
 5. The bank might recognize the session as valid and process the transfer.
+^q-b32z
     
 
-### **How can CSRF be prevented?**
+## How CSRF Can Be Prevented #card
 
 Common protection mechanisms include:
 
@@ -39,9 +44,10 @@ Common protection mechanisms include:
 - **Origin/Referer Validation:** Checks where a request originated.
     
 - **Custom Headers:** Requires specific HTTP headers for sensitive requests.
+^q-pcad
     
 
-### **CSRF vs. XSS**
+## CSRF vs. XSS #card
 
 - **CSRF:** Tricks your browser into performing an unwanted action using your authenticated session.
     
@@ -52,3 +58,4 @@ Common protection mechanisms include:
 
 ---
 [[Backend]]
+^q-ucvs

@@ -4,16 +4,20 @@ publish: true
 date created: 2026-08-29
 tags:
   - backend
+flashcards:
+  q-zy46: { nid: 1797764602304, hash: 7dvj4fkk, sync: fwafx9e7 }
 ---
+## ADR #card
+
 **Definition:** **ADR = Architecture Decision Record**, a short document recording an important architectural decision and the reasoning behind it.  
 **It helps future developers understand not only what was chosen, but why it was chosen.**
 
-**Examples:**
-
-1. **Decision:** Use PostgreSQL instead of MongoDB. **Reason:** Strong relational transactions are required.
-2. **Decision:** Use Kafka for asynchronous communication.
-3. **Decision:** Use microservices instead of a monolith for a particular large-scale system.
+> [!example] Examples
+> 1. **Decision:** Use PostgreSQL instead of MongoDB. **Reason:** Strong relational transactions are required.
+> 2. **Decision:** Use Kafka for asynchronous communication.
+> 3. **Decision:** Use microservices instead of a monolith for a particular large-scale system.
 
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-zy46

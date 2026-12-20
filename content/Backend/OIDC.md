@@ -5,8 +5,16 @@ date created: 2026-11-28
 tags:
   - Sah
   - backend
+flashcards:
+  q-jb2i: { nid: 1797764585279, hash: y23zxsxk, sync: zif3pxfx }
+  q-kq9s: { nid: 1797764585323, hash: x5nsbi2d, sync: 8rrp9dv7 }
+  q-jpde: { nid: 1797764585378, hash: g9s6srv7, sync: 9w8mtct6 }
+  q-apm2: { nid: 1797764585425, hash: xrfxfrqf, sync: remc78va }
+  q-h8ut: { nid: 1797764585479, hash: 8ikzh8v4, sync: 6aisub96 }
+  q-c2ym: { nid: 1797764585527, hash: ryr44pdw, sync: zsqve4h4 }
+  q-5w7q: { nid: 1797764585613, hash: bv9q3d7t, sync: thw95vzs }
 ---
-# **What is OIDC?**
+## OIDC #card
 
 **OIDC (OpenID Connect)** is an authentication protocol built on top of **OAuth 2.0**.
 
@@ -22,8 +30,9 @@ For example:
     
 
 These services can use OIDC.
+^q-jb2i
 
-## **1. Why do we need OIDC?**
+## Why Do We Need OIDC? #card
 
 Imagine you are developing a web application.
 
@@ -41,8 +50,9 @@ You need to:
 Instead of implementing authentication yourself, you can use an **Identity Provider (IdP)** such as Google or Keycloak.
 
 OIDC defines how your application communicates with that provider.
+^q-kq9s
 
-## **2. How does OIDC work?**
+## How OIDC Works #card
 
 Imagine a user wants to log in to your application using Google.
 
@@ -59,9 +69,10 @@ Imagine a user wants to log in to your application using Google.
 6. Your application validates the ID Token and identifies the user.
     
 7. The user is logged in.
+^q-jpde
     
 
-## **3. What are OIDC tokens?**
+## OIDC Tokens #card
 
 OIDC uses different types of tokens:
 
@@ -97,9 +108,10 @@ Some important fields:
 - `aud`: Intended recipient of the token.
     
 - `exp`: Token expiration time.
+^q-apm2
     
 
-## **4. OIDC vs OAuth 2.0**
+## OIDC vs. OAuth 2.0 #card
 
 Both are related, but they have different purposes.
 
@@ -109,16 +121,14 @@ Both are related, but they have different purposes.
 |Determines what an application can access.|Determines who the user is.|
 |Provides Access Tokens.|Provides ID Tokens and Access Tokens.|
 
-**Example:**
-
-- OAuth 2.0: Allow an application to access your Google Calendar.
-    
-- OIDC: Verify that you are the person who owns a Google account.
-    
+> [!example] Example
+> - OAuth 2.0: Allow an application to access your Google Calendar.
+> - OIDC: Verify that you are the person who owns a Google account.
 
 OIDC extends OAuth 2.0 by adding an authentication layer.
+^q-h8ut
 
-## **5. Where does Keycloak fit in?**
+## Where Does Keycloak Fit In? #card
 
 **Keycloak** is an Identity Provider (IdP) that supports OIDC.
 
@@ -136,8 +146,9 @@ You can use it to:
     
 
 Your application delegates authentication to Keycloak instead of handling passwords itself.
+^q-c2ym
 
-## **6. Important terminology**
+## Important Terminology #card
 
 |Term|Meaning|
 |---|---|
@@ -156,3 +167,4 @@ Your application delegates authentication to Keycloak instead of handling passwo
 
 ---
 [[Backend]]
+^q-5w7q

@@ -5,16 +5,22 @@ date created: 2026-12-19
 tags:
   - Sah
   - backend
+flashcards:
+  q-y22a: { nid: 1797764582453, hash: tmkwgbh6, sync: 9h7fg899 }
+  q-f8km: { nid: 1797764582504, hash: fj2nmqbi, sync: p9mjuqs4 }
+  q-hjs6: { nid: 1797764582559, hash: sivzqvcp, sync: d86c9bti }
+  q-y9sg: { nid: 1797764582616, hash: a8et76cg, sync: q3h7m5zb }
 ---
-# **What is a Pool?**
+## Pool #card
 
 A **Pool** is a collection of reusable resources that can be shared between different operations.
 
 It is a general programming concept, not a special TypeScript keyword.
 
 The main idea is to **create resources once and reuse them instead of creating new ones every time.**
+^q-y22a
 
-## **1. Connection Pool Example**
+## Connection Pool Example
 
 Imagine an application that needs to communicate with a PostgreSQL database.
 
@@ -43,7 +49,7 @@ Here:
 - `pool` is the object responsible for managing those connections.
     
 
-## **2. How does it work?**
+## How a Pool Works #card
 
 Imagine the pool contains 3 database connections:
 
@@ -59,8 +65,9 @@ Imagine the pool contains 3 database connections:
     
 
 Instead of constantly creating and destroying connections, we reuse them.
+^q-f8km
 
-## **3. Why do we use Pools?**
+## Why Use Pools? #card
 
 - **Performance:** Creating connections repeatedly can be expensive.
     
@@ -69,9 +76,10 @@ Instead of constantly creating and destroying connections, we reuse them.
 - **Reusability:** Resources can be reused by different operations.
     
 - **Concurrency:** Multiple requests can use different connections simultaneously.
+^q-hjs6
     
 
-## **4. Other types of Pools**
+## Other Types of Pools #card
 
 |Type|Purpose|
 |---|---|
@@ -85,3 +93,4 @@ Instead of constantly creating and destroying connections, we reuse them.
 
 ---
 [[Backend]]
+^q-y9sg

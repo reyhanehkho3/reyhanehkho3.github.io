@@ -7,9 +7,13 @@ tags:
 
   - backend
 
-
+flashcards:
+  q-pb28: { nid: 1797764592608, hash: f7akjma8, sync: mh6a6y6k }
+  q-e4x3: { nid: 1797764592687, hash: akuw5wu2, sync: y6gr8p6e }
+  q-5vcj: { nid: 1797764592757, hash: kjssva33, sync: y4gbn9rq }
+  q-uz37: { nid: 1797764592833, hash: 734gzbmt, sync: ppw6tybv }
 ---
-### HTTP
+## HTTP #card
 
 **HTTP = HyperText Transfer Protocol**
 
@@ -27,17 +31,17 @@ Server
 Browser
 ```
 
-Example:
-
-```text
-GET /users
-```
-
-The browser asks the server for users, and the server responds.
+> [!example] Example
+> ```text
+> GET /users
+> ```
+>
+> The browser asks the server for users, and the server responds.
 
 ---
+^q-pb28
 
-### HTTPS
+## HTTPS #card
 
 **HTTPS = HTTP + encryption**
 
@@ -67,8 +71,9 @@ https://example.com
 ```
 
 ---
+^q-e4x3
 
-### SSL
+## SSL #card
 
 **SSL = Secure Sockets Layer**
 
@@ -85,8 +90,9 @@ HTTP
   +
 TLS
 ```
+^q-5vcj
 
-### The easiest mental model
+## HTTP vs. HTTPS vs. SSL vs. TLS #card
 
 Think of sending a letter:
 
@@ -116,3 +122,4 @@ So when you see **HTTPS**, think:
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-uz37

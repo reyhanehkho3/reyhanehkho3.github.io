@@ -5,7 +5,14 @@ date created: 2026-11-28
 tags:
   - backend
   - Sah
+flashcards:
+  q-skmg: { nid: 1797764593835, hash: 8agwerx4, sync: nug598kg }
+  q-hcc4: { nid: 1797764593902, hash: dmjeg5jf, sync: buv78bah }
+  q-jfd9: { nid: 1797764593959, hash: hkuvrang, sync: 7du6y6ry }
+  q-nemb: { nid: 1797764594032, hash: fxawr2rz, sync: 4gd299h3 }
 ---
+## Federation Architecture #card
+
 **Federation Architecture** is an architecture in which multiple independent systems, organizations, or services trust each other and communicate without needing to share their internal authentication systems or databases.
 
 In authentication, federation allows users from one organization to access applications or services belonging to another organization using their existing identity.
@@ -14,22 +21,21 @@ In simple words:
 
 **You can use your identity from one system to access another system because the two systems trust each other.**
 
-## **1. Example**
+> [!example] Example
+> Imagine:
+>
+> - Company A has its own authentication system.
+>     
+> - Company B has its own applications.
+>     
+> - An employee from Company A needs to access an application owned by Company B.
+>     
+>
+> Instead of Company B creating a new username and password for that employee, it trusts Company A's Identity Provider (IdP).
+>
+> The employee authenticates through Company A and can access Company B's application.
 
-Imagine:
-
-- Company A has its own authentication system.
-    
-- Company B has its own applications.
-    
-- An employee from Company A needs to access an application owned by Company B.
-    
-
-Instead of Company B creating a new username and password for that employee, it trusts Company A's Identity Provider (IdP).
-
-The employee authenticates through Company A and can access Company B's application.
-
-## **2. How does Federation work?**
+**How does Federation work?**
 
 There are usually three main components:
 
@@ -40,7 +46,7 @@ There are usually three main components:
 - **Service Provider (SP):** The application that the user wants to access.
     
 
-### **Authentication flow**
+**Authentication flow:**
 
 1. The user opens an application belonging to Company B.
     
@@ -55,7 +61,7 @@ There are usually three main components:
 6. The user gets access to the application, according to its authorization rules.
     
 
-## **3. Federation Architecture Diagram**
+**Federation Architecture Diagram:**
 ```mermaid
 flowchart TD
     U[User] --> SP[Company B Application]
@@ -64,8 +70,9 @@ flowchart TD
     IDP -->|Send token/assertion| SP
     SP -->|Verify trust and permissions| A[Grant or Deny Access]
 ```
+^q-skmg
 
-## **4. Important Concepts**
+## Important Federation Concepts #card
 
 |Term|Meaning|
 |---|---|
@@ -75,8 +82,9 @@ flowchart TD
 |Trust Relationship|Agreement that one system trusts another system's authentication|
 |Identity Federation|Sharing trusted identity information between organizations|
 |Federation Protocol|Standard used to exchange authentication information|
+^q-hcc4
 
-## **5. Technologies Used in Federation**
+## Technologies Used in Federation #card
 
 Some common protocols are:
 
@@ -85,9 +93,10 @@ Some common protocols are:
 - **OIDC:** Used for authentication and identity federation between applications.
     
 - **WS-Federation:** An older protocol used in some enterprise environments.
+^q-jfd9
     
 
-## **6. SSO vs. Federation**
+## SSO vs. Federation #card
 
 These concepts are related but not identical.
 
@@ -109,3 +118,4 @@ These concepts are related but not identical.
 
 ---
 [[Backend]]
+^q-nemb

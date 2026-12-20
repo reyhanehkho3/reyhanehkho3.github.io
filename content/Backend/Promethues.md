@@ -4,12 +4,19 @@ publish: true
 date created: 2026-11-09
 tags:
   - backend
+flashcards:
+  q-9yv9: { nid: 1797764581941, hash: 34mgq4zi, sync: ck2xnwq5 }
+  q-3qgc: { nid: 1797764582006, hash: 7ve93xq6, sync: fwcx3ewp }
+  q-dfuw: { nid: 1797764582053, hash: nym3imyz, sync: i9zhhq6x }
+  q-64vj: { nid: 1797764582107, hash: rg6dcb8t, sync: e6hy9sg2 }
 ---
+## Prometheus #card
+
 Prometheus is an open-source monitoring and metrics collection system. In simple words, it continuously collects numerical information about your servers, databases, and applications so you can understand how they are performing.
 
 Since you're setting up Grafana to monitor PostgreSQL, let's look at how it fits into your setup.
 
-## 1. What does Prometheus do?
+**What Prometheus does:**
 
 Imagine you have a PostgreSQL database. You want to know:
 
@@ -28,29 +35,23 @@ Imagine you have a PostgreSQL database. You want to know:
 
 Prometheus collects and stores these measurements over time.
 
-For example:
+> [!example] Example metrics collected by Prometheus
+> **75%**
+> CPU usage
+>
+> **62%**
+> RAM usage
+>
+> **24**
+> Active connections
+>
+> **UP**
+> Database status
+>
+> Illustrative metrics, not live readings from your database.
+^q-9yv9
 
-Example metrics collected by Prometheus
-
-# 75%
-
-CPU usage
-
-# 62%
-
-RAM usage
-
-# 24
-
-Active connections
-
-# UP
-
-Database status
-
-Illustrative metrics, not live readings from your database.
-
-## 2. How does Prometheus work with Grafana?
+## Prometheus vs. Grafana Responsibilities #card
 
 They have different responsibilities:
 
@@ -68,9 +69,10 @@ Think of it this way:
 - Prometheus: Collects and stores the information.
     
 - Grafana: Shows you the information visually.
+^q-3qgc
     
 
-## 3. How they work together in your setup
+## How They Work Together in Your Setup
 
 [Prometheus Node Exporter ve Postgres Exporter Kurulumu | by Cihat Küçükbağrıaçık | Medium](https://images.openai.com/static-rsc-4/g0Ax4GGjgYA4Y2FiaTtSWk9licJynPmKPoN11_NLdAPK24tgo4TQ3dLTedb-hqXBRkSQIVzXGyyNjLWWu4gGwHV8ZNTdZwc7wrX1ND-6Zk_Y1G7E5Ot6NJixcuvU1x0kVtddQiUwKh06HWwbaouOH1PtkZa-n6iqi0Xb3gZl-bM?purpose=inline)
 
@@ -99,7 +101,7 @@ Your current architecture is approximately:
 
 One important detail: your actual Alloy configuration determines which metrics are collected and where they are sent. Prometheus can also scrape exporters directly without Alloy.
 
-## 4. What happens when your database goes down?
+## Detecting Database Downtime with Prometheus #card
 
 For example, imagine you stop PostgreSQL:
 
@@ -119,8 +121,9 @@ Your monitoring setup can detect this:
     
 
 You can also configure alerts to notify you when this happens.
+^q-dfuw
 
-## 5. Why do you need both Prometheus and Grafana?
+## Why Use Both Prometheus and Grafana? #card
 
 You don't necessarily need both, but they complement each other.
 
@@ -140,3 +143,4 @@ For your database-support agent project, this combination is useful because your
 
 ---
 [[Backend]]
+^q-64vj

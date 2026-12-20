@@ -5,47 +5,53 @@ date created: 2026-09-11
 tags:
   - backend
 
-
+flashcards:
+  q-aez8: { nid: 1797764593012, hash: f488yvem, sync: a3j8ka4z }
+  q-zkhq: { nid: 1797764593087, hash: wx58a6j6, sync: wi36k56g }
+  q-ubje: { nid: 1797764593157, hash: euing5m7, sync: kej55nrd }
+  q-q57p: { nid: 1797764593206, hash: ku47p9hj, sync: r45u5y5e }
 ---
+## Grafana #card
+
 **Grafana** is a tool for **visualizing and monitoring your application's data**.
 
 The easiest mental model is:
 
 > **Grafana = a dashboard for your monitoring data.**
 
-### Example
+> [!example] Example
+> Your application produces metrics:
+>
+> ```text
+> CPU usage:       72%
+> Memory usage:    4.2 GB
+> Requests/sec:    850
+> Error rate:      2.3%
+> Response time:   180 ms
+> ```
+>
+> Grafana can turn these into dashboards:
+>
+> ```text
+> ┌──────────────────────────────────────┐
+> │        Application Dashboard         │
+> ├──────────────┬──────────────┬────────┤
+> │ CPU          │ Memory       │ Errors │
+> │   72%        │   4.2 GB     │  2.3% │
+> ├──────────────┴──────────────┴────────┤
+> │ Requests/sec                         │
+> │     /\      /\                       │
+> │ ___/  \____/  \___                   │
+> ├──────────────────────────────────────┤
+> │ Response time                        │
+> │ 120ms ───────── 180ms ─── 250ms      │
+> └──────────────────────────────────────┘
+> ```
+^q-aez8
 
-Your application produces metrics:
+## How Grafana Connects to Data Sources #card
 
-```text
-CPU usage:       72%
-Memory usage:    4.2 GB
-Requests/sec:    850
-Error rate:      2.3%
-Response time:   180 ms
-```
-
-Grafana can turn these into dashboards:
-
-```text
-┌──────────────────────────────────────┐
-│        Application Dashboard         │
-├──────────────┬──────────────┬────────┤
-│ CPU          │ Memory       │ Errors │
-│   72%        │   4.2 GB     │  2.3% │
-├──────────────┴──────────────┴────────┤
-│ Requests/sec                         │
-│     /\      /\                       │
-│ ___/  \____/  \___                   │
-├──────────────────────────────────────┤
-│ Response time                        │
-│ 120ms ───────── 180ms ─── 250ms      │
-└──────────────────────────────────────┘
-```
-
-### Grafana doesn't usually collect the data itself
-
-It connects to **data sources**.
+Grafana doesn't usually collect the data itself. It connects to **data sources**.
 
 For example:
 
@@ -79,9 +85,12 @@ So:
 - **Jaeger/Tempo** → stores traces.
     
 - **Grafana** → visualizes and queries these sources.
+^q-zkhq
     
 
-### Grafana can also do alerts
+## Grafana Alerts #card
+
+Grafana can also do alerts.
 
 For example:
 
@@ -98,8 +107,9 @@ send alert
 You could get:
 
 > 🚨 API error rate is above 5%.
+^q-ubje
 
-### The big picture
+## Monitoring Architecture Overview #card
 
 For the monitoring concepts you've been asking about:
 
@@ -129,3 +139,4 @@ For the monitoring concepts you've been asking about:
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-q57p

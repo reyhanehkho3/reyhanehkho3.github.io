@@ -5,8 +5,14 @@ date created: 2026-10-20
 tags:
   - backend
   - architecture
+flashcards:
+  q-krey: { nid: 1797764579380, hash: ffpzenvk, sync: mkp775gb }
+  q-cvpf: { nid: 1797764579428, hash: pu3w32z6, sync: dwivkdkn }
+  q-trsb: { nid: 1797764579476, hash: f7tunayu, sync: eahd6fic }
+  q-aggi: { nid: 1797764579530, hash: 8wkp2zjy, sync: 6g8psk6n }
+  q-ey88: { nid: 1797764579577, hash: 7484k465, sync: 9n7ngm6r }
 ---
-# What is SOA?
+## SOA (Service-Oriented Architecture) #card
 
 SOA stands for Service-Oriented Architecture.
 
@@ -14,46 +20,42 @@ It is a software architecture approach where an application is built from separa
 
 Think of each service as a specialist responsible for a particular job.
 
-## 1. Simple real-world example
+> [!example] Simple real-world example
+> Imagine an online shopping application.
+>
+> Online Shopping Application
+>
+> A user places an order
+>
+> Order Service
+>
+> Manages orders
+>
+> Payment Service
+>
+> Processes payments
+>
+> Inventory Service
+>
+> Tracks product stock
+>
+> Notification Service
+>
+> Sends emails or SMS
+>
+> Each service has its own responsibility and can communicate with the others.
+>
+> For example, when a customer places an order:
+>
+> 1. The Order Service creates the order.
+> 2. The Payment Service processes the payment.
+> 3. The Inventory Service updates the stock.
+> 4. The Notification Service sends a confirmation.
+>
+> Each service focuses on its own job instead of putting all the business logic into one place.
+^q-krey
 
-Imagine an online shopping application.
-
-Online Shopping Application
-
-A user places an order
-
-Order Service
-
-Manages orders
-
-Payment Service
-
-Processes payments
-
-Inventory Service
-
-Tracks product stock
-
-Notification Service
-
-Sends emails or SMS
-
-Each service has its own responsibility and can communicate with the others.
-
-For example, when a customer places an order:
-
-1. The Order Service creates the order.
-    
-2. The Payment Service processes the payment.
-    
-3. The Inventory Service updates the stock.
-    
-4. The Notification Service sends a confirmation.
-    
-
-Each service focuses on its own job instead of putting all the business logic into one place.
-
-## 2. How do services communicate?
+## How Services Communicate in SOA #card
 
 Services need a way to exchange information. Common approaches include:
 
@@ -79,8 +81,9 @@ Order Service
 ```
 
 SOA is the overall architectural approach, not a specific communication protocol.
+^q-cvpf
 
-## 3. SOA vs. monolith vs. microservices
+## SOA vs. Monolith vs. Microservices #card
 
 These three concepts are related, but they are not the same.
 
@@ -93,8 +96,9 @@ These three concepts are related, but they are not the same.
 |Typical infrastructure|Simpler|May use enterprise service infrastructure|Often uses lightweight APIs and messaging|
 
 Important: SOA and microservices overlap. The distinction is not absolute. Traditional SOA often emphasizes enterprise-wide service reuse and centralized integration, while microservices emphasize smaller services, independent deployment, and team autonomy.
+^q-trsb
 
-## 4. What is the difference between SOA and an API?
+## SOA vs. API #card
 
 An API is an interface that lets software communicate with another piece of software.
 
@@ -118,8 +122,9 @@ Another service can call that API to request a payment.
     
 
 These concepts can be used together.
+^q-aggi
 
-## 5. When should you use SOA?
+## When to Use SOA #card
 
 SOA can be useful when:
 
@@ -139,3 +144,4 @@ Remember it this way: SOA means organizing software around services that provide
 
 ---
 [[Backend]]
+^q-ey88

@@ -5,14 +5,22 @@ date created: 2026-11-28
 tags:
   - Sah
   - backend
+flashcards:
+  q-9r2h: { nid: 1797764585715, hash: 3n4bavh9, sync: uyjdpcvj }
+  q-7nnz: { nid: 1797764585779, hash: hmbjk9sb, sync: gyzxi73b }
+  q-gfsj: { nid: 1797764585825, hash: hdy5ckrp, sync: hqpx6g4z }
+  q-bnmf: { nid: 1797764585878, hash: whh7wuvq, sync: waus75e9 }
+  q-rbsi: { nid: 1797764585928, hash: 3vi3h75z, sync: y5wedfue }
+  q-c7xb: { nid: 1797764585976, hash: vijbtzbf, sync: ctyiwdu6 }
 ---
-# **What is OAuth?**
+## OAuth #card
 
 **OAuth (Open Authorization)** is an authorization framework that allows an application to access another service's resources without needing the user's password.
 
 In simple terms, it lets you give an application permission to access certain information or perform certain actions on your behalf.
+^q-9r2h
 
-## **1. Why do we need OAuth?**
+## Why Do We Need OAuth? #card
 
 Imagine you have a Google account and use a third-party application that wants to access your Google Calendar.
 
@@ -30,8 +38,9 @@ This is dangerous because:
 OAuth solves this problem.
 
 Instead, Google can give the application a limited permission to access your calendar.
+^q-7nnz
 
-## **2. How does OAuth work?**
+## How OAuth Works #card
 
 Imagine you want to use an application that needs access to your Google Calendar.
 
@@ -51,8 +60,9 @@ Imagine you want to use an application that needs access to your Google Calendar
     
 
 The important point is that **the application never needs your Google password**.
+^q-gfsj
 
-## **3. What is an Access Token?**
+## Access Token #card
 
 An Access Token is a credential that allows an application to access a protected resource.
 
@@ -70,8 +80,9 @@ Authorization: Bearer abc123xyz
 ```
 
 The server checks the token and determines whether the application has permission to access the requested resource.
+^q-bnmf
 
-## **4. Important OAuth terminology**
+## Important OAuth Terminology #card
 
 |Term|Meaning|
 |---|---|
@@ -82,8 +93,9 @@ The server checks the token and determines whether the application has permissio
 |Access Token|Credential used to access protected resources.|
 |Scope|Defines what permissions the application requests.|
 |Consent|User's approval of the requested permissions.|
+^q-rbsi
 
-## **5. What is the difference between OAuth and OIDC?**
+## OAuth vs. OIDC #card
 
 This is probably the most important distinction.
 
@@ -101,7 +113,7 @@ For example:
 - **OIDC:** Verify that you are the owner of this Google account.
     
 
-## **6. How are they related?**
+**How they are related:**
 
 Think of it this way:
 
@@ -120,3 +132,4 @@ OIDC answers: _Who is the user?_
 
 ---
 [[Backend]]
+^q-c7xb

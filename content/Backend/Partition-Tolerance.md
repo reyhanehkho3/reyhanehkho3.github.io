@@ -7,17 +7,18 @@ tags:
 
 
   - cap
-
+flashcards:
+  q-qkk4: { nid: 1797764583555, hash: aqdfc9mk, sync: dua6jdg3 }
 ---
-## Partition Tolerance — CAP
+## Partition Tolerance (CAP) #card
+
 **Definition:** Partition tolerance means a distributed system continues operating despite a network failure that separates nodes into groups that cannot communicate.  
 **In CAP, when a network partition occurs, a distributed system must choose between stronger consistency and availability.**
 
-**Examples:**
-
-1. Database node A cannot communicate with node B.
-2. Two data centers temporarily lose their connection.
-3. A network failure separates two Kubernetes regions.
+> [!example] Examples
+> 1. Database node A cannot communicate with node B.
+> 2. Two data centers temporarily lose their connection.
+> 3. A network failure separates two Kubernetes regions.
 
 > **P isn't something you normally "choose to have"; network partitions are a reality in distributed systems. The practical choice is often what the system does during a partition.**
 
@@ -25,3 +26,4 @@ tags:
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-qkk4

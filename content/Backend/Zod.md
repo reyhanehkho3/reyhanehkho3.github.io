@@ -7,62 +7,66 @@ tags:
 
 
   - frontend
-
+flashcards:
+  q-wkcd: { nid: 1797764572872, hash: 8azy4euc, sync: dx6xz2jt }
+  q-62zm: { nid: 1797764572926, hash: 42my5wmw, sync: cppc9a4x }
+  q-29cs: { nid: 1797764572985, hash: 59huxwqy, sync: cmumy9fh }
 ---
+## Zod #card
+
 **Zod** is a **TypeScript/JavaScript library for validating data**.
 
 In simple terms:
 
 > **Zod checks whether data has the shape and types you expect.**
 
-### Example
+> [!example] Example
+> Suppose your API expects a user:
+>
+> ```js
+> {
+>   name: "Reyhaneh",
+>   age: 25,
+>   email: "rey@example.com"
+> }
+> ```
+>
+> You can define a Zod schema:
+>
+> ```js
+> import { z } from "zod";
+>
+> const userSchema = z.object({
+>   name: z.string(),
+>   age: z.number(),
+>   email: z.string().email()
+> });
+> ```
+>
+> Then validate data:
+>
+> ```js
+> userSchema.parse(user);
+> ```
+>
+> If the data is:
+>
+> ```js
+> {
+>   name: "Reyhaneh",
+>   age: "25",
+>   email: "wrong"
+> }
+> ```
+>
+> Zod rejects it because:
+>
+> - `age` should be a number, but it's a string
+>     
+> - `email` isn't a valid email
+^q-wkcd
 
-Suppose your API expects a user:
-
-```js
-{
-  name: "Reyhaneh",
-  age: 25,
-  email: "rey@example.com"
-}
-```
-
-You can define a Zod schema:
-
-```js
-import { z } from "zod";
-
-const userSchema = z.object({
-  name: z.string(),
-  age: z.number(),
-  email: z.string().email()
-});
-```
-
-Then validate data:
-
-```js
-userSchema.parse(user);
-```
-
-If the data is:
-
-```js
-{
-  name: "Reyhaneh",
-  age: "25",
-  email: "wrong"
-}
-```
-
-Zod rejects it because:
-
-- `age` should be a number, but it's a string
-    
-- `email` isn't a valid email
-    
-
-### Where is Zod commonly used?
+## Where Is Zod Commonly Used? #card
 
 Especially in **frontend + API applications**:
 
@@ -92,8 +96,9 @@ const loginSchema = z.object({
 ```
 
 This lets you catch invalid input before sending it to the API.
+^q-62zm
 
-### Zod vs TypeScript
+## Zod vs. TypeScript #card
 
 A very important distinction:
 
@@ -130,3 +135,4 @@ So a common combination is:
 [[Backend]]
 [[Frontend]]
 [[My-Journey-In-Codeless]]
+^q-29cs

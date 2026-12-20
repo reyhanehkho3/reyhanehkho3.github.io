@@ -4,48 +4,50 @@ publish: true
 date created: 2026-11-25
 tags:
   - backend
+flashcards:
+  q-fba5: { nid: 1797764581653, hash: n939snqs, sync: ic5i8xm6 }
+  q-bit9: { nid: 1797764581709, hash: unafnkd6, sync: u97nvj2d }
+  q-psyf: { nid: 1797764581779, hash: 7x4my8v7, sync: s8auiifq }
+  q-s52w: { nid: 1797764581848, hash: fhwpm5hz, sync: pxnf9izi }
 ---
-## **What is RBAC?**
+## RBAC #card
 
 **RBAC (Role-Based Access Control)** is an authorization model that manages access to resources based on a user's assigned role.
 
 Instead of giving permissions to each user individually, permissions are assigned to roles, and users are assigned those roles.
 
-### **How does it work?**
+**How it works:**
 
 Imagine an application with three types of users:
 
 1. **Admin:** Can manage users, change settings, and access all features.
-    
 2. **Editor:** Can create, edit, and delete content.
-    
 3. **Viewer:** Can only view content.
-    
 
 Each user receives a role, and that role determines what they are allowed to do.
 
-### **Example**
+> [!example] Example
+> |Role|Permissions|
+> |---|---|
+> |Admin|Read, Create, Update, Delete|
+> |Editor|Read, Create, Update|
+> |Viewer|Read|
+>
+> For example:
+>
+> ```
+> User: Reyhaneh
+> Role: Editor
+>
+> Permissions:
+> - Read content
+> - Create content
+> - Update content
+> - Cannot delete content
+> ```
+^q-fba5
 
-|Role|Permissions|
-|---|---|
-|Admin|Read, Create, Update, Delete|
-|Editor|Read, Create, Update|
-|Viewer|Read|
-
-For example:
-
-```
-User: Reyhaneh
-Role: Editor
-
-Permissions:
-- Read content
-- Create content
-- Update content
-- Cannot delete content
-```
-
-### **Important RBAC concepts**
+## Key RBAC Concepts #card
 
 - **User:** The person or account accessing the application.
     
@@ -54,9 +56,10 @@ Permissions:
 - **Permission:** An allowed action on a resource.
     
 - **Resource:** Something the user wants to access, such as a database, API, or file.
+^q-bit9
     
 
-### **Why use RBAC?**
+## Why Use RBAC? #card
 
 - **Security:** Prevents unauthorized access.
     
@@ -65,9 +68,10 @@ Permissions:
 - **Scalability:** Easier to manage access when an application has many users.
     
 - **Maintainability:** Changing a role's permissions updates access for all users assigned to that role.
+^q-psyf
     
 
-### **RBAC vs. Authentication vs. Authorization**
+## RBAC vs. Authentication vs. Authorization #card
 
 |Concept|Meaning|
 |---|---|
@@ -80,3 +84,4 @@ Permissions:
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-s52w

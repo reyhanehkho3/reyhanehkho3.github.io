@@ -5,8 +5,17 @@ date created: 2026-11-28
 tags:
   - backend
   - Sah
+flashcards:
+  q-3yhf: { nid: 1797764590224, hash: 3a4wtzrp, sync: meetaf2q }
+  q-6zgn: { nid: 1797764590279, hash: 535ut57u, sync: 389f7dxh }
+  q-qz5j: { nid: 1797764590327, hash: tt3up54s, sync: r6r8pmcd }
+  q-tupd: { nid: 1797764590381, hash: x9hucqve, sync: 58bpi6ew }
+  q-r635: { nid: 1797764590457, hash: 8gj94tg7, sync: uz3kyjqm }
+  q-pd9k: { nid: 1797764590525, hash: vcrdeqp3, sync: 264yeawg }
+  q-y822: { nid: 1797764590576, hash: m8iqef5c, sync: t2rybx53 }
+  q-9ca9: { nid: 1797764590679, hash: hnbhm64z, sync: uqfarq3i }
 ---
-# **What is Keycloak?**
+## Keycloak #card
 
 **Keycloak** is an open-source Identity and Access Management (IAM) solution.
 
@@ -26,8 +35,9 @@ It helps applications manage:
     
 
 In simple words, **Keycloak is a centralized system that handles user login and identity management for multiple applications.**
+^q-3yhf
 
-## **1. Why do we need Keycloak?**
+## Why Do We Need Keycloak? #card
 
 Imagine a company has three applications:
 
@@ -54,9 +64,10 @@ With Keycloak:
 - All three applications connect to Keycloak.
     
 - Users can log in once and access multiple applications using SSO.
+^q-6zgn
     
 
-## **2. How does Keycloak work?**
+## How Keycloak Works #card
 
 Keycloak acts as an **Identity Provider (IdP)**.
 
@@ -77,7 +88,7 @@ flowchart TD
     I --> G
 ```
 
-### **Step-by-step**
+**Step-by-step:**
 
 1. A user opens Application A.
     
@@ -99,8 +110,9 @@ flowchart TD
     
 
 This is how Keycloak provides SSO.
+^q-qz5j
 
-## **3. Important Keycloak concepts**
+## Important Keycloak Concepts #card
 
 |Concept|Meaning|
 |---|---|
@@ -112,8 +124,9 @@ This is how Keycloak provides SSO.
 |Client Scope|Defines information and claims included in tokens.|
 |Access Token|A token used to access protected resources.|
 |Refresh Token|A token used to obtain new access tokens.|
+^q-tupd
 
-## **4. What protocols does Keycloak support?**
+## Protocols Supported by Keycloak #card
 
 Keycloak supports several authentication and authorization protocols:
 
@@ -124,8 +137,9 @@ Keycloak supports several authentication and authorization protocols:
 |SAML 2.0|Enterprise authentication and identity federation.|
 
 These protocols allow Keycloak to communicate with different applications and external Identity Providers.
+^q-r635
 
-## **5. Keycloak and Federation**
+## Keycloak and Federation #card
 
 Keycloak can also connect to external Identity Providers.
 
@@ -141,8 +155,9 @@ For example:
     
 
 Keycloak can also integrate with existing user directories such as LDAP and Active Directory.
+^q-pd9k
 
-## **6. Keycloak vs. SSO vs. OAuth vs. OIDC**
+## Keycloak vs. SSO vs. OAuth vs. OIDC #card
 
 These concepts have different purposes:
 
@@ -153,8 +168,9 @@ These concepts have different purposes:
 |OAuth 2.0|An authorization framework.|
 |OIDC|An authentication protocol built on OAuth 2.0.|
 |Federation|Establishing trust between independent identity systems.|
+^q-y822
 
-## **7. Is Keycloak free?**
+## Is Keycloak Free? #card
 
 Yes. Keycloak is an open-source project.
 
@@ -176,3 +192,4 @@ Official website: [https://www.keycloak.org/](https://www.keycloak.org/?utm_sour
 
 ---
 [[Backend]]
+^q-9ca9

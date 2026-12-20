@@ -7,52 +7,59 @@ tags:
   - backend
 
   - Nitros
+flashcards:
+  q-xed3: { nid: 1797764600056, hash: et4gv4vm, sync: 64s9nqn6 }
+  q-uudp: { nid: 1797764600102, hash: tj8deiqq, sync: f5usir3n }
+  q-rem4: { nid: 1797764600152, hash: t66q7r54, sync: jrddh5sd }
+  q-arcm: { nid: 1797764600228, hash: zpgn69cb, sync: 64qa9bdg }
 ---
+## BullMQ #card
+
 **BullMQ** is a **job queue system for Node.js**. It is commonly used when you want to run tasks **asynchronously and in the background** instead of making the user wait.
 
 It is built on top of **Redis**.
 
-### Simple example
+> [!example] Simple example
+> Imagine your chatbot needs to process an uploaded PDF.
+>
+> Without BullMQ:
+>
+> ```text
+> User uploads PDF
+>       ↓
+> Backend receives PDF
+>       ↓
+> Backend processes PDF  ← takes 30 seconds
+>       ↓
+> Response to user
+> ```
+>
+> The user has to wait.
+>
+> With BullMQ:
+>
+> ```text
+> User uploads PDF
+>       ↓
+> Backend
+>       ↓
+> Add job to BullMQ
+>       ↓
+> Return "Processing..."
+>       ↓
+>                  Redis
+>                    ↓
+>               BullMQ Queue
+>                    ↓
+>                 Worker
+>                    ↓
+>             Process PDF
+> ```
+>
+> The worker processes the task in the background.
+^q-xed3
 
-Imagine your chatbot needs to process an uploaded PDF.
-
-Without BullMQ:
-
-```text
-User uploads PDF
-      ↓
-Backend receives PDF
-      ↓
-Backend processes PDF  ← takes 30 seconds
-      ↓
-Response to user
-```
-
-The user has to wait.
-
-With BullMQ:
-
-```text
-User uploads PDF
-      ↓
-Backend
-      ↓
-Add job to BullMQ
-      ↓
-Return "Processing..."
-      ↓
-                 Redis
-                   ↓
-              BullMQ Queue
-                   ↓
-                Worker
-                   ↓
-            Process PDF
-```
-
-The worker processes the task in the background.
-
-### The main pieces
+## Main Pieces of BullMQ #card
 
 ```text
 Producer → Queue → Worker
@@ -85,8 +92,9 @@ const worker = new Worker('pdf', async (job) => {
   await processPdf(job.data.fileId);
 });
 ```
+^q-uudp
 
-### What is BullMQ useful for?
+## BullMQ Use Cases #card
 
 Common examples:
 
@@ -110,8 +118,9 @@ Common examples:
     
 
 For example, if an email service temporarily fails, BullMQ can retry the job rather than losing the request.
+^q-rem4
 
-### BullMQ vs Redis
+## BullMQ vs. Redis #card
 
 They're related, but **not the same thing**:
 
@@ -149,3 +158,4 @@ BullMQ is basically the **traffic manager for background jobs**: it decides what
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-arcm

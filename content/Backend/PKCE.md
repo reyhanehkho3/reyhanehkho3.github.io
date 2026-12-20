@@ -5,8 +5,12 @@ date created: 2026-11-28
 tags:
   - Sah
   - backend
+flashcards:
+  q-f75y: { nid: 1797764583632, hash: btt8b42p, sync: 2gbvrmyi }
+  q-gxvi: { nid: 1797764583704, hash: cyg2r43w, sync: qb3j2p2d }
+  q-6ifc: { nid: 1797764583750, hash: w9wrq4pg, sync: 6yyf2uf7 }
 ---
-# **What is PKCE?**
+## PKCE #card
 
 **PKCE (Proof Key for Code Exchange)** is a security mechanism used with OAuth 2.0 to protect the authorization process.
 
@@ -21,7 +25,7 @@ PKCE is commonly used in:
 - Applications that cannot securely store a client secret.
     
 
-## **1. Why do we need PKCE?**
+**Why do we need PKCE?**
 
 Imagine you are logging into an application using Google.
 
@@ -42,7 +46,7 @@ Without additional protection, the attacker could potentially exchange that code
 
 PKCE helps prevent this.
 
-## **2. How does PKCE work?**
+**How does PKCE work?**
 
 PKCE introduces two important values:
 
@@ -70,29 +74,29 @@ The process:
 8. If they match, the server issues the tokens.
     
 
-## **3. Visual example**
+> [!example] Visual example
+> ```
+> Application                 Authorization Server
+>      |                                |
+>      | Generate code_verifier         |
+>      | Generate code_challenge        |
+>      |                                |
+>      |---- Authorization Request ---->|
+>      |     code_challenge              |
+>      |                                |
+>      |<--- Authorization Code --------|
+>      |                                |
+>      |---- Token Request ------------>|
+>      |     authorization_code          |
+>      |     code_verifier               |
+>      |                                |
+>      |     Verify the challenge        |
+>      |                                |
+>      |<--- Access Token ---------------|
+> ```
+^q-f75y
 
-```
-Application                 Authorization Server
-     |                                |
-     | Generate code_verifier         |
-     | Generate code_challenge        |
-     |                                |
-     |---- Authorization Request ---->|
-     |     code_challenge              |
-     |                                |
-     |<--- Authorization Code --------|
-     |                                |
-     |---- Token Request ------------>|
-     |     authorization_code          |
-     |     code_verifier               |
-     |                                |
-     |     Verify the challenge        |
-     |                                |
-     |<--- Access Token ---------------|
-```
-
-## **4. Important terminology**
+## Important PKCE Terminology #card
 
 |Term|Meaning|
 |---|---|
@@ -101,8 +105,9 @@ Application                 Authorization Server
 |Code Challenge|Transformed version of the verifier.|
 |SHA-256|Hashing algorithm used to generate the challenge.|
 |Authorization Server|Server responsible for issuing tokens.|
+^q-gxvi
 
-## **5. What is the difference between OAuth, OIDC and PKCE?**
+## OAuth vs. OIDC vs. PKCE #card
 
 |Technology|Purpose|
 |---|---|
@@ -124,3 +129,4 @@ Application                 Authorization Server
 
 ---
 [[Backend]]
+^q-6ifc

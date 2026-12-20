@@ -9,8 +9,12 @@ tags:
 
 
   - Nitros
+flashcards:
+  q-i5jv: { nid: 1797764588175, hash: i6vcgvy5, sync: 5v5fic79 }
+  q-jrf7: { nid: 1797764588231, hash: i6yk52h4, sync: ai828xj2 }
+  q-dbmj: { nid: 1797764588277, hash: erygr6jk, sync: ywtsb7b8 }
 ---
-### Log rotation
+## Log Rotation #card
 
 Log rotation means **periodically closing the current log file and creating a new one**.
 
@@ -36,9 +40,10 @@ Usually you rotate based on:
 - **Time** — rotate every day
     
 - **Both** — every day or when it reaches a certain size
+^q-i5jv
     
 
-### Why do it?
+## Why Use Log Rotation? #card
 
 Without rotation, one log file could become enormous:
 
@@ -55,8 +60,9 @@ app.log
 Rotation keeps logs manageable and allows you to delete/archive old logs.
 
 ---
+^q-jrf7
 
-### What makes logs readable by OpenSearch?
+## What Makes Logs Readable by OpenSearch? #card
 
 That's a different concept: **structured logging**.
 
@@ -103,3 +109,4 @@ If someone said **"rotate the logs so OpenSearch can read them"**, they may actu
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+^q-dbmj

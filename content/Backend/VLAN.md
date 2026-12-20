@@ -4,57 +4,62 @@ publish:
 date created: 2026-10-20
 tags:
   - backend
+flashcards:
+  q-7gzq: { nid: 1797764574023, hash: j9xmq86r, sync: t4sk4gsn }
+  q-dzgr: { nid: 1797764574085, hash: gc7pexsh, sync: 62txq4gf }
+  q-29uc: { nid: 1797764574159, hash: 4r86knwt, sync: 3hefy4kd }
 ---
+## VLAN #card
+
 A VLAN (Virtual Local Area Network) is a way to divide one physical network into multiple separate logical networks.
 
 Imagine an office with 50 computers. Instead of putting all 50 computers on the same network, you can use VLANs to separate them into groups, even if they're connected to the same physical switches.
 
-## 1. Imagine an office
+> [!example] Imagine an office
+> ![How to create a professional network diagram of a company's VLAN setup | Anas Ashraf posted on the topic | LinkedIn](https://images.openai.com/static-rsc-4/qxR9RM25_B9aAlpuLvx_7MYPwlBA2c4aeTEVfLyKB6u5ejjJVFpvdJgx4mukxah2ZnemQjlaqc-rs2Z4J9BIdwkJcSUw-k4fsk5RYFlgw1L1Kf0RdgNRggPuly5yljtKUTDdDVRTkqljH1ZVtjZANxEQ6xCpXOsuns3TpSRnT1Y?purpose=inline)
+>
+> [linkedin.com](https://www.linkedin.com/posts/anas-asharaf_professional-network-diagram-of-a-companys-activity-7365184786337853440-ztCL?utm_source=chatgpt.com)
+>
+> Suppose your company has three departments:
+>
+> - HR: 10 computers
+>     
+> - Development: 25 computers
+>     
+> - Finance: 15 computers
+>     
+>
+> Without VLANs, all 50 computers might share the same local network.
+>
+> With VLANs, you can separate them:
+>
+> VLAN 10
+>
+> HR
+>
+> 192.168.10.0/24
+>
+> Can communicate within its own network.
+>
+> VLAN 20
+>
+> Development
+>
+> 192.168.20.0/24
+>
+> Separated from HR and Finance.
+>
+> VLAN 30
+>
+> Finance
+>
+> 192.168.30.0/24
+>
+> Separated from the other departments.
+>
+> All three groups can use the same physical network infrastructure, but VLANs logically separate their network traffic.
 
-![How to create a professional network diagram of a company's VLAN setup | Anas Ashraf posted on the topic | LinkedIn](https://images.openai.com/static-rsc-4/qxR9RM25_B9aAlpuLvx_7MYPwlBA2c4aeTEVfLyKB6u5ejjJVFpvdJgx4mukxah2ZnemQjlaqc-rs2Z4J9BIdwkJcSUw-k4fsk5RYFlgw1L1Kf0RdgNRggPuly5yljtKUTDdDVRTkqljH1ZVtjZANxEQ6xCpXOsuns3TpSRnT1Y?purpose=inline)
-
-[linkedin.com](https://www.linkedin.com/posts/anas-asharaf_professional-network-diagram-of-a-companys-activity-7365184786337853440-ztCL?utm_source=chatgpt.com)
-
-Suppose your company has three departments:
-
-- HR: 10 computers
-    
-- Development: 25 computers
-    
-- Finance: 15 computers
-    
-
-Without VLANs, all 50 computers might share the same local network.
-
-With VLANs, you can separate them:
-
-VLAN 10
-
-HR
-
-192.168.10.0/24
-
-Can communicate within its own network.
-
-VLAN 20
-
-Development
-
-192.168.20.0/24
-
-Separated from HR and Finance.
-
-VLAN 30
-
-Finance
-
-192.168.30.0/24
-
-Separated from the other departments.
-
-All three groups can use the same physical network infrastructure, but VLANs logically separate their network traffic.
-
-## 2. How does it work?
+**How does it work?**
 
 Three important concepts help explain VLANs:
 
@@ -87,8 +92,9 @@ flowchart TD
 The switch identifies which VLAN each port belongs to and keeps traffic separated accordingly.
 
 Important: Devices in different VLANs generally cannot communicate directly at Layer 2. To communicate across VLANs, they need routing, and firewall or access-control rules can determine whether that communication is allowed.
+^q-7gzq
 
-## 3. Why do we use VLANs?
+## Why Use VLANs? #card
 
 |Benefit|Explanation|
 |---|---|
@@ -98,8 +104,9 @@ Important: Devices in different VLANs generally cannot communicate directly at L
 |Flexibility|Devices can belong to the same logical network without being physically connected to the same switch.|
 
 VLANs improve network separation, but they are not a complete security solution by themselves.
+^q-dzgr
 
-## 4. Access port vs. trunk port
+## Access Port vs. Trunk Port #card
 
 These are two common switch-port types you'll encounter when configuring VLANs.
 
@@ -118,8 +125,9 @@ Trunk port
 Carries traffic for multiple VLANs over one link, typically between switches or between a switch and a router.
 
 VLAN tags, commonly using IEEE 802.1Q, identify the VLAN for each frame on the trunk.
+^q-29uc
 
-## 5. Test your understanding
+## Test Your Understanding
 
 Question: Two computers are connected to the same physical switch. PC A belongs to VLAN 10, and PC B belongs to VLAN 20. Can they communicate directly through the switch at Layer 2?
 

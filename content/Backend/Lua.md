@@ -5,14 +5,23 @@ date created: 2026-12-08
 tags:
   - backend
   - Sah
+flashcards:
+  q-t23a: { nid: 1797764587754, hash: 5hajmx2i, sync: yujig7m7 }
+  q-6z4d: { nid: 1797764587825, hash: b5dxrmtx, sync: 4jyfeaa7 }
+  q-9n9a: { nid: 1797764587882, hash: 4imdknmf, sync: n2wtkm7z }
+  q-9cxv: { hash: keps7z56 }
+  q-y9ff: { nid: 1797764588009, hash: bci6zst5, sync: ica5dsjc }
 ---
+## Lua #card
+
 Lua is a lightweight programming language that can be embedded inside other applications.
 
 It is often used to add specific functionality to an existing application without writing that functionality in the application's main programming language.
 
 For example, an application written in TypeScript can use Lua scripts to perform certain operations inside Redis.
+^q-t23a
 
-## **1. How Lua works with TypeScript and Redis**
+## How Lua Works with TypeScript and Redis #card
 
 There are three main components:
 
@@ -44,8 +53,9 @@ TypeScript
 ```
 
 Lua does not run as a separate service. Redis executes the script internally.
+^q-6z4d
 
-## **2. Why use Lua with Redis?**
+## Why Use Lua with Redis? #card
 
 Sometimes, an operation requires several steps that must happen together.
 
@@ -63,8 +73,9 @@ For example, when a user completes the login process, the application needs to:
 If TypeScript sends separate Redis commands for these steps, another request could execute between them.
 
 This can cause a race condition.
+^q-9n9a
 
-### **What is a race condition?**
+## Race Condition #card
 
 Imagine two requests trying to complete the same login attempt at almost the same time.
 
@@ -75,8 +86,9 @@ Lua prevents this problem by executing the script as one atomic operation.
 **Atomic means that other Redis commands cannot execute in the middle of the script.**
 
 The first request creates the Session and completes the login attempt. The second request then sees that the attempt is already completed and cannot create another Session.
+^q-9cxv
 
-## **3. What operations can Lua handle?**
+## Lua Operations in Redis #card
 
 Lua can be used for operations that involve checking and changing Redis data together.
 
@@ -90,8 +102,9 @@ For example:
 |Delete Session|Removes the Session when the user logs out or access is revoked.|
 
 For Session refresh, Lua can also ensure that a deleted Session is not accidentally recreated.
+^q-y9ff
 
-## **4. How is Lua called from TypeScript?**
+## How Lua Is Called from TypeScript
 
 Redis provides a command called `EVAL` that allows applications to send Lua scripts for execution.
 
@@ -126,7 +139,7 @@ Here's what happens:
 
 The Lua scripts can be stored in a file such as `lua.ts`, while a file such as `repository.ts` can handle calling Redis and executing them.
 
-## **5. The main idea**
+## The Main Idea
 
 Lua is a programming language that can be used inside Redis to execute custom logic.
 

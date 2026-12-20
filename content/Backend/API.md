@@ -2,7 +2,11 @@
 title: API
 publish: true
 date created: 2026-05-17
+flashcards:
+  q-i6vv: { nid: 1797764601828, hash: u58rufw9, sync: egm9esc4 }
 ---
+## API #card
+
 - Application Programming Interface. 
 - Developers use APIs to make their applications talk to each other.
 - Interface defines exactly how they can communicate.
@@ -11,3 +15,4 @@ date created: 2026-05-17
 
 
 [[Backend]]
+^q-i6vv
