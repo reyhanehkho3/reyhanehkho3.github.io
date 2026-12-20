@@ -128,6 +128,6 @@ Dependency Injection means that a component shouldn't be responsible for creatin
 This makes applications easier to test, maintain, and modify.
 
 ---
-[[Backend]]
+[[Architecture]]
 [[Spring-Boot]]
 ^q-a7q5

@@ -20,6 +20,7 @@ _Some notes are still on progress and might be empty._
 - [[DevOps]]: the concepts and tools of DevOps.
 - [[Test]]: learning about different tests.
 - [[Backend]]: Various knowledge needed for this field.
+- [[Architecture]]: Software architecture concepts and patterns.
 - [[Software-Development]]: The rules and techniques to develop soft wares.
 - [[Android]]: I really like to make android apps. This folder includes Jetpack compose and Android Studio.
 - [[System-Design]]: Useful when I want to do projects, yk.

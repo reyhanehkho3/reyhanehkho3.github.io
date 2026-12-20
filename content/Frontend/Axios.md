@@ -2,6 +2,14 @@
 title: Axios
 publish: true
 date created: 2026-12-20
+flashcards:
+  q-dwt6: { nid: 1797772893009, hash: a734qa8c, sync: mvfr5c2d }
+  q-deib: { nid: 1797772893082, hash: zj7sfsze, sync: a567gryd }
+  q-kjsm: { nid: 1797772893158, hash: yrv5pc6r, sync: cuviviv4 }
+  q-zz3m: { nid: 1797772893238, hash: t9iavvse, sync: 9w9aj75e }
+  q-yrk2: { nid: 1797772893291, hash: hvkpzpp7, sync: pmzn9fft }
+  q-8ej4: { nid: 1797772893328, hash: yaw4j7dd, sync: bnhj7d29 }
+  q-uhw5: { nid: 1797772893376, hash: 3e48riq7, sync: t4sn3e85 }
 ---
 ## Axios #card
 
@@ -20,6 +28,7 @@ When a frontend application needs data from a backend, it communicates with the 
 - **Request and response interceptors:** Allows you to execute code before sending requests or after receiving responses.
 - **Timeout support:** Allows you to specify how long to wait for a response.
 - **Request configuration:** Makes it easier to configure headers, URLs, and other request settings.
+^q-dwt6
 
 ## Installing Axios
 
@@ -114,6 +123,7 @@ const response = await axios.get(
 Usually, you mainly work with `response.data`.
 
 **Important:** Axios automatically parses JSON responses. You don't need to call `.json()` as you do with `fetch()`.
+^q-deib
 
 ## Axios Error Handling #card
 
@@ -146,6 +156,7 @@ You can handle these errors using `try...catch`:
 > ```
 
 `error.response` contains the server's response when the server responds with an unsuccessful HTTP status.
+^q-kjsm
 
 ## Axios Instance #card
 
@@ -179,6 +190,7 @@ In a real application, you might send requests to the same backend many times. I
 > ```
 
 This makes your code cleaner and easier to maintain.
+^q-zz3m
 
 ## Axios Interceptors #card
 
@@ -216,6 +228,7 @@ There are two types:
 > ```
 
 This avoids repeating the same logic in every API request.
+^q-yrk2
 
 ## Axios Request Flow #card
 
@@ -246,6 +259,7 @@ Frontend processes the response
             v
 UI updates with the received data
 ```
+^q-8ej4
 
 ## Axios vs. Fetch #card
 
@@ -261,6 +275,7 @@ Both Axios and Fetch are used to make HTTP requests.
 |Installation|Required|Not required|
 
 Both are valid choices. Axios is often convenient for applications that make many API requests and need shared configuration and interceptors.
+^q-uhw5
 
 ## Key Takeaways
 

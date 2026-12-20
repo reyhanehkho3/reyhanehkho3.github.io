@@ -143,5 +143,5 @@ DDD also provides concepts for modeling the business inside the code.
 **Remember:** Domain-Driven Design is an approach to designing software around the business domain. Its goal is to make the software structure and business logic reflect how the business actually works.
 
 ---
-[[Backend]]
+[[Architecture]]
 ^q-cvgq

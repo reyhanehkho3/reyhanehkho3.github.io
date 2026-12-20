@@ -45,7 +45,7 @@ The frontend is the application the user interacts with.
 
 - [[Frontend/fetch-library|`fetch`]]
 
-- Axios
+- [[Axios]]
 
 - HTTP client
 
@@ -549,7 +549,7 @@ Learn:
     
 - Dependency
     
-- [[Backend/Dependency-Injection|Dependency injection]]
+- [[Architecture/Dependency-Injection|Dependency injection]]
     
 
 For example:
@@ -1377,15 +1377,15 @@ Database
 
 - [[Monolithic-Architecture|Monolith]]
 
-- [[Backend/Modular-Architecture|Modular monolith]]
+- [[Architecture/Modular-Architecture|Modular monolith]]
     
 - [[Microservice-Architecture|Microservices]]
 
-- [[Backend/Event-driven-architecture|Event-driven architecture]]
+- [[Architecture/Event-driven-architecture|Event-driven architecture]]
     
-- [[Backend/Hexagonal-Architecture|Hexagonal architecture]]
+- [[Architecture/Hexagonal-Architecture|Hexagonal architecture]]
     
-- [[Backend/Clean-Architecture|Clean architecture]]
+- [[Architecture/Clean-Architecture|Clean architecture]]
     
 - [[MVC|MVC]]
 

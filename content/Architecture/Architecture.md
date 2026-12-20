@@ -33,4 +33,25 @@ In a large system, the path may also include a search engine, object storage, ev
 [[CDN]]
 [[DNS]]
 [[Middleware]]
+
+## Related Notes
+
+- [[ADR]]
+- [[Architecture-Style]]
+- [[Big-ball-of-mud]]
+- [[CAP-theorem]]
+- [[CQRS]]
+- [[Clean-Architecture]]
+- [[DDD]]
+- [[Dependency-Injection]]
+- [[Event-driven-architecture]]
+- [[Federation-Architecture]]
+- [[Hexagonal-Architecture]]
+- [[MVC]]
+- [[Microservice-Architecture]]
+- [[Modular-Architecture]]
+- [[Monolithic-Architecture]]
+- [[SOA]]
+- [[Separation-Of-Concerns]]
+- [[Tight-Coupling]]
 ^q-5twh

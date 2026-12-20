@@ -114,7 +114,7 @@ Think of it like two objects being **glued together**:
 **Code smell connection:** Tight coupling is often considered a design problem/code smell, especially when dependencies are concrete and spread throughout the application.
 
 ---
-[[Backend]]
+[[Architecture]]
 [[My-Journey-In-Codeless]]
 [[PostgreSQL]]
 ^q-fwex

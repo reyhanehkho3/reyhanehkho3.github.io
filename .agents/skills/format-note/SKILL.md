@@ -17,7 +17,8 @@ Match the note's primary topic against the folders under `content/`:
 | Folder | Belongs here |
 | --- | --- |
 | `content/AI/` | AI, LLMs, RAG, MCP, prompts, agents, and agent-workflow concepts (e.g., `Session`, `Router`, `Sandbox`, `Scaffolding`, `Spec-driven-Development`) |
-| `content/Backend/` | Server concepts, APIs, auth/security (`JWT`, `OAuth`, `RBAC`, `CSRF`, `XSS`, `SSO`, `Keycloak`), architecture patterns, backend testing, DTOs |
+| `content/Architecture/` | Software architecture concepts, styles, and patterns (`Architecture`, `Architecture-Style`, `ADR`, `DDD`, `MVC`, `SOA`, `CAP-theorem`, `Clean-Architecture`, `Hexagonal-Architecture`, `Microservice-Architecture`, `Monolithic-Architecture`, `Modular-Architecture`, `Federation-Architecture`, `Event-driven-architecture`, `Big-ball-of-mud`, `Dependency-Injection`, `Separation-Of-Concerns`, `Tight-Coupling`) |
+| `content/Backend/` | Server concepts, APIs, auth/security (`JWT`, `OAuth`, `RBAC`, `CSRF`, `XSS`, `SSO`, `Keycloak`), backend testing, DTOs |
 | `content/Database/` | Databases, SQL, transactions, ACID, indexing, locks, pagination (`Cursor`, `Keyset-pagination`), pooling (`Pool`), ORMs, Redis, caching |
 | `content/Network/` | Protocols & networking (`HTTP`, `HTTPS`, `SSL`, `TLS`, `TCP`, `DNS`, `VLAN`, `SSE`, `Streamable-HTTP`, `WebSocket`) |
 | `content/DevOps/` | Deployment, infrastructure, reverse proxy/web server (`Nginx`), containers (`Docker` setup), observability stack (`Prometheus`, `Grafana`, `Alloy`, `OpenTelemetry`, `Log-Rotation`), clustering, load/pressure testing (`K6`) |
