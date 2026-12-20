@@ -3,7 +3,7 @@ title: Skill
 publish: true
 date created: 2026-08-25
 flashcards:
-  q-vvf2: { nid: 1797765442975, hash: dtyk2eh3, sync: 2eeehhgs }
+  q-vvf2: { nid: 1797765442975, hash: zdhppf8v, sync: tjttjemn }
 ---
 ## Skill #card
 

@@ -3,7 +3,7 @@ title: Smoke Test
 publish: true
 date created: 2026-09-11
 flashcards:
-  q-3beb: { nid: 1797764577383, hash: 9h3xxhpw, sync: tc5s4fya }
+  q-3beb: { nid: 1797764577383, hash: 6g58f4kg, sync: kf9t7b2t }
 ---
 ## Smoke Test #card
 

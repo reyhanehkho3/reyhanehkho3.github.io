@@ -6,7 +6,7 @@ flashcards:
   q-swkm: { nid: 1797765417506, hash: vkqurjbw, sync: utz8vmwf }
   q-583c: { nid: 1797765417552, hash: rh3v9ue5, sync: ffaiuuhz }
   q-s99j: { nid: 1797765417601, hash: z38f5bvj, sync: ca9jejcb }
-  q-89uc: { nid: 1797765417656, hash: 755wfzx9, sync: qumcdret }
+  q-89uc: { nid: 1797765417656, hash: sjqvrifw, sync: es562wmi }
 ---
 ## Client-Side Validation #card
 

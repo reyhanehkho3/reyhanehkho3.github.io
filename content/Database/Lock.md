@@ -5,7 +5,7 @@ date created: 2026-11-10
 tags:
   - dba-agent
 flashcards:
-  q-w89u: { nid: 1797765425265, hash: p88jfnzy, sync: uaxrbb68 }
+  q-w89u: { nid: 1797765425265, hash: 5f2fxtw8, sync: jkiu2grj }
 ---
 ## Lock Management #card
 Imagine transaction A updates a row but doesn't commit.

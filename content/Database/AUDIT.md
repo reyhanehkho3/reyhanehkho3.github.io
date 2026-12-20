@@ -6,7 +6,7 @@ tags:
   - dba-agent
 flashcards:
   q-28eq: { nid: 1797765429094, hash: qtdau6du, sync: rxmd7uh4 }
-  q-cd6w: { nid: 1797765429157, hash: rc67udbi, sync: 34xrgzjw }
+  q-cd6w: { nid: 1797765429157, hash: njp7uzak, sync: 9jzwfj59 }
 ---
 ## Database Auditing #card
 Imagine someone executes:

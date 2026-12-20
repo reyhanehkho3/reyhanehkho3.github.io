@@ -45,7 +45,6 @@ The frontend is the application the user interacts with.
 
 - [[Frontend/fetch-library|`fetch`]]
 
-
 - Axios
 
 - HTTP client
@@ -66,14 +65,11 @@ The frontend is the application the user interacts with.
 
 - [[Frontend/Vue|Vue]]
 
-
 - [[JavaScript/React|React]]
-
 
 - [[Frontend/Pinia|Pinia]] / [[State-management]]
 
 - [[WebSocket|WebSockets]]
-
 
 - Service workers
 
@@ -95,9 +91,7 @@ This is the **communication protocol** between frontend and backend.
 
 - [[Network/HTTP|HTTP]]
 
-
 - [[HTTP-HTTPS-SSL|HTTPS]]
-
 
 - Request
 
@@ -208,7 +202,6 @@ Learn these first:
     
 - [[HTTP-HTTPS-SSL|TLS]]
 
-    
 - [[Database/Pool|Connection pooling]]
     
 

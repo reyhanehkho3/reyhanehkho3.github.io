@@ -5,7 +5,7 @@ date created: 2026-08-12
 flashcards:
   q-j3wg: { nid: 1797765447299, hash: rq32ifbh, sync: 8ym8sxv9 }
   q-zkpt: { nid: 1797765447347, hash: spftfm73, sync: 7rugrwac }
-  q-zj5i: { nid: 1797765447397, hash: 2kjp44tm, sync: 2uqxd8ft }
+  q-zj5i: { nid: 1797765447397, hash: tupjwvkc, sync: yziafrkp }
 ---
 ## Blast Radius Checklist #card
 

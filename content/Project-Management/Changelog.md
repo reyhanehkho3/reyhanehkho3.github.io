@@ -3,7 +3,7 @@ title: Changelog
 publish: true
 date created: 2026-05-17
 flashcards:
-  q-xkru: { nid: 1797765391094, hash: r7uwiqax, sync: icjg5yn8 }
+  q-xkru: { nid: 1797765391094, hash: r3anxa6z, sync: kd5y8ea9 }
 ---
 ## Changelog #card
 

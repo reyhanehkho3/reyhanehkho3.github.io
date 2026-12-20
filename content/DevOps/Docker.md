@@ -1,6 +1,6 @@
 ---
 title: Docker
-publish:
+publish: true
 date created: 2026-10-07
 ---
 The basic setup is:

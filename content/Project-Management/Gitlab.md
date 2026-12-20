@@ -4,7 +4,7 @@ publish: true
 date created: 2026-08-23
 flashcards:
   q-3v3a: { nid: 1797765389986, hash: zzpk5nb4, sync: d5yppm76 }
-  q-7ih8: { nid: 1797765390053, hash: uaigizzi, sync: bpw9xpym }
+  q-7ih8: { nid: 1797765390053, hash: nbx2z7us, sync: 2497d894 }
 ---
 ## Git vs. GitHub vs. GitLab #card
 

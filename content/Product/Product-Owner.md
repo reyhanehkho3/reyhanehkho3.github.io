@@ -3,7 +3,7 @@ title: Product Owner
 publish: true
 date created: 2026-08-27
 flashcards:
-  q-7vkn: { nid: 1797765401927, hash: ezir4hkn, sync: uudk2xsd }
+  q-7vkn: { nid: 1797765401927, hash: 99x3g4ye, sync: 9rcypudc }
 ---
 ## Product Owner #card
 

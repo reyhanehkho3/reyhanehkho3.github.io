@@ -6,7 +6,7 @@ tags:
   - Sah
 flashcards:
   q-cvn6: { nid: 1797764593694, hash: wqds5gdg, sync: qisp8zrc }
-  q-bb83: { nid: 1797764593760, hash: 7cgdnbtd, sync: 6x58iu35 }
+  q-bb83: { nid: 1797764593760, hash: jdcjw32t, sync: qpzeuyhm }
 ---
 ## Fixture #card
 

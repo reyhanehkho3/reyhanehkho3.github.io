@@ -3,7 +3,7 @@ title: Key-Value Database
 publish: true
 date created: 2026-09-05
 flashcards:
-  q-xw82: { nid: 1797765425384, hash: a2tqkx7n, sync: 2htapnd2 }
+  q-xw82: { nid: 1797765425384, hash: 5i5637ec, sync: qh78usnd }
 ---
 ## Key-Value Database #card
 **Definition:** A key-value database is a type of **NoSQL database** that stores information as pairs: a unique **key** points directly to a **value**. 

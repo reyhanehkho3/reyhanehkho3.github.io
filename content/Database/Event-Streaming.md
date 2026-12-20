@@ -4,8 +4,8 @@ publish: true
 date created: 2026-11-14
 flashcards:
   q-qh3u: { nid: 1797765426459, hash: 6vnzhnsy, sync: pxxxm3h3 }
-  q-ikry: { hash: xh8ictpq }
-  q-b2na: { nid: 1797765426552, hash: zvrtuxei, sync: u42smk78 }
+  q-ikry: { nid: 1797769787705, hash: jpjrifsm, sync: bn6hprne }
+  q-b2na: { nid: 1797765426552, hash: m6rktcme, sync: i5iux6qz }
   q-rn9c: { nid: 1797765426601, hash: ujvm6usu, sync: 3eb3k5ew }
   q-68pg: { nid: 1797765426655, hash: 9gcbjkym, sync: zv8xemm5 }
   q-q9v2: { nid: 1797765426706, hash: kkm2x2i7, sync: 6k3zjj7e }
@@ -18,7 +18,7 @@ flashcards:
 Think of it as a **real-time data pipeline**.
 ^q-qh3u
 
-## Event #card
+## Event (Event Streaming) #card
 
 An event is a record of something that happened.
 

@@ -6,7 +6,7 @@ flashcards:
   q-ysrd: { nid: 1797764575770, hash: 4pq4yyu7, sync: sk9ssg6e }
   q-3b35: { nid: 1797764575834, hash: uurnkqg6, sync: ciqdxujg }
   q-r8t7: { nid: 1797764575909, hash: kx45bqup, sync: i7kcmasr }
-  q-43wc: { nid: 1797764575979, hash: sq7v88rn, sync: t7nzb6ce }
+  q-43wc: { nid: 1797764575979, hash: tpuv2ia9, sync: 33frhtub }
 ---
 ## Sync vs. Async Communication #card
 

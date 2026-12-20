@@ -11,7 +11,7 @@ flashcards:
   q-cuyx: { nid: 1797764595808, hash: ai68i75n, sync: 9ai5igk3 }
   q-xfsy: { nid: 1797764595862, hash: qhe893ki, sync: swbtb7ra }
   q-pxud: { nid: 1797764595930, hash: j24whcsm, sync: 8p8kp5ta }
-  q-a7q5: { nid: 1797764595976, hash: wkpu74bz, sync: 2zawvwdx }
+  q-a7q5: { nid: 1797764595976, hash: 8svvjt8p, sync: gny8gn6c }
 ---
 ## Dependency Injection (DI) #card
 

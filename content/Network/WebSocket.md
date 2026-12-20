@@ -3,7 +3,7 @@ title: WebSocket
 publish:
 date created: 2026-08-29
 flashcards:
-  q-knbi: { nid: 1797764573545, hash: bfj5cbe2, sync: jjjsxbrq }
+  q-knbi: { nid: 1797764573545, hash: wjq87bs9, sync: herrtfzd }
 ---
 ## WebSocket #card
 

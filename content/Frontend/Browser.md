@@ -7,7 +7,7 @@ flashcards:
   q-yh6r: { nid: 1797765418222, hash: hq7mw2v4, sync: kw4i92au }
   q-yiky: { nid: 1797765418281, hash: e77jvxb7, sync: 8hq2b9wv }
   q-svu9: { nid: 1797765418338, hash: a8sed6y7, sync: zuna6erh }
-  q-8gnj: { nid: 1797765418401, hash: fvsdi6ng, sync: sfvqw32x }
+  q-8gnj: { nid: 1797765418401, hash: 8aix99kn, sync: w697n3ms }
 ---
 ## Browser #card
 

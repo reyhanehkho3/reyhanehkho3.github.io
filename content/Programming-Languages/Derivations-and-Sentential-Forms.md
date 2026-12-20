@@ -7,7 +7,7 @@ tags:
 flashcards:
   q-2muz: { nid: 1797765396201, hash: wmmzmkcy, sync: qe9nitn6 }
   q-5i9n: { nid: 1797765396247, hash: rzc3r2h8, sync: vdyt7en9 }
-  q-bmtd: { hash: kqaitm4w }
+  q-bmtd: { nid: 1797769784396, hash: g5tps9ky, sync: v2fg9ibx }
   q-3ciy: { nid: 1797765396360, hash: 8br4qfgg, sync: pfaxxzna }
   q-ypgw: { nid: 1797765396437, hash: 7d8j2m4q, sync: imqwg9fw }
   q-kikp: { nid: 1797765396513, hash: iq5ctf5e, sync: c2hpz8y3 }
@@ -146,7 +146,7 @@ begin a = b + const end
 هم یک Sentential Form است.
 ^q-5i9n
 
-## Sentence #card
+## Sentence (Derivations) #card
 
 Sentence نوع خاصی از Sentential Form است که فقط Terminal دارد.
 

@@ -3,9 +3,9 @@ title: OpenTelemetry
 publish: true
 date created: 2026-09-11
 flashcards:
-  q-4pr3: { nid: 1797764583834, hash: vmiu44kn, sync: 6m6m2vv8 }
-  q-dp52: { nid: 1797764583906, hash: 7udgkmh5, sync: 9u6i27vp }
-  q-mzee: { nid: 1797764583981, hash: eazrbfka, sync: 7u6jebvq }
+  q-4pr3: { nid: 1797764583834, hash: vmiu44kn, sync: 5vghke3w }
+  q-dp52: { nid: 1797764583906, hash: 7udgkmh5, sync: wskhjw3d }
+  q-mzee: { nid: 1797764583981, hash: ikwt4sj4, sync: cbi24z3u }
 ---
 ## OpenTelemetry #card
 

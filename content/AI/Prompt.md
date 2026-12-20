@@ -3,7 +3,7 @@ title: Prompt
 publish: true
 date created: 2026-08-12
 flashcards:
-  q-rcpp: { nid: 1797765444773, hash: zv88v6rd, sync: nshwbhac }
+  q-rcpp: { nid: 1797765444773, hash: he6nyisz, sync: n5ndcp87 }
 ---
 ## Prompt #card
 

@@ -9,7 +9,7 @@ flashcards:
   q-vj2e: { nid: 1797765390615, hash: 3kqi9dfn, sync: pcnbemdj }
   q-pbt7: { nid: 1797765390680, hash: 6e3zmhd8, sync: 3c86w7vs }
   q-8eg7: { nid: 1797765390732, hash: fwhup6et, sync: 33j8ffui }
-  q-gxvs: { nid: 1797765390783, hash: hscqpkrv, sync: yy3h44r2 }
+  q-gxvs: { nid: 1797765390783, hash: wtsd3rqx, sync: ewx494ic }
 ---
 ## Git Flow #card
 

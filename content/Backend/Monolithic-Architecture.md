@@ -3,7 +3,7 @@ title: Monolithic Architecture
 publish:
 date created: 2026-08-29
 flashcards:
-  q-ijjn: { nid: 1797764586929, hash: ncwrwczv, sync: kjdigwwd }
+  q-ijjn: { nid: 1797764586929, hash: ecnzcvas, sync: vgdfm75t }
 ---
 ## Monolithic Architecture #card
 

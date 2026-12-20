@@ -3,7 +3,7 @@ title: Vertical Scaling
 publish: true
 date created: 2026-09-11
 flashcards:
-  q-wqpi: { nid: 1797764573947, hash: 4j2mpzsr, sync: r6w59mbk }
+  q-wqpi: { nid: 1797764573947, hash: nx4sfwfq, sync: 29w6kp2d }
 ---
 ## Vertical Scaling #card
 

@@ -3,7 +3,7 @@ title: Row-Level locking
 publish: true
 date created: 2026-09-05
 flashcards:
-  q-k25r: { nid: 1797765422131, hash: ix966h95, sync: nrvx26zw }
+  q-k25r: { nid: 1797765422131, hash: g85guia7, sync: sg4ep7qf }
 ---
 ## Row-Level Locking #card
 

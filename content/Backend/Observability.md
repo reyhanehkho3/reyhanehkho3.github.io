@@ -3,7 +3,7 @@ title: Observability
 publish:
 date created: 2026-08-28
 flashcards:
-  q-phr5: { nid: 1797764584267, hash: 2y9uwgwf, sync: 87jpt6ec }
+  q-phr5: { nid: 1797764584267, hash: 7cfvys8e, sync: fiw6tbqs }
 ---
 ## Observability #card
 

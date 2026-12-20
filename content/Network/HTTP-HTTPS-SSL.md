@@ -5,10 +5,10 @@ date created: 2026-09-11
 tags:
   - protocol
 flashcards:
-  q-pb28: { nid: 1797764592608, hash: f7akjma8, sync: mh6a6y6k }
-  q-e4x3: { nid: 1797764592687, hash: akuw5wu2, sync: y6gr8p6e }
-  q-5vcj: { nid: 1797764592757, hash: kjssva33, sync: y4gbn9rq }
-  q-uz37: { nid: 1797764592833, hash: 734gzbmt, sync: ppw6tybv }
+  q-pb28: { nid: 1797764592608, hash: f7akjma8, sync: cv5ie8h6 }
+  q-e4x3: { nid: 1797764592687, hash: akuw5wu2, sync: b74hiras }
+  q-5vcj: { nid: 1797764592757, hash: kjssva33, sync: 3zs754pi }
+  q-uz37: { nid: 1797764592833, hash: u8drat4z, sync: mn6fganj }
 ---
 ## HTTP #card
 

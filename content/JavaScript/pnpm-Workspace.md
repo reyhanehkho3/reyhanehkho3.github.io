@@ -5,9 +5,9 @@ date created: 2026-11-29
 tags:
   - Sah
 flashcards:
-  q-7scs: { nid: 1797764572172, hash: dnpvcinm, sync: 9diz2ras }
-  q-p7ib: { nid: 1797764572224, hash: x9dzyh2d, sync: jk3ckukr }
-  q-hvvi: { nid: 1797764572273, hash: tt8427jd, sync: 276fti8b }
+  q-7scs: { nid: 1797764572172, hash: dnpvcinm, sync: 9ryj2kzd }
+  q-p7ib: { nid: 1797764572224, hash: x9dzyh2d, sync: djaghcqd }
+  q-hvvi: { nid: 1797764572273, hash: eizifsph, sync: 2xk7kqt3 }
 ---
 ## pnpm Workspace #card
 

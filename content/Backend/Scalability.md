@@ -3,7 +3,7 @@ title: Scalability
 publish:
 date created: 2026-08-27
 flashcards:
-  q-cgqe: { nid: 1797764577892, hash: njxy5sjj, sync: sjxfucus }
+  q-cgqe: { nid: 1797764577892, hash: pkq99qrp, sync: bfz3qzr5 }
 ---
 ## Scalability #card
 

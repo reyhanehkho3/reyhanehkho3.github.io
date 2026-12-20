@@ -9,7 +9,7 @@ flashcards:
   q-6fye: { nid: 1797764595175, hash: u2er3hfv, sync: kfidbtix }
   q-kngz: { nid: 1797764595233, hash: rwcyr9pe, sync: js5s4msf }
   q-gmr6: { nid: 1797764595282, hash: zuucr88i, sync: tgyjvr7m }
-  q-dyp2: { nid: 1797764595365, hash: 2tgdx6hk, sync: xqi4g95q }
+  q-dyp2: { nid: 1797764595365, hash: 87irkckn, sync: r45c78j6 }
 ---
 ## Domain #card
 

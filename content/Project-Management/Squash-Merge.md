@@ -5,7 +5,7 @@ date created: 2026-11-23
 flashcards:
   q-qb59: { nid: 1797765389402, hash: 4svmy4sk, sync: uzst634y }
   q-ue3d: { nid: 1797765389452, hash: djgw8ze3, sync: tymmk3tg }
-  q-bkq6: { nid: 1797765389505, hash: dwifwfzd, sync: 877uepzi }
+  q-bkq6: { nid: 1797765389505, hash: mnenuba5, sync: dv8a2t5e }
 ---
 ## Squash Merge #card
 

@@ -39,6 +39,7 @@ The frontend is responsible for things like:
 - [[Data-Fetching-&-Async-States]]
 - [[Error-Handling-&-User-Experience]]
 - [[fetch-library]]
+- [[Axios]]
 - [[Forms&Validation]]
 - [[Hook]]
 - [[HSB]]

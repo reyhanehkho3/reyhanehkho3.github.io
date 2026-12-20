@@ -3,7 +3,7 @@ title: Elasticsearch
 publish:
 date created: 2026-08-29
 flashcards:
-  q-7atz: { nid: 1797765426958, hash: nftpmhhn, sync: c62yssez }
+  q-7atz: { nid: 1797765426958, hash: t7594d5h, sync: qyrttt46 }
 ---
 ## Elasticsearch #card
 **Definition:** Elasticsearch is a distributed search and analytics engine designed for very fast searching, filtering, and analyzing large amounts of data.  

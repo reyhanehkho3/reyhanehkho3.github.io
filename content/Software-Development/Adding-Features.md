@@ -4,7 +4,7 @@ publish: true
 date created: 2026-08-12
 flashcards:
   q-mqwc: { nid: 1797765387550, hash: m45ucy6u, sync: 4d4mmatv }
-  q-yy8f: { nid: 1797765387615, hash: ur739s2s, sync: aknfzk69 }
+  q-yy8f: { nid: 1797765387615, hash: kwnh9s52, sync: ehxbzwk3 }
 ---
 ## Mental Model Discovery & Feature Implementation #card
 

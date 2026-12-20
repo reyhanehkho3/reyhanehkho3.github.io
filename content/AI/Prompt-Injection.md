@@ -3,7 +3,7 @@ title: Prompt Injection
 publish: true
 date created: 2026-08-25
 flashcards:
-  q-vrjv: { nid: 1797765444824, hash: x6ewym44, sync: 6v6i3a4r }
+  q-vrjv: { nid: 1797765444824, hash: q3ycvbvm, sync: 632zre5y }
 ---
 ## Prompt Injection #card
 

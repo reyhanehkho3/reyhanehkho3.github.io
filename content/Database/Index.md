@@ -7,7 +7,7 @@ tags:
 flashcards:
   q-3fbr: { nid: 1797765425668, hash: 2i93jpdk, sync: n6hbhc2x }
   q-zu4m: { nid: 1797765425734, hash: fyswdyxa, sync: 68qxnead }
-  q-hrp8: { nid: 1797765425801, hash: iycvwctm, sync: qri97nwf }
+  q-hrp8: { nid: 1797765425801, hash: bizrwjzp, sync: j6yxmbes }
 ---
 ## Index #card
 Imagine you have a table containing 10 million orders.

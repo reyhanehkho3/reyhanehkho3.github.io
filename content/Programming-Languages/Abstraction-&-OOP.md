@@ -7,8 +7,8 @@ tags:
 flashcards:
   q-42pk: { nid: 1797765401557, hash: 4bvj7isy, sync: g8by9d4r }
   q-brcx: { nid: 1797765401632, hash: qj2f2ctz, sync: d5fqvqbs }
-  q-kkmb: { hash: 23u59jm5 }
-  q-86a4: { nid: 1797765401746, hash: b7hufwik, sync: 3w833y9d }
+  q-kkmb: { nid: 1797769785250, hash: bured4br, sync: fvzctwid }
+  q-86a4: { nid: 1797765401746, hash: zn48skjp, sync: 9ees6kcm }
   q-8vyx: { nid: 1797765401798, hash: feqfqgrz, sync: cx739mcs }
 ---
 ## Contents:
@@ -38,7 +38,7 @@ ADT مشخص می‌کنه:
 اما لزوماً مشخص نمی‌کنه این ساختار دقیقاً چطور پیاده‌سازی شده. مثل ADT.
 ^q-brcx
 
-## Encapsulation #card
+## Encapsulation (PL Concepts) #card
 کپسوله‌سازی یعنی داده‌ها و عملیات مرتبط با اون‌ها رو در یک واحد قرار بدیم و دسترسی به جزئیات داخلی رو کنترل کنیم.
 ^q-kkmb
 

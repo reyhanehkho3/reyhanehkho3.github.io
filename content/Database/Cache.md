@@ -4,7 +4,7 @@ publish:
 date created: 2026-09-05
 flashcards:
   q-8pev: { nid: 1797765428210, hash: a7pr3it9, sync: 273jhc3g }
-  q-huqj: { nid: 1797765428284, hash: w8yuussy, sync: 6a4mmdug }
+  q-huqj: { nid: 1797765428284, hash: wpt64pek, sync: hvt2ru7h }
 ---
 ## Cache #card
 **Definition:** A cache is a **fast, temporary storage layer** that keeps copies of frequently used or recently computed data so it can be returned faster than getting it from the original source. ([Amazon Web Services, Inc.](https://aws.amazon.com/caching/?utm_source=chatgpt.com "What is Caching and How it Works | AWS"))  

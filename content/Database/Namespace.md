@@ -5,7 +5,7 @@ date created: 2026-10-20
 flashcards:
   q-f3ip: { nid: 1797765424612, hash: 9n2v3yrv, sync: zynbrhae }
   q-7wq2: { nid: 1797765424683, hash: bayrbksd, sync: caw2jz2q }
-  q-bj6v: { nid: 1797765424733, hash: bbv36hm4, sync: 82vzambx }
+  q-bj6v: { nid: 1797765424733, hash: 65wjva3a, sync: xes6aec8 }
 ---
 ## Namespace #card
 

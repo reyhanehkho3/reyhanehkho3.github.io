@@ -5,7 +5,7 @@ date created: 2026-08-03
 tags:
   - springframework
 flashcards:
-  q-wbfr: { nid: 1797765403499, hash: mpbatwrp, sync: d62kd234 }
+  q-wbfr: { nid: 1797765403499, hash: 3waf9n5n, sync: 7v8pzpey }
 ---
 ## Spring Framework #card
 

@@ -3,12 +3,12 @@ title: DNS
 publish:
 date created: 2026-10-20
 flashcards:
-  q-sqjs: { nid: 1797764596089, hash: tescu2qf, sync: mkdrtisr }
-  q-7mc3: { nid: 1797764596152, hash: 8b7hvibw, sync: pi2ra4su }
-  q-swpj: { nid: 1797764596229, hash: 2b5bsx6i, sync: ay65ka4m }
-  q-62fe: { nid: 1797764596277, hash: 7xefqeek, sync: ehv8qkie }
-  q-pbyf: { nid: 1797764596327, hash: m65gv47m, sync: p46rdjhw }
-  q-47kk: { nid: 1797764596387, hash: xtdcgumg, sync: wgvhiy75 }
+  q-sqjs: { nid: 1797764596089, hash: tescu2qf, sync: dvygwc43 }
+  q-7mc3: { nid: 1797764596152, hash: 8b7hvibw, sync: 4zsjtznm }
+  q-swpj: { nid: 1797764596229, hash: 2b5bsx6i, sync: vb3sp3qb }
+  q-62fe: { nid: 1797764596277, hash: 7xefqeek, sync: fhktw6du }
+  q-pbyf: { nid: 1797764596327, hash: m65gv47m, sync: 2wvwdf7y }
+  q-47kk: { nid: 1797764596387, hash: purzcb4r, sync: b7c99bys }
 ---
 ## DNS #card
 

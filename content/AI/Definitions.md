@@ -3,7 +3,7 @@ title: Definitons
 publish: true
 date created: 2026-08-12
 flashcards:
-  q-r8px: { nid: 1797765446148, hash: zqiqu7xj, sync: zfzbqeiz }
+  q-r8px: { nid: 1797765446148, hash: misvp9cm, sync: 5k8aei6x }
 ---
 ## Core AI Definitions #card
 

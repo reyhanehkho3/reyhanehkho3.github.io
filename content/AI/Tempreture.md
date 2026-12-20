@@ -4,7 +4,7 @@ publish: true
 date created: 2026-10-26
 flashcards:
   q-tqbn: { nid: 1797765442502, hash: gu27nb36, sync: vy35a6qh }
-  q-xjhh: { nid: 1797765442547, hash: smw4gatb, sync: dmytnrkz }
+  q-xjhh: { nid: 1797765442547, hash: 8hfh788y, sync: du8ndy3y }
 ---
 ## Temperature in AI #card
 

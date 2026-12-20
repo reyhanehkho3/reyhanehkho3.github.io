@@ -6,7 +6,7 @@ flashcards:
   q-b8wm: { nid: 1797764577499, hash: j747nrj5, sync: vp7p6xrj }
   q-nda5: { nid: 1797764577549, hash: dt6sjxfm, sync: 3tr27kfy }
   q-c3g5: { nid: 1797764577632, hash: svcgjjuq, sync: iy7qg5ib }
-  q-dvum: { nid: 1797764577711, hash: t3gsugds, sync: 2jnkyrsk }
+  q-dvum: { nid: 1797764577711, hash: 23ehjp97, sync: 78suy2u7 }
 ---
 ## Separation of Concerns #card
 

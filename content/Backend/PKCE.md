@@ -7,7 +7,7 @@ tags:
 flashcards:
   q-f75y: { nid: 1797764583632, hash: btt8b42p, sync: 2gbvrmyi }
   q-gxvi: { nid: 1797764583704, hash: cyg2r43w, sync: qb3j2p2d }
-  q-6ifc: { nid: 1797764583750, hash: w9wrq4pg, sync: 6yyf2uf7 }
+  q-6ifc: { nid: 1797764583750, hash: h4nt5qvt, sync: 6ug8rr96 }
 ---
 ## PKCE #card
 

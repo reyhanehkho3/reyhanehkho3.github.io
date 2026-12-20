@@ -9,7 +9,7 @@ flashcards:
   q-eaua: { nid: 1797765410436, hash: uqeidc6g, sync: metjxh5x }
   q-8aw8: { nid: 1797765410512, hash: m8msjg7q, sync: wk4xqmt2 }
   q-4qbj: { nid: 1797765410587, hash: 5f9hfjb5, sync: db345j9p }
-  q-dbih: { nid: 1797765410661, hash: nx4vftaj, sync: fzp9urvw }
+  q-dbih: { nid: 1797765410661, hash: g55r98pi, sync: dgz27njv }
 ---
 ## State Management #card
 

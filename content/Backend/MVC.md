@@ -4,7 +4,7 @@ publish:
 date created: 2026-09-11
 flashcards:
   q-z5jt: { nid: 1797764587587, hash: ne7pxmrj, sync: 2qunemuy }
-  q-28jh: { nid: 1797764587660, hash: 67sxf4ic, sync: ukpxk8j9 }
+  q-28jh: { nid: 1797764587660, hash: qx483y4j, sync: pwpe786f }
 ---
 ## MVC (Model–View–Controller) #card
 

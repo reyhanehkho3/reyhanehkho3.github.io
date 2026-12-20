@@ -3,7 +3,7 @@ title: Cost
 publish: true
 date created: 2026-12-10
 flashcards:
-  q-yjex: { hash: h8ptn4jn }
+  q-yjex: { nid: 1797769784746, hash: h8ptn4jn, sync: kfmmbh6p }
 ---
 ## Cost #card
 

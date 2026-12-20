@@ -9,7 +9,7 @@ flashcards:
   q-f7f8: { nid: 1797765409195, hash: 92gjp7jd, sync: wewv8sh3 }
   q-cyvy: { nid: 1797765409250, hash: 7p2bbry6, sync: edwxgnvu }
   q-hdjd: { nid: 1797765409307, hash: b7whq7ib, sync: vnb6u6sn }
-  q-226t: { nid: 1797765409387, hash: ji8wgckx, sync: cyvtjihy }
+  q-226t: { nid: 1797765409387, hash: 8pd8cxxz, sync: k4evyww9 }
 ---
 ## Vite #card
 

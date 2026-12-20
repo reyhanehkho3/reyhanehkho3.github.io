@@ -12,7 +12,7 @@ flashcards:
   q-ku2d: { nid: 1797765411686, hash: exnpndf4, sync: kw28iimg }
   q-6zf2: { nid: 1797765411762, hash: ea53j5aj, sync: nh48immg }
   q-t3na: { nid: 1797765411836, hash: 2qvsnzi4, sync: qqibr5py }
-  q-9qaa: { nid: 1797765411910, hash: y2fpsia4, sync: armxwq3w }
+  q-9qaa: { nid: 1797765411910, hash: b96zr6s6, sync: mckke3fs }
 ---
 ## SEO (Search Engine Optimization) #card
 

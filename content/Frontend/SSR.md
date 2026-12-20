@@ -8,7 +8,7 @@ flashcards:
   q-8gj8: { nid: 1797765410770, hash: 332hmzsc, sync: zj27ffis }
   q-6cmj: { nid: 1797765410821, hash: fd6y6i2h, sync: cjgwxcav }
   q-qafk: { nid: 1797765410886, hash: jtd9adtz, sync: c4br4q9i }
-  q-b3up: { nid: 1797765410947, hash: 2bzg564j, sync: yjarhjuk }
+  q-b3up: { nid: 1797765410947, hash: nbcbd26v, sync: hacy546m }
 ---
 ## SSR (Server-Side Rendering) #card
 

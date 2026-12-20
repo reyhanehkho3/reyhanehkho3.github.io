@@ -3,9 +3,9 @@ title: Alloy
 publish: true
 date created: 2026-11-09
 flashcards:
-  q-rav7: { nid: 1797764601301, hash: cxuy5c4k, sync: 4pr92rht }
-  q-udsd: { nid: 1797764601349, hash: wbaiy8wq, sync: yj4gp585 }
-  q-pa2b: { nid: 1797764601398, hash: 5b7dg6nb, sync: wczj4kst }
+  q-rav7: { nid: 1797764601301, hash: cxuy5c4k, sync: v5hziby6 }
+  q-udsd: { nid: 1797764601349, hash: wbaiy8wq, sync: wwa2nz5m }
+  q-pa2b: { nid: 1797764601398, hash: 5b7dg6nb, sync: 9zb5czpi }
 ---
 ## Grafana Alloy #card
 

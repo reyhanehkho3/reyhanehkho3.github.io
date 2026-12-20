@@ -5,7 +5,7 @@ date created: 2026-09-11
 flashcards:
   q-vk4t: { nid: 1797764572349, hash: x2yt6xa9, sync: awevdat6 }
   q-2969: { nid: 1797764572407, hash: n2vwpsa6, sync: hru7n3a5 }
-  q-8x2s: { nid: 1797764572471, hash: u5wip4tk, sync: petqwvb6 }
+  q-8x2s: { nid: 1797764572471, hash: 47jb4vnc, sync: squbdy2u }
 ---
 ## Metadata #card
 

@@ -5,12 +5,12 @@ date created: 2026-11-24
 tags:
   - Sah
 flashcards:
-  q-bint: { nid: 1797764575358, hash: 5v26vaag, sync: vzkdyntt }
-  q-553g: { nid: 1797764575427, hash: trkvgzaz, sync: 8fgs97hd }
-  q-f6pn: { nid: 1797764575494, hash: biq3tr8u, sync: 2b6j5y62 }
-  q-y6in: { nid: 1797764575558, hash: agfj9sra, sync: 8z7jet3p }
-  q-eu6b: { nid: 1797764575608, hash: hce8veqb, sync: abe9qkss }
-  q-pwyj: { nid: 1797764575671, hash: txsq3anf, sync: s9hzzrgm }
+  q-bint: { nid: 1797764575358, hash: 5v26vaag, sync: 2grdnnqj }
+  q-553g: { nid: 1797764575427, hash: trkvgzaz, sync: 3mmim6rq }
+  q-f6pn: { nid: 1797764575494, hash: biq3tr8u, sync: ynyxj8qv }
+  q-y6in: { nid: 1797764575558, hash: agfj9sra, sync: eu2pxfy5 }
+  q-eu6b: { nid: 1797764575608, hash: hce8veqb, sync: z9463dk7 }
+  q-pwyj: { nid: 1797764575671, hash: spqfkge4, sync: 52mkqv5t }
 ---
 ## TCP #card
 

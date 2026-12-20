@@ -3,9 +3,9 @@ title: VLAN
 publish:
 date created: 2026-10-20
 flashcards:
-  q-7gzq: { nid: 1797764574023, hash: j9xmq86r, sync: t4sk4gsn }
-  q-dzgr: { nid: 1797764574085, hash: gc7pexsh, sync: 62txq4gf }
-  q-29uc: { nid: 1797764574159, hash: 4r86knwt, sync: 3hefy4kd }
+  q-7gzq: { nid: 1797764574023, hash: j9xmq86r, sync: hsqqkt9e }
+  q-dzgr: { nid: 1797764574085, hash: gc7pexsh, sync: dkphjwjj }
+  q-29uc: { nid: 1797764574159, hash: 4r86knwt, sync: fk3y9svb }
 ---
 ## VLAN #card
 

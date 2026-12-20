@@ -3,7 +3,7 @@ title: Snapshot
 publish: true
 date created: 2026-08-12
 flashcards:
-  q-re6p: { nid: 1797765389688, hash: vi9ckzp9, sync: ecvm64a2 }
+  q-re6p: { nid: 1797765389688, hash: bthx5zwu, sync: aebv2s9i }
 ---
 ## Snapshot #card
 

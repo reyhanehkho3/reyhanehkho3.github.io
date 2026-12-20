@@ -3,7 +3,7 @@ title: Combined Skills
 publish: true
 date created: 2026-08-12
 flashcards:
-  q-9uqd: { nid: 1797765446374, hash: mr3zcr29, sync: jwfxpzgn }
+  q-9uqd: { nid: 1797765446374, hash: exxsxnt2, sync: t8vg45yy }
 ---
 ## Essential Skills for Working with AI #card
 

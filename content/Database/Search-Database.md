@@ -4,7 +4,7 @@ publish: true
 date created: 2026-09-05
 flashcards:
   q-uein: { nid: 1797765421085, hash: 6rx3yv6k, sync: 9jat3p3x }
-  q-7x7t: { nid: 1797765421163, hash: f8ir3zkf, sync: s6xip7ry }
+  q-7x7t: { nid: 1797765421163, hash: 4mvc6sm5, sync: 5wevhda8 }
 ---
 ## Search Database #card
 

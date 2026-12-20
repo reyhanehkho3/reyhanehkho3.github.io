@@ -9,7 +9,7 @@ flashcards:
   q-dsdw: { nid: 1797764573710, hash: xeixpczj, sync: pczp55kd }
   q-ha5c: { nid: 1797764573784, hash: 2eqh29i3, sync: e4wsungb }
   q-h8a8: { nid: 1797764573846, hash: 43yy576q, sync: rfg7revq }
-  q-s9uv: { nid: 1797764573895, hash: x9yetbd4, sync: nq3y6vgr }
+  q-s9uv: { nid: 1797764573895, hash: 9gdy8frj, sync: skeabdmz }
 ---
 ## WAF (Web Application Firewall) #card
 

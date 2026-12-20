@@ -3,7 +3,7 @@ title: Router
 publish: true
 date created: 2026-08-25
 flashcards:
-  q-ka4t: { nid: 1797765443503, hash: ujey3hh9, sync: hf3dckid }
+  q-ka4t: { nid: 1797765443503, hash: f39qturq, sync: 7kb8je42 }
 ---
 ## Router #card
 

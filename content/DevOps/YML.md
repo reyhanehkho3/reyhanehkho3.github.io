@@ -7,7 +7,7 @@ flashcards:
   q-ahfn: { nid: 1797765418730, hash: nr7bvg2q, sync: p7wcmier }
   q-xkcy: { nid: 1797765418784, hash: 9kwy2e7a, sync: b5e69jrq }
   q-58cc: { nid: 1797765418854, hash: aaffb9nr, sync: pevuu7gh }
-  q-wb9m: { nid: 1797765418926, hash: h43xaysd, sync: mrwa6k7s }
+  q-wb9m: { nid: 1797765418926, hash: fhzw37md, sync: cugpik6t }
 ---
 ## YAML (YML) #card
 

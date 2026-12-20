@@ -3,7 +3,7 @@ title: Deployment
 publish: true
 date created: 2026-08-29
 flashcards:
-  q-3rs8: { nid: 1797764595580, hash: 5pefriqd, sync: s4bcvz39 }
+  q-3rs8: { nid: 1797764595580, hash: a7x7ztyx, sync: s5yby2xe }
 ---
 ## Deployment #card
 

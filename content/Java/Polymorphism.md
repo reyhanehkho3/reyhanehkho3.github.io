@@ -3,9 +3,9 @@ title: Polymorphism
 publish: true
 date created: 2026-05-28
 flashcards:
-  q-eea5: { hash: c2vzwpka }
+  q-eea5: { nid: 1797769785746, hash: r5aruvr4, sync: ne4nju7d }
 ---
-## Polymorphism #card
+## Polymorphism (Java) #card
 
 - Polymorphism doesn't exists on the attributes of an object in a class in the runtime.
 ```java

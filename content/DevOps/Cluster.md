@@ -3,7 +3,7 @@ title: Cluster
 publish: true
 date created: 2026-08-27
 flashcards:
-  q-ndm2: { nid: 1797764598297, hash: 4i74t5kf, sync: gytfk99e }
+  q-ndm2: { nid: 1797764598297, hash: stxr8bfj, sync: fjhhfcih }
 ---
 ## Cluster #card
 

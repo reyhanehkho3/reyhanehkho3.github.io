@@ -6,7 +6,7 @@ flashcards:
   q-hd9g: { nid: 1797765436798, hash: 8pjrxm23, sync: 7yzretkb }
   q-mtp2: { nid: 1797765436846, hash: r66wu5pi, sync: sj75cu8u }
   q-mdp9: { nid: 1797765436921, hash: 53gt8wpb, sync: pjmijrpc }
-  q-yz5x: { nid: 1797765436987, hash: ng2pudmj, sync: gh2gpsm4 }
+  q-yz5x: { nid: 1797765436987, hash: m9zpbnng, sync: 69ftj7av }
 ---
 ## Branch and Bound #card
 

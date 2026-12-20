@@ -3,7 +3,7 @@ title: Semantic Versioning
 publish: true
 date created: 2026-05-17
 flashcards:
-  q-hz87: { nid: 1797765389770, hash: b6jyi98t, sync: szwx9698 }
+  q-hz87: { nid: 1797765389770, hash: s9rbpers, sync: sais2nua }
 ---
 ## Semantic Versioning #card
 

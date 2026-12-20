@@ -5,10 +5,10 @@ date created: 2026-12-02
 tags:
   - Sah
 flashcards:
-  q-na27: { nid: 1797764582712, hash: zfr6uqbx, sync: veu729rh }
-  q-v7xi: { nid: 1797764582778, hash: n97fs3fe, sync: wz7wtwg9 }
-  q-u6sc: { nid: 1797764582838, hash: ksegtpx2, sync: sufidn3n }
-  q-2j29: { nid: 1797764582897, hash: yvw576ng, sync: 7nvqejrr }
+  q-na27: { nid: 1797764582712, hash: zfr6uqbx, sync: 4y9iqps5 }
+  q-v7xi: { nid: 1797764582778, hash: n97fs3fe, sync: kymkzpz9 }
+  q-u6sc: { nid: 1797764582838, hash: ksegtpx2, sync: c8f3mcvn }
+  q-2j29: { nid: 1797764582897, hash: rsixwir3, sync: ft3gjjms }
 ---
 ## Playwright #card
 

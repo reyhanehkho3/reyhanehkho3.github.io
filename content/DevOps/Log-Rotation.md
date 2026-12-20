@@ -6,9 +6,9 @@ tags:
   - log
   - Nitros
 flashcards:
-  q-i5jv: { nid: 1797764588175, hash: i6vcgvy5, sync: 5v5fic79 }
-  q-jrf7: { nid: 1797764588231, hash: i6yk52h4, sync: ai828xj2 }
-  q-dbmj: { nid: 1797764588277, hash: erygr6jk, sync: ywtsb7b8 }
+  q-i5jv: { nid: 1797764588175, hash: i6vcgvy5, sync: 399rugcg }
+  q-jrf7: { nid: 1797764588231, hash: i6yk52h4, sync: z2nfrziu }
+  q-dbmj: { nid: 1797764588277, hash: qadfizt3, sync: mzc357te }
 ---
 ## Log Rotation #card
 

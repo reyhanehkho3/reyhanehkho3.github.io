@@ -4,12 +4,12 @@ publish: true
 date created: 2026-10-07
 flashcards:
   q-bgug: { nid: 1797765419036, hash: 4s5s3awk, sync: ndf82bqa }
-  q-3aie: { hash: 4g2j7n7i }
-  q-ihrz: { hash: diwbimdt }
-  q-894e: { nid: 1797765419198, hash: 99rywadq, sync: tgmz7nyk }
+  q-3aie: { nid: 1797769786971, hash: 3wvvitss, sync: yygk8cs7 }
+  q-ihrz: { nid: 1797769787021, hash: mgq7vy5g, sync: kya8mv7t }
+  q-894e: { nid: 1797765419198, hash: q8cu82ts, sync: z7zd9m77 }
   q-vy6b: { nid: 1797765419258, hash: 5izsercs, sync: ju34q77q }
   q-6nth: { nid: 1797765419336, hash: pq9zuft5, sync: eyt25g42 }
-  q-kvgr: { nid: 1797765419404, hash: vmvga44c, sync: et3iftqi }
+  q-kvgr: { nid: 1797765419404, hash: sbtrzi9i, sync: ysqqagdn }
 ---
 ## Pressure Test #card
 
@@ -44,7 +44,7 @@ You're essentially asking:
 
 ## Types of Pressure Tests
 
-## Load Test #card
+## Load Test (Pressure Testing) #card
 
 Test your expected normal traffic.
 
@@ -63,7 +63,7 @@ Example:
 ---
 ^q-3aie
 
-## Stress Test #card
+## Stress Test (Pressure Testing) #card
 
 Push beyond the expected capacity.
 

@@ -8,7 +8,7 @@ flashcards:
   q-skmg: { nid: 1797764593835, hash: 8agwerx4, sync: nug598kg }
   q-hcc4: { nid: 1797764593902, hash: dmjeg5jf, sync: buv78bah }
   q-jfd9: { nid: 1797764593959, hash: hkuvrang, sync: 7du6y6ry }
-  q-nemb: { nid: 1797764594032, hash: fxawr2rz, sync: 4gd299h3 }
+  q-nemb: { nid: 1797764594032, hash: j7mjniyq, sync: rqppsz7i }
 ---
 ## Federation Architecture #card
 

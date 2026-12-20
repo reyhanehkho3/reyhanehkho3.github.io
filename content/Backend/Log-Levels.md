@@ -14,7 +14,7 @@ flashcards:
   q-e6tq: { nid: 1797764588799, hash: 3im8tiq8, sync: zmhxv7vm }
   q-xnm3: { nid: 1797764588859, hash: et9srrjf, sync: rpvdd48i }
   q-3g95: { nid: 1797764588911, hash: qgww6b2v, sync: 98qfejeb }
-  q-u9j8: { nid: 1797764588989, hash: jdz9ggu4, sync: 2jfcp8y4 }
+  q-u9j8: { nid: 1797764588989, hash: v7f3vrip, sync: vvu7rgeb }
 ---
 ## Log Levels #card
 

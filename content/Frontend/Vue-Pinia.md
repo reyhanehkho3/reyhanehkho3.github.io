@@ -5,7 +5,7 @@ date created: 2026-09-17
 tags:
   - Nitros
 flashcards:
-  q-dizy: { nid: 1797765408523, hash: h9bx952n, sync: f99turcd }
+  q-dizy: { nid: 1797765408523, hash: sc6iwgei, sync: 2w2r5ekn }
 ---
 ## Pinia in Vue #card
 

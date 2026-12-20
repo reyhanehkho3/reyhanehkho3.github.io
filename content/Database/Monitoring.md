@@ -6,7 +6,7 @@ tags:
   - dba-agent
 flashcards:
   q-exue: { nid: 1797765424834, hash: 8krg3xzq, sync: yke3thgp }
-  q-r9yh: { nid: 1797765424917, hash: 73fgygmg, sync: 5thhk58a }
+  q-r9yh: { nid: 1797765424917, hash: 6ansattf, sync: udhn7i8t }
 ---
 ## Database Monitoring #card
 

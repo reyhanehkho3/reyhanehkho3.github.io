@@ -3,7 +3,7 @@ title: Hallucination
 publish: true
 date created: 2026-08-25
 flashcards:
-  q-7u7p: { nid: 1797765445887, hash: xahw67zk, sync: 844yswxg }
+  q-7u7p: { nid: 1797765445887, hash: vz9jha5z, sync: v4y4uqj8 }
 ---
 ## Hallucination #card
 

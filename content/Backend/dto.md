@@ -5,8 +5,8 @@ date created: 2026-09-17
 tags:
   - Nitros
 flashcards:
-  q-mx5k: { nid: 1797765419892, hash: 3xk6s6t8, sync: 2nnxyeb9 }
-  q-w8gk: { nid: 1797765419949, hash: 722i36j5, sync: 8cpnvya2 }
+  q-mx5k: { nid: 1797765419892, hash: 3xk6s6t8, sync: qn54kat7 }
+  q-w8gk: { nid: 1797765419949, hash: 722i36j5, sync: sycapiij }
 ---
 ## DTO (Data Transfer Object) #card
 

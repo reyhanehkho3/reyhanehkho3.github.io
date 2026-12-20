@@ -4,7 +4,7 @@ publish: true
 date created: 2026-08-26
 flashcards:
   q-2vsa: { nid: 1797765387693, hash: bheaa68c, sync: gwy77ias }
-  q-6c4k: { nid: 1797765387755, hash: 9q2krtz5, sync: kacrc83w }
+  q-6c4k: { nid: 1797765387755, hash: tk5anpm5, sync: hinybdfz }
 ---
 ## AIDLC (AI-Driven Development Life Cycle) #card
 

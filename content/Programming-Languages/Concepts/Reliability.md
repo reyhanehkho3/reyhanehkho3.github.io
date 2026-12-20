@@ -3,7 +3,7 @@ title: Reliability
 publish: true
 date created: 2026-12-10
 flashcards:
-  q-6ubv: { hash: 3qdberiv }
+  q-6ubv: { nid: 1797769784523, hash: 3qdberiv, sync: 4ys4sdmx }
   q-3d4d: { nid: 1797765397121, hash: 6ri9gfy3, sync: 3gfxqnru }
   q-fxuk: { nid: 1797765397174, hash: sv9sgcs8, sync: xrb3cdrp }
   q-tdkh: { nid: 1797765397229, hash: eq6wta3g, sync: v3xvy9q2 }

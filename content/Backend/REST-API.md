@@ -7,9 +7,9 @@ flashcards:
   q-3qjs: { nid: 1797764581326, hash: zwgkxc3x, sync: 7446b85x }
   q-p79v: { nid: 1797764581376, hash: 8hrkmn7j, sync: bj65b5w2 }
   q-bzp7: { nid: 1797764581425, hash: t66kunyu, sync: bdzecrb6 }
-  q-6rpz: { hash: yhq4jkuw }
-  q-6zvr: { nid: 1797764581528, hash: s4rdr2ir, sync: k83uxgmr }
-  q-rmir: { nid: 1797764581579, hash: qygd4hjg, sync: 5u75pxns }
+  q-6rpz: { nid: 1797769789226, hash: sm8uenja, sync: 59grdy7m }
+  q-6zvr: { nid: 1797764581528, hash: yz5bj5az, sync: ufcqpw7k }
+  q-rmir: { nid: 1797764581579, hash: 4jwc5x26, sync: gznka95u }
 ---
 ## REST API #card
 
@@ -182,7 +182,7 @@ This is called **polling** if you repeatedly make requests.
 ---
 ^q-bzp7
 
-## WebSocket #card
+## WebSocket (vs. REST API) #card
 
 A WebSocket creates a **persistent connection** between the client and server.
 

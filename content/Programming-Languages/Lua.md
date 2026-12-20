@@ -5,11 +5,11 @@ date created: 2026-12-08
 tags:
   - Sah
 flashcards:
-  q-t23a: { nid: 1797764587754, hash: 5hajmx2i, sync: yujig7m7 }
-  q-6z4d: { nid: 1797764587825, hash: b5dxrmtx, sync: 4jyfeaa7 }
-  q-9n9a: { nid: 1797764587882, hash: 4imdknmf, sync: n2wtkm7z }
-  q-9cxv: { hash: keps7z56 }
-  q-y9ff: { nid: 1797764588009, hash: bci6zst5, sync: ica5dsjc }
+  q-t23a: { nid: 1797764587754, hash: 5hajmx2i, sync: f5v75tp8 }
+  q-6z4d: { nid: 1797764587825, hash: b5dxrmtx, sync: 95xeyumb }
+  q-9n9a: { nid: 1797764587882, hash: 4imdknmf, sync: ezimsthh }
+  q-9cxv: { nid: 1797769783397, hash: s6erx2pu, sync: f6m5khfm }
+  q-y9ff: { nid: 1797764588009, hash: fpmtstg4, sync: 95gwntqg }
 ---
 ## Lua #card
 
@@ -74,7 +74,7 @@ If TypeScript sends separate Redis commands for these steps, another request cou
 This can cause a race condition.
 ^q-9n9a
 
-## Race Condition #card
+## Race Condition (Lua) #card
 
 Imagine two requests trying to complete the same login attempt at almost the same time.
 

@@ -7,7 +7,7 @@ flashcards:
   q-6p58: { nid: 1797764580476, hash: hkfb268p, sync: j3cnxyi4 }
   q-n7tj: { nid: 1797764580563, hash: c8pubfxx, sync: ur9jw2t6 }
   q-cni2: { nid: 1797764580633, hash: xfe9sf6d, sync: thx2kmbp }
-  q-ruch: { nid: 1797764580696, hash: w4nsmvpx, sync: 97pmtksm }
+  q-ruch: { nid: 1797764580696, hash: pbevx2im, sync: edfdqr2s }
 ---
 ## Redundancy #card
 

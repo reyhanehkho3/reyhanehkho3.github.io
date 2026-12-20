@@ -6,7 +6,7 @@ flashcards:
   q-tyj2: { nid: 1797765423885, hash: f8i38zrd, sync: pv98jza8 }
   q-wtys: { nid: 1797765423955, hash: mumfqqgt, sync: wurtdha4 }
   q-t4yt: { nid: 1797765424052, hash: tf4bwvdr, sync: fjvik445 }
-  q-nkbk: { nid: 1797765424130, hash: rb2x6sxj, sync: dgntkw78 }
+  q-nkbk: { nid: 1797765424130, hash: c7c4u92i, sync: 5qwjfbpn }
 ---
 ## ORM (Object-Relational Mapping) #card
 

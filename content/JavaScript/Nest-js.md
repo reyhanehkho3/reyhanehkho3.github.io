@@ -10,10 +10,10 @@ flashcards:
   q-2fw3: { nid: 1797765406120, hash: pwyd3tad, sync: kkcsz4qk }
   q-9ah4: { nid: 1797765406172, hash: we4kbh3v, sync: j9bkzqxr }
   q-ki92: { nid: 1797765406236, hash: ghsyewpa, sync: thx6ubte }
-  q-852p: { hash: 6ev7vtv6 }
-  q-rik3: { nid: 1797765406360, hash: 7rjfmmpu, sync: 8ivjuf5j }
+  q-852p: { nid: 1797769785574, hash: 9q9d47th, sync: 6zyzzg5u }
+  q-rik3: { nid: 1797765406360, hash: xb3qgsah, sync: t9nmn9z7 }
   q-qkjc: { nid: 1797765406432, hash: i7xsivqx, sync: wic2gxu6 }
-  q-bxag: { nid: 1797765406479, hash: f46pk5ej, sync: m7pnmx3m }
+  q-bxag: { nid: 1797765406479, hash: qdfyykfg, sync: 2v3mykf4 }
 ---
 ## NestJS #card
 
@@ -117,7 +117,7 @@ Database
 ```
 ^q-ki92
 
-## Module #card
+## Module (NestJS) #card
 
 Groups related functionality.
 

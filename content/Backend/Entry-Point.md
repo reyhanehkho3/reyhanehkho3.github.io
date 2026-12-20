@@ -3,7 +3,7 @@ title: Entry Point
 publish:
 date created: 2026-08-27
 flashcards:
-  q-g6cg: { nid: 1797764594763, hash: rbuzh2h9, sync: 9tzbijw9 }
+  q-g6cg: { nid: 1797764594763, hash: sp2ync5k, sync: qdqzqxhw }
 ---
 ## Entry Point #card
 

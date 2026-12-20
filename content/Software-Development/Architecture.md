@@ -3,7 +3,7 @@ title: Architecture
 publish: true
 date created: 2026-08-12
 flashcards:
-  q-5twh: { nid: 1797765387440, hash: k794dzjd, sync: sntxf22t }
+  q-5twh: { nid: 1797765387440, hash: kbpchvjh, sync: eze44w53 }
 ---
 ## Architecture #card
 

@@ -13,7 +13,7 @@ flashcards:
   q-kuxx: { nid: 1797765434687, hash: 2dhvrq8c, sync: mgjqptyn }
   q-sj92: { nid: 1797765434762, hash: cy6g7npr, sync: rbybbruy }
   q-7cfk: { nid: 1797765434862, hash: vg9f3epx, sync: pemxcqbk }
-  q-hea2: { nid: 1797765434937, hash: ngxp8efh, sync: aqpv5x7c }
+  q-hea2: { nid: 1797765434937, hash: ukkgw93g, sync: vh57met2 }
 ---
 ## Greedy Approach and Minimum Spanning Trees #card
 

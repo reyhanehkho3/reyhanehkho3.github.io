@@ -3,7 +3,7 @@ title: Next.js
 publish: true
 date created: 2026-09-11
 flashcards:
-  q-s4p7: { nid: 1797765406000, hash: 4es8btrh, sync: gbkqqkiu }
+  q-s4p7: { nid: 1797765406000, hash: acsr42rw, sync: avm9w58r }
 ---
 ## Next.js #card
 

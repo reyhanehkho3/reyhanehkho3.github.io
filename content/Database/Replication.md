@@ -5,7 +5,7 @@ date created: 2026-11-10
 tags:
   - dba-agent
 flashcards:
-  q-7g99: { nid: 1797765422333, hash: chmweuc3, sync: nftd9p4x }
+  q-7g99: { nid: 1797765422333, hash: v5uxsa75, sync: a8nquc8m }
 ---
 ## Replication #card
 

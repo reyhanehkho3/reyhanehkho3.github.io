@@ -5,11 +5,11 @@ date created: 2026-11-27
 tags:
   - uni
 flashcards:
-  q-w9qp: { nid: 1797765395346, hash: xjt7mswh, sync: 6daj2ena }
-  q-xt84: { nid: 1797765395404, hash: q9acjf55, sync: dpjyhd8v }
-  q-tdx3: { nid: 1797765395453, hash: y4nu8sgq, sync: ixukwkyv }
-  q-ricy: { nid: 1797765395498, hash: gz4ak46p, sync: 8wju7nqj }
-  q-23k3: { nid: 1797765395561, hash: s76vxvky, sync: 37yiz8vd }
+  q-w9qp: { nid: 1797765395346, hash: 7ahar9ig, sync: 4dexs44k }
+  q-xt84: { nid: 1797765395404, hash: mvgh3a9g, sync: ecsrjxw2 }
+  q-tdx3: { nid: 1797765395453, hash: 4egrcyzz, sync: wm52dpd6 }
+  q-ricy: { nid: 1797765395498, hash: udr5eats, sync: x4kp9rwp }
+  q-23k3: { nid: 1797765395561, hash: jxz4ue2r, sync: 6upme7tz }
   q-qbe7: { nid: 1797765395637, hash: 8kyegmyh, sync: 43si9ghx }
   q-gym5: { nid: 1797765395711, hash: 4w3yaysd, sync: zj9545n9 }
   q-zwcc: { nid: 1797765395783, hash: 8my95z98, sync: w5tzp4cw }
@@ -22,7 +22,7 @@ flashcards:
   q-rpmc: { nid: 1797765396121, hash: juf28hc2, sync: ikdbt6ck }
 ---
 ## معیار های ارزیابی
-## Readability #card
+## Readability (Evaluation Criteria) #card
 یعنی برنامه‌نویس تا چه اندازه می‌تونه کد نوشته‌شده رو بخونه و متوجه بشه.
 
 خوانایی فقط به اسم متغیرها محدود نیست. ساختار زبان، تعداد ویژگی‌های پیچیده و نحوه نوشتن دستورات هم روی اون تأثیر می‌ذارن.
@@ -131,7 +131,7 @@ result = a + b * c
 این چهار مورد به ما کمک می‌کنن Readability یک زبان رو ارزیابی کنیم.
 ^q-w9qp
 
-## Writability #card
+## Writability (Evaluation Criteria) #card
 یعنی برنامه‌نویس تا چه اندازه می‌تونه راه‌حل یک مسئله رو به‌راحتی و با کد کمتر و مناسب‌تر بیان کنه. سهولت فهم کد در طول چرخه نگهداری. میزان کارآمدی در بیان یک راه‌حل برای یک حوزه مسئله مشخص.
 
 The efficiency of expressing a solution for a specific problem domain.
@@ -200,7 +200,7 @@ squares = [x**2 for x in numbers]
 ^q-xt84
 
 
-## Reliability #card
+## Reliability (Evaluation Criteria) #card
 یعنی تا چه اندازه می‌تونیم مطمئن باشیم برنامه مطابق مشخصات و انتظاراتش عمل می‌کنه. یعنی تضمین اینکه برنامه تحت شرایط مختلف مطابق مشخصات مورد انتظار عمل کنه.
 
 مثلاً اگر یک برنامه بانکی نوشته باشیم، نباید به دلیل یک خطای ساده محاسباتی، موجودی حساب اشتباه بشه.
@@ -315,7 +315,7 @@ Restricted Aliasing یعنی محدود کردن چنین دسترسی‌های 
 ^q-tdx3
 
 
-## Cost #card
+## Cost (Evaluation Criteria) #card
 هزینه یک زبان فقط هزینه نوشتن برنامه نیست.
 
 Cost می‌تونه شامل موارد زیر باشه:

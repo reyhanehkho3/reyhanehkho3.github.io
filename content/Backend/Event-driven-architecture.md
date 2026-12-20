@@ -9,7 +9,7 @@ flashcards:
   q-rumv: { nid: 1797764594402, hash: uavph6ce, sync: iatpi5xj }
   q-ewbf: { nid: 1797764594478, hash: ct3ugccr, sync: 4ie3ew25 }
   q-a8b8: { nid: 1797764594562, hash: eibs3bpd, sync: rb6emf2h }
-  q-2f4h: { nid: 1797764594626, hash: seq33uvk, sync: 8kya87a2 }
+  q-2f4h: { nid: 1797764594626, hash: pvrc6gyk, sync: pu77e97v }
 ---
 ## Event-Driven Architecture (EDA) #card
 

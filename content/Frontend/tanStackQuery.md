@@ -8,7 +8,7 @@ flashcards:
   q-ri99: { nid: 1797765406946, hash: yga6uhc6, sync: e5zuus2h }
   q-jwj5: { nid: 1797765406997, hash: biay2ugm, sync: 6ipan4rb }
   q-yzde: { nid: 1797765407060, hash: 2xfsddc7, sync: ijmnyvdp }
-  q-rbug: { nid: 1797765407136, hash: 2qakuiez, sync: cid7hcr9 }
+  q-rbug: { nid: 1797765407136, hash: g528drna, sync: aawvaf28 }
 ---
 ## TanStack Query #card
 

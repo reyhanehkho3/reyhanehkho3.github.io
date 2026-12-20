@@ -3,13 +3,13 @@ title: SQL
 publish: true
 date created: 2026-05-19
 flashcards:
-  q-7nnr: { nid: 1797765421789, hash: vqpjjvau, sync: prv3sd3p }
-  q-bk84: { nid: 1797765421852, hash: 3z6q9ei7, sync: d4v6b5sd }
+  q-7nnr: { nid: 1797765421789, hash: jr4tcn8n, sync: r5snke8m }
+  q-bk84: { nid: 1797765421852, hash: pbzyp8mi, sync: hp7tfwj2 }
   q-z9kh: { nid: 1797765421935, hash: dh7jp73q, sync: mi7xuynv }
   q-c6k2: { nid: 1797765421975, hash: 5hwrwntt, sync: gdt2kaqm }
   q-sjyf: { nid: 1797765422025, hash: td9j2hee, sync: r8sbd99n }
 ---
-## DDL (Data Definition Language) #card
+## DDL (Data Definition Language in SQL) #card
 
 Define database structure
 

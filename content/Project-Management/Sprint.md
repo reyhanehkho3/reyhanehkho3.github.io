@@ -6,7 +6,7 @@ tags:
   - team-work
 flashcards:
   q-hi6t: { nid: 1797765389553, hash: n83hxpvc, sync: neyu5hmq }
-  q-u9uc: { nid: 1797765389603, hash: 2n76eax8, sync: 79tuma6h }
+  q-u9uc: { nid: 1797765389603, hash: 7pn6a6q8, sync: dnm8d29f }
 ---
 ## Sprint #card
 

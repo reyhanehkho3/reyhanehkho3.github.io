@@ -7,7 +7,7 @@ flashcards:
   q-cvpf: { nid: 1797764579428, hash: pu3w32z6, sync: dwivkdkn }
   q-trsb: { nid: 1797764579476, hash: f7tunayu, sync: eahd6fic }
   q-aggi: { nid: 1797764579530, hash: 8wkp2zjy, sync: 6g8psk6n }
-  q-ey88: { nid: 1797764579577, hash: 7484k465, sync: 9n7ngm6r }
+  q-ey88: { nid: 1797764579577, hash: fq9rf5nu, sync: snn88wyq }
 ---
 ## SOA (Service-Oriented Architecture) #card
 

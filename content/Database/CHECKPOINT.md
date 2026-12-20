@@ -5,7 +5,7 @@ date created: 2026-11-10
 tags:
   - dba-agent
 flashcards:
-  q-micu: { nid: 1797765428484, hash: 8fr2rbdt, sync: zdkjdhqh }
+  q-micu: { nid: 1797765428484, hash: 7dpkuymf, sync: bu6zuddr }
 ---
 ## CHECKPOINT #card
 PostgreSQL changes data in memory before those changes are necessarily written to their final data-file locations.

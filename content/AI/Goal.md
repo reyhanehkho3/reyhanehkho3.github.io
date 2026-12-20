@@ -3,7 +3,7 @@ title: Goal
 publish: true
 date created: 2026-08-25
 flashcards:
-  q-vjs6: { nid: 1797765446024, hash: agesfy4y, sync: b278vrvt }
+  q-vjs6: { nid: 1797765446024, hash: 9236nfpm, sync: g2hivxdt }
 ---
 ## Goal #card
 

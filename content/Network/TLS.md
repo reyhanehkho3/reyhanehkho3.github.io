@@ -3,10 +3,10 @@ title: TLS (Transport Layer Security)
 publish: true
 date created: 2026-11-10
 flashcards:
-  q-vewf: { nid: 1797764575063, hash: 346tdrfi, sync: zhm9ar4c }
-  q-rvgy: { nid: 1797764575127, hash: aye798c8, sync: 42qz9saa }
-  q-5u6h: { nid: 1797764575176, hash: gtiryz65, sync: hxivqmpr }
-  q-2izi: { nid: 1797764575241, hash: 5he9w6h6, sync: w3suerur }
+  q-vewf: { nid: 1797764575063, hash: 346tdrfi, sync: hkz4pid6 }
+  q-rvgy: { nid: 1797764575127, hash: aye798c8, sync: arartzav }
+  q-5u6h: { nid: 1797764575176, hash: gtiryz65, sync: w2iyc4gq }
+  q-2izi: { nid: 1797764575241, hash: 8z9b8sq8, sync: 3wy6a9yx }
 ---
 ## TLS (Transport Layer Security) #card
 

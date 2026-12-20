@@ -3,7 +3,7 @@ title: idempotency
 publish: true
 date created: 2026-09-05
 flashcards:
-  q-dtbp: { nid: 1797765425913, hash: qy3jfzr6, sync: yqsg8hak }
+  q-dtbp: { nid: 1797765425913, hash: si4sfryr, sync: rz3ci85v }
 ---
 ## Idempotency #card
 **Definition:** Idempotency means that performing the **same operation multiple times has the same intended effect as performing it once**. ([RFC Editor](https://www.rfc-editor.org/rfc/rfc9110.html?utm_source=chatgpt.com "RFC 9110: HTTP Semantics"))  

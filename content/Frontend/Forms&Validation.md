@@ -6,9 +6,9 @@ tags:
   - basic
 flashcards:
   q-qkgd: { nid: 1797765415159, hash: 8j2pscwg, sync: kbvbddp4 }
-  q-2fhm: { nid: 1797765415234, hash: 5kk79yyz, sync: hsaq6rzs }
-  q-3evx: { nid: 1797765415284, hash: qdzvnv3m, sync: 9gi3udk3 }
-  q-vsab: { nid: 1797765415353, hash: 7jyu4xvj, sync: ph557rgc }
+  q-2fhm: { nid: 1797765415234, hash: ibn6bdpg, sync: 8b6wax8y }
+  q-3evx: { nid: 1797765415284, hash: vmx66k3q, sync: sy4f6xx3 }
+  q-vsab: { nid: 1797765415353, hash: 7m69hsej, sync: ithdfv53 }
 ---
 Forms are everywhere:
 
@@ -56,7 +56,7 @@ The UI and state remain synchronized.
 ---
 ^q-qkgd
 
-## Client-side validation #card
+## Client-Side Validation (Forms) #card
 
 Validation performed by the frontend **before sending the request**.
 

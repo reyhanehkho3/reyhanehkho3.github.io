@@ -3,7 +3,7 @@ title: Task Decomposition
 publish: true
 date created: 2026-08-25
 flashcards:
-  q-mwmp: { nid: 1797765442602, hash: 9wauhr2w, sync: feqwycza }
+  q-mwmp: { nid: 1797765442602, hash: 3nvy69cp, sync: ebbhd7tj }
 ---
 ## Task Decomposition #card
 

@@ -4,7 +4,7 @@ publish: true
 date created: 2026-08-12
 flashcards:
   q-3ct2: { nid: 1797765445599, hash: ewg2rcet, sync: kaxtc3pq }
-  q-38s7: { nid: 1797765445646, hash: jbn34tde, sync: x4uixw7n }
+  q-38s7: { nid: 1797765445646, hash: a2kveuds, sync: txjy83eq }
 ---
 ## The Pattern of Learning Something New #card
 

@@ -7,7 +7,7 @@ tags:
 flashcards:
   q-zjxe: { nid: 1797764578551, hash: jevmgdye, sync: 3u97vh4x }
   q-q7ks: { nid: 1797764578606, hash: ktbiv85e, sync: 9wexwyvc }
-  q-v7er: { nid: 1797764578675, hash: xjmsn5ej, sync: 6q97unci }
+  q-v7er: { nid: 1797764578675, hash: hp7ns6tb, sync: 96jx6gcg }
 ---
 ## SSO Callback #card
 

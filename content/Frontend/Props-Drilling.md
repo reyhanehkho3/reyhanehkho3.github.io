@@ -5,7 +5,7 @@ date created: 2026-09-10
 tags:
   - basic
 flashcards:
-  q-cgyf: { nid: 1797765413101, hash: v227sqdt, sync: 6g6jt9ar }
+  q-cgyf: { nid: 1797765413101, hash: wh64xzmh, sync: zxeytw4d }
 ---
 ## Props Drilling #card
 

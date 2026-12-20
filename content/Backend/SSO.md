@@ -8,7 +8,7 @@ flashcards:
   q-f8ed: { nid: 1797764578316, hash: eg5w7ra8, sync: u7zju3jm }
   q-32yh: { nid: 1797764578378, hash: gy3i2qqr, sync: yqkehiwu }
   q-7b2n: { nid: 1797764578428, hash: j2phwwc8, sync: f6v4jbkv }
-  q-cp5a: { nid: 1797764578477, hash: zd6d97up, sync: 3mxkku72 }
+  q-cp5a: { nid: 1797764578477, hash: zayb5ad7, sync: 8d4fnssr }
 ---
 ## SSO (Single Sign-On) #card
 

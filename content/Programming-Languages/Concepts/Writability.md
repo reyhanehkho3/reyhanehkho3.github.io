@@ -3,7 +3,7 @@ title: Writability
 publish: true
 date created: 2026-12-10
 flashcards:
-  q-htmh: { hash: u72gvdad }
+  q-htmh: { nid: 1797769784449, hash: u72gvdad, sync: pvpjwqf2 }
   q-egpq: { nid: 1797765396697, hash: 3auepau5, sync: vnf8kw8x }
   q-hgzy: { nid: 1797765396760, hash: hb5rcsg4, sync: bren4pd7 }
 ---

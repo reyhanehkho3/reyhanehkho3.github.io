@@ -8,7 +8,7 @@ flashcards:
   q-xed3: { nid: 1797764600056, hash: et4gv4vm, sync: 64s9nqn6 }
   q-uudp: { nid: 1797764600102, hash: tj8deiqq, sync: f5usir3n }
   q-rem4: { nid: 1797764600152, hash: t66q7r54, sync: jrddh5sd }
-  q-arcm: { nid: 1797764600228, hash: zpgn69cb, sync: 64qa9bdg }
+  q-arcm: { nid: 1797764600228, hash: gjrs9xbb, sync: 5i279zkv }
 ---
 ## BullMQ #card
 

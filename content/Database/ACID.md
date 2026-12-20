@@ -6,9 +6,9 @@ flashcards:
   q-kqen: { nid: 1797765429350, hash: 9nxkwb6a, sync: 99x72nve }
   q-y8rm: { nid: 1797765429402, hash: c9gh6jwj, sync: xjxeby28 }
   q-eunm: { nid: 1797765429453, hash: vapmsdvi, sync: fypn9k6i }
-  q-tuhf: { hash: guge35dr }
-  q-u9dg: { hash: 9983qddq }
-  q-uu4q: { nid: 1797765429631, hash: eukvwrm9, sync: t8hchxwf }
+  q-tuhf: { nid: 1797769788024, hash: dtg2gy5n, sync: sahqt4sb }
+  q-u9dg: { nid: 1797769788070, hash: wd59fenm, sync: wri5csea }
+  q-uu4q: { nid: 1797765429631, hash: 35gi6753, sync: 9iskkvda }
 ---
 ## ACID #card
 ACID is an acronym that guarantees database transactions are processed reliably.
@@ -27,7 +27,7 @@ Consistency ensures that a transaction brings the database from one **valid sta
 - The transaction follows all database rules.
 ^q-eunm
 
-## Isolation #card
+## Isolation (ACID) #card
 **The "Mind Your Own Business" Rule**
 Isolation ensures that concurrent execution of transactions leaves the database in the same state as if the transactions were executed **sequentially** (one after the other). It controls how and when the changes made by one transaction are visible to others.
 - Transactions don't interfere with each other.
@@ -39,7 +39,7 @@ Isolation ensures that concurrent execution of transactions leaves the database 
 - serialized
 ^q-tuhf
 
-## Durability #card
+## Durability (ACID) #card
 **The "It's Permanent" Rule**
 Durability guarantees that once a transaction has been committed, it will remain committed even in the case of a system failure (like a power outage or crash). The changes are permanent and stored in non-volatile memory (like a disk).
 - The database system ensures this by writing the transaction details to a log _before_ it confirms the commit. After a crash, the database can recover by replaying this log.

@@ -8,7 +8,7 @@ flashcards:
   q-8v7q: { nid: 1797765417187, hash: r6r99urj, sync: m9xaw93u }
   q-94cj: { nid: 1797765417260, hash: hdvy8mrf, sync: 8zmtgeip }
   q-xmhm: { nid: 1797765417334, hash: y5bnmvaz, sync: tzc2ci38 }
-  q-zgrc: { nid: 1797765417400, hash: kgqbxb2k, sync: 8wb38hmd }
+  q-zgrc: { nid: 1797765417400, hash: e7aba4x2, sync: hfq5pt4y }
 ---
 ## Component Architecture and Composition #card
 

@@ -8,8 +8,8 @@ flashcards:
   q-7ubs: { nid: 1797765399476, hash: n4w6zmzv, sync: u279xmwh }
   q-7uhs: { nid: 1797765399535, hash: 3z3s5kz9, sync: 6bcnkprb }
   q-kk4a: { nid: 1797765399611, hash: wraxcexb, sync: qz5rtjvp }
-  q-ea52: { hash: 76kqgg8n }
-  q-ywj8: { nid: 1797765399735, hash: crreh6zy, sync: 7r85zpga }
+  q-ea52: { nid: 1797769784821, hash: vdxb5n9m, sync: g5npibqz }
+  q-ywj8: { nid: 1797765399735, hash: kssrcx94, sync: j4qhrhps }
   q-rxb6: { nid: 1797765399811, hash: c2eid7sk, sync: zc9qqpkj }
 ---
 ## کل خط تولید کامپایلر
@@ -107,7 +107,7 @@ Symbol Table در مراحل مختلف مورد استفاده قرار می‌
 یعنی هزینه اولیه بالاست، اما سرعت اجرای برنامه می‌تونه بسیار بالا باشه.
 ^q-kk4a
 
-## Pure Interpretation #card
+## Pure Interpretation (Compiler Pipeline) #card
 
 تفسیر مستقیم
 

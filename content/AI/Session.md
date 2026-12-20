@@ -3,7 +3,7 @@ title: Session
 publish: true
 date created: 2026-08-25
 flashcards:
-  q-z7c9: { nid: 1797765443098, hash: rcmxxtk5, sync: a6kjkh96 }
+  q-z7c9: { nid: 1797765443098, hash: 8bvx8ar5, sync: yv578b6a }
 ---
 ## Session #card
 

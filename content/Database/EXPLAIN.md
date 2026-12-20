@@ -5,7 +5,7 @@ date created: 2026-11-10
 tags:
   - dba-agent
 flashcards:
-  q-8sfr: { nid: 1797765427052, hash: sukdzc7f, sync: pp3sarz2 }
+  q-8sfr: { nid: 1797765427052, hash: qagicani, sync: ncwvs9hm }
 ---
 ## EXPLAIN #card
 You probably know how to write queries. But how do you know how PostgreSQL executes them?

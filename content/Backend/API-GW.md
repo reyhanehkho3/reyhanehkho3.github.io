@@ -3,10 +3,10 @@ title: API Gateway
 publish: true
 date created: 2026-08-23
 flashcards:
-  q-rdg9: { hash: e6hfux8m }
+  q-rdg9: { nid: 1797769790227, hash: e6hfux8m, sync: qcf678s7 }
   q-kwhq: { nid: 1797764602050, hash: 8timst6y, sync: wyifb4mt }
   q-expn: { nid: 1797764602127, hash: 5wqiccrj, sync: qahs2hig }
-  q-2vj8: { nid: 1797764602209, hash: pvpibahv, sync: ahmcte6u }
+  q-2vj8: { nid: 1797764602209, hash: gzrmdcwi, sync: xa343w5m }
 ---
 ## API Gateway #card
 

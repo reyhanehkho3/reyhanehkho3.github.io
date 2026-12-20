@@ -10,7 +10,7 @@ flashcards:
   q-3tsg: { nid: 1797764598665, hash: dpq6x5hs, sync: rbx3dfbm }
   q-fzft: { nid: 1797764598725, hash: skdufncr, sync: ahizqba2 }
   q-h4j2: { nid: 1797764598775, hash: 3qdmjx9p, sync: 56fgeeis }
-  q-xe9q: { nid: 1797764598828, hash: bypyzif7, sync: ic6bvdmp }
+  q-xe9q: { nid: 1797764598828, hash: 2ynq5438, sync: djnyn86g }
 ---
 ## Clean Architecture #card
 

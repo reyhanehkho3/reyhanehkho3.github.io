@@ -7,7 +7,7 @@ tags:
 flashcards:
   q-76p2: { nid: 1797765416040, hash: qhg89qes, sync: je7942gu }
   q-zvkk: { nid: 1797765416107, hash: 64rbyzxh, sync: jeptc93y }
-  q-6snt: { nid: 1797765416200, hash: vxhvkt6n, sync: k2f55zdy }
+  q-6snt: { nid: 1797765416200, hash: ybe7h9ds, sync: b46r5kpb }
 ---
 Errors are not just backend problems.
 

@@ -8,7 +8,7 @@ flashcards:
   q-dxxk: { nid: 1797765419626, hash: fvi27eq6, sync: 9quarevp }
   q-7npu: { nid: 1797765419679, hash: rm76f7gk, sync: 5azt5j24 }
   q-semw: { nid: 1797765419728, hash: mciidnvt, sync: fkk9zy4g }
-  q-293e: { nid: 1797765419786, hash: fd45z67g, sync: pufm4hsf }
+  q-293e: { nid: 1797765419786, hash: brbnj4jt, sync: tkmd2vhh }
 ---
 ## pg_stat_statements #card
 

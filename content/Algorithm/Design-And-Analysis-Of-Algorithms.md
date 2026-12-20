@@ -20,7 +20,7 @@ flashcards:
   q-n9q8: { nid: 1797765441037, hash: 5cair9a5, sync: ynytfxji }
   q-8hn5: { nid: 1797765441115, hash: hap5pqc5, sync: jexdcpqb }
   q-cqcm: { nid: 1797765441187, hash: xag97u54, sync: 4bi5ufbd }
-  q-uavc: { nid: 1797765441263, hash: 3qrsng2h, sync: uwtr5chb }
+  q-uavc: { nid: 1797765441263, hash: jzfe5ypc, sync: cif38yik }
 ---
 
 In this learning progress which was for my Design and Analysis of Algorithm's test, I studied Neapolitan's Fundamentals of Algorithms and CLRS, also watched [Abdul Bari's youtube videoes](https://www.youtube.com/@abdul_bari) and used AI. Here is a summery of the algorithms I needed to learn. Sorry if some parts don't make sense, it's a cheat sheet.

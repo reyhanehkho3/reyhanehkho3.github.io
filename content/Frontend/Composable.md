@@ -8,7 +8,7 @@ flashcards:
   q-z73h: { nid: 1797765416942, hash: 9nhtqvij, sync: a6c4vbii }
   q-47tx: { nid: 1797765417004, hash: 46kkijby, sync: xbdyr4au }
   q-vneh: { nid: 1797765417049, hash: pu7qhgua, sync: 4ihwc4pt }
-  q-cxfn: { nid: 1797765417104, hash: rwrbd666, sync: 4ndwg74n }
+  q-cxfn: { nid: 1797765417104, hash: ggupc83y, sync: rxctsif4 }
 ---
 ## Composable #card
 

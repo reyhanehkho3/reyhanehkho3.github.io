@@ -5,11 +5,11 @@ date created: 2026-10-20
 tags:
   - gateway
 flashcards:
-  q-n3sr: { nid: 1797764586056, hash: kbcd87iu, sync: wxy9gvit }
-  q-s78h: { nid: 1797764586106, hash: 2sxbabtz, sync: ga7kmmnb }
-  q-xnzz: { nid: 1797764586153, hash: ewmusu7q, sync: smxutw6m }
-  q-z5tc: { nid: 1797764586206, hash: sc6ft746, sync: 5zshsug4 }
-  q-bacp: { nid: 1797764586254, hash: zm3eg72t, sync: 4hxncszm }
+  q-n3sr: { nid: 1797764586056, hash: kbcd87iu, sync: r3ndumvc }
+  q-s78h: { nid: 1797764586106, hash: 2sxbabtz, sync: k24phagr }
+  q-xnzz: { nid: 1797764586153, hash: ewmusu7q, sync: tg3axabu }
+  q-z5tc: { nid: 1797764586206, hash: sc6ft746, sync: 42ab5jcd }
+  q-bacp: { nid: 1797764586254, hash: ja9epn6c, sync: 4zde543k }
 ---
 ## Nginx #card
 

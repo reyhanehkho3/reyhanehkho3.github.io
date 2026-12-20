@@ -3,7 +3,7 @@ title: Metrics
 publish:
 date created: 2026-08-27
 flashcards:
-  q-yjsc: { nid: 1797764587493, hash: 7nri4siv, sync: jjskyads }
+  q-yjsc: { nid: 1797764587493, hash: tksdxn9b, sync: 4sjsjh5c }
 ---
 ## Metrics #card
 

@@ -5,7 +5,7 @@ date created: 2026-11-10
 tags:
   - dba-agent
 flashcards:
-  q-crd2: { nid: 1797765426862, hash: xwjmarfd, sync: 4txd4zhu }
+  q-crd2: { nid: 1797765426862, hash: raid7wiq, sync: uq4t7gc3 }
 ---
 ## Encryption #card
 Encryption protects database information.

@@ -7,7 +7,7 @@ flashcards:
   q-fx9m: { nid: 1797765389073, hash: sipndebq, sync: wgq4whhe }
   q-mnip: { nid: 1797765389130, hash: h3ihcuha, sync: 4zakqe6n }
   q-9r3y: { nid: 1797765389173, hash: w4kserrx, sync: gk3skh59 }
-  q-j8sw: { nid: 1797765389223, hash: gib9qi9x, sync: eehykzer }
+  q-j8sw: { nid: 1797765389223, hash: przgyzbc, sync: 6pfhtnqg }
 ---
 ## Migrations #card
 

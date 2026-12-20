@@ -5,7 +5,7 @@ date created: 2026-11-27
 tags:
   - uni
 flashcards:
-  q-fvtb: { nid: 1797765399922, hash: 6dxyibd9, sync: ab9ej5v7 }
+  q-fvtb: { nid: 1797765399922, hash: 83dwfuuz, sync: eyqyah83 }
   q-vcuh: { nid: 1797765399970, hash: iigc5pm9, sync: qqea5m44 }
   q-7q5m: { nid: 1797765400021, hash: mxfm69kj, sync: 7z3z3bah }
   q-jr58: { nid: 1797765400072, hash: cyev9fyw, sync: y23jwfyf }
@@ -13,8 +13,6 @@ flashcards:
   q-xuw9: { nid: 1797765400172, hash: fk5r82rm, sync: ge3rpsk3 }
   q-7z6d: { nid: 1797765400223, hash: 686rcfqi, sync: chzsjdtp }
 ---
-## BNF چیست؟ #card
-
 ## BNF Origins #card
 
 BNF مخفف عبارت زیر است:

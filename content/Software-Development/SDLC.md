@@ -3,7 +3,7 @@ title: SDLC
 publish: true
 date created: 2026-08-26
 flashcards:
-  q-54ph: { nid: 1797765384004, hash: gqt8a23v, sync: stjnvwct }
+  q-54ph: { nid: 1797765384004, hash: 5ejtzna4, sync: neehcb22 }
 ---
 ## SDLC (Software Development Life Cycle) #card
 

@@ -7,7 +7,7 @@ flashcards:
   q-dw26: { nid: 1797765447050, hash: 2cbkjc4y, sync: 9f9h2vac }
   q-rxth: { nid: 1797765447109, hash: h7sa4nhz, sync: mei7x7sj }
   q-sfan: { nid: 1797765447165, hash: is7izfnd, sync: feqjwcek }
-  q-6bcs: { nid: 1797765447222, hash: qp4y9u5q, sync: hsdcmg7b }
+  q-6bcs: { nid: 1797765447222, hash: fu59wj8h, sync: 6t4kqyny }
 ---
 ## Agent (AI Agent) #card
 

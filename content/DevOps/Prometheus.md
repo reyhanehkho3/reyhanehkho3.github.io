@@ -4,9 +4,12 @@ publish: true
 date created: 2026-09-11
 flashcards:
   q-gyyu: { hash: dzu3cnvs }
-  q-xw9e: { nid: 1797764582228, hash: qfwc5ukt, sync: e54kdxar }
-  q-qeeu: { nid: 1797764582276, hash: i9dia7df, sync: v94yaku4 }
-  q-3csn: { nid: 1797764582377, hash: huacvqnv, sync: wmtnyw5f }
+  q-xw9e: { nid: 1797764582228, hash: qfwc5ukt, sync: 2idnambt }
+  q-qeeu: { nid: 1797764582276, hash: i9dia7df, sync: d7gpkt4a }
+  q-3csn: { nid: 1797764582377, hash: nw5f6qa8, sync: 63256c3e }
+  q-b435: { nid: 1797768965548, hash: 222w46xz, sync: 8tqd9i7y }
+  q-vepj: { hash: 3pfaiexx }
+  q-59vc: { hash: nym3imyz }
 ---
 ## Prometheus #card
 
@@ -140,6 +143,7 @@ So your monitoring stack could look like:
 - **Tracing** → "What happened during this particular request?"
     
 - **Grafana** → "Show me all of this."
+^q-b435
 
 ## Prometheus vs. Grafana Responsibilities #card
 
@@ -159,6 +163,7 @@ Think of it this way:
 - Prometheus: Collects and stores the information.
     
 - Grafana: Shows you the information visually.
+^q-vepj
     
 
 ## How They Work Together in Your Setup
@@ -210,6 +215,7 @@ Your monitoring setup can detect this:
     
 
 You can also configure alerts to notify you when this happens.
+^q-59vc
 
 ## Why Use Both Prometheus and Grafana? #card
 

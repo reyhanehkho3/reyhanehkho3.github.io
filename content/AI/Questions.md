@@ -12,7 +12,7 @@ flashcards:
   q-u3t3: { nid: 1797765444438, hash: ryffqd4v, sync: up7v9tap }
   q-sd78: { nid: 1797765444513, hash: bpjc67v8, sync: h8ezfve9 }
   q-eyvp: { nid: 1797765444589, hash: 7vgp8n7h, sync: rnkrsu4v }
-  q-asdx: { nid: 1797765444663, hash: entq882s, sync: 8vj94d9t }
+  q-asdx: { nid: 1797765444663, hash: xprdpd33, sync: x5c9pv5d }
 ---
 ## When do you NOT build an Agent? #card
 When the workflow is fixed, deterministic, and expressible with rules; or when the risk of action is high and the benefit of autonomy is low. I start with the simplest pipeline and only make ambiguous decision points agentic.

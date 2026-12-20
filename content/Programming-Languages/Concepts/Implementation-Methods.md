@@ -7,7 +7,7 @@ flashcards:
   q-ymb6: { nid: 1797765398898, hash: jwqds67x, sync: sc2k5qjw }
   q-4v9z: { nid: 1797765398960, hash: pdypwqyh, sync: 87d5xd5y }
   q-qsjv: { nid: 1797765399036, hash: 67qajj3h, sync: r8yqp5i8 }
-  q-bfkb: { nid: 1797765399111, hash: tysu2u5a, sync: g63h7tkg }
+  q-bfkb: { nid: 1797765399111, hash: hx84bu7h, sync: 7e3f7ip2 }
 ---
 ## Machine Language, OS, and Virtual Computers #card
 

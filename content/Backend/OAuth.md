@@ -10,7 +10,7 @@ flashcards:
   q-gfsj: { nid: 1797764585825, hash: hdy5ckrp, sync: hqpx6g4z }
   q-bnmf: { nid: 1797764585878, hash: whh7wuvq, sync: waus75e9 }
   q-rbsi: { nid: 1797764585928, hash: 3vi3h75z, sync: y5wedfue }
-  q-c7xb: { nid: 1797764585976, hash: vijbtzbf, sync: ctyiwdu6 }
+  q-c7xb: { nid: 1797764585976, hash: pucycy7x, sync: 49hxh9df }
 ---
 ## OAuth #card
 

@@ -5,7 +5,7 @@ date created: 2026-08-29
 tags:
   - cap
 flashcards:
-  q-qkk4: { nid: 1797764583555, hash: aqdfc9mk, sync: dua6jdg3 }
+  q-qkk4: { nid: 1797764583555, hash: dryqc42a, sync: idq6xfbf }
 ---
 ## Partition Tolerance (CAP) #card
 

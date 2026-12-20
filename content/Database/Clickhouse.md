@@ -4,7 +4,7 @@ publish: true
 date created: 2026-08-31
 flashcards:
   q-3tw2: { nid: 1797765427953, hash: xbvy5suv, sync: ka7b4bah }
-  q-atqs: { nid: 1797765428002, hash: rsqhrtua, sync: udpnfi9x }
+  q-atqs: { nid: 1797765428002, hash: 2tamh8gr, sync: 3nt6a7qz }
 ---
 ## ClickHouse #card
 **Definition:** **ClickHouse** is an open-source, column-oriented **OLAP database** designed for very fast analytical queries over huge amounts of data.  

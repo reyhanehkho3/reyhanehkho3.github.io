@@ -3,7 +3,7 @@ title: Durability
 publish: true
 date created: 2026-08-29
 flashcards:
-  q-8qzg: { nid: 1797765427135, hash: qezv2qyq, sync: mq7482kd }
+  q-8qzg: { nid: 1797765427135, hash: wrzyaig6, sync: v53qjvfd }
 ---
 ## Durability #card
 **Definition:** Durability means that once a transaction successfully commits, its changes survive failures such as a database/server crash.  

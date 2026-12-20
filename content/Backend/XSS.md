@@ -8,7 +8,7 @@ flashcards:
   q-d3td: { nid: 1797764573271, hash: rkf8p5ct, sync: vq36mzww }
   q-xu9j: { nid: 1797764573334, hash: t7qxyyp9, sync: 7wdfdixr }
   q-x37k: { nid: 1797764573410, hash: k4qak52r, sync: xi5gypxp }
-  q-qyis: { nid: 1797764573479, hash: thsvffas, sync: 8zz8emm7 }
+  q-qyis: { nid: 1797764573479, hash: mj4rcpgn, sync: dmwiyzp9 }
 ---
 ## XSS #card
 

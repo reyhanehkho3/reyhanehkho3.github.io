@@ -6,7 +6,7 @@ flashcards:
   q-fba5: { nid: 1797764581653, hash: n939snqs, sync: ic5i8xm6 }
   q-bit9: { nid: 1797764581709, hash: unafnkd6, sync: u97nvj2d }
   q-psyf: { nid: 1797764581779, hash: 7x4my8v7, sync: s8auiifq }
-  q-s52w: { nid: 1797764581848, hash: fhwpm5hz, sync: pxnf9izi }
+  q-s52w: { nid: 1797764581848, hash: wfbn7r2k, sync: z668zrre }
 ---
 ## RBAC #card
 

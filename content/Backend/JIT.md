@@ -9,7 +9,7 @@ flashcards:
   q-99sw: { nid: 1797764591112, hash: ne3xbixc, sync: zcuniak4 }
   q-xg47: { nid: 1797764591176, hash: fwgg7ek4, sync: vm7anrvj }
   q-cqgw: { nid: 1797764591226, hash: tr4e67gy, sync: pk8z9e9r }
-  q-3f5y: { nid: 1797764591280, hash: 6aghmt3p, sync: 8b8cgsnw }
+  q-3f5y: { nid: 1797764591280, hash: emkjdimk, sync: gs6meia2 }
 ---
 ## Just-in-Time (JIT) Provisioning #card
 

@@ -3,9 +3,9 @@ title: Streamable HTTP
 publish:
 date created: 2026-09-11
 flashcards:
-  q-x5aw: { nid: 1797764576366, hash: diayfpnz, sync: 24xqtusa }
-  q-s82x: { nid: 1797764576511, hash: xg6ygr2z, sync: bmc3fpyy }
-  q-sz58: { nid: 1797764576576, hash: i4za7md9, sync: am5natac }
+  q-x5aw: { nid: 1797764576366, hash: diayfpnz, sync: msecimte }
+  q-s82x: { nid: 1797764576511, hash: xg6ygr2z, sync: 95p88h7n }
+  q-sz58: { nid: 1797764576576, hash: 97xy5t44, sync: h2zjgqsb }
 ---
 ## Streamable HTTP #card
 

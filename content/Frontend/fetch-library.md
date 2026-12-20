@@ -6,7 +6,7 @@ tags:
   - basic
 flashcards:
   q-vf6h: { nid: 1797765407770, hash: 7jppk7fh, sync: 5a58nm9s }
-  q-h8bu: { nid: 1797765407820, hash: 49y393qq, sync: atjedu8i }
+  q-h8bu: { nid: 1797765407820, hash: t3smig78, sync: ft27v3q9 }
 ---
 ## Fetch Library (Data-Fetching Library) #card
 

@@ -5,7 +5,7 @@ date created: 2026-09-11
 flashcards:
   q-fpim: { nid: 1797764587219, hash: u9b47q92, sync: dmvj2mv5 }
   q-teqw: { nid: 1797764587278, hash: fzc2q2zr, sync: hhfwwigs }
-  q-s62s: { nid: 1797764587326, hash: wnfjgh7i, sync: asxgxak7 }
+  q-s62s: { nid: 1797764587326, hash: s9fjizte, sync: pkijmcr7 }
 ---
 ## Modular Architecture #card
 

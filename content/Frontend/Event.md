@@ -3,13 +3,13 @@ title: Event
 publish: true
 date created: 2026-12-19
 flashcards:
-  q-4gtb: { nid: 1797765415439, hash: 53fhu6yy, sync: hqwda98e }
-  q-sq9f: { nid: 1797765415505, hash: b8mccqy8, sync: fadmipc8 }
+  q-4gtb: { nid: 1797765415439, hash: 4q4j8vez, sync: 77z6f932 }
+  q-sq9f: { nid: 1797765415505, hash: g6jgnibp, sync: m5ckm4kw }
   q-cwch: { nid: 1797765415554, hash: d82qzgeu, sync: qzem3q2p }
   q-z8rz: { nid: 1797765415639, hash: nxmxesvh, sync: 8ewnxthh }
-  q-5k3r: { nid: 1797765415706, hash: 3kf8gu5y, sync: sb2sawyk }
+  q-5k3r: { nid: 1797765415706, hash: ibvjhgyb, sync: iqvfnpt9 }
 ---
-## Event #card
+## Event (Frontend) #card
 
 An **Event** is an action or occurrence that happens in a program or browser and can be detected and handled by JavaScript or TypeScript.
 

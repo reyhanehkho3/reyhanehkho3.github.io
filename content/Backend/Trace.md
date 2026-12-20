@@ -5,7 +5,7 @@ date created: 2026-08-27
 flashcards:
   q-vpsb: { nid: 1797764574619, hash: 386sdtx5, sync: add4dzvq }
   q-3tsa: { nid: 1797764574673, hash: z9sdqxfx, sync: by6nkvsj }
-  q-av4x: { nid: 1797764574735, hash: zc2p2p7s, sync: nhst3umr }
+  q-av4x: { nid: 1797764574735, hash: ruqp7dah, sync: s2tu25dv }
 ---
 ## Trace (in Monitoring & Observability) #card
 

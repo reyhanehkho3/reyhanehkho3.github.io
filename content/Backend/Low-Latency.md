@@ -3,7 +3,7 @@ title: Low-Latency
 publish: true
 date created: 2026-11-14
 flashcards:
-  q-rpji: { nid: 1797764588061, hash: n7reptun, sync: yig74ze2 }
+  q-rpji: { nid: 1797764588061, hash: 6mi26xh2, sync: biqqqkqx }
 ---
 ## Low Latency #card
 

@@ -8,7 +8,7 @@ flashcards:
   q-3h8y: { nid: 1797765428733, hash: 8wbtczj6, sync: 3893mkfy }
   q-4sq5: { nid: 1797765428805, hash: j3u4pwvn, sync: b3z9yisg }
   q-j447: { nid: 1797765428852, hash: t2sp3av7, sync: 6rk8qzjs }
-  q-83am: { nid: 1797765428901, hash: mw3ccj76, sync: jkg8zpwg }
+  q-83am: { nid: 1797765428901, hash: 5ncsufzu, sync: 59jckjgk }
 ---
 This category is about protecting data against failures.
 

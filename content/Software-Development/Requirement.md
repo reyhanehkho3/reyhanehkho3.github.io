@@ -3,7 +3,7 @@ title: Requirement (REQ)
 publish: true
 date created: 2023-08-28
 flashcards:
-  q-3nc9: { nid: 1797765384235, hash: s7a9k75j, sync: rb3ze5rx }
+  q-3nc9: { nid: 1797765384235, hash: hrwhpxkp, sync: hg84t77i }
 ---
 ## Requirement (REQ) #card
 

@@ -6,7 +6,7 @@ tags:
   - Nitros
 flashcards:
   q-fni5: { nid: 1797765406648, hash: h4ncgf4x, sync: c3ktjiek }
-  q-33sg: { nid: 1797765406697, hash: avbhm9ee, sync: e5i5vskq }
+  q-33sg: { nid: 1797765406697, hash: n3vxin5h, sync: qkt56d86 }
 ---
 ## Decorator #card
 

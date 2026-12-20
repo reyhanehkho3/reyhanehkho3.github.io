@@ -6,11 +6,11 @@ tags:
   - gateway
 flashcards:
   q-ztmt: { nid: 1797764593313, hash: 4bcmtnqd, sync: svptj645 }
-  q-esu3: { hash: kihmr276 }
-  q-w84x: { nid: 1797764593427, hash: vpzfag46, sync: xuqpi8me }
-  q-krmh: { nid: 1797764593483, hash: s33racqr, sync: u7nrisxa }
+  q-esu3: { nid: 1797769789730, hash: rdbccrqw, sync: m2swggfn }
+  q-w84x: { nid: 1797764593427, hash: atbazk7a, sync: nw9fjdr6 }
+  q-krmh: { nid: 1797764593483, hash: 87jxqivg, sync: 83cuwfhy }
   q-mk3z: { nid: 1797764593530, hash: kpevwis8, sync: xejx883u }
-  q-t9mr: { nid: 1797764593583, hash: en9a5nkw, sync: n3n9bypt }
+  q-t9mr: { nid: 1797764593583, hash: ac2pvn6v, sync: sp86cvyd }
 ---
 ## Gateway vs. Reverse Proxy #card
 
@@ -27,7 +27,7 @@ They overlap: an API gateway often uses reverse-proxy functionality.
 > This is an analogy, not a strict technical distinction. Reverse proxies can also perform security checks.
 ^q-ztmt
 
-## Reverse Proxy #card
+## Reverse Proxy (vs. API Gateway) #card
 
 A reverse proxy sits in front of backend servers and forwards incoming requests.
 
@@ -45,7 +45,7 @@ flowchart TD
 - Caching
 ^q-esu3
 
-## API Gateway #card
+## API Gateway (vs. Reverse Proxy) #card
 
 An API gateway manages API requests and applies API-specific policies.
 

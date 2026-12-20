@@ -11,7 +11,7 @@ flashcards:
   q-apm2: { nid: 1797764585425, hash: xrfxfrqf, sync: remc78va }
   q-h8ut: { nid: 1797764585479, hash: 8ikzh8v4, sync: 6aisub96 }
   q-c2ym: { nid: 1797764585527, hash: ryr44pdw, sync: zsqve4h4 }
-  q-5w7q: { nid: 1797764585613, hash: bv9q3d7t, sync: thw95vzs }
+  q-5w7q: { nid: 1797764585613, hash: un8b2vpv, sync: 7c4snsy6 }
 ---
 ## OIDC #card
 

@@ -9,7 +9,7 @@ flashcards:
   q-cvna: { nid: 1797765386226, hash: xmknemcj, sync: 6cu3xkxi }
   q-ae6c: { nid: 1797765386296, hash: qe3u9a6i, sync: zvrbqs9w }
   q-3tdd: { nid: 1797765386359, hash: gp7ebzgf, sync: bqf9gdmi }
-  q-dumf: { nid: 1797765386466, hash: fzjbam3z, sync: nmm9anq6 }
+  q-dumf: { nid: 1797765386466, hash: 4ktnezec, sync: tmntiv3x }
 ---
 ## Cache vs. DB #card
 This is one of the most fundamental trade-offs in software engineering. 

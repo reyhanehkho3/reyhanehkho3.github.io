@@ -3,7 +3,7 @@ title: Tool Calling
 publish: true
 date created: 2026-08-25
 flashcards:
-  q-uf8w: { nid: 1797765442413, hash: r5k99ajw, sync: 2uqpudje }
+  q-uf8w: { nid: 1797765442413, hash: pr9vaaqi, sync: 9rpsccwn }
 ---
 ## Tool Calling #card
 

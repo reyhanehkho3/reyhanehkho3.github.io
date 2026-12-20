@@ -4,7 +4,7 @@ publish: true
 date created: 2026-08-12
 flashcards:
   q-scpy: { nid: 1797765387055, hash: qmzvj6xd, sync: 5jfshxhy }
-  q-7dz3: { nid: 1797765387098, hash: 6sg8pqm9, sync: m4t7f4g3 }
+  q-7dz3: { nid: 1797765387098, hash: yybqtatm, sync: u2gfmw6p }
 ---
 ## Bug Fixing Process #card
 

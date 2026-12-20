@@ -3,7 +3,7 @@ title: Document Database
 publish: true
 date created: 2026-09-05
 flashcards:
-  q-vphy: { nid: 1797765427239, hash: tgbgbh3g, sync: mtkehzby }
+  q-vphy: { nid: 1797765427239, hash: merj6kci, sync: h8qszy86 }
 ---
 ## Document Database #card
 **Definition:** A document database is a type of **NoSQL database** that stores data as flexible documents, usually in a JSON-like format, instead of fixed rows and columns.  

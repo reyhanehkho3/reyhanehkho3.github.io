@@ -3,7 +3,7 @@ title: OLTP
 publish:
 date created: 2026-08-29
 flashcards:
-  q-n476: { nid: 1797765424224, hash: 6ny6z7nq, sync: 93yemgay }
+  q-n476: { nid: 1797765424224, hash: 6axdzi6k, sync: dbwvdwsr }
 ---
 ## OLTP #card
 

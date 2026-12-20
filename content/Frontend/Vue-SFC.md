@@ -7,7 +7,7 @@ tags:
 flashcards:
   q-c2sg: { nid: 1797765407976, hash: z6b3vkqu, sync: yqbtsug6 }
   q-3vh2: { nid: 1797765408022, hash: kikzvh6m, sync: p6djhsg4 }
-  q-83pf: { nid: 1797765408084, hash: 2ve2whhg, sync: rqukdzqt }
+  q-83pf: { nid: 1797765408084, hash: grmdvehe, sync: k7k5iqpn }
 ---
 ## Vue Single-File Components (`.vue`) #card
 

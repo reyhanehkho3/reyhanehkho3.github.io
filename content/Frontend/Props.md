@@ -7,7 +7,7 @@ flashcards:
   q-vm9w: { nid: 1797765412761, hash: kagmwmqx, sync: 6rtkg9ec }
   q-9nvx: { nid: 1797765412836, hash: z2p7apvq, sync: 5xefkavw }
   q-xvmq: { nid: 1797765412911, hash: ycrik4vw, sync: cn3kqiqf }
-  q-2dhg: { nid: 1797765412986, hash: 4ahj2mdy, sync: tu3ty3pi }
+  q-2dhg: { nid: 1797765412986, hash: wncira5t, sync: d8xeftmn }
 ---
 ## Props #card
 

@@ -7,7 +7,7 @@ tags:
 flashcards:
   q-tnp3: { nid: 1797764594109, hash: ku68ia5c, sync: ynau7urr }
   q-y2i2: { nid: 1797764594174, hash: g8dv9xnx, sync: wsjpwi95 }
-  q-mqrq: { nid: 1797764594231, hash: hzv5ij53, sync: 2xy2jrpu }
+  q-mqrq: { nid: 1797764594231, hash: udswkvt3, sync: dvzjq6e7 }
 ---
 ## Fault Tolerance #card
 

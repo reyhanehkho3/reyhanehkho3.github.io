@@ -3,7 +3,7 @@ title: LMS
 publish: true
 date created: 2026-08-27
 flashcards:
-  q-e8i2: { nid: 1797764589409, hash: fuhhcnpi, sync: m9qyn3nb }
+  q-e8i2: { nid: 1797764589409, hash: k3sfujet, sync: vaafz7bp }
 ---
 ## LMS — Log Management System #card
 

@@ -4,7 +4,7 @@ publish: true
 date created: 2026-09-06
 flashcards:
   q-9mvq: { nid: 1797765420937, hash: fzmkukev, sync: d8786nnu }
-  q-3r3v: { nid: 1797765421009, hash: hxpyakqj, sync: x5g5csej }
+  q-3r3v: { nid: 1797765421009, hash: 4eq7s82m, sync: wnpc9hmi }
 ---
 ## Search Index #card
 

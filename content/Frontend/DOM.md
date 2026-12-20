@@ -6,7 +6,7 @@ flashcards:
   q-i8bv: { nid: 1797765416636, hash: sbyv3v9r, sync: 5wx7cwj8 }
   q-2df5: { nid: 1797765416701, hash: v3wv2gbi, sync: 94e22nxc }
   q-xd6j: { nid: 1797765416763, hash: sf2ej3uj, sync: rj7a6h87 }
-  q-szf8: { nid: 1797765416827, hash: 9bgc6n5b, sync: nb76d6dy }
+  q-szf8: { nid: 1797765416827, hash: uzdjy4t7, sync: 56jhf9qw }
 ---
 ## DOM (Document Object Model) #card
 

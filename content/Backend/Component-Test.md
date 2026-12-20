@@ -3,7 +3,7 @@ title: Component Test (Frontend)
 publish: true
 date created: 2026-09-11
 flashcards:
-  q-8tmj: { nid: 1797764598016, hash: rvrtcek4, sync: xn9t3nb7 }
+  q-8tmj: { nid: 1797764598016, hash: mqbd2q5x, sync: sxaen42a }
 ---
 ## Component Test (Frontend) #card
 

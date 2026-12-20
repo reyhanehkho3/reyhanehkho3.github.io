@@ -3,9 +3,9 @@ title: Zod
 publish: true
 date created: 2026-09-11
 flashcards:
-  q-wkcd: { nid: 1797764572872, hash: 8azy4euc, sync: dx6xz2jt }
-  q-62zm: { nid: 1797764572926, hash: 42my5wmw, sync: cppc9a4x }
-  q-29cs: { nid: 1797764572985, hash: 59huxwqy, sync: cmumy9fh }
+  q-wkcd: { nid: 1797764572872, hash: 8azy4euc, sync: t7z3kj2g }
+  q-62zm: { nid: 1797764572926, hash: 42my5wmw, sync: 4eeu4wze }
+  q-29cs: { nid: 1797764572985, hash: k9g2kca7, sync: mkseey4t }
 ---
 ## Zod #card
 

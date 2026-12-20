@@ -7,7 +7,7 @@ tags:
 flashcards:
   q-b32z: { nid: 1797764598913, hash: p78imu6j, sync: mf4iay5n }
   q-pcad: { nid: 1797764598982, hash: bp9t83mz, sync: ztbvryc4 }
-  q-ucvs: { nid: 1797764599058, hash: ztthfu8n, sync: zirua4gt }
+  q-ucvs: { nid: 1797764599058, hash: zrkk4hja, sync: adtihg7q }
 ---
 
 ## CSRF #card

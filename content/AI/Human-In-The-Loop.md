@@ -3,7 +3,7 @@ title: Human In The Loop
 publish: true
 date created: 2026-08-25
 flashcards:
-  q-btvi: { nid: 1797765445771, hash: j9rstcbk, sync: n2kx7r6c }
+  q-btvi: { nid: 1797765445771, hash: xgw8mf5p, sync: bxjp9ejf }
 ---
 ## Human-in-the-Loop #card
 

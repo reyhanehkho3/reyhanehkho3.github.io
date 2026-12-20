@@ -3,7 +3,7 @@ title: Express
 publish: true
 date created: 2026-09-11
 flashcards:
-  q-skki: { nid: 1797765406598, hash: rwna8bhu, sync: 3q3zqq5d }
+  q-skki: { nid: 1797765406598, hash: dszx2s3k, sync: n4xrg8sz }
 ---
 ## Express #card
 

@@ -5,7 +5,7 @@ date created: 2026-09-11
 flashcards:
   q-a6qa: { nid: 1797764574866, hash: x2bvxhb3, sync: p592i58d }
   q-rckh: { nid: 1797764574930, hash: c3pc5gc9, sync: i8z5tyvv }
-  q-fwex: { nid: 1797764574978, hash: dqf6vccs, sync: zntbtgbh }
+  q-fwex: { nid: 1797764574978, hash: gzpwap6p, sync: ex3msjtp }
 ---
 ## Tight Coupling #card
 

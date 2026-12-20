@@ -4,7 +4,7 @@ publish: true
 date created: 2026-09-05
 flashcards:
   q-hcze: { nid: 1797765424434, hash: b3438dar, sync: n3ucuduk }
-  q-72ff: { nid: 1797765424506, hash: ti5vifhh, sync: acjfyput }
+  q-72ff: { nid: 1797765424506, hash: jsyi5u3t, sync: ehy32gtk }
 ---
 ## Normalization #card
 

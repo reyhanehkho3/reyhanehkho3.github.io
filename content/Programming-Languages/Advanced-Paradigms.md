@@ -6,9 +6,9 @@ tags:
   - uni
 flashcards:
   q-3zs8: { nid: 1797765401251, hash: brz4q88p, sync: uhyji9jq }
-  q-mh6d: { hash: 53wdjydv }
-  q-gi24: { hash: w3qibnie }
-  q-t3y5: { nid: 1797765401418, hash: 8npm7r6y, sync: gykubvdm }
+  q-mh6d: { nid: 1797769785071, hash: 46a46d3h, sync: scenzdgq }
+  q-gi24: { nid: 1797769785121, hash: 7nbdqx46, sync: cpgd5f2r }
+  q-t3y5: { nid: 1797765401418, hash: yqb6jbih, sync: kvft69j2 }
 ---
 ## Contents
 - Functional Abstraction
@@ -31,7 +31,7 @@ flashcards:
 | Concurrent      | اجرای چند فعالیت به‌صورت هم‌زمان یا هم‌پوشان  |
 ^q-3zs8
 
-## Functional Programming #card
+## Functional Programming (Advanced) #card
 در برنامه‌نویسی تابعی، تابع‌ها نقش اصلی رو دارن.
 
 مفاهیمی مثل:
@@ -48,7 +48,7 @@ flashcards:
 در این پارادایم اهمیت زیادی دارن.
 ^q-mh6d
 
-## Logic Programming #card
+## Logic Programming (Advanced) #card
 در برنامه‌نویسی منطقی، به‌جای اینکه تمام مراحل حل مسئله رو به‌صورت دستور مشخص کنیم، حقایق و قواعد رو تعریف می‌کنیم و سیستم از اون‌ها نتیجه‌گیری می‌کنه.
 
 زبان Prolog نمونه معروفی از این پارادایمه.

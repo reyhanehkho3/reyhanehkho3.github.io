@@ -3,7 +3,7 @@ title: Scaffolding
 date created: 2026-08-25
 publish: true
 flashcards:
-  q-jgp4: { nid: 1797765443150, hash: ftcp3mzv, sync: mnxnuk5n }
+  q-jgp4: { nid: 1797765443150, hash: 7d4q9h93, sync: jsxqcrn6 }
 ---
 ## Scaffolding #card
 

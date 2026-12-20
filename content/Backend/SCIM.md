@@ -9,7 +9,7 @@ flashcards:
   q-hueh: { nid: 1797764579761, hash: e2if34k3, sync: vsnh8dvt }
   q-q2v3: { nid: 1797764579833, hash: ywq2tmbz, sync: uh89rhak }
   q-m5xh: { nid: 1797764579915, hash: c5gfk26w, sync: daaibd33 }
-  q-2mx6: { nid: 1797764579975, hash: 9i3rpi98, sync: pz47emyv }
+  q-2mx6: { nid: 1797764579975, hash: 6fq3b98b, sync: i2bu4r7c }
 ---
 ## SCIM #card
 

@@ -4,7 +4,7 @@ publish: true
 date created: 2026-09-05
 flashcards:
   q-c69v: { nid: 1797765422819, hash: p995qss6, sync: wjq7tywy }
-  q-9ymm: { nid: 1797765422888, hash: qwfr5hsv, sync: uxnte33c }
+  q-9ymm: { nid: 1797765422888, hash: 44cj8pit, sync: d5nj59pj }
 ---
 ## Relational Database #card
 

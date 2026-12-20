@@ -5,10 +5,10 @@ date created: 2026-12-19
 tags:
   - Sah
 flashcards:
-  q-y22a: { nid: 1797764582453, hash: tmkwgbh6, sync: 9h7fg899 }
-  q-f8km: { nid: 1797764582504, hash: fj2nmqbi, sync: p9mjuqs4 }
-  q-hjs6: { nid: 1797764582559, hash: sivzqvcp, sync: d86c9bti }
-  q-y9sg: { nid: 1797764582616, hash: a8et76cg, sync: q3h7m5zb }
+  q-y22a: { nid: 1797764582453, hash: tmkwgbh6, sync: iiwyybjm }
+  q-f8km: { nid: 1797764582504, hash: fj2nmqbi, sync: gfb82iv3 }
+  q-hjs6: { nid: 1797764582559, hash: sivzqvcp, sync: hj69mk3w }
+  q-y9sg: { nid: 1797764582616, hash: vsjw8bke, sync: nb8eyyng }
 ---
 ## Pool #card
 

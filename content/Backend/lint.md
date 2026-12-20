@@ -8,7 +8,7 @@ flashcards:
   q-qqj3: { nid: 1797764572558, hash: jqbn4rx8, sync: 9fjc8nv9 }
   q-ymkz: { nid: 1797764572607, hash: hz4kk5w3, sync: 32893b36 }
   q-jkxr: { nid: 1797764572670, hash: ezkminyk, sync: t9kard38 }
-  q-rtrr: { nid: 1797764572743, hash: ffqkj8z8, sync: b39rudb6 }
+  q-rtrr: { nid: 1797764572743, hash: rc483iv6, sync: wz5nk4pp }
 ---
 ## Lint #card
 

@@ -9,7 +9,7 @@ flashcards:
   q-x8ck: { nid: 1797764592149, hash: r29pse49, sync: d2zqfmqk }
   q-kpzc: { nid: 1797764592199, hash: 64vdq6nz, sync: v5ykuebi }
   q-ybw9: { nid: 1797764592250, hash: t9tctnsr, sync: 3ruswden }
-  q-f4mc: { nid: 1797764592309, hash: nqniuxrg, sync: esgw3vep }
+  q-f4mc: { nid: 1797764592309, hash: v3b3574p, sync: haza9mjf }
 ---
 ## Hexagonal Architecture (Ports & Adapters) #card
 

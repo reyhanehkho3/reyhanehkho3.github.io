@@ -6,7 +6,7 @@ flashcards:
   q-edk4: { nid: 1797764576090, hash: v39q6gkg, sync: 8m6zukrk }
   q-ksu3: { nid: 1797764576158, hash: r62qjcjs, sync: w35vueit }
   q-mj9s: { nid: 1797764576226, hash: 3rvx45ut, sync: txxi4m8v }
-  q-m4um: { nid: 1797764576278, hash: ac4b7z5k, sync: s7jecnch }
+  q-m4um: { nid: 1797764576278, hash: j5czd9gz, sync: w7ppnf9r }
 ---
 ## Stress Test #card
 

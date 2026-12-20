@@ -8,7 +8,7 @@ flashcards:
   q-2jvm: { nid: 1797764586490, hash: yra3vj5f, sync: 6i53xtz4 }
   q-pcez: { nid: 1797764586581, hash: px9uux9e, sync: gm7qaz29 }
   q-zwp2: { nid: 1797764586701, hash: zfpsibnw, sync: qdz6dum5 }
-  q-f8ur: { nid: 1797764586792, hash: ccw5gzwu, sync: gg3k4gxn }
+  q-f8ur: { nid: 1797764586792, hash: dar4ix35, sync: jjh5jbjf }
 ---
 ## Multi-Tenant Architecture #card
 

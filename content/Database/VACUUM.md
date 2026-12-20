@@ -6,7 +6,7 @@ tags:
   - dba-agent
 flashcards:
   q-ztz5: { nid: 1797765420454, hash: bedx5zf4, sync: 5m2ws6r2 }
-  q-gxmk: { nid: 1797765420514, hash: 72jz9uw9, sync: tmnt47rs }
+  q-gxmk: { nid: 1797765420514, hash: w5ps8ad2, sync: 8y2ebq3m }
 ---
 ## VACUUM #card
 

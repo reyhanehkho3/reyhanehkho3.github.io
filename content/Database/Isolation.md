@@ -3,7 +3,7 @@ title: Isolation
 publish: true
 date created: 2026-08-29
 flashcards:
-  q-4z3b: { nid: 1797765425476, hash: 6t4zhm5p, sync: 73mvgkdn }
+  q-4z3b: { nid: 1797765425476, hash: ujt25nvt, sync: k5z2nczt }
 ---
 ## Isolation #card
 **Definition:** Isolation means concurrent transactions should behave according to the database's chosen isolation guarantees rather than improperly seeing/interfering with each other's intermediate work.  

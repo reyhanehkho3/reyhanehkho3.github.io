@@ -8,7 +8,7 @@ flashcards:
   q-itmy: { nid: 1797765425033, hash: itdq2n45, sync: mgfbgban }
   q-qxzx: { nid: 1797765425081, hash: zdbyk8jw, sync: uudykurb }
   q-qtwn: { nid: 1797765425131, hash: inzkthzp, sync: q99wjss8 }
-  q-gtrw: { nid: 1797765425176, hash: rzvdhhuk, sync: ft5p93zh }
+  q-gtrw: { nid: 1797765425176, hash: 7nuezwzg, sync: rihsy35i }
 ---
 ## Database Migration #card
 

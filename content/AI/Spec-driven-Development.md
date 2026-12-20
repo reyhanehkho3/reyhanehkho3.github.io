@@ -4,7 +4,7 @@ publish: true
 date created: 2026-08-25
 flashcards:
   q-t85c: { nid: 1797765442824, hash: pyxv8f4p, sync: zr38fsq2 }
-  q-9gyv: { nid: 1797765442882, hash: 7bqabhn9, sync: cra4q34d }
+  q-9gyv: { nid: 1797765442882, hash: 7n5if9cd, sync: fe3crurs }
 ---
 ## Spec-Driven Development #card
 

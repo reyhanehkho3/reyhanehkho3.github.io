@@ -3,13 +3,13 @@ title: Encapsulation
 publish: true
 date created: 2026-05-24
 flashcards:
-  q-7fs6: { hash: frh2k4sw }
-  q-b7ur: { nid: 1797765404879, hash: 94dvbdzf, sync: 4na8avjm }
+  q-7fs6: { nid: 1797769785871, hash: ke44u8gy, sync: 99ycdruk }
+  q-b7ur: { nid: 1797765404879, hash: t9w8ga6z, sync: qy9epuss }
   q-4gdb: { nid: 1797765404922, hash: 5gvmtsfa, sync: ht6uk2uj }
   q-iyws: { nid: 1797765404986, hash: 7vs5dqdr, sync: gbypq3rh }
-  q-zgi9: { nid: 1797765405061, hash: 8h5r29ib, sync: vzqyscs2 }
+  q-zgi9: { nid: 1797765405061, hash: zpv94ukt, sync: 39r4w8xh }
 ---
-## Encapsulation #card
+## Encapsulation (Java) #card
 
 In java we have 4 modifiers to manage access.
 ^q-7fs6

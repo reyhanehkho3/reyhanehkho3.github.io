@@ -7,7 +7,7 @@ flashcards:
   q-epta: { nid: 1797765443747, hash: mrnaxut2, sync: paj6sshz }
   q-kki6: { nid: 1797765443814, hash: ab7qgqkx, sync: jis96f5u }
   q-xpsu: { nid: 1797765443874, hash: 59mcwjgk, sync: f3a4drfb }
-  q-ysda: { nid: 1797765443938, hash: vjrevgcv, sync: jziuvwhm }
+  q-ysda: { nid: 1797765443938, hash: ekfg5kfs, sync: hnftpvut }
 ---
 ## RAG (Retrieval-Augmented Generation) #card
 

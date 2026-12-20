@@ -3,7 +3,7 @@ title: Consistency
 publish:
 date created: 2026-08-29
 flashcards:
-  q-k8tq: { nid: 1797765427744, hash: 7vni6jwy, sync: bies4mzc }
+  q-k8tq: { nid: 1797765427744, hash: wtxu7d7v, sync: 6vp62apv }
 ---
 ## Consistency — ACID #card
 

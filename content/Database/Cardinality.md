@@ -3,7 +3,7 @@ title: Cardinality
 publish: true
 date created: 2026-08-29
 flashcards:
-  q-6yu5: { nid: 1797765428068, hash: emuhq7ye, sync: zcz5jyqq }
+  q-6yu5: { nid: 1797765428068, hash: 9jeq3usi, sync: jqhixj9i }
 ---
 ## Cardinality #card
 **Definition:** Cardinality means the number of **distinct values** in a column or dataset.  

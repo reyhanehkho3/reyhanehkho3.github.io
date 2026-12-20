@@ -4,7 +4,7 @@ publish: true
 date created: 2026-08-12
 flashcards:
   q-78xj: { nid: 1797765446847, hash: mudgu575, sync: ku3g5d6q }
-  q-2hi4: { nid: 1797765446897, hash: wfjaj26w, sync: e5f85mp9 }
+  q-2hi4: { nid: 1797765446897, hash: ff5s9j8u, sync: yeuebjzs }
 ---
 ## Agentic System #card
 

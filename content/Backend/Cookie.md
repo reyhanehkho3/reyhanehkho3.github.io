@@ -9,7 +9,7 @@ flashcards:
   q-dxkg: { nid: 1797764597711, hash: 4hwztbrj, sync: 8ut79ifz }
   q-8dez: { nid: 1797764597755, hash: g8ry4hst, sync: zbkvdcdu }
   q-dxz4: { nid: 1797764597804, hash: dijredh2, sync: rgcffr3c }
-  q-mz96: { nid: 1797764597858, hash: 3zprkxki, sync: 9d8sdez9 }
+  q-mz96: { nid: 1797764597858, hash: 76ni99ek, sync: ayk68twn }
 ---
 ## Cookie #card
 

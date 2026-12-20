@@ -10,7 +10,7 @@ flashcards:
   q-3ghb: { nid: 1797765412437, hash: m2wvvrz4, sync: mp7sswpt }
   q-85qm: { nid: 1797765412496, hash: ee8bwshn, sync: q6v8zhs9 }
   q-kjek: { nid: 1797765412545, hash: jfr4bbwe, sync: e52auen2 }
-  q-rb3n: { nid: 1797765412601, hash: 98en8iyw, sync: xwyv9h8b }
+  q-rb3n: { nid: 1797765412601, hash: b87awhpm, sync: 5hgvipqf }
 ---
 ## Component Lifecycle #card
 

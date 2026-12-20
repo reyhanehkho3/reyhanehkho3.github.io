@@ -5,8 +5,8 @@ date created: 2026-11-10
 tags:
   - dba-agent
 flashcards:
-  q-7sh8: { hash: n4nykxvs }
-  q-z5g7: { nid: 1797765427653, hash: dk3ztx2d, sync: 8t8gsk22 }
+  q-7sh8: { nid: 1797769787873, hash: n4nykxvs, sync: wfrf4g4r }
+  q-z5g7: { nid: 1797765427653, hash: bd4vvgtt, sync: 4nvb74hc }
 ---
 ## DDL (Data Definition Language) #card
 DDL stands for Data Definition Language.

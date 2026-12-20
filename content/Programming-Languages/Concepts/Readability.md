@@ -3,7 +3,7 @@ title: Readability
 publish: true
 date created: 2026-12-10
 flashcards:
-  q-qwr2: { hash: q57jkjri }
+  q-qwr2: { nid: 1797769784596, hash: q57jkjri, sync: wwbub29j }
   q-ving: { nid: 1797765397472, hash: 6gpg6g4s, sync: ina3aiky }
   q-mvbz: { nid: 1797765397560, hash: j34faki2, sync: svtkux4z }
   q-f5ef: { nid: 1797765397635, hash: 8vyycgbw, sync: g8ps8hg6 }

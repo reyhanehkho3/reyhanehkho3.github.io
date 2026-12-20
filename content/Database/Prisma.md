@@ -5,7 +5,7 @@ date created: 2026-09-11
 flashcards:
   q-n3ww: { nid: 1797765423305, hash: cvh5bypv, sync: 39ag8xcr }
   q-ra86: { nid: 1797765423354, hash: fii692vu, sync: s9gtazbs }
-  q-fzwd: { nid: 1797765423442, hash: 667dtkx8, sync: k5d3axps }
+  q-fzwd: { nid: 1797765423442, hash: hxn2s943, sync: uxmrr2c7 }
 ---
 ## Prisma #card
 

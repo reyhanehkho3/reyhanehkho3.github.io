@@ -3,9 +3,9 @@ title: HTTP SSE
 publish:
 date created: 2026-09-11
 flashcards:
-  q-qgeu: { nid: 1797764592382, hash: 636fvbr7, sync: spzp3zgs }
-  q-e3yi: { nid: 1797764592432, hash: xe3j83ur, sync: tnun9ic8 }
-  q-5b5s: { nid: 1797764592482, hash: ke3cssfs, sync: rzqqwr6a }
+  q-qgeu: { nid: 1797764592382, hash: 636fvbr7, sync: kwmsbiyj }
+  q-e3yi: { nid: 1797764592432, hash: xe3j83ur, sync: 2wfjmsxx }
+  q-5b5s: { nid: 1797764592482, hash: rs2mb2m2, sync: biwwxsks }
 ---
 ## HTTP SSE (Server-Sent Events) #card
 

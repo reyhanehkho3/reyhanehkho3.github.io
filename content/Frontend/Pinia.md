@@ -8,7 +8,7 @@ flashcards:
   q-xd5e: { nid: 1797765413188, hash: awa3hm6u, sync: 8shcmjqx }
   q-vbkf: { nid: 1797765413262, hash: badqchve, sync: uhq5znc3 }
   q-p84y: { nid: 1797765413337, hash: tasf7a3p, sync: yyuftqpn }
-  q-j9gd: { nid: 1797765413409, hash: nsqanvf5, sync: uhqwwd7h }
+  q-j9gd: { nid: 1797765413409, hash: tkw9c7yu, sync: xettggse }
 ---
 ## Pinia #card
 
