@@ -3,7 +3,6 @@ title: Backup and Recovery
 publish: true
 date created: 2026-11-10
 tags:
-  - database
   - dba-agent
 flashcards:
   q-3h8y: { nid: 1797765428733, hash: 8wbtczj6, sync: 3893mkfy }

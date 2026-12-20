@@ -3,7 +3,6 @@ title: Vue Project Structure
 publish:
 date created: 2026-09-17
 tags:
-  - frontend
   - Nitros
 flashcards:
   q-knps: { nid: 1797765408274, hash: quvs59ng, sync: 6wrh4d96 }

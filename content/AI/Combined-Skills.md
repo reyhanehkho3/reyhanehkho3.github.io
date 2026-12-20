@@ -2,10 +2,6 @@
 title: Combined Skills
 publish: true
 date created: 2026-08-12
-tags:
-  - ai
-
-  - soft-skills
 flashcards:
   q-9uqd: { nid: 1797765446374, hash: mr3zcr29, sync: jwfxpzgn }
 ---
@@ -26,4 +22,5 @@ A strong engineer is **T-shaped:** depth in one area and sufficient breadth in t
 
 ---
 [[AI]]
+[[Soft-Skills]]
 ^q-9uqd

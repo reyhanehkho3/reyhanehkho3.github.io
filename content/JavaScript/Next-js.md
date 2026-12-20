@@ -2,8 +2,6 @@
 title: Next.js
 publish: true
 date created: 2026-09-11
-tags:
-  - javascript
 flashcards:
   q-s4p7: { nid: 1797765406000, hash: 4es8btrh, sync: gbkqqkiu }
 ---

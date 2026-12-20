@@ -3,7 +3,6 @@ title: TypeORM
 publish: true
 date created: 2026-09-17
 tags:
-  - database
   - Nitros
 flashcards:
   q-ug2g: { nid: 1797765420612, hash: 7c8vz5yt, sync: itmw83tn }

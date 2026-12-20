@@ -2,11 +2,6 @@
 title: Long-term Memory
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-vee4: { nid: 1797765445552, hash: qfnumm6n, sync: wtv8y7hr }
 ---

@@ -2,10 +2,6 @@
 title: Hibernate
 publish: true
 date created: 2026-07-31
-tags:
-  - java
-
-  - database
 flashcards:
   q-fpwf: { nid: 1797765404558, hash: fcu25vai, sync: dsnyiu3p }
 ---
@@ -18,4 +14,5 @@ Hibernate ORM (or simply Hibernate) is **an object–relational mapping tool fo
 
 ---
 [[Java]]
+[[Database]]
 ^q-fpwf

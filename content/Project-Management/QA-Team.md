@@ -2,8 +2,6 @@
 title: QA Team
 publish: true
 date created: 2026-08-27
-tags:
-  - project-management
 flashcards:
   q-t3ws: { nid: 1797765389860, hash: i2u82unm, sync: 76ik96rw }
 ---

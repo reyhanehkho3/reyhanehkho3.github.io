@@ -2,8 +2,6 @@
 title: SPA
 publish: true
 date created: 2026-12-19
-tags:
-  - frontend
 flashcards:
   q-2and: { nid: 1797765411023, hash: x59h3vd5, sync: fqkfvrsm }
   q-f9np: { nid: 1797765411070, hash: b7mjdg72, sync: cv9iypvp }

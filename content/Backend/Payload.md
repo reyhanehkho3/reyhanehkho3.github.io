@@ -2,9 +2,6 @@
 title: Payload
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-
 flashcards:
   q-3xuw: { nid: 1797764583080, hash: qcm54zyy, sync: 7xqmq2id }
   q-ktux: { nid: 1797764583153, hash: nzveu45a, sync: jg4vzz87 }

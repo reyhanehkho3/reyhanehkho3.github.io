@@ -3,7 +3,6 @@ title: CSRF
 publish: true
 date created: 2026-11-25
 tags:
-  - backend
   - Sah
 flashcards:
   q-b32z: { nid: 1797764598913, hash: p78imu6j, sync: mf4iay5n }

@@ -2,9 +2,6 @@
 title: Code Smell
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-
 flashcards:
   q-5i8y: { nid: 1797764598113, hash: 9bsntqt9, sync: ez9ept7h }
   q-4nyr: { nid: 1797764598178, hash: wpjjktgh, sync: 5mn255k7 }

@@ -2,8 +2,6 @@
 title: HSB
 publish: true
 date created: 2026-09-20
-tags:
-  - frontend
 flashcards:
   q-kc9s: { nid: 1797765414713, hash: qjtdmagq, sync: tei72k5a }
   q-2xhv: { nid: 1797765414773, hash: xp3v64x8, sync: az3h9fpe }

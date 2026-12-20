@@ -2,8 +2,6 @@
 title: SDLC
 publish: true
 date created: 2026-08-26
-tags:
-  - software-development
 flashcards:
   q-54ph: { nid: 1797765384004, hash: gqt8a23v, sync: stjnvwct }
 ---

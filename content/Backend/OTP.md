@@ -3,10 +3,7 @@ title: OTP
 publish: true
 date created: 2026-08-23
 tags:
-  - backend
-
   - security
-
 flashcards:
   q-6sxb: { nid: 1797764584462, hash: 3hr7hj6d, sync: 2pw2m4q2 }
   q-xm74: { nid: 1797764584532, hash: hsnzxyxm, sync: 78adujcb }

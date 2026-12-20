@@ -2,11 +2,6 @@
 title: Cache
 publish:
 date created: 2026-08-23
-tags:
-  - database
-
-  - software-development
-
 flashcards:
   q-qddj: { nid: 1797765386067, hash: eeuqhp99, sync: gucgg4k3 }
   q-8rp6: { nid: 1797765386133, hash: 533bb2bv, sync: kn8tcvmz }
@@ -125,4 +120,5 @@ In modern microservices, this looks like:
 [[Backend]]
 [[My-Journey-In-Codeless]]
 [[Database]]
+[[Software-Development]]
 ^q-dumf

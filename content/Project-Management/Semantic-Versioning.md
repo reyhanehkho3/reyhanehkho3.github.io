@@ -2,8 +2,6 @@
 title: Semantic Versioning
 publish: true
 date created: 2026-05-17
-tags:
-  - git
 flashcards:
   q-hz87: { nid: 1797765389770, hash: b6jyi98t, sync: szwx9698 }
 ---
@@ -18,4 +16,5 @@ Format: `MAJOR.MINOR.PATCH`
 ---
 [[Project-Management]]
 [[Git&Github]]
+[[Git]]
 ^q-hz87

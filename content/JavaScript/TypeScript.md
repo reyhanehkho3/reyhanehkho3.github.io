@@ -3,9 +3,6 @@ title: TypeScript
 publish: true
 date created: 2026-09-17
 tags:
-  - javascript
-
-
   - Nitros
 flashcards:
   q-qci2: { nid: 1797765405646, hash: c52m8ukg, sync: 6majs27h }

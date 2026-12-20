@@ -2,9 +2,6 @@
 title: Smoke Test
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-  - test
 flashcards:
   q-3beb: { nid: 1797764577383, hash: 9h3xxhpw, sync: tc5s4fya }
 ---

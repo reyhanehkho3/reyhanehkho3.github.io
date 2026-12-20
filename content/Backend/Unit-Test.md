@@ -2,9 +2,6 @@
 title: Unit Test
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-  - test
 flashcards:
   q-pfqn: { nid: 1797764574450, hash: 8np8rgci, sync: rywaey8u }
   q-a7j4: { nid: 1797764574497, hash: b3eg28ms, sync: r8yge32u }

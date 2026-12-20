@@ -2,11 +2,6 @@
 title: Vertical Scaling
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-
-  - architecture
-
 flashcards:
   q-wqpi: { nid: 1797764573947, hash: 4j2mpzsr, sync: r6w59mbk }
 ---
@@ -63,4 +58,5 @@ You're making the **same machine more powerful**.
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+[[Architecture]]
 ^q-wqpi

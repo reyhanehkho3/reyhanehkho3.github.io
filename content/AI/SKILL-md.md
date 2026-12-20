@@ -2,11 +2,6 @@
 title: SKILL.md
 publish:
 date created: 2026-09-11
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-qbw8: { nid: 1797765443271, hash: 2vkhnybr, sync: ms8d3thn }
   q-ayye: { nid: 1797765443339, hash: 4ubwn3gs, sync: amd9jha4 }

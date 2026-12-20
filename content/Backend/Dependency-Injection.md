@@ -3,7 +3,6 @@ title: Dependency Injection
 publish: true
 date created: 2026-11-29
 tags:
-  - backend
   - Sah
   - design-pattern
 flashcards:

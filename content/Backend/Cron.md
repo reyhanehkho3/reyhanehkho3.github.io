@@ -2,9 +2,6 @@
 title: Cron
 publish: true
 date created: 2026-09-06
-tags:
-  - backend
-
 flashcards:
   q-8x8j: { nid: 1797764597379, hash: ddairgdh, sync: hrddfhte }
   q-uwig: { nid: 1797764597459, hash: 8vz8zrhe, sync: 5en8znjr }

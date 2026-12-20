@@ -2,9 +2,6 @@
 title: SDLC & AIDLC
 publish: true
 date created: 2026-08-26
-tags:
-  - software-development
-  - ai
 flashcards:
   q-5tfz: { nid: 1797765384081, hash: yizdd4nn, sync: 7kzhsrx8 }
 ---

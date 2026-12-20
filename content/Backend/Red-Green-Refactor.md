@@ -2,10 +2,6 @@
 title: Red/Green Refactor
 publish:
 date created: 2026-09-11
-tags:
-  - backend
-
-  - test
 flashcards:
   q-pwbt: { nid: 1797764580763, hash: uidvcmkw, sync: wfdrviuu }
   q-y9z8: { nid: 1797764580824, hash: mkcvk4bt, sync: n6yqzum5 }

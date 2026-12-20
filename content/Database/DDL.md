@@ -4,7 +4,6 @@ publish: true
 date created: 2026-11-10
 tags:
   - dba-agent
-  - database
 flashcards:
   q-7sh8: { hash: n4nykxvs }
   q-z5g7: { nid: 1797765427653, hash: dk3ztx2d, sync: 8t8gsk22 }

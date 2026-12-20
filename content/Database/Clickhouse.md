@@ -2,8 +2,6 @@
 title: Clickhouse
 publish: true
 date created: 2026-08-31
-tags:
-  - database
 flashcards:
   q-3tw2: { nid: 1797765427953, hash: xbvy5suv, sync: ka7b4bah }
   q-atqs: { nid: 1797765428002, hash: rsqhrtua, sync: udpnfi9x }

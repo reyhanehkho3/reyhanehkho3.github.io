@@ -2,8 +2,6 @@
 title: Component
 publish: true
 date created: 2026-08-28
-tags:
-  - software-development
 flashcards:
   q-y8zc: { nid: 1797765385868, hash: k2x3ytad, sync: ih2ti2xa }
   q-ecd8: { nid: 1797765385936, hash: cx8r8gj4, sync: s5cfvmkz }

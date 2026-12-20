@@ -2,11 +2,6 @@
 title: Autonomous Agent
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-u9wu: { nid: 1797765446704, hash: q2k8y74s, sync: xsdmgqha }
 ---

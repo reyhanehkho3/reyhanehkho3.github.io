@@ -2,9 +2,6 @@
 title: Migration
 publish: true
 date created: 2026-02-10
-tags:
-  - python
-  - django
 flashcards:
   q-tkdf: { nid: 1797765389004, hash: izs7we29, sync: xqh99kag }
   q-fx9m: { nid: 1797765389073, hash: sipndebq, sync: wgq4whhe }
@@ -99,4 +96,5 @@ This tells Django, *"Don't run the SQL, just mark this migration as already appl
 
 ---
 [[Python]]
+[[Django]]
 ^q-j8sw

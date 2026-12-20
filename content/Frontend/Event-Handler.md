@@ -2,8 +2,6 @@
 title: Event Handler
 publish: true
 date created: 2026-12-19
-tags:
-  - frontend
 flashcards:
   q-ir32: { nid: 1797765415784, hash: ehyet8uz, sync: b7vwqaxg }
   q-5phf: { nid: 1797765415865, hash: iim5d4mz, sync: wkibne4i }

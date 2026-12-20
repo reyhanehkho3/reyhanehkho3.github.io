@@ -3,10 +3,7 @@ title: Audit Log
 publish:
 date created: 2026-09-11
 tags:
-  - backend
-
   - log
-
 flashcards:
   q-jxie: { nid: 1797764600764, hash: jp6w4wrz, sync: raxmegfp }
   q-i9fy: { nid: 1797764600827, hash: sfxyiibr, sync: g4yvn2d5 }

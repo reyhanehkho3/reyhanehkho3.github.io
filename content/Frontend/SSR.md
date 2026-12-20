@@ -4,7 +4,6 @@ publish: true
 date created: 2026-11-25
 tags:
   - Sah
-  - frontend
 flashcards:
   q-8gj8: { nid: 1797765410770, hash: 332hmzsc, sync: zj27ffis }
   q-6cmj: { nid: 1797765410821, hash: fd6y6i2h, sync: cjgwxcav }

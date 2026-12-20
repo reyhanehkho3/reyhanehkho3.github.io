@@ -2,8 +2,6 @@
 title: OLAP
 publish:
 date created: 2026-08-29
-tags:
-  - database
 flashcards:
   q-p5av: { nid: 1797765424316, hash: rm2w2m67, sync: y92jnt48 }
 ---

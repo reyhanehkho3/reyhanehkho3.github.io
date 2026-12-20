@@ -2,9 +2,6 @@
 title: Streamable HTTP
 publish:
 date created: 2026-09-11
-tags:
-  - backend
-
 flashcards:
   q-x5aw: { nid: 1797764576366, hash: diayfpnz, sync: 24xqtusa }
   q-s82x: { nid: 1797764576511, hash: xg6ygr2z, sync: bmc3fpyy }

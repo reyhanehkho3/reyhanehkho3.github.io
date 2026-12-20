@@ -2,11 +2,6 @@
 title: API Gateway
 publish: true
 date created: 2026-08-23
-tags:
-  - api
-
-
-  - backend
 flashcards:
   q-rdg9: { hash: e6hfux8m }
   q-kwhq: { nid: 1797764602050, hash: 8timst6y, sync: wyifb4mt }

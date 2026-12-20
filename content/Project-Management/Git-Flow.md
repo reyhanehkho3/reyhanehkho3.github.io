@@ -2,8 +2,6 @@
 title: Git Flow
 publish: true
 date created: 2026-09-11
-tags:
-  - git
 flashcards:
   q-7mqg: { nid: 1797765390414, hash: aujfmjkm, sync: zc3qes9f }
   q-j7c5: { nid: 1797765390483, hash: at6pu53v, sync: hbybcyk3 }
@@ -163,4 +161,5 @@ is often enough.
 ---
 [[Git&Github]]
 [[My-Journey-In-Codeless]]
+[[Git]]
 ^q-gxvs

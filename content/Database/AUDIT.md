@@ -3,7 +3,6 @@ title: AUDIT
 publish: true
 date created: 2026-11-10
 tags:
-  - database
   - dba-agent
 flashcards:
   q-28eq: { nid: 1797765429094, hash: qtdau6du, sync: rxmd7uh4 }

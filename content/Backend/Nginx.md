@@ -4,7 +4,6 @@ publish: true
 date created: 2026-10-20
 tags:
   - gateway
-  - backend
 flashcards:
   q-n3sr: { nid: 1797764586056, hash: kbcd87iu, sync: wxy9gvit }
   q-s78h: { nid: 1797764586106, hash: 2sxbabtz, sync: ga7kmmnb }

@@ -2,8 +2,6 @@
 title: Snapshot
 publish: true
 date created: 2026-08-12
-tags:
-  - git
 flashcards:
   q-re6p: { nid: 1797765389688, hash: vi9ckzp9, sync: ecvm64a2 }
 ---
@@ -15,4 +13,5 @@ A snapshot in computing is an instant record of a system, virtual machine, or da
 
 ---
 [[Project-Management]]
+[[Git]]
 ^q-re6p

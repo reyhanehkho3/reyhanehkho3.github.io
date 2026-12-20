@@ -2,8 +2,6 @@
 title: idempotency
 publish: true
 date created: 2026-09-05
-tags:
-  - database
 flashcards:
   q-dtbp: { nid: 1797765425913, hash: qy3jfzr6, sync: yqsg8hak }
 ---

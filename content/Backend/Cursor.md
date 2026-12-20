@@ -3,7 +3,6 @@ title: Cursor
 publish: true
 date created: 2026-12-16
 tags:
-  - backend
   - Sah
 flashcards:
   q-sfca: { nid: 1797764597068, hash: swvcxvv4, sync: svxe88hh }

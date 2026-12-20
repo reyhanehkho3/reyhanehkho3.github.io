@@ -2,8 +2,6 @@
 title: Elasticsearch
 publish:
 date created: 2026-08-29
-tags:
-  - database
 flashcards:
   q-7atz: { nid: 1797765426958, hash: nftpmhhn, sync: c62yssez }
 ---

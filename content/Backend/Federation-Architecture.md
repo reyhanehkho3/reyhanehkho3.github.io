@@ -3,7 +3,6 @@ title: Federation Architecture
 publish: true
 date created: 2026-11-28
 tags:
-  - backend
   - Sah
 flashcards:
   q-skmg: { nid: 1797764593835, hash: 8agwerx4, sync: nug598kg }

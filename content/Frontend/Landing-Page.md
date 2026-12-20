@@ -3,7 +3,6 @@ title: Landing Page
 publish: true
 date created: 2026-11-25
 tags:
-  - frontend
   - Sah
 flashcards:
   q-ak8i: { nid: 1797765414205, hash: 6ugnn6rq, sync: pe5z9ypm }

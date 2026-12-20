@@ -2,10 +2,6 @@
 title: Polymorphism
 publish: true
 date created: 2026-05-28
-tags:
-  - java
-
-  - oop
 flashcards:
   q-eea5: { hash: c2vzwpka }
 ---
@@ -49,4 +45,5 @@ Niha
 
 ---
 [[Java]]
+[[OOP]]
 ^q-eea5

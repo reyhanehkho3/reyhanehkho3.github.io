@@ -2,11 +2,6 @@
 title: Prompt
 publish: true
 date created: 2026-08-12
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-rcpp: { nid: 1797765444773, hash: zv88v6rd, sync: nshwbhac }
 ---
@@ -49,4 +44,5 @@ A prompt usually has:
 
 ---
 [[AI]]
+[[Agent]]
 ^q-rcpp

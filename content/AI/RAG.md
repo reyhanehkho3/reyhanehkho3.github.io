@@ -2,11 +2,6 @@
 title: RAG
 publish: true
 date created: 2026-08-13
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-ewyb: { nid: 1797765443700, hash: y5ef3tbr, sync: gqmuk6ee }
   q-epta: { nid: 1797765443747, hash: mrnaxut2, sync: paj6sshz }

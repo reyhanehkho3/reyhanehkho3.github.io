@@ -2,8 +2,6 @@
 title: Node.js
 publish: true
 date created: 2026-09-11
-tags:
-  - javascript
 flashcards:
   q-xpqn: { nid: 1797765405949, hash: 7m3xatj6, sync: rtckiv3z }
 ---

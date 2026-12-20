@@ -2,8 +2,6 @@
 title: Graph Database
 publish: true
 date created: 2026-09-05
-tags:
-  - database
 flashcards:
   q-jf7p: { nid: 1797765426141, hash: 79rf8b47, sync: 4vgbuhvm }
 ---

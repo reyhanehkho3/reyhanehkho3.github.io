@@ -2,8 +2,6 @@
 title: Low-Latency
 publish: true
 date created: 2026-11-14
-tags:
-  - backend
 flashcards:
   q-rpji: { nid: 1797764588061, hash: n7reptun, sync: yig74ze2 }
 ---

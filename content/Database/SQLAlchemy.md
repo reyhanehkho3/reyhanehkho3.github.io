@@ -2,9 +2,6 @@
 title: SQLAlchemy
 publish: true
 date created: 2026-10-26
-tags:
-  - database
-  - python
 flashcards:
   q-xe8c: { nid: 1797765421559, hash: 9wajji5y, sync: e38gtf3i }
   q-5awh: { nid: 1797765421629, hash: 9fxvsh7b, sync: 362zjqeu }

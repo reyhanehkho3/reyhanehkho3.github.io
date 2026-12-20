@@ -2,11 +2,6 @@
 title: Monolithic Architecture
 publish:
 date created: 2026-08-29
-tags:
-  - architecture
-
-  - backend
-
 flashcards:
   q-ijjn: { nid: 1797764586929, hash: ncwrwczv, sync: kjdigwwd }
 ---
@@ -23,4 +18,5 @@ flashcards:
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+[[Architecture]]
 ^q-ijjn

@@ -3,7 +3,6 @@ title: Index
 publish: true
 date created: 2026-11-10
 tags:
-  - database
   - dba-agent
 flashcards:
   q-3fbr: { nid: 1797765425668, hash: 2i93jpdk, sync: n6hbhc2x }

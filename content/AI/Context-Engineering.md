@@ -2,11 +2,6 @@
 title: Context Engineering
 publish:
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-t543: { nid: 1797765446322, hash: xg2g5ybn, sync: zg8snp9s }
 ---

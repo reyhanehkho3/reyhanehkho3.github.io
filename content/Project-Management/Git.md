@@ -2,8 +2,6 @@
 title: Git
 publish: true
 date created: 2026-05-17
-tags:
-  - git
 flashcards:
   q-yrkc: { nid: 1797765390136, hash: nnzdu5h6, sync: mnyhp5yk }
   q-qvzb: { nid: 1797765390221, hash: rabpre75, sync: rqq7m4mq }

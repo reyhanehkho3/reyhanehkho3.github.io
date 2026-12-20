@@ -3,9 +3,6 @@ title: Decorator
 publish: true
 date created: 2026-09-19
 tags:
-  - javascript
-
-
   - Nitros
 flashcards:
   q-fni5: { nid: 1797765406648, hash: h4ncgf4x, sync: c3ktjiek }

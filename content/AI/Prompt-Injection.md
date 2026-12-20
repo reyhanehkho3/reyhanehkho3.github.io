@@ -2,11 +2,6 @@
 title: Prompt Injection
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-vrjv: { nid: 1797765444824, hash: x6ewym44, sync: 6v6i3a4r }
 ---

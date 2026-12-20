@@ -2,8 +2,6 @@
 title: Java
 publish: true
 date created: 2026-05-19
-tags:
-  - java
 ---
 ## Core Concepts
 Here are some of the key ideas I'm learning about:

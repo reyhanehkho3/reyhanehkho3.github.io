@@ -2,8 +2,6 @@
 title: Search Index
 publish: true
 date created: 2026-09-06
-tags:
-  - database
 flashcards:
   q-9mvq: { nid: 1797765420937, hash: fzmkukev, sync: d8786nnu }
   q-3r3v: { nid: 1797765421009, hash: hxpyakqj, sync: x5g5csej }

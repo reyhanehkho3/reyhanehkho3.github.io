@@ -4,9 +4,6 @@ publish: true
 date created: 2026-09-11
 tags:
   - protocol
-
-  - backend
-
 flashcards:
   q-pb28: { nid: 1797764592608, hash: f7akjma8, sync: mh6a6y6k }
   q-e4x3: { nid: 1797764592687, hash: akuw5wu2, sync: y6gr8p6e }

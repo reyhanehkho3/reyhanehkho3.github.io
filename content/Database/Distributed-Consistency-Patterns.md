@@ -2,8 +2,6 @@
 title: Distributed Consistency Patterns
 publish:
 date created: 2026-09-05
-tags:
-  - database
 flashcards:
   q-5sh2: { nid: 1797765427337, hash: rbmr344w, sync: dmjywwvx }
 ---

@@ -3,7 +3,6 @@ title: Fixture
 publish: true
 date created: 2026-12-08
 tags:
-  - backend
   - Sah
 flashcards:
   q-cvn6: { nid: 1797764593694, hash: wqds5gdg, sync: qisp8zrc }

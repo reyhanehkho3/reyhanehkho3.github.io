@@ -3,7 +3,6 @@ title: High Availability
 publish: true
 date created: 2026-11-10
 tags:
-  - database
   - dba-agent
 flashcards:
   q-ux5n: { nid: 1797765426021, hash: sdruc339, sync: 3d4w5rr3 }

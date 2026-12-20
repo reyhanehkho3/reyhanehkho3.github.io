@@ -2,9 +2,6 @@
 title: Stateless & Stateful
 publish: true
 date created: 2026-08-23
-tags:
-  - backend
-
 flashcards:
   q-ym5m: { nid: 1797764576693, hash: ekp5yvh4, sync: kwe64edg }
   q-c77s: { nid: 1797764576752, hash: cc9spj9g, sync: x83wqmts }

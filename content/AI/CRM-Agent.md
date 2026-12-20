@@ -2,11 +2,6 @@
 title: CRM Agent
 publish: true
 date created: 2026-09-11
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-e3ey: { nid: 1797765446597, hash: v839sh4t, sync: u9hmyapu }
   q-d42z: { nid: 1797765446646, hash: 65wqqfim, sync: dhpx67j8 }

@@ -2,11 +2,6 @@
 title: Harness
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-
-  - agent
 flashcards:
   q-i2qy: { nid: 1797765445821, hash: 88p9duu2, sync: mbbwnuqw }
 ---

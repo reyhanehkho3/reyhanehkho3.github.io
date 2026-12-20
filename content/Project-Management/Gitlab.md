@@ -2,9 +2,6 @@
 title: Gitlab
 publish: true
 date created: 2026-08-23
-tags:
-  - project-management
-  - git
 flashcards:
   q-3v3a: { nid: 1797765389986, hash: zzpk5nb4, sync: d5yppm76 }
   q-7ih8: { nid: 1797765390053, hash: uaigizzi, sync: bpw9xpym }
@@ -41,5 +38,5 @@ In short, Git is the engine, and both GitHub and GitLab are vehicles built on to
 ---
 [[Project-Management]]
 [[My-Journey-In-Codeless]]
+[[Git]]
 ^q-7ih8
-

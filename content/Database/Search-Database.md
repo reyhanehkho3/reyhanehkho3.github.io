@@ -1,8 +1,6 @@
 ---
 title: Search Database
 publish: true
-tags:
-  - database
 date created: 2026-09-05
 flashcards:
   q-uein: { nid: 1797765421085, hash: 6rx3yv6k, sync: 9jat3p3x }

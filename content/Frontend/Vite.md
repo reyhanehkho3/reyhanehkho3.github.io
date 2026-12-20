@@ -3,7 +3,6 @@ title: Vite
 publish:
 date created: 2026-09-17
 tags:
-  - frontend
   - Nitros
 flashcards:
   q-5jc6: { nid: 1797765409146, hash: c5mbrvs9, sync: 8kis23kg }

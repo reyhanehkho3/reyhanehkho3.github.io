@@ -3,7 +3,6 @@ title: CHECKPOINT
 publish: true
 date created: 2026-11-10
 tags:
-  - database
   - dba-agent
 flashcards:
   q-micu: { nid: 1797765428484, hash: 8fr2rbdt, sync: zdkjdhqh }

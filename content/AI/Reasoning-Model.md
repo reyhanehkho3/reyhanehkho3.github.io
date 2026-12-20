@@ -2,11 +2,6 @@
 title: Reasoning Model
 publish:
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-d785: { nid: 1797765443625, hash: s4uzcjk3, sync: 6bqau886 }
 ---

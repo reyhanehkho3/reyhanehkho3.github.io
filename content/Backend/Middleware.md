@@ -3,9 +3,6 @@ title: Middleware
 publish: true
 date created: 2026-09-17
 tags:
-  - backend
-
-
   - Nitros
 flashcards:
   q-wcw2: { nid: 1797747619469, hash: 88udm8vt, sync: mqk56iku }

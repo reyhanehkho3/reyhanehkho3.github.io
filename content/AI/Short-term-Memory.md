@@ -2,11 +2,6 @@
 title: Short-term Memory
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-y7xr: { nid: 1797765443029, hash: vfs43idp, sync: 6u4s8pih }
 ---

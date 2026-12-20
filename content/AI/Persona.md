@@ -2,11 +2,6 @@
 title: Personal
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-jd8r: { nid: 1797765444876, hash: y5ych4ne, sync: jymcdacq }
 ---

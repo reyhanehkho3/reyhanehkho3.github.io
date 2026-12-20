@@ -2,9 +2,6 @@
 title: Sync vs async communication
 publish: true
 date created: 2026-09-05
-tags:
-
-  - backend
 flashcards:
   q-ysrd: { nid: 1797764575770, hash: 4pq4yyu7, sync: sk9ssg6e }
   q-3b35: { nid: 1797764575834, hash: uurnkqg6, sync: ciqdxujg }

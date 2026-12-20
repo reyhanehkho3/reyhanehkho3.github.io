@@ -2,8 +2,6 @@
 title: Classes
 publish: true
 date created: 2026-05-28
-tags:
-  - java
 flashcards:
   q-nyrt: { nid: 1797765405199, hash: k28pg9gz, sync: n9j6piwc }
 ---

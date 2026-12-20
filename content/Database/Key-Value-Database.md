@@ -2,8 +2,6 @@
 title: Key-Value Database
 publish: true
 date created: 2026-09-05
-tags:
-  - database
 flashcards:
   q-xw82: { nid: 1797765425384, hash: a2tqkx7n, sync: 2htapnd2 }
 ---

@@ -2,12 +2,6 @@
 title: Questions
 publish: true
 date created: 2026-08-03
-tags:
-  - ai
-
-  - agent
-
-  - rag
 flashcards:
   q-fq24: { nid: 1797765444049, hash: w8f6ctck, sync: tc7h7arj }
   q-qh7f: { nid: 1797765444113, hash: qi28dqys, sync: fij4kvww }
@@ -63,4 +57,5 @@ Before high-risk actions, when confidence is low, when evidence conflicts, when 
 ---
 [[AI]]
 [[Agent]]
+[[RAG]]
 ^q-asdx

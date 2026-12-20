@@ -2,8 +2,6 @@
 title: ADR
 publish: true
 date created: 2026-08-29
-tags:
-  - backend
 flashcards:
   q-zy46: { nid: 1797764602304, hash: 7dvj4fkk, sync: fwafx9e7 }
 ---

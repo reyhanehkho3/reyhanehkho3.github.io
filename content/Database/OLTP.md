@@ -2,8 +2,6 @@
 title: OLTP
 publish:
 date created: 2026-08-29
-tags:
-  - database
 flashcards:
   q-n476: { nid: 1797765424224, hash: 6ny6z7nq, sync: 93yemgay }
 ---

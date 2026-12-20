@@ -2,11 +2,6 @@
 title: Router
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-ka4t: { nid: 1797765443503, hash: ujey3hh9, sync: hf3dckid }
 ---

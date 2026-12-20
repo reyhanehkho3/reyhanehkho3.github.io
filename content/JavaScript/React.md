@@ -2,8 +2,6 @@
 title: React
 publish: true
 date created: 2026-09-11
-tags:
-  - javascript
 flashcards:
   q-5yes: { nid: 1797765405901, hash: 7ygze83e, sync: pk5w7paj }
 ---

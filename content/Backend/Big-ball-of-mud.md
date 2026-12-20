@@ -3,7 +3,6 @@ title: Big ball of mud
 publish: true
 date created: 2026-12-19
 tags:
-  - backend
   - software-architecture-patterns
 flashcards:
   q-tw69: { nid: 1797764600313, hash: 27fjum2q, sync: 927g3jbu }

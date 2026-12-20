@@ -2,11 +2,6 @@
 title: Sub-Agent
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-epdf: { nid: 1797765442722, hash: ups6dcg3, sync: xmskrknq }
 ---

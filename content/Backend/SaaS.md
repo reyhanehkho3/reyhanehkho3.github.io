@@ -2,8 +2,6 @@
 title: SaaS
 publish: true
 date created: 2026-11-14
-tags:
-  - backend
 flashcards:
   q-8hn3: { nid: 1797764578085, hash: xvfa5y7b, sync: u4nbmzx2 }
   q-28uj: { nid: 1797764578160, hash: rufck57b, sync: p58rm4b3 }

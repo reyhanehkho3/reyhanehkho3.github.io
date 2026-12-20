@@ -2,11 +2,6 @@
 title: MVC
 publish:
 date created: 2026-09-11
-tags:
-  - backend
-
-  - architecture
-
 flashcards:
   q-z5jt: { nid: 1797764587587, hash: ne7pxmrj, sync: 2qunemuy }
   q-28jh: { nid: 1797764587660, hash: 67sxf4ic, sync: ukpxk8j9 }
@@ -160,4 +155,5 @@ Also, **MVC is an architectural pattern**, not a requirement for REST APIs. You 
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+[[Architecture]]
 ^q-28jh

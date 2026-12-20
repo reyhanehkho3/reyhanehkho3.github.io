@@ -2,8 +2,6 @@
 title: Domain
 publish: true
 date created: 2026-11-28
-tags:
-  - backend
 flashcards:
   q-xakz: { nid: 1797764594964, hash: ni2rv3k2, sync: e78mf4ys }
   q-styj: { nid: 1797764595028, hash: me59344q, sync: xq83mc7k }

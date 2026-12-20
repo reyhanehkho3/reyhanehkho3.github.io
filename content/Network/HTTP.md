@@ -2,8 +2,6 @@
 title: HTTP
 publish: true
 date created: 2026-08-03
-tags:
-  - network
 flashcards:
   q-bh6n: { nid: 1797765402845, hash: hi66tqpn, sync: 9sx4xqky }
 ---

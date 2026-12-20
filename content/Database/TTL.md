@@ -2,8 +2,6 @@
 title: TTL
 publish:
 date created: 2026-08-29
-tags:
-  - database
 flashcards:
   q-33y4: { nid: 1797765420834, hash: di7ejx53, sync: m9tfu7mh }
 ---

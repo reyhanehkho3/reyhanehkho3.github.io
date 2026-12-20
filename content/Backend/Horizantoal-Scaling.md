@@ -2,11 +2,6 @@
 title: Horizontal Scaling
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-
-  - architecture
-
 flashcards:
   q-bhnu: { nid: 1797764591885, hash: 3jgdb8x2, sync: ymyv4j58 }
   q-8xgj: { nid: 1797764591959, hash: qtm9dw5s, sync: aw8ji62f }
@@ -128,4 +123,5 @@ Redis might hold shared sessions/cache, while PostgreSQL holds persistent applic
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+[[Architecture]]
 ^q-8xgj

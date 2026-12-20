@@ -2,9 +2,6 @@
 title: JWT
 publish: true
 date created: 2026-08-29
-tags:
-  - backend
-
 flashcards:
   q-8xfd: { nid: 1797764590948, hash: rm7qku6e, sync: h3nnd27c }
 ---

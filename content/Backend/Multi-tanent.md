@@ -2,8 +2,6 @@
 title: Multi tanent
 publish: true
 date created: 2026-10-07
-tags:
-  - backend
 flashcards:
   q-4hf4: { nid: 1797764586344, hash: hk9fzand, sync: ub97qg4n }
   q-573y: { nid: 1797764586401, hash: 3vpsgesi, sync: 3jwehcgx }

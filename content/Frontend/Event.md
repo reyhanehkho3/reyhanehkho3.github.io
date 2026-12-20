@@ -2,8 +2,6 @@
 title: Event
 publish: true
 date created: 2026-12-19
-tags:
-  - frontend
 flashcards:
   q-4gtb: { nid: 1797765415439, hash: 53fhu6yy, sync: hqwda98e }
   q-sq9f: { nid: 1797765415505, hash: b8mccqy8, sync: fadmipc8 }

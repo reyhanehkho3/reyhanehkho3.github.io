@@ -2,8 +2,6 @@
 title: Lean Startup
 publish:
 date created: 2026-09-11
-tags:
-  - software-development
 flashcards:
   q-kb3j: { nid: 1797765384656, hash: uwxkayix, sync: nkefteev }
   q-kuhz: { nid: 1797765384721, hash: zdvjxs7g, sync: 3j6apztg }

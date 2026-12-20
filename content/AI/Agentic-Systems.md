@@ -2,12 +2,6 @@
 title: Agentic Systems
 publish: true
 date created: 2026-08-12
-tags:
-  - ai
-
-  - agent
-
-  - orchestrator
 flashcards:
   q-78xj: { nid: 1797765446847, hash: mudgu575, sync: ku3g5d6q }
   q-2hi4: { nid: 1797765446897, hash: wfjaj26w, sync: e5f85mp9 }
@@ -58,4 +52,6 @@ An Orchestrator does not necessarily have to be an LLM. Often it's better for th
 
 ---
 [[AI]]
+[[Agent]]
+[[Orchestrator]]
 ^q-2hi4

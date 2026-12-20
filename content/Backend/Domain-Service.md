@@ -2,9 +2,6 @@
 title: Domain Service
 publish:
 date created: 2026-08-29
-tags:
-  - backend
-
 flashcards:
   q-w23m: { nid: 1797764595454, hash: 638u9ie6, sync: my4c8ayi }
 ---

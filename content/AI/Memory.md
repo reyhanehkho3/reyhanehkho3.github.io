@@ -2,11 +2,6 @@
 title: Memory
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-hxnc: { nid: 1797765445297, hash: y7xa27iz, sync: tpje3h94 }
 ---

@@ -2,11 +2,6 @@
 title: Modular Architecture
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-
-  - architecture
-
 flashcards:
   q-fpim: { nid: 1797764587219, hash: u9b47q92, sync: dmvj2mv5 }
   q-teqw: { nid: 1797764587278, hash: fzc2q2zr, sync: hhfwwigs }
@@ -130,4 +125,5 @@ For example, your task manager could be a **modular monolith**:
 [[Backend]]
 [[Module|Module]]
 [[My-Journey-In-Codeless]]
+[[Architecture]]
 ^q-s62s

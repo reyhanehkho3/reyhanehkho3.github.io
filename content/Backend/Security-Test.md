@@ -2,9 +2,6 @@
 title: Security Test
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-  - test
 flashcards:
   q-pg5n: { nid: 1797764577808, hash: ju2ybxij, sync: gcn8fagu }
 ---

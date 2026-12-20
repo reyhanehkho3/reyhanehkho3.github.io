@@ -2,8 +2,6 @@
 title: VLAN
 publish:
 date created: 2026-10-20
-tags:
-  - backend
 flashcards:
   q-7gzq: { nid: 1797764574023, hash: j9xmq86r, sync: t4sk4gsn }
   q-dzgr: { nid: 1797764574085, hash: gc7pexsh, sync: 62txq4gf }

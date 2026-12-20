@@ -2,8 +2,6 @@
 title: LDAP
 publish: true
 date created: 2026-10-21
-tags:
-  - backend
 flashcards:
   q-i729: { nid: 1797764589536, hash: hu2zyaqk, sync: ji2ac348 }
   q-vk3q: { nid: 1797764589603, hash: td76v7wp, sync: 2k8r7t5a }

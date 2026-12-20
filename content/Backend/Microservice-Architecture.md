@@ -2,11 +2,6 @@
 title: Microservice Architecture
 publish:
 date created: 2026-08-29
-tags:
-  - backend
-
-  - architecture
-
 flashcards:
   q-9u7j: { nid: 1797764587414, hash: tswu2c84, sync: 6mmn9xgu }
 ---
@@ -23,4 +18,5 @@ flashcards:
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+[[Architecture]]
 ^q-9u7j

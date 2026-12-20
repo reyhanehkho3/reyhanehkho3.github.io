@@ -3,7 +3,6 @@ title: Vue Router
 publish:
 date created: 2026-09-17
 tags:
-  - frontend
   - Nitros
 flashcards:
   q-v893: { nid: 1797765408173, hash: ih2zcvt6, sync: 3rfe93sk }

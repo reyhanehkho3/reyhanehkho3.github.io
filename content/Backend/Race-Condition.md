@@ -2,9 +2,6 @@
 title: Race Condition
 publish:
 date created: 2026-08-29
-tags:
-  - backend
-
 flashcards:
   q-347d: { nid: 1797764581150, hash: cbwetkgv, sync: 8beecc3a }
 ---

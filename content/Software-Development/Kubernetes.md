@@ -2,10 +2,6 @@
 title: Kubernetes
 publish: true
 date created: 2026-08-23
-tags:
-  - software-development
-  - project-management
-  - infrastructure
 flashcards:
   q-sewz: { nid: 1797765384872, hash: 82xdf4tt, sync: ipf2eik4 }
   q-kswj: { nid: 1797765384921, hash: hnbqhu6p, sync: 36fqzk36 }
@@ -91,3 +87,4 @@ Kubernetes is incredibly powerful, but it is famously complex.
 [[Software-Development]]
 [[Project-Management]]
 [[My-Journey-In-Codeless]]
+[[Infrastructure]]

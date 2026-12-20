@@ -2,9 +2,6 @@
 title: Availability
 publish:
 date created: 2025-08-27
-tags:
-  - backend
-
 flashcards:
   q-9fqs: { nid: 1797764600677, hash: fqiunz9s, sync: kbyrs9tc }
 ---

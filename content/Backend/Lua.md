@@ -3,7 +3,6 @@ title: Lua
 publish: true
 date created: 2026-12-08
 tags:
-  - backend
   - Sah
 flashcards:
   q-t23a: { nid: 1797764587754, hash: 5hajmx2i, sync: yujig7m7 }

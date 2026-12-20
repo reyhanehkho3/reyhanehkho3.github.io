@@ -2,8 +2,6 @@
 title: Exeptions
 publish: true
 date created: 2026-05-28
-tags:
-  - java
 flashcards:
   q-7njg: { nid: 1797765404696, hash: fgcbyiat, sync: yb27fz5s }
   q-8cwj: { nid: 1797765404749, hash: 4vtk5tck, sync: pt6x5x8x }

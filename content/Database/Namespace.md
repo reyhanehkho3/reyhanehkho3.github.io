@@ -2,8 +2,6 @@
 title: Namespace
 publish: true
 date created: 2026-10-20
-tags:
-  - database
 flashcards:
   q-f3ip: { nid: 1797765424612, hash: 9n2v3yrv, sync: zynbrhae }
   q-7wq2: { nid: 1797765424683, hash: bayrbksd, sync: caw2jz2q }

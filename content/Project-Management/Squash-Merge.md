@@ -2,8 +2,6 @@
 title: Squash Merge
 publish: true
 date created: 2026-11-23
-tags:
-  - git
 flashcards:
   q-qb59: { nid: 1797765389402, hash: 4svmy4sk, sync: uzst634y }
   q-ue3d: { nid: 1797765389452, hash: djgw8ze3, sync: tymmk3tg }
@@ -133,4 +131,5 @@ One important detail: Squash Merge does not delete your feature branch automatic
 
 ---
 [[Git&Github]]
+[[Git]]
 ^q-bkq6

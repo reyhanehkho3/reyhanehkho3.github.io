@@ -2,9 +2,6 @@
 title: Interceptor
 publish:
 date created: 2026-08-27
-tags:
-
-  - backend
 flashcards:
   q-9rcw: { nid: 1797764591354, hash: vs6x632j, sync: 8qi8cqqy }
   q-rwbg: { nid: 1797764591407, hash: t4hxi8eb, sync: f5hy9mc2 }

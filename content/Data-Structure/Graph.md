@@ -2,10 +2,6 @@
 title: Graph
 publish: true
 date created: 2026-06-18
-tags:
-  - neapolitan
-
-  - data-structure
 flashcards:
   q-2nf3: { nid: 1797765430322, hash: j97gn7m6, sync: x2m33eqc }
 ---

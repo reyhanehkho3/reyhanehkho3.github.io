@@ -2,9 +2,6 @@
 title: Reverse Proxy
 publish: true
 date created: 2026-08-23
-tags:
-  - backend
-
 flashcards:
   q-vsyk: { nid: 1797764580102, hash: 58xnb2kc, sync: 5wtbzbex }
   q-ypxr: { nid: 1797764580162, hash: 2d9d88bw, sync: x98syvd9 }

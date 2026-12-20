@@ -2,8 +2,6 @@
 title: Architecture
 publish: true
 date created: 2026-08-12
-tags:
-  - software-development
 flashcards:
   q-5twh: { nid: 1797765387440, hash: k794dzjd, sync: sntxf22t }
 ---

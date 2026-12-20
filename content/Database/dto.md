@@ -3,7 +3,6 @@ title: DTO
 publish: true
 date created: 2026-09-17
 tags:
-  - database
   - Nitros
 flashcards:
   q-mx5k: { nid: 1797765419892, hash: 3xk6s6t8, sync: 2nnxyeb9 }

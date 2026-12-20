@@ -2,8 +2,6 @@
 title: Blast Radius
 publish: true
 date created: 2026-09-11
-tags:
-  - software-development
 flashcards:
   q-4ubf: { nid: 1797765387285, hash: iknv95ic, sync: k6yy8cek }
   q-bwn4: { nid: 1797765387350, hash: 6qer5t4h, sync: 3hp672jw }

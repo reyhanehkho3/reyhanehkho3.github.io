@@ -2,8 +2,6 @@
 title: Dev/Test
 publish:
 date created: 2026-08-28
-tags:
-  - software-development
 flashcards:
   q-vzce: { nid: 1797765385685, hash: rdrf2g85, sync: vykixq5w }
 ---

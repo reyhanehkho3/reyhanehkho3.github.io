@@ -2,9 +2,6 @@
 title: Agent
 publish: true
 date created: 2026-08-11
-tags:
-  - ai
-
 flashcards:
   q-8zn7: { nid: 1797765446998, hash: zcyhkbv7, sync: mu4ag64y }
   q-dw26: { nid: 1797765447050, hash: 2cbkjc4y, sync: 9f9h2vac }

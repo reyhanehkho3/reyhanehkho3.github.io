@@ -3,11 +3,7 @@ title: Log Rotation
 publish: true
 date created: 2026-09-11
 tags:
-  - backend
-
   - log
-
-
   - Nitros
 flashcards:
   q-i5jv: { nid: 1797764588175, hash: i6vcgvy5, sync: 5v5fic79 }

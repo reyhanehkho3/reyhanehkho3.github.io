@@ -2,8 +2,6 @@
 title: Eventual Consistency
 publish:
 date created: 2026-08-29
-tags:
-  - database
 flashcards:
   q-az9u: { nid: 1797765426336, hash: 65k9xz4c, sync: wq3a9aik }
 ---

@@ -2,9 +2,6 @@
 title: Acceptance Test
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-  - test
 flashcards:
   q-4db9: { nid: 1797764601494, hash: 8k4bvcth, sync: umnwhja8 }
 ---

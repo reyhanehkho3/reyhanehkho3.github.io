@@ -1,10 +1,6 @@
 ---
 title: Entry Point
 publish:
-tags:
-  - backend
-
-
 date created: 2026-08-27
 flashcards:
   q-g6cg: { nid: 1797764594763, hash: rbuzh2h9, sync: 9tzbijw9 }

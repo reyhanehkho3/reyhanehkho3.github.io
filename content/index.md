@@ -36,6 +36,7 @@ _Some notes are still on progress and might be empty._
 
 These are the general topics. All the notes have a general topic that they refer to. By clicking on the topics you'll see the list of the things they contain.
 
+---
 
 Here are the ways to contact me:
 

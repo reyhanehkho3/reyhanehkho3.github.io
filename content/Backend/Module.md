@@ -2,9 +2,6 @@
 title: Module
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-
 flashcards:
   q-xg2f: { nid: 1797764587062, hash: 3agjytcs, sync: saudifbr }
   q-2yhg: { nid: 1797764587124, hash: irg58xut, sync: mmibbeci }

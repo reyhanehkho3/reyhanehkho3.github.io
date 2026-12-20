@@ -2,8 +2,6 @@
 title: Client-side rendering
 publish: true
 date created: 2026-12-19
-tags:
-  - frontend
 flashcards:
   q-5e8h: { nid: 1797765417728, hash: 6fp8ukfe, sync: j5bym4ej }
   q-h3r4: { nid: 1797765417775, hash: 8g58i4hp, sync: j42accbf }

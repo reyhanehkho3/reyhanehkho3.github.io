@@ -2,11 +2,6 @@
 title: Sandbox
 publish:
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-ceew: { nid: 1797765443199, hash: da2nfj77, sync: tkqrz85d }
 ---

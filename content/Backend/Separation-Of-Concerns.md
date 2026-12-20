@@ -2,8 +2,6 @@
 title: Separation of concerns
 publish: true
 date created: 2026-10-07
-tags:
-  - backend
 flashcards:
   q-b8wm: { nid: 1797764577499, hash: j747nrj5, sync: vp7p6xrj }
   q-nda5: { nid: 1797764577549, hash: dt6sjxfm, sync: 3tr27kfy }

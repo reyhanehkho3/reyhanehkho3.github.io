@@ -3,7 +3,6 @@ title: Vue Directives
 publish:
 date created: 2026-09-17
 tags:
-  - frontend
   - Nitros
 flashcards:
   q-d2tu: { nid: 1797765408573, hash: edad7euv, sync: cytvmwhy }

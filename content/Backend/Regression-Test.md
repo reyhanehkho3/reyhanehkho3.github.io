@@ -2,9 +2,6 @@
 title: Regression Test
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-  - test
 flashcards:
   q-9vru: { nid: 1797764580314, hash: xyqd389q, sync: 6gfzx28d }
 ---

@@ -3,7 +3,6 @@ title: Vue Components & Communication
 publish:
 date created: 2026-09-17
 tags:
-  - frontend
   - Nitros
 flashcards:
   q-dt4b: { nid: 1797765408849, hash: awayx7t5, sync: 8dt8ag8f }

@@ -2,8 +2,6 @@
 title: Normalization
 publish: true
 date created: 2026-09-05
-tags:
-  - database
 flashcards:
   q-hcze: { nid: 1797765424434, hash: b3438dar, sync: n3ucuduk }
   q-72ff: { nid: 1797765424506, hash: ti5vifhh, sync: acjfyput }

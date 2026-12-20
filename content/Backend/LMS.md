@@ -2,9 +2,6 @@
 title: LMS
 publish: true
 date created: 2026-08-27
-tags:
-
-  - backend
 flashcards:
   q-e8i2: { nid: 1797764589409, hash: fuhhcnpi, sync: m9qyn3nb }
 ---

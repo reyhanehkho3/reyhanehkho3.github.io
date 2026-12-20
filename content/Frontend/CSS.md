@@ -2,8 +2,6 @@
 title: CSS
 publish: true
 date created: 2026-06-03
-tags:
-  - frontend
 flashcards:
   q-46bw: { nid: 1797765418058, hash: 5jvfdikv, sync: g82w54fh }
 ---

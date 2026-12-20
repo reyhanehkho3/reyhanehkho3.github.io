@@ -3,7 +3,6 @@ title: Vue
 publish:
 date created: 2026-09-17
 tags:
-  - frontend
   - Nitros
 flashcards:
   q-jzmv: { nid: 1797765407871, hash: pcyeejcw, sync: dvyzhd4s }

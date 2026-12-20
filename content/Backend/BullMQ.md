@@ -3,9 +3,6 @@ title: BullMQ
 publish: true
 date created: 2026-09-18
 tags:
-
-  - backend
-
   - Nitros
 flashcards:
   q-xed3: { nid: 1797764600056, hash: et4gv4vm, sync: 64s9nqn6 }

@@ -2,8 +2,6 @@
 title: MVP
 publish: true
 date created: 2026-08-28
-tags:
-  - software-development
 flashcards:
   q-2grt: { nid: 1797765384330, hash: ji2yqrwc, sync: tskdkuht }
   q-rpge: { nid: 1797765384396, hash: emdwke5w, sync: 4689a5zv }

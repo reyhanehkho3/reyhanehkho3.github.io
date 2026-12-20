@@ -3,7 +3,6 @@ title: lint
 publish: true
 date created: 2026-12-02
 tags:
-  - backend
   - Sah
 flashcards:
   q-qqj3: { nid: 1797764572558, hash: jqbn4rx8, sync: 9fjc8nv9 }

@@ -3,7 +3,6 @@ title: Keycloak
 publish: true
 date created: 2026-11-28
 tags:
-  - backend
   - Sah
 flashcards:
   q-3yhf: { nid: 1797764590224, hash: 3a4wtzrp, sync: meetaf2q }

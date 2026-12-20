@@ -2,8 +2,6 @@
 title: Bugs
 publish: true
 date created: 2026-08-12
-tags:
-  - software-development
 flashcards:
   q-scpy: { nid: 1797765387055, hash: qmzvj6xd, sync: 5jfshxhy }
   q-7dz3: { nid: 1797765387098, hash: 6sg8pqm9, sync: m4t7f4g3 }

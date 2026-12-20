@@ -2,8 +2,6 @@
 title: Client-side validation
 publish: true
 date created: 2026-12-19
-tags:
-  - frontend
 flashcards:
   q-swkm: { nid: 1797765417506, hash: vkqurjbw, sync: utz8vmwf }
   q-583c: { nid: 1797765417552, hash: rh3v9ue5, sync: ffaiuuhz }

@@ -2,8 +2,6 @@
 title: Out-box Pattern
 publish: true
 date created: 2026-09-05
-tags:
-  - database
 flashcards:
   q-sjhj: { hash: t492x4e4 }
 ---

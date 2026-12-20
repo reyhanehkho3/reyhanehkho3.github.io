@@ -2,8 +2,6 @@
 title: Regex
 publish: true
 date created: 2026-07-30
-tags:
-  - java
 flashcards:
   q-ssg6: { nid: 1797765403649, hash: qtgrdcd6, sync: 9mdyuj42 }
   q-3a8r: { nid: 1797765403696, hash: 4n4bk2yx, sync: ahdxc3vi }

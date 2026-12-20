@@ -3,7 +3,6 @@ title: Forms and Validation
 publish:
 date created: 2026-09-10
 tags:
-  - frontend
   - basic
 flashcards:
   q-qkgd: { nid: 1797765415159, hash: 8j2pscwg, sync: kbvbddp4 }

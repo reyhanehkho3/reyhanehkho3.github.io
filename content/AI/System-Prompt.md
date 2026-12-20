@@ -2,11 +2,6 @@
 title: System Prompt
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-atqg: { nid: 1797765442671, hash: puifkddj, sync: 5sbp5bm4 }
 ---

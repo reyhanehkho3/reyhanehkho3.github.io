@@ -2,9 +2,6 @@
 title: Tempreture
 publish: true
 date created: 2026-10-26
-tags:
-  - ai
-  - agent
 flashcards:
   q-tqbn: { nid: 1797765442502, hash: gu27nb36, sync: vy35a6qh }
   q-xjhh: { nid: 1797765442547, hash: smw4gatb, sync: dmytnrkz }

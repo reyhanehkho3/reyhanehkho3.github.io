@@ -2,11 +2,6 @@
 title: Structured Output
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-pnd7: { nid: 1797765442773, hash: qt6evyiy, sync: 3ncxmm63 }
 ---

@@ -3,7 +3,6 @@ title: Bean
 publish: true
 date created: 2026-08-01
 tags:
-  - java
   - springframework
 flashcards:
   q-pab4: { nid: 1797765405249, hash: 5vn97jtg, sync: fza5dbbc }

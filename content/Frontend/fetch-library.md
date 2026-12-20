@@ -3,7 +3,6 @@ title: Fetch Library
 publish: true
 date created: 2026-09-10
 tags:
-  - frontend
   - basic
 flashcards:
   q-vf6h: { nid: 1797765407770, hash: 7jppk7fh, sync: 5a58nm9s }

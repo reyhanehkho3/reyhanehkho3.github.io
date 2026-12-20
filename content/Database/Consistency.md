@@ -2,11 +2,6 @@
 title: Consistency
 publish:
 date created: 2026-08-29
-tags:
-  - database
-
-
-  - acid
 flashcards:
   q-k8tq: { nid: 1797765427744, hash: 7vni6jwy, sync: bies4mzc }
 ---
@@ -24,4 +19,5 @@ flashcards:
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[ACID]]
 ^q-k8tq

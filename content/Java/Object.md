@@ -2,8 +2,6 @@
 title: Object
 publish: true
 date created: 2026-05-28
-tags:
-  - java
 flashcards:
   q-f4hq: { nid: 1797765403901, hash: zrah55ey, sync: 4hwz9ead }
 ---

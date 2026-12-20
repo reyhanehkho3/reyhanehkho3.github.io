@@ -2,8 +2,6 @@
 title: Relational Database
 publish: true
 date created: 2026-09-05
-tags:
-  - database
 flashcards:
   q-c69v: { nid: 1797765422819, hash: p995qss6, sync: wjq7tywy }
   q-9ymm: { nid: 1797765422888, hash: qwfr5hsv, sync: uxnte33c }

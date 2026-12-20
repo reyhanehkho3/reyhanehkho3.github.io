@@ -2,8 +2,6 @@
 title: Patch
 publish: true
 date created: 2026-11-16
-tags:
-  - backend
 flashcards:
   q-x88v: { nid: 1797764583355, hash: gqgw4h67, sync: qte452sg }
   q-5rjq: { nid: 1797764583398, hash: kebby44j, sync: udb57csy }

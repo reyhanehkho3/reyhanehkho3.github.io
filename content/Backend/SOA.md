@@ -2,9 +2,6 @@
 title: SOA
 publish: true
 date created: 2026-10-20
-tags:
-  - backend
-  - architecture
 flashcards:
   q-krey: { nid: 1797764579380, hash: ffpzenvk, sync: mkp775gb }
   q-cvpf: { nid: 1797764579428, hash: pu3w32z6, sync: dwivkdkn }
@@ -144,4 +141,5 @@ Remember it this way: SOA means organizing software around services that provide
 
 ---
 [[Backend]]
+[[Architecture]]
 ^q-ey88

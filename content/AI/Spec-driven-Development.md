@@ -2,11 +2,6 @@
 title: Spec-driven Development
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-t85c: { nid: 1797765442824, hash: pyxv8f4p, sync: zr38fsq2 }
   q-9gyv: { nid: 1797765442882, hash: 7bqabhn9, sync: cra4q34d }

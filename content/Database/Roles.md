@@ -3,7 +3,6 @@ title: Roles & Permissions
 publish: true
 date created: 2026-10-11
 tags:
-  - database
   - dba-agent
 flashcards:
   q-apc3: { nid: 1797765422235, hash: z52ca23m, sync: ebb7y8h7 }

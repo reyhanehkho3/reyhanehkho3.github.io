@@ -2,8 +2,6 @@
 title: CRM
 publish: true
 date created: 2026-11-23
-tags:
-  - backend
 flashcards:
   q-rnv3: { nid: 1797764599181, hash: xzt9ppti, sync: qa3wqdrf }
   q-zemf: { nid: 1797764599253, hash: j8jq2hh3, sync: x2q5ty3k }

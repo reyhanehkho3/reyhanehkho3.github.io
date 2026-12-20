@@ -3,7 +3,6 @@ title: Playwright
 publish: true
 date created: 2026-12-02
 tags:
-  - backend
   - Sah
 flashcards:
   q-na27: { nid: 1797764582712, hash: zfr6uqbx, sync: veu729rh }

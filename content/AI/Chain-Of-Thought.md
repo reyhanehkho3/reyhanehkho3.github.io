@@ -2,11 +2,6 @@
 title: Chain Of Thought
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-7y58: { nid: 1797765446423, hash: hsb9penk, sync: r5axsj3f }
 ---

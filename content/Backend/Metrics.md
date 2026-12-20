@@ -2,9 +2,6 @@
 title: Metrics
 publish:
 date created: 2026-08-27
-tags:
-  - backend
-
 flashcards:
   q-yjsc: { nid: 1797764587493, hash: 7nri4siv, sync: jjskyads }
 ---

@@ -3,7 +3,6 @@ title: Lock management
 publish: true
 date created: 2026-11-10
 tags:
-  - database
   - dba-agent
 flashcards:
   q-w89u: { nid: 1797765425265, hash: p88jfnzy, sync: uaxrbb68 }

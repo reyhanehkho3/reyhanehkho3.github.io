@@ -2,8 +2,6 @@
 title: PRD
 publish: true
 date created: 2026-11-22
-tags:
-  - product
 flashcards:
   q-zjmy: { nid: 1797765402020, hash: aqnx4dmm, sync: n54jpfsy }
   q-hkkc: { nid: 1797765402072, hash: yehdgzw3, sync: 4tqknyti }

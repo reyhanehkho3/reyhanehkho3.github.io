@@ -3,7 +3,6 @@ title: Domain Driven Design
 publish: true
 date created: 2026-12-19
 tags:
-  - backend
   - software-architecture-patterns
 flashcards:
   q-yzbb: { nid: 1797764596510, hash: 9pgppvt2, sync: mgpt3u2y }

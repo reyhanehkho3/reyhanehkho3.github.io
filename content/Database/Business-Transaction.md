@@ -2,8 +2,6 @@
 title: Business Transaction
 publish: true
 date created: 2026-09-05
-tags:
-  - database
 flashcards:
   q-duhe: { nid: 1797765428589, hash: vur3gaf4, sync: dus4aqfs }
   q-hmbq: { nid: 1797765428650, hash: hxg9prie, sync: dnnekpf5 }

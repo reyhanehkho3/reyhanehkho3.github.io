@@ -3,7 +3,6 @@ title: Idel-Timeout
 publish: true
 date created: 2026-11-25
 tags:
-  - backend
   - Sah
 flashcards:
   q-a98c: { nid: 1797764591703, hash: hjkwwcrw, sync: 7bxpdm22 }

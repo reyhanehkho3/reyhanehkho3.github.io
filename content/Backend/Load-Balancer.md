@@ -2,9 +2,6 @@
 title: Load Balancer
 publish:
 date created: 2026-09-05
-tags:
-
-  - backend
 flashcards:
   q-cah8: { nid: 1797764589196, hash: vxsqcc9u, sync: 4zttw25j }
   q-hv7y: { nid: 1797764589258, hash: tzwssr83, sync: vnt92czt }

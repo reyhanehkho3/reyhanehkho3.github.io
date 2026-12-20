@@ -2,9 +2,6 @@
 title: Rate Limiting
 publish: true
 date created: 2026-09-05
-tags:
-  - backend
-
 flashcards:
   q-6gs4: { nid: 1797764580936, hash: t639pzx8, sync: 68hzp9bn }
   q-6yda: { nid: 1797764581023, hash: 8kgadyjn, sync: bi4gmqfh }

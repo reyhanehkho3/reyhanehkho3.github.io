@@ -2,8 +2,6 @@
 title: Atomic Transaction
 publish: true
 date created: 2026-08-29
-tags:
-  - database
 flashcards:
   q-49jx: { nid: 1797765428987, hash: wrbuk3nc, sync: pscjwt3g }
 ---

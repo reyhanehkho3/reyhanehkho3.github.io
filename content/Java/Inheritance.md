@@ -2,10 +2,6 @@
 title: Inheritance
 publish: true
 date created: 2026-05-24
-tags:
-  - java
-
-  - oop
 flashcards:
   q-ka7w: { hash: kvtp8awe }
 ---
@@ -32,4 +28,5 @@ class B extends A{
 
 ---
  [[Java]]
+[[OOP]]
 ^q-ka7w

@@ -2,8 +2,6 @@
 title: Java Memory Management
 publish: true
 date created: 2026-08-03
-tags:
-  - java
 flashcards:
   q-i554: { nid: 1797765404400, hash: r2n5qnux, sync: qs23c5zw }
 ---

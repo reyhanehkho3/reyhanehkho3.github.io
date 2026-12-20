@@ -3,7 +3,6 @@ title: REINDEX
 publish: true
 date created: 2026-10-11
 tags:
-  - database
   - dba-agent
 flashcards:
   q-2m9y: { nid: 1797765423222, hash: 3jj6gy4g, sync: fh8bzbi2 }

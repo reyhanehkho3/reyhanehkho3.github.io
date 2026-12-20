@@ -3,7 +3,6 @@ title: Component
 publish:
 date created: 2026-09-10
 tags:
-  - frontend
   - basic
 flashcards:
   q-8v7q: { nid: 1797765417187, hash: r6r99urj, sync: m9xaw93u }

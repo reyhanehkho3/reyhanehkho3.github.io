@@ -3,10 +3,7 @@ title: WAF
 publish:
 date created: 2026-08-23
 tags:
-  - backend
-
   - security
-
 flashcards:
   q-igjg: { nid: 1797764573636, hash: a9y89bz7, sync: 492wr3mx }
   q-dsdw: { nid: 1797764573710, hash: xeixpczj, sync: pczp55kd }

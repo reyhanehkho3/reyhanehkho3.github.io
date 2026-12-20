@@ -3,7 +3,6 @@ title: Connetion
 publish: true
 date created: 2026-11-10
 tags:
-  - database
   - dba-agent
 flashcards:
   q-ssxj: { nid: 1797765427840, hash: a7en5qe9, sync: d5dyqhit }

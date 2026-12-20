@@ -3,7 +3,6 @@ title: Monitoring
 publish: true
 date created: 2026-11-10
 tags:
-  - database
   - dba-agent
 flashcards:
   q-exue: { nid: 1797765424834, hash: 8krg3xzq, sync: yke3thgp }

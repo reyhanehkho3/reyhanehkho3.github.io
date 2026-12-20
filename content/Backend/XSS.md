@@ -3,7 +3,6 @@ title: XSS
 publish: true
 date created: 2026-11-25
 tags:
-  - backend
   - Sah
 flashcards:
   q-d3td: { nid: 1797764573271, hash: rkf8p5ct, sync: vq36mzww }

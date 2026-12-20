@@ -2,8 +2,6 @@
 title: SQL
 publish: true
 date created: 2026-05-19
-tags:
-  - database
 flashcards:
   q-7nnr: { nid: 1797765421789, hash: vqpjjvau, sync: prv3sd3p }
   q-bk84: { nid: 1797765421852, hash: 3z6q9ei7, sync: d4v6b5sd }

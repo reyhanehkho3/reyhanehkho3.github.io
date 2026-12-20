@@ -2,9 +2,6 @@
 title: Legacy Code
 publish: true
 date created: 2026-08-28
-tags:
-  - backend
-
 flashcards:
   q-gin5: { nid: 1797764589343, hash: b9p2uzvz, sync: cjaxj4eq }
 ---

@@ -2,8 +2,6 @@
 title: Cardinality
 publish: true
 date created: 2026-08-29
-tags:
-  - database
 flashcards:
   q-6yu5: { nid: 1797765428068, hash: emuhq7ye, sync: zcz5jyqq }
 ---

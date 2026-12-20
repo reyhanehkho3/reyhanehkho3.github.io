@@ -3,11 +3,7 @@ title: Sprint
 publish: true
 date created: 2026-08-23
 tags:
-  - project-management
-
   - team-work
-
-  - ai
 flashcards:
   q-hi6t: { nid: 1797765389553, hash: n83hxpvc, sync: neyu5hmq }
   q-u9uc: { nid: 1797765389603, hash: 2n76eax8, sync: 79tuma6h }
@@ -39,4 +35,5 @@ A sprint isn't just "coding for two weeks." It follows a strict rhythm:
 
 ---
 [[Project-Management]]
+[[AI]]
 ^q-u9uc

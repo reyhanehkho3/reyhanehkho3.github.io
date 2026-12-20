@@ -2,11 +2,6 @@
 title: Zod
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-
-
-  - frontend
 flashcards:
   q-wkcd: { nid: 1797764572872, hash: 8azy4euc, sync: dx6xz2jt }
   q-62zm: { nid: 1797764572926, hash: 42my5wmw, sync: cppc9a4x }

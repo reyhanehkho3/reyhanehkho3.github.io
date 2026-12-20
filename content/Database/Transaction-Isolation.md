@@ -2,8 +2,6 @@
 title: Transaction Isolation
 publish:
 date created: 2026-08-29
-tags:
-  - database
 flashcards:
   q-zdkx: { nid: 1797765420747, hash: tactewu2, sync: gdnmqgir }
 ---

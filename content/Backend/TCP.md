@@ -3,7 +3,6 @@ title: TCP
 publish: true
 date created: 2026-11-24
 tags:
-  - backend
   - Sah
 flashcards:
   q-bint: { nid: 1797764575358, hash: 5v26vaag, sync: vzkdyntt }

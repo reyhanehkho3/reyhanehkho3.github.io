@@ -2,9 +2,6 @@
 title: Performance Test
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-  - test
 flashcards:
   q-phs4: { nid: 1797764582984, hash: 8nssejmf, sync: dt5kacs2 }
 ---

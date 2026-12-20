@@ -2,8 +2,6 @@
 title: Docker
 publish:
 date created: 2026-10-07
-tags:
-  - devops
 ---
 The basic setup is:
 

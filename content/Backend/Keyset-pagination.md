@@ -3,7 +3,6 @@ title: Keyset Pagination
 publish: true
 date created: 2026-12-16
 tags:
-  - backend
   - Sah
 flashcards:
   q-4mtz: { nid: 1797764589842, hash: 868mbeit, sync: 7sxxc58e }

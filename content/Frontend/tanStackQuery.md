@@ -2,8 +2,6 @@
 title: tanStackQuery
 publish: true
 date created: 2026-09-11
-tags:
-  - frontend
 flashcards:
   q-ehyx: { nid: 1797765406846, hash: iyy5dryz, sync: k6uv7gtf }
   q-kr7m: { nid: 1797765406903, hash: uz2cwyxi, sync: d4khtwsq }

@@ -2,8 +2,6 @@
 title: DNS
 publish:
 date created: 2026-10-20
-tags:
-  - backend
 flashcards:
   q-sqjs: { nid: 1797764596089, hash: tescu2qf, sync: mkdrtisr }
   q-7mc3: { nid: 1797764596152, hash: 8b7hvibw, sync: pi2ra4su }

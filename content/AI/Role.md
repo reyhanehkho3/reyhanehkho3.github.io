@@ -2,11 +2,6 @@
 title: Role
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-fut4: { nid: 1797765443575, hash: 7qg8j7uq, sync: c829f6gi }
 ---

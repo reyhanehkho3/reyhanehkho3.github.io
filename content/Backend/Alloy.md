@@ -2,8 +2,6 @@
 title: Alloy
 publish: true
 date created: 2026-11-09
-tags:
-  - backend
 flashcards:
   q-rav7: { nid: 1797764601301, hash: cxuy5c4k, sync: 4pr92rht }
   q-udsd: { nid: 1797764601349, hash: wbaiy8wq, sync: yj4gp585 }

@@ -3,7 +3,6 @@ title: Routing and Navigation
 publish:
 date created: 2026-09-10
 tags:
-  - frontend
   - basic
 flashcards:
   q-uimj: { nid: 1797765412024, hash: 9wck863i, sync: xaubbqyz }

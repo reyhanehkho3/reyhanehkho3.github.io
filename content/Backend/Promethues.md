@@ -2,8 +2,6 @@
 title:
 publish: true
 date created: 2026-11-09
-tags:
-  - backend
 flashcards:
   q-9yv9: { nid: 1797764581941, hash: 34mgq4zi, sync: ck2xnwq5 }
   q-3qgc: { nid: 1797764582006, hash: 7ve93xq6, sync: fwcx3ewp }

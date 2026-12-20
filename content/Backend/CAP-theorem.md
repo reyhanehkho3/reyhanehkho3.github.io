@@ -3,9 +3,6 @@ title: CAP theorem
 publish:
 date created: 2026-09-05
 tags:
-
-  - backend
-
   - cap
 flashcards:
   q-fhj7: { nid: 1797764599907, hash: fvujex9s, sync: uph8pbx3 }

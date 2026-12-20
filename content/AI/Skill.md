@@ -2,11 +2,6 @@
 title: Skill
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-
-  - agent
 flashcards:
   q-vvf2: { nid: 1797765442975, hash: dtyk2eh3, sync: 2eeehhgs }
 ---

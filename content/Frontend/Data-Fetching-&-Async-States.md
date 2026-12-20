@@ -3,7 +3,6 @@ title: Data Fetching and Async States
 publish:
 date created: 2026-09-10
 tags:
-  - frontend
   - basic
 flashcards:
   q-qk3j: { nid: 1797765416282, hash: 5yrwk5i7, sync: 3gfxb77t }

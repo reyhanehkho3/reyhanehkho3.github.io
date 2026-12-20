@@ -4,7 +4,6 @@ publish:
 date created: 2026-11-28
 tags:
   - Sah
-  - backend
 flashcards:
   q-9r2h: { nid: 1797764585715, hash: 3n4bavh9, sync: uyjdpcvj }
   q-7nnz: { nid: 1797764585779, hash: hmbjk9sb, sync: gyzxi73b }

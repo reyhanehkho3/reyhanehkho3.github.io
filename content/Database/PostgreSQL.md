@@ -2,8 +2,6 @@
 title: PostgreSQL
 publish: true
 date created: 2026-07-31
-tags:
-  - database
 flashcards:
   q-8juv: { nid: 1797765423538, hash: 4dfh6hwz, sync: zuwnim3t }
   q-t9j9: { nid: 1797765423611, hash: z2mkmzn6, sync: 3gnvpry5 }

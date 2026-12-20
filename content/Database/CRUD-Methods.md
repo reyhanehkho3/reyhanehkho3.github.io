@@ -2,8 +2,6 @@
 title: CRUD methods
 publish: true
 date created: 2026-07-29
-tags:
-  - database
 flashcards:
   q-37uc: { nid: 1797765428386, hash: cmxsb9i8, sync: s5uz37d5 }
 ---

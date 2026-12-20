@@ -2,8 +2,6 @@
 title: VRAM
 publish: true
 date created: 2026-09-11
-tags:
-  - database
 flashcards:
   q-a8sr: { nid: 1797765420044, hash: 2hwpmx2t, sync: bnsgjxtk }
   q-c9mf: { nid: 1797765420104, hash: wqdzd4q4, sync: 6n82rsiq }

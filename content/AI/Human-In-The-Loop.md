@@ -2,11 +2,6 @@
 title: Human In The Loop
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-btvi: { nid: 1797765445771, hash: j9rstcbk, sync: n2kx7r6c }
 ---

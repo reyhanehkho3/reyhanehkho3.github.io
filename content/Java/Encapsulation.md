@@ -2,10 +2,6 @@
 title: Encapsulation
 publish: true
 date created: 2026-05-24
-tags:
-  - java
-
-  - oop
 flashcards:
   q-7fs6: { hash: frh2k4sw }
   q-b7ur: { nid: 1797765404879, hash: 94dvbdzf, sync: 4na8avjm }
@@ -45,4 +41,5 @@ But this wouldn't work because we can't get access to str.
 
 ---
 [[Java]]
+[[OOP]]
 ^q-zgi9

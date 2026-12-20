@@ -2,8 +2,6 @@
 title: Definitions
 publish: true
 date created: 2026-08-12
-tags:
-  - software-development
 flashcards:
   q-f3z3: { nid: 1797765385766, hash: vpmwqgmc, sync: 497r4v5e }
 ---

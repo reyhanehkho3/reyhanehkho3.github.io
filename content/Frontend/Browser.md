@@ -2,8 +2,6 @@
 title: Browser
 publish: true
 date created: 2026-12-19
-tags:
-  - frontend
 flashcards:
   q-ukws: { nid: 1797765418164, hash: 73rpxu7x, sync: yv65pywt }
   q-yh6r: { nid: 1797765418222, hash: hq7mw2v4, sync: kw4i92au }

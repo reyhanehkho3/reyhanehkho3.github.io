@@ -3,7 +3,6 @@ title: Event-driven Architecture
 publish: true
 date created: 2026-12-19
 tags:
-  - backend
   - software-architecture-patterns
 flashcards:
   q-5bed: { nid: 1797764594331, hash: xuuswu7n, sync: jqqim55w }

@@ -3,7 +3,6 @@ title: Pinia
 publish: true
 date created: 2026-09-17
 tags:
-  - frontend
   - Nitros
 flashcards:
   q-xd5e: { nid: 1797765413188, hash: awa3hm6u, sync: 8shcmjqx }

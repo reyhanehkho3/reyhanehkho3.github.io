@@ -2,8 +2,6 @@
 title: YML
 publish: true
 date created: 2026-09-11
-tags:
-  - devops
 flashcards:
   q-yj6u: { nid: 1797765418659, hash: smrmi9hu, sync: etmnn4y8 }
   q-ahfn: { nid: 1797765418730, hash: nr7bvg2q, sync: p7wcmier }

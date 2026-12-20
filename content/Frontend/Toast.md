@@ -2,8 +2,6 @@
 title: Toast
 publish:
 date created: 2026-09-11
-tags:
-  - frontend
 flashcards:
   q-ewmp: { nid: 1797765409874, hash: ccf79k6k, sync: piksppki }
   q-6j4i: { nid: 1797765409924, hash: uijqu63q, sync: 59j9j5nq }

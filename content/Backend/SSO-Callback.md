@@ -3,7 +3,6 @@ title: SSO Callback
 publish: true
 date created: 2026-11-25
 tags:
-  - backend
   - Sah
 flashcards:
   q-zjxe: { nid: 1797764578551, hash: jevmgdye, sync: 3u97vh4x }

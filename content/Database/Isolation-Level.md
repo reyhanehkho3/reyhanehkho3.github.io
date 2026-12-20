@@ -2,8 +2,6 @@
 title: Isolation Level
 publish:
 date created: 2026-08-29
-tags:
-  - database
 flashcards:
   q-zfzj: { nid: 1797765425568, hash: 9h9iqh9x, sync: ubk3wdx2 }
 ---

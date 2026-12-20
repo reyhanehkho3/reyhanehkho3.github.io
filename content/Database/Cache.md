@@ -2,8 +2,6 @@
 title: Cache
 publish:
 date created: 2026-09-05
-tags:
-  - database
 flashcards:
   q-8pev: { nid: 1797765428210, hash: a7pr3it9, sync: 273jhc3g }
   q-huqj: { nid: 1797765428284, hash: w8yuussy, sync: 6a4mmdug }

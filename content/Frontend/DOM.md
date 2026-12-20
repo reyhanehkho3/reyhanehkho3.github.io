@@ -2,8 +2,6 @@
 title: DOM
 publish: true
 date created: 2026-12-19
-tags:
-  - frontend
 flashcards:
   q-i8bv: { nid: 1797765416636, hash: sbyv3v9r, sync: 5wx7cwj8 }
   q-2df5: { nid: 1797765416701, hash: v3wv2gbi, sync: 94e22nxc }
@@ -97,4 +95,5 @@ For example:
 
 ---
 [[Backend]]
+[[Frontend]]
 ^q-szf8

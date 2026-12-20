@@ -3,7 +3,6 @@ title: EXPLAIN
 publish: true
 date created: 2026-11-10
 tags:
-  - database
   - dba-agent
 flashcards:
   q-8sfr: { nid: 1797765427052, hash: sukdzc7f, sync: pp3sarz2 }

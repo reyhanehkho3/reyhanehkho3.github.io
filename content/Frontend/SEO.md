@@ -4,7 +4,6 @@ publish: true
 date created: 2026-11-25
 tags:
   - Sah
-  - frontend
 flashcards:
   q-vgda: { nid: 1797765411413, hash: n7zucptz, sync: azkeapdd }
   q-rkgn: { nid: 1797765411484, hash: snmnpk2i, sync: etna6n53 }

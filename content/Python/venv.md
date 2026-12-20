@@ -2,8 +2,6 @@
 title: venv
 publish:
 date created: 2026-07-12
-tags:
-  - python
 ---
 ## Setup
 First make the venv.

@@ -2,8 +2,6 @@
 title: Stream
 publish: true
 date created: 2026-05-28
-tags:
-  - java
 flashcards:
   q-hak6: { nid: 1797765403423, hash: 6s665esq, sync: adsbxugi }
 ---

@@ -2,11 +2,6 @@
 title: Faunction Calling
 publish:
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-ap3w: { nid: 1797765446095, hash: tpkn9azy, sync: ecvsv7tm }
 ---

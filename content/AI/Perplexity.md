@@ -2,8 +2,6 @@
 title: Perplexity
 publish: true
 date created: 2026-10-06
-tags:
-  - ai
 flashcards:
   q-4ew5: { nid: 1797765444949, hash: qqpayy9s, sync: vx3iqvxj }
   q-f7vw: { nid: 1797765444997, hash: txutguce, sync: bdprr64x }

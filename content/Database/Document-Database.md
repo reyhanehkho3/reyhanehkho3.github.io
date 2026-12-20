@@ -2,8 +2,6 @@
 title: Document Database
 publish: true
 date created: 2026-09-05
-tags:
-  - database
 flashcards:
   q-vphy: { nid: 1797765427239, hash: tgbgbh3g, sync: mtkehzby }
 ---

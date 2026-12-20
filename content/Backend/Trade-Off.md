@@ -2,11 +2,6 @@
 title: Trade Off
 publish:
 date created: 2026-08-29
-tags:
-  - architecture
-
-  - backend
-
 flashcards:
   q-r54b: { nid: 1797764574547, hash: 5s3wdwyi, sync: xni36pep }
 ---
@@ -23,4 +18,5 @@ flashcards:
 ---
 [[Backend]]
 [[My-Journey-In-Codeless]]
+[[Architecture]]
 ^q-r54b

@@ -2,9 +2,6 @@
 title: End-to-End (E2E) Test
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-  - test
 flashcards:
   q-pk4k: { nid: 1797764594860, hash: kzr3j2pd, sync: ez3a428s }
 ---

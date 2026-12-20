@@ -2,10 +2,6 @@
 title: ACID
 publish: true
 date created: 2026-05-17
-tags:
-  - database
-
-  - acid
 flashcards:
   q-kqen: { nid: 1797765429350, hash: 9nxkwb6a, sync: 99x72nve }
   q-y8rm: { nid: 1797765429402, hash: c9gh6jwj, sync: xjxeby28 }

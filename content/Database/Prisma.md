@@ -2,11 +2,6 @@
 title: Prisma
 publish: true
 date created: 2026-09-11
-tags:
-  - database
-
-  - orm
-
 flashcards:
   q-n3ww: { nid: 1797765423305, hash: cvh5bypv, sync: 39ag8xcr }
   q-ra86: { nid: 1797765423354, hash: fii692vu, sync: s9gtazbs }

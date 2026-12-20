@@ -2,8 +2,6 @@
 title: Pressure Test
 publish: true
 date created: 2026-10-07
-tags:
-  - devops
 flashcards:
   q-bgug: { nid: 1797765419036, hash: 4s5s3awk, sync: ndf82bqa }
   q-3aie: { hash: 4g2j7n7i }

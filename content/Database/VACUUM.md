@@ -3,7 +3,6 @@ title: VACUUM
 publish: true
 date created: 2026-11-10
 tags:
-  - database
   - dba-agent
 flashcards:
   q-ztz5: { nid: 1797765420454, hash: bedx5zf4, sync: 5m2ws6r2 }

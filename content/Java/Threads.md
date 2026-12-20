@@ -2,9 +2,6 @@
 title: Threads
 publish: true
 date created: 2026-08-06
-tags:
-  - java
-  - threads
 flashcards:
   q-b5hx: { nid: 1797765403070, hash: fzsapp7r, sync: v6g2bmae }
   q-wj5i: { nid: 1797765403120, hash: cm3gnqe7, sync: cuzaukj9 }

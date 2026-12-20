@@ -2,11 +2,6 @@
 title: Agentic Workflow
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-agh3: { nid: 1797765446772, hash: ebymzjq7, sync: 5aqzis93 }
 ---

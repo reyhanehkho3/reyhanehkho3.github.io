@@ -2,11 +2,6 @@
 title: CDN
 publish:
 date created: 2026-08-23
-tags:
-  - software-development
-
-  - backend
-
 flashcards:
   q-yzvw: { nid: 1797765386714, hash: k447hfaf, sync: j662y3vz }
   q-6tzm: { nid: 1797765386785, hash: thvg377q, sync: azzgiyfa }

@@ -2,9 +2,6 @@
 title: metadata
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-
 flashcards:
   q-vk4t: { nid: 1797764572349, hash: x2yt6xa9, sync: awevdat6 }
   q-2969: { nid: 1797764572407, hash: n2vwpsa6, sync: hru7n3a5 }

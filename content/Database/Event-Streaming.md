@@ -2,8 +2,6 @@
 title: Event Streaming
 publish: true
 date created: 2026-11-14
-tags:
-  - database
 flashcards:
   q-qh3u: { nid: 1797765426459, hash: 6vnzhnsy, sync: pxxxm3h3 }
   q-ikry: { hash: xh8ictpq }

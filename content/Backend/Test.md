@@ -2,9 +2,6 @@
 title: Test
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-  - test
 ---
 There are many types of tests in software development. The easiest way to understand them is by looking at **what part of the system they test**.
 

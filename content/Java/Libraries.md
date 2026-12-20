@@ -2,8 +2,6 @@
 title: Libraries
 publish: true
 date created: 2026-08-01
-tags:
-  - java
 flashcards:
   q-2j9n: { nid: 1797765404000, hash: kmzq345v, sync: uivkx5nm }
   q-i4fk: { nid: 1797765404046, hash: ra5ihkwi, sync: etq5kip6 }

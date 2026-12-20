@@ -3,7 +3,6 @@ title: Error Handling and User Experience
 publish: true
 date created: 2026-09-10
 tags:
-  - frontend
   - basic
 flashcards:
   q-76p2: { nid: 1797765416040, hash: qhg89qes, sync: je7942gu }

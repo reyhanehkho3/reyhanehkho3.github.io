@@ -2,11 +2,6 @@
 title: Session
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-z7c9: { nid: 1797765443098, hash: rcmxxtk5, sync: a6kjkh96 }
 ---

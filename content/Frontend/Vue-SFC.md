@@ -3,7 +3,6 @@ title: Vue Single-File Components (.vue)
 publish:
 date created: 2026-09-17
 tags:
-  - frontend
   - Nitros
 flashcards:
   q-c2sg: { nid: 1797765407976, hash: z6b3vkqu, sync: yqbtsug6 }

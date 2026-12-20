@@ -2,8 +2,6 @@
 title: SAGA Pattern
 publish: true
 date created: 2026-09-05
-tags:
-  - database
 flashcards:
   q-z7eh: { nid: 1797765421262, hash: 3mvtxxpz, sync: dm755agy }
   q-thbr: { nid: 1797765421333, hash: 4ejxkrkr, sync: cbvg8mve }

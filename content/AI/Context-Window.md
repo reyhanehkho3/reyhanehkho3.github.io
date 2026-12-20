@@ -2,11 +2,6 @@
 title: Context Window
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-qrgn: { nid: 1797765446271, hash: vzsv49tp, sync: h46b38fy }
 ---

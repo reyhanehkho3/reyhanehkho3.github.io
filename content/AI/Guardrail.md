@@ -2,11 +2,6 @@
 title: Guardrail
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-f2bs: { nid: 1797765445970, hash: 85b6garc, sync: 2rv95sge }
 ---

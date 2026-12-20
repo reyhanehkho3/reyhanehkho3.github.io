@@ -2,9 +2,6 @@
 title: Durability
 publish: true
 date created: 2026-08-29
-tags:
-  - database
-  - acid
 flashcards:
   q-8qzg: { nid: 1797765427135, hash: qezv2qyq, sync: mq7482kd }
 ---
@@ -22,4 +19,5 @@ flashcards:
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[ACID]]
 ^q-8qzg

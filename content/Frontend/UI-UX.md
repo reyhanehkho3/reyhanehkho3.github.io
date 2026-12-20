@@ -2,8 +2,6 @@
 title: UI/UX Design Leveling & System Design Guide
 publish: true
 date created: 2026-09-29
-tags:
-  - frontend
 flashcards:
   q-jad2: { nid: 1797765409501, hash: e43rwnrc, sync: vr3frbpu }
   q-6m68: { nid: 1797765409571, hash: 4rjdy56e, sync: t7s3px3q }

@@ -3,7 +3,6 @@ title: shadcn
 publish: true
 date created: 2026-09-10
 tags:
-  - frontend
   - basic
 flashcards:
   q-xe3j: { nid: 1797765407246, hash: s5nx54vp, sync: 4ahr5avw }

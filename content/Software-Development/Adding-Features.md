@@ -2,9 +2,6 @@
 title: Adding Features
 publish: true
 date created: 2026-08-12
-tags:
-  - software-development
-  - git
 flashcards:
   q-mqwc: { nid: 1797765387550, hash: m45ucy6u, sync: 4d4mmatv }
   q-yy8f: { nid: 1797765387615, hash: ur739s2s, sync: aknfzk69 }
@@ -43,4 +40,5 @@ A feature must be a usable vertical slice, not a collection of half-finished lay
 
 ---
 [[Software-Development]]
+[[Git]]
 ^q-yy8f

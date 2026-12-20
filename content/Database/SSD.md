@@ -2,8 +2,6 @@
 title: SSD
 publish:
 date created: 2026-08-29
-tags:
-  - database
 flashcards:
   q-zhsi: { nid: 1797765421431, hash: uee57eti, sync: pnja2pz2 }
 ---

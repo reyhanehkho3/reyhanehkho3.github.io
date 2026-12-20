@@ -2,9 +2,6 @@
 title: LLM
 publish: true
 date created: 2026-08-11
-tags:
-  - ai
-
 flashcards:
   q-frc3: { nid: 1797765445700, hash: 5k4aptb5, sync: a5ez9hfp }
 ---

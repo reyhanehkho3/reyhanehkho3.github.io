@@ -3,10 +3,7 @@ title: Open Search
 publish: true
 date created: 2026-09-11
 tags:
-  - backend
-
   - log
-
 flashcards:
   q-ux3b: { nid: 1797764584061, hash: 2caifzrq, sync: f8aag75s }
   q-s3j2: { nid: 1797764584128, hash: mwxninjm, sync: rfhwh275 }

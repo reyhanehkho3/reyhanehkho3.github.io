@@ -4,10 +4,6 @@ publish: true
 date created: 2026-09-17
 tags:
   - nodejs
-
-  - javascript
-
-
   - Nitros
 flashcards:
   q-3k4b: { nid: 1797765405351, hash: kwqp43wq, sync: supww72s }

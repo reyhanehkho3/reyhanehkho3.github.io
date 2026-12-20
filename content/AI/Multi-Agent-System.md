@@ -2,11 +2,6 @@
 title: Multi-Agent System
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-u73h: { nid: 1797765445250, hash: 85n9238j, sync: zrkx77w6 }
 ---

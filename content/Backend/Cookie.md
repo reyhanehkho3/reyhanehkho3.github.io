@@ -3,7 +3,6 @@ title: Cookie
 publish: true
 date created: 2026-11-25
 tags:
-  - backend
   - Sah
 flashcards:
   q-r5yx: { nid: 1797764597635, hash: iryevqtj, sync: 47s7xfh9 }

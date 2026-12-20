@@ -2,8 +2,6 @@
 title: Props
 publish: true
 date created: 2026-12-19
-tags:
-  - frontend
 flashcards:
   q-rtf9: { nid: 1797765412700, hash: he9t34h3, sync: jrjmveew }
   q-vm9w: { nid: 1797765412761, hash: kagmwmqx, sync: 6rtkg9ec }

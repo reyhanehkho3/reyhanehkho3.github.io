@@ -2,8 +2,6 @@
 title: CICD
 publish: true
 date created: 2026-08-27
-tags:
-  - software-development
 flashcards:
   q-b95n: { nid: 1797765386543, hash: c9yjm3q9, sync: j5m4qm5c }
 ---

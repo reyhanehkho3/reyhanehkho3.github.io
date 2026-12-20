@@ -2,9 +2,6 @@
 title: Syntax
 publish:
 date created: 2026-07-21
-tags:
-  - python
-  - syntax
 flashcards:
   q-zqgz: { nid: 1797765387932, hash: 4pxnff9u, sync: m6fbs5dw }
   q-7zx8: { nid: 1797765387985, hash: 9u93d66y, sync: fzrusfes }

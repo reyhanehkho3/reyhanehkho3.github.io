@@ -3,7 +3,6 @@ title: Fault Tolerance
 publish: true
 date created: 2026-12-15
 tags:
-  - backend
   - software-architecture-patterns
 flashcards:
   q-tnp3: { nid: 1797764594109, hash: ku68ia5c, sync: ynau7urr }

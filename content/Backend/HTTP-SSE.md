@@ -2,9 +2,6 @@
 title: HTTP SSE
 publish:
 date created: 2026-09-11
-tags:
-
-  - backend
 flashcards:
   q-qgeu: { nid: 1797764592382, hash: 636fvbr7, sync: spzp3zgs }
   q-e3yi: { nid: 1797764592432, hash: xe3j83ur, sync: tnun9ic8 }

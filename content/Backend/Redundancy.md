@@ -2,8 +2,6 @@
 title: Redundancy
 publish:
 date created: 2026-11-16
-tags:
-  - backend
 flashcards:
   q-kfs9: { nid: 1797764580428, hash: pju3fhqq, sync: 5jpjgz6i }
   q-6p58: { nid: 1797764580476, hash: hkfb268p, sync: j3cnxyi4 }

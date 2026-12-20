@@ -3,7 +3,6 @@ title: Composable
 publish:
 date created: 2026-09-11
 tags:
-  - frontend
   - basic
 flashcards:
   q-z73h: { nid: 1797765416942, hash: 9nhtqvij, sync: a6c4vbii }

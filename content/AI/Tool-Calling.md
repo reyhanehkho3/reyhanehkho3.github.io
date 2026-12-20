@@ -2,11 +2,6 @@
 title: Tool Calling
 publish: true
 date created: 2026-08-25
-tags:
-  - agent
-
-  - ai
-
 flashcards:
   q-uf8w: { nid: 1797765442413, hash: r5k99ajw, sync: 2uqpudje }
 ---

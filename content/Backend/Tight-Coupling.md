@@ -2,9 +2,6 @@
 title: Tight Coupling
 publish:
 date created: 2026-09-11
-tags:
-  - backend
-
 flashcards:
   q-a6qa: { nid: 1797764574866, hash: x2bvxhb3, sync: p592i58d }
   q-rckh: { nid: 1797764574930, hash: c3pc5gc9, sync: i8z5tyvv }

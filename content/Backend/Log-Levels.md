@@ -3,10 +3,7 @@ title: Log Levels
 publish:
 date created: 2026-09-11
 tags:
-  - backend
-
   - log
-
 flashcards:
   q-nnfn: { nid: 1797764588427, hash: j7v8cz5n, sync: fv6sb4th }
   q-uri4: { nid: 1797764588480, hash: ag8c3i92, sync: n3ib2f2g }

@@ -1,12 +1,6 @@
 ---
 title: Scaffolding
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
-
 publish: true
 flashcards:
   q-jgp4: { nid: 1797765443150, hash: ftcp3mzv, sync: mnxnuk5n }

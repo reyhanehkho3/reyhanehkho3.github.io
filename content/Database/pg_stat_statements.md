@@ -3,7 +3,6 @@ title: pg_stat_statements
 publish: true
 date created: 2026-11-10
 tags:
-  - database
   - dba-agent
 flashcards:
   q-dxxk: { nid: 1797765419626, hash: fvi27eq6, sync: 9quarevp }

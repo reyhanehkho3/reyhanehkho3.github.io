@@ -2,8 +2,6 @@
 title: ORM
 date created: 2026-09-11
 publish: true
-tags:
-  - database
 flashcards:
   q-tyj2: { nid: 1797765423885, hash: f8i38zrd, sync: pv98jza8 }
   q-wtys: { nid: 1797765423955, hash: mumfqqgt, sync: wurtdha4 }

@@ -2,8 +2,6 @@
 title: TLS (Transport Layer Security)
 publish: true
 date created: 2026-11-10
-tags:
-  - backend
 flashcards:
   q-vewf: { nid: 1797764575063, hash: 346tdrfi, sync: zhm9ar4c }
   q-rvgy: { nid: 1797764575127, hash: aye798c8, sync: 42qz9saa }

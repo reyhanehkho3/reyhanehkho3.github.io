@@ -2,8 +2,6 @@
 title: Lambda
 publish: true
 date created: 2026-05-28
-tags:
-  - java
 flashcards:
   q-u72i: { nid: 1797765404303, hash: 3ru7a5uw, sync: 9jj6323a }
   q-tqe9: { nid: 1797765404349, hash: m3ek2vzs, sync: cyzfbnru }

@@ -2,9 +2,6 @@
 title: WebSocket
 publish:
 date created: 2026-08-29
-tags:
-  - backend
-
 flashcards:
   q-knbi: { nid: 1797764573545, hash: bfj5cbe2, sync: jjjsxbrq }
 ---

@@ -2,8 +2,6 @@
 title: Denormalization
 publish:
 date created: 2026-09-05
-tags:
-  - database
 flashcards:
   q-rhn5: { nid: 1797765427454, hash: 88ezaxj9, sync: rpev63mh }
   q-9wyk: { nid: 1797765427514, hash: pfgr8yem, sync: 4hjkkcuq }

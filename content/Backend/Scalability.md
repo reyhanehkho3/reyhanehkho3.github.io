@@ -2,9 +2,6 @@
 title: Scalability
 publish:
 date created: 2026-08-27
-tags:
-  - backend
-
 flashcards:
   q-cgqe: { nid: 1797764577892, hash: njxy5sjj, sync: sjxfucus }
 ---

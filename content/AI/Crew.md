@@ -2,11 +2,6 @@
 title: Crew
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-thzz: { nid: 1797765446201, hash: 34d3gui4, sync: 84q2tzcu }
 ---

@@ -2,8 +2,6 @@
 title: Replica
 publish:
 date created: 2026-10-07
-tags:
-  - database
 flashcards:
   q-y7qy: { nid: 1797765422414, hash: 5zjn78vv, sync: v3h388gf }
   q-sbuu: { nid: 1797765422484, hash: efp8up6i, sync: 9ire7zxn }

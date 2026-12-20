@@ -2,8 +2,6 @@
 title: Infrastructure
 publish: true
 date created: 2026-08-23
-tags:
-  - software-development
 flashcards:
   q-7sdn: { nid: 1797765385284, hash: 657bi8g6, sync: 3h7c863a }
   q-qdhw: { nid: 1797765385334, hash: 4m35wfwx, sync: as3tkk5a }

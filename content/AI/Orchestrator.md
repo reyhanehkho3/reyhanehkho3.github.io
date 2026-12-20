@@ -2,11 +2,6 @@
 title: Orchestrator
 publish: true
 date created: 2026-08-12
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-s64w: { nid: 1797765445201, hash: 25fj9zjp, sync: 9e4kcfai }
 ---

@@ -2,11 +2,6 @@
 title: MCP Inspector
 publish:
 date created: 2026-09-11
-tags:
-  - mcp
-
-  - agent
-
 flashcards:
   q-fqi4: { nid: 1797765445463, hash: 4pa8z6h8, sync: bix7jmr9 }
 ---

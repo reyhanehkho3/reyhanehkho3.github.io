@@ -2,11 +2,6 @@
 title: Isolation
 publish: true
 date created: 2026-08-29
-tags:
-  - database
-
-
-  - acid
 flashcards:
   q-4z3b: { nid: 1797765425476, hash: 6t4zhm5p, sync: 73mvgkdn }
 ---
@@ -23,4 +18,5 @@ flashcards:
 ---
 [[Database]]
 [[My-Journey-In-Codeless]]
+[[ACID]]
 ^q-4z3b

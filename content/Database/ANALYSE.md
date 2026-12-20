@@ -3,7 +3,6 @@ title: ANALYSE
 publish: true
 date created: 2026-11-10
 tags:
-  - database
   - dba-agent
 flashcards:
   q-738n: { nid: 1797765429253, hash: zzkaxvvi, sync: 49hz7xf2 }

@@ -2,8 +2,6 @@
 title: RBAC
 publish: true
 date created: 2026-11-25
-tags:
-  - backend
 flashcards:
   q-fba5: { nid: 1797764581653, hash: n939snqs, sync: ic5i8xm6 }
   q-bit9: { nid: 1797764581709, hash: unafnkd6, sync: u97nvj2d }

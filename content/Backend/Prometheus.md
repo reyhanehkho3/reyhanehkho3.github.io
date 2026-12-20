@@ -2,9 +2,6 @@
 title: Prometheus
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-
 flashcards:
   q-gyyu: { hash: dzu3cnvs }
   q-xw9e: { nid: 1797764582228, hash: qfwc5ukt, sync: e54kdxar }

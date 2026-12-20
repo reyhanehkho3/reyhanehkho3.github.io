@@ -2,8 +2,6 @@
 title: Risk, AI Error Control, and Testing
 publish: true
 date created: 2026-08-12
-tags:
-  - ai
 flashcards:
   q-j3wg: { nid: 1797765447299, hash: rq32ifbh, sync: 8ym8sxv9 }
   q-zkpt: { nid: 1797765447347, hash: spftfm73, sync: 7rugrwac }

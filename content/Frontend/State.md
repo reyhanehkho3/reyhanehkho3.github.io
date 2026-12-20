@@ -2,8 +2,6 @@
 title: State
 publish: true
 date created: 2026-12-19
-tags:
-  - frontend
 flashcards:
   q-y3ns: { nid: 1797765410101, hash: gjd2apps, sync: yd4yxnd5 }
   q-uwhv: { nid: 1797765410186, hash: cjqihmfn, sync: cryp8sby }

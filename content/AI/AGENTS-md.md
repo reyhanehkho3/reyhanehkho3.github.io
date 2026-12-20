@@ -2,11 +2,6 @@
 title: AGENTS.md
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-n82t: { nid: 1797765447471, hash: iwwf8uh4, sync: bzz37kuh }
 ---

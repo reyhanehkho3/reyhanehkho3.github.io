@@ -3,7 +3,6 @@ title: Absolute Timeout
 publish: true
 date created: 2026-11-25
 tags:
-  - backend
   - Sah
 flashcards:
   q-6b4p: { nid: 1797764601588, hash: 8c3c64uc, sync: inx8hdb4 }

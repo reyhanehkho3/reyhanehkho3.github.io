@@ -3,7 +3,6 @@ title: Clean Architecture
 publish: true
 date created: 2026-11-29
 tags:
-  - backend
   - Sah
 flashcards:
   q-hqk5: { nid: 1797764598514, hash: 4x8rrhba, sync: hhrmsnxj }

@@ -2,8 +2,6 @@
 title: TDD
 publish: true
 date created: 2026-08-23
-tags:
-  - software-development
 flashcards:
   q-pjc4: { nid: 1797765383951, hash: 3p7txgpn, sync: w5dgyvet }
 ---

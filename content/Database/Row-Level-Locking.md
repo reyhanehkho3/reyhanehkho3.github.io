@@ -2,8 +2,6 @@
 title: Row-Level locking
 publish: true
 date created: 2026-09-05
-tags:
-  - database
 flashcards:
   q-k25r: { nid: 1797765422131, hash: ix966h95, sync: nrvx26zw }
 ---

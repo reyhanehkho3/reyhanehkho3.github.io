@@ -2,9 +2,6 @@
 title: Grafana
 publish: true
 date created: 2026-09-11
-tags:
-  - backend
-
 flashcards:
   q-aez8: { nid: 1797764593012, hash: f488yvem, sync: a3j8ka4z }
   q-zkhq: { nid: 1797764593087, hash: wx58a6j6, sync: wi36k56g }

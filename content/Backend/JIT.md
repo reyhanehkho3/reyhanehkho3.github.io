@@ -3,7 +3,6 @@ title: JIT
 publish: true
 date created: 2026-11-28
 tags:
-  - backend
   - Sah
 flashcards:
   q-i4mk: { nid: 1797764591036, hash: khm4g6z2, sync: 7xkj6h95 }

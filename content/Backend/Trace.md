@@ -2,9 +2,6 @@
 title: Trace
 publish: true
 date created: 2026-08-27
-tags:
-
-  - backend
 flashcards:
   q-vpsb: { nid: 1797764574619, hash: 386sdtx5, sync: add4dzvq }
   q-3tsa: { nid: 1797764574673, hash: z9sdqxfx, sync: by6nkvsj }

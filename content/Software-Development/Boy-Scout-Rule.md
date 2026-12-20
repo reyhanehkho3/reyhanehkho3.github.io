@@ -2,8 +2,6 @@
 title: Boy Scout Rule
 publish:
 date created: 2026-09-11
-tags:
-  - software-development
 flashcards:
   q-7nzx: { nid: 1797765387188, hash: rcxba9fc, sync: 65awdb8s }
 ---

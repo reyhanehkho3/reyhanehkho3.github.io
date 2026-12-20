@@ -3,7 +3,6 @@ title: SCIM
 publish: true
 date created: 2026-11-28
 tags:
-  - backend
   - Sah
 flashcards:
   q-6d6c: { nid: 1797764579678, hash: 4cjq96p2, sync: pei2q725 }

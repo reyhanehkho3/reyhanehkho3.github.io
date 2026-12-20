@@ -2,11 +2,6 @@
 title: REST API
 publish: true
 date created: 2026-05-17
-tags:
-
-  - backend
-
-  - websocket
 flashcards:
   q-sxzd: { nid: 1797764581275, hash: fe98q34y, sync: 5z8edayw }
   q-3qjs: { nid: 1797764581326, hash: zwgkxc3x, sync: 7446b85x }
@@ -332,4 +327,5 @@ So you shouldn't choose WebSockets simply because they're "faster." **Use them w
 
 [[Backend]]
 [[My-Journey-In-Codeless]]
+[[WebSocket]]
 ^q-rmir

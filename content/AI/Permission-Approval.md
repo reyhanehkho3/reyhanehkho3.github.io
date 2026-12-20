@@ -2,11 +2,6 @@
 title: Permission / Approval
 publish: true
 date created: 2026-08-25
-tags:
-  - ai
-
-  - agent
-
 flashcards:
   q-jcff: { nid: 1797765445150, hash: pcpripmq, sync: nt7cyhix }
 ---
