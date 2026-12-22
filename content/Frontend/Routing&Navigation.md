@@ -2,8 +2,6 @@
 title: Routing and Navigation
 publish:
 date created: 2026-09-10
-tags:
-  - basic
 flashcards:
   q-uimj: { nid: 1797765412024, hash: 9wck863i, sync: xaubbqyz }
   q-irqj: { nid: 1797765412077, hash: rmy2h9xb, sync: 8jicjtnw }

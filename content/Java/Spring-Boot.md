@@ -2,8 +2,6 @@
 title: Spring Boot
 publish: true
 date created: 2026-05-28
-tags:
-  - springboot
 flashcards:
   q-z9tc: { nid: 1797765403550, hash: awe39tfv, sync: i9f3haaf }
   q-u4xi: { nid: 1797765403596, hash: mupet9cq, sync: ggzvfmqb }

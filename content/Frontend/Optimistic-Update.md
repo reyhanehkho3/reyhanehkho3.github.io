@@ -2,8 +2,6 @@
 title: Optimistic Update
 publish: true
 date created: 2026-09-10
-tags:
-  - basic
 flashcards:
   q-ajnn: { nid: 1797765413833, hash: snsuk9nc, sync: 8gwxt3fa }
   q-qcu3: { nid: 1797765413908, hash: ridx54sh, sync: ue6h6b63 }

@@ -2,8 +2,6 @@
 title: Bean
 publish: true
 date created: 2026-08-01
-tags:
-  - springframework
 flashcards:
   q-pab4: { nid: 1797765405249, hash: qtgpxbet, sync: ia4hzyic }
 ---

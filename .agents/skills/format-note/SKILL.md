@@ -18,7 +18,8 @@ Match the note's primary topic against the folders under `content/`:
 | --- | --- |
 | `content/AI/` | AI, LLMs, RAG, MCP, prompts, agents, and agent-workflow concepts (e.g., `Session`, `Router`, `Sandbox`, `Scaffolding`, `Spec-driven-Development`) |
 | `content/Architecture/` | Software architecture concepts, styles, and patterns (`Architecture`, `Architecture-Style`, `ADR`, `DDD`, `MVC`, `SOA`, `CAP-theorem`, `Clean-Architecture`, `Hexagonal-Architecture`, `Microservice-Architecture`, `Monolithic-Architecture`, `Modular-Architecture`, `Federation-Architecture`, `Event-driven-architecture`, `Big-ball-of-mud`, `Dependency-Injection`, `Separation-Of-Concerns`, `Tight-Coupling`) |
-| `content/Backend/` | Server concepts, APIs, auth/security (`JWT`, `OAuth`, `RBAC`, `CSRF`, `XSS`, `SSO`, `Keycloak`), backend testing, DTOs |
+| `content/Security/` | Authentication, authorization, IAM, session security, web security & encryption (`JWT`, `OAuth`, `OIDC`, `PKCE`, `RBAC`, `SSO`, `SSO-Callback`, `SCIM`, `LDAP`, `Keycloak`, `OTP`, `JIT`, `Cookie`, `Absolute-Timeout`, `Idel-Timeout`, `CSRF`, `XSS`, `WAF`, `Encryption`) |
+| `content/Backend/` | Server concepts, APIs, backend testing, DTOs |
 | `content/Database/` | Databases, SQL, transactions, ACID, indexing, locks, pagination (`Cursor`, `Keyset-pagination`), pooling (`Pool`), ORMs, Redis, caching |
 | `content/Network/` | Protocols & networking (`HTTP`, `HTTPS`, `SSL`, `TLS`, `TCP`, `DNS`, `VLAN`, `SSE`, `Streamable-HTTP`, `WebSocket`) |
 | `content/DevOps/` | Deployment, infrastructure, reverse proxy/web server (`Nginx`), containers (`Docker` setup), observability stack (`Prometheus`, `Grafana`, `Alloy`, `OpenTelemetry`, `Log-Rotation`), clustering, load/pressure testing (`K6`) |
@@ -60,8 +61,8 @@ date created: YYYY-MM-DD
 Rules:
 - Use `date created:` (NOT `date:`). Keep an existing `date created:` value if already present.
 - **Never** modify, invent, or delete `flashcards:` metadata or `^q-xxxx` block IDs—Obsidian manages those for Anki sync.
-- **Remove duplicate tags:** any frontmatter tag whose lowercase name matches an existing note filename in `content/` (e.g., `backend`, `database`, `frontend`, `ai`, `agent`, `network`, `java`, `javascript`, `python`, `devops`, `git`, `acid`, `oop`, `architecture`, `test`, `software-development`, `project-management`, `api`, `product`, `orm`, `vue`, `rag`, `mcp`, `websocket`, `django`, etc.) MUST be removed from `tags:` and represented as a `[[Wikilink]]` backlink instead.
-- **Keep non-note tags** that have no corresponding file (e.g., `Sah`, `Nitros`, `dba-agent`, `uni`, `basic`, `log`, `software-architecture-patterns`, `cap`, `gateway`, `security`, `springframework`, `nodejs`, `hardware`, `design-pattern`, `protocol`, `book`, `springboot`, `team-work`, `framework`).
+- **Remove duplicate tags:** any frontmatter tag whose name matches an existing note filename in `content/`—including case, hyphen/space/underscore differences, or clear abbreviations/aliases (e.g., `springboot` → `Spring-Boot`, `springframework` → `Spring-Framework`, `nodejs` → `Node-js`, `cap` → `CAP-theorem`, `gateway` → `API-GW`, `software-architecture-patterns` → `Architecture-Pattern`, plus exact matches like `backend`, `database`, `frontend`, `ai`, `agent`, `network`, `java`, `javascript`, `python`, `devops`, `git`, `acid`, `oop`, `architecture`, `test`, `software-development`, `project-management`, `api`, `product`, `orm`, `vue`, `rag`, `mcp`, `websocket`, `django`, etc.)—MUST be removed from `tags:` and represented as a `[[Wikilink]]` backlink instead (unless self-linking).
+- **Keep non-note tags** that have no corresponding file (e.g., `Sah`, `Nitros`, `dba-agent`, `uni`, `log`, `hardware`, `design-pattern`, `protocol`, `book`, `team-work`, `framework`).
 - If no tags remain, omit the `tags:` key completely (never leave an empty `tags:`).
 
 ## 3. Structure Headings & `#card` Flashcards

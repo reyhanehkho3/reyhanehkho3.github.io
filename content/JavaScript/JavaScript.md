@@ -2,7 +2,6 @@
 title: JavaScript
 publish: true
 date created: 2026-09-11
-tags:
 flashcards:
   q-q89n: { nid: 1797765406545, hash: 4femsii5, sync: 2jsemtmu }
 ---

@@ -2,7 +2,6 @@
 title: Concepts Of Programming Languages
 publish: true
 date created: 2026-12-10
-tags:
 ---
 Chapter 1 Preliminaries 
 1. [[Reasons-for-Studying-concepts-of-Programming-Languages]]

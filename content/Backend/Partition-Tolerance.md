@@ -2,8 +2,6 @@
 title: Partition Tolerance
 publish: true
 date created: 2026-08-29
-tags:
-  - cap
 flashcards:
   q-qkk4: { nid: 1797764583555, hash: dryqc42a, sync: idq6xfbf }
 ---
@@ -25,4 +23,5 @@ flashcards:
 [[My-Journey-In-Codeless]]
 [[Availability]]
 [[Kubernetes]]
+[[CAP-theorem]]
 ^q-qkk4

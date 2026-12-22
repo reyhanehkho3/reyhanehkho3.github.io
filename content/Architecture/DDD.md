@@ -2,8 +2,6 @@
 title: Domain Driven Design
 publish: true
 date created: 2026-12-19
-tags:
-  - software-architecture-patterns
 flashcards:
   q-yzbb: { nid: 1797764596510, hash: 9pgppvt2, sync: 5ka4gnyk }
   q-m9dv: { nid: 1797764596579, hash: nkbxii94, sync: 9vc3zgfw }
@@ -144,4 +142,5 @@ DDD also provides concepts for modeling the business inside the code.
 
 ---
 [[Architecture]]
+[[Architecture-Pattern]]
 ^q-cvgq

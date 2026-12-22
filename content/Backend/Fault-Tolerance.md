@@ -2,8 +2,6 @@
 title: Fault Tolerance
 publish: true
 date created: 2026-12-15
-tags:
-  - software-architecture-patterns
 flashcards:
   q-tnp3: { nid: 1797764594109, hash: ku68ia5c, sync: ynau7urr }
   q-y2i2: { nid: 1797764594174, hash: g8dv9xnx, sync: wsjpwi95 }
@@ -65,4 +63,5 @@ These concepts are related but not exactly the same.
 [[Backend]]
 [[Availability]]
 [[High-Availability]]
+[[Architecture-Pattern]]
 ^q-mqrq

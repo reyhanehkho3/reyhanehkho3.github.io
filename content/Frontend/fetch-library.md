@@ -2,8 +2,6 @@
 title: Fetch Library
 publish: true
 date created: 2026-09-10
-tags:
-  - basic
 flashcards:
   q-vf6h: { nid: 1797765407770, hash: 7jppk7fh, sync: 5a58nm9s }
   q-h8bu: { nid: 1797765407820, hash: t3smig78, sync: ft27v3q9 }

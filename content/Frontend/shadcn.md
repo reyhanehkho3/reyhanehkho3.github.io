@@ -2,8 +2,6 @@
 title: shadcn
 publish: true
 date created: 2026-09-10
-tags:
-  - basic
 flashcards:
   q-xe3j: { nid: 1797765407246, hash: s5nx54vp, sync: 4ahr5avw }
   q-pas5: { nid: 1797765407297, hash: agp6qkqy, sync: 3tm2svuu }

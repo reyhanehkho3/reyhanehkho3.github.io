@@ -3,8 +3,7 @@ title: CPU
 publish: true
 date created: 2026-11-11
 tags:
-  - basic
-  - hardware
+- hardware
 flashcards:
   q-4vjg: { nid: 1797764599450, hash: 46cz8ng3, sync: bjqk8jyj }
   q-28v6: { nid: 1797764599526, hash: w6xvw844, sync: p3g84zvq }

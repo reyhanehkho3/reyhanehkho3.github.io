@@ -2,7 +2,6 @@
 title: List of Unknowns
 publish: true
 date created: 2026-09-10
-tags:
 ---
 # 1. Frontend
 
@@ -75,9 +74,9 @@ The frontend is the application the user interacts with.
 
 - Browser storage
 
-- [[Backend/Cookie|Cookies]]
+- [[Security/Cookie|Cookies]]
 
-- CORS
+- [[CORS]]
 
 - SSG
 
@@ -139,7 +138,7 @@ This is the **communication protocol** between frontend and backend.
 
 - Header
 
-- [[Backend/Cookie|Cookie]]
+- [[Security/Cookie|Cookie]]
 
 - Authorization header
 
@@ -803,7 +802,7 @@ Learn:
 - Role
 
     
-- [[Backend/RBAC|RBAC]]
+- [[Security/RBAC|RBAC]]
     
 - ABAC
     
@@ -1014,9 +1013,9 @@ Learn these gradually:
     
 - CORS
     
-- [[Backend/CSRF|CSRF]]
+- [[Security/CSRF|CSRF]]
     
-- [[Backend/XSS|XSS]]
+- [[Security/XSS|XSS]]
     
 - SQL injection
     

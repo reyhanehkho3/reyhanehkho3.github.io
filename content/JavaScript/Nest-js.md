@@ -4,7 +4,6 @@ publish: true
 date created: 2026-09-17
 tags:
   - Nitros
-  - nodejs
 flashcards:
   q-emyf: { nid: 1797765406071, hash: tfcf3377, sync: i7auwdan }
   q-2fw3: { nid: 1797765406120, hash: pwyd3tad, sync: kkcsz4qk }
@@ -228,4 +227,5 @@ If your project has a **`backend/` directory containing things like `app.module.
 [[Architecture]]
 [[HTTP]]
 [[TypeScript]]
+[[Node-js]]
 ^q-bxag

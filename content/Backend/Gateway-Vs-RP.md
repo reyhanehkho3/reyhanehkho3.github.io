@@ -2,8 +2,6 @@
 title: Gateway Vs. Reverse Proxy
 publish:
 date created: 2026-10-20
-tags:
-  - gateway
 flashcards:
   q-ztmt: { nid: 1797764593313, hash: 4bcmtnqd, sync: svptj645 }
   q-esu3: { nid: 1797769789730, hash: rdbccrqw, sync: m2swggfn }

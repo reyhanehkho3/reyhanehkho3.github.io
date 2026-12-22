@@ -2,8 +2,6 @@
 title: Hook
 publish: true
 date created: 2026-09-11
-tags:
-  - basic
 flashcards:
   q-ytz5: { nid: 1797765414405, hash: ibrxqq9y, sync: g4zjgzxq }
   q-bgkz: { nid: 1797765414453, hash: 9cw2ccjf, sync: 9j8ehifd }

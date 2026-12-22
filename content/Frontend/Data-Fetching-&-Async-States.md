@@ -2,8 +2,6 @@
 title: Data Fetching and Async States
 publish:
 date created: 2026-09-10
-tags:
-  - basic
 flashcards:
   q-qk3j: { nid: 1797765416282, hash: 5yrwk5i7, sync: 3gfxb77t }
   q-ait7: { nid: 1797765416325, hash: 3nvgmhu3, sync: 25u9qe53 }

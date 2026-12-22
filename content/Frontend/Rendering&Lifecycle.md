@@ -2,8 +2,6 @@
 title: Rendering and Lifecycle
 publish: true
 date created: 2026-09-10
-tags:
-  - basic
 flashcards:
   q-krwe: { nid: 1797765412320, hash: w44mrncq, sync: mbbnhhmt }
   q-umtf: { nid: 1797765412378, hash: rm9vwuth, sync: bz6nrv9z }

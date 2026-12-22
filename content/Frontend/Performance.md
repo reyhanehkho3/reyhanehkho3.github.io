@@ -2,8 +2,6 @@
 title: Performance
 publish: true
 date created: 2026-09-10
-tags:
-  - basic
 flashcards:
   q-s4j7: { nid: 1797765413506, hash: tyjme2ta, sync: reb86fuh }
   q-374c: { nid: 1797765413551, hash: d845n6vi, sync: iu4gn5k6 }

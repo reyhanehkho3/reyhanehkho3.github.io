@@ -2,8 +2,6 @@
 title: Event-driven Architecture
 publish: true
 date created: 2026-12-19
-tags:
-  - software-architecture-patterns
 flashcards:
   q-5bed: { nid: 1797764594331, hash: xuuswu7n, sync: 6u5mknzm }
   q-rumv: { nid: 1797764594402, hash: uavph6ce, sync: my8fu3mf }
@@ -137,4 +135,5 @@ Service A ---> Event Broker
 [[Eventual-Consistency]]
 [[Redis]]
 [[Scalability]]
+[[Architecture-Pattern]]
 ^q-2f4h

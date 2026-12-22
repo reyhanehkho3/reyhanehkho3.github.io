@@ -2,8 +2,6 @@
 title: Composable
 publish:
 date created: 2026-09-11
-tags:
-  - basic
 flashcards:
   q-z73h: { nid: 1797765416942, hash: 9nhtqvij, sync: a6c4vbii }
   q-47tx: { nid: 1797765417004, hash: 46kkijby, sync: xbdyr4au }

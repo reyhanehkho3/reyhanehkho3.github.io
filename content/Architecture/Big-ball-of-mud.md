@@ -2,8 +2,6 @@
 title: Big ball of mud
 publish: true
 date created: 2026-12-19
-tags:
-  - software-architecture-patterns
 flashcards:
   q-tw69: { nid: 1797764600313, hash: 27fjum2q, sync: fskfv7bp }
   q-r5q2: { nid: 1797764600379, hash: aggvgrpn, sync: hfxwyrvy }
@@ -105,4 +103,5 @@ Some common practices help prevent it:
 [[HTTP]]
 [[Hexagonal-Architecture]]
 [[Technical-Debt]]
+[[Architecture-Pattern]]
 ^q-9p4m

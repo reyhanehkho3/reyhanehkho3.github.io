@@ -2,8 +2,6 @@
 title: State Mangement
 publish: true
 date created: 2026-09-10
-tags:
-  - basic
 flashcards:
   q-qidw: { nid: 1797765410370, hash: kpvt9y8t, sync: 9hsx4xdc }
   q-eaua: { nid: 1797765410436, hash: uqeidc6g, sync: metjxh5x }
