@@ -6,7 +6,7 @@ flashcards:
   q-3xuw: { nid: 1797764583080, hash: qcm54zyy, sync: 7xqmq2id }
   q-ktux: { nid: 1797764583153, hash: nzveu45a, sync: jg4vzz87 }
   q-uauh: { nid: 1797764583221, hash: kbvy5arz, sync: 8wvx3478 }
-  q-yyp3: { nid: 1797764583279, hash: qxvg9f5c, sync: f9cb6rgr }
+  q-yyp3: { nid: 1797764583279, hash: qxvg9f5c, sync: 9862ethe }
 ---
 ## Payload #card
 

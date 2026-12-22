@@ -40,6 +40,7 @@ The frontend is responsible for things like:
 - [[Error-Handling-&-User-Experience]]
 - [[fetch-library]]
 - [[Axios]]
+- [[CORS]]
 - [[Forms&Validation]]
 - [[Hook]]
 - [[HSB]]

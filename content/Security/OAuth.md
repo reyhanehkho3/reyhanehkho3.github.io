@@ -5,12 +5,12 @@ date created: 2026-11-28
 tags:
   - Sah
 flashcards:
-  q-9r2h: { nid: 1797764585715, hash: 3n4bavh9, sync: uyjdpcvj }
-  q-7nnz: { nid: 1797764585779, hash: hmbjk9sb, sync: gyzxi73b }
-  q-gfsj: { nid: 1797764585825, hash: hdy5ckrp, sync: hqpx6g4z }
-  q-bnmf: { nid: 1797764585878, hash: whh7wuvq, sync: waus75e9 }
-  q-rbsi: { nid: 1797764585928, hash: 3vi3h75z, sync: y5wedfue }
-  q-c7xb: { nid: 1797764585976, hash: pucycy7x, sync: 49hxh9df }
+  q-9r2h: { nid: 1797764585715, hash: 3n4bavh9, sync: ujb5wdeb }
+  q-7nnz: { nid: 1797764585779, hash: hmbjk9sb, sync: 62nnx5rp }
+  q-gfsj: { nid: 1797764585825, hash: hdy5ckrp, sync: 7izcxdsn }
+  q-bnmf: { nid: 1797764585878, hash: whh7wuvq, sync: ypgewtb5 }
+  q-rbsi: { nid: 1797764585928, hash: 3vi3h75z, sync: immmwqxu }
+  q-c7xb: { nid: 1797764585976, hash: f6kq3i2a, sync: msbhbq7b }
 ---
 ## OAuth #card
 
@@ -130,7 +130,7 @@ OIDC answers: _Who is the user?_
 
 
 ---
-[[Backend]]
+[[Security]]
 [[API]]
 [[OIDC]]
 ^q-c7xb

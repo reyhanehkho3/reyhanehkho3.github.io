@@ -5,14 +5,14 @@ date created: 2026-11-28
 tags:
   - Sah
 flashcards:
-  q-3yhf: { nid: 1797764590224, hash: 3a4wtzrp, sync: meetaf2q }
-  q-6zgn: { nid: 1797764590279, hash: 535ut57u, sync: 389f7dxh }
-  q-qz5j: { nid: 1797764590327, hash: tt3up54s, sync: r6r8pmcd }
-  q-tupd: { nid: 1797764590381, hash: x9hucqve, sync: 58bpi6ew }
-  q-r635: { nid: 1797764590457, hash: 8gj94tg7, sync: uz3kyjqm }
-  q-pd9k: { nid: 1797764590525, hash: vcrdeqp3, sync: 264yeawg }
-  q-y822: { nid: 1797764590576, hash: m8iqef5c, sync: t2rybx53 }
-  q-9ca9: { nid: 1797764590679, hash: z8k7jhhd, sync: tai9gxuk }
+  q-3yhf: { nid: 1797764590224, hash: 3a4wtzrp, sync: zgr5xu2n }
+  q-6zgn: { nid: 1797764590279, hash: 535ut57u, sync: xq5vj7df }
+  q-qz5j: { nid: 1797764590327, hash: tt3up54s, sync: g9ggyn4v }
+  q-tupd: { nid: 1797764590381, hash: x9hucqve, sync: r5jks8cu }
+  q-r635: { nid: 1797764590457, hash: 8gj94tg7, sync: gq8e76ux }
+  q-pd9k: { nid: 1797764590525, hash: vcrdeqp3, sync: yksixugh }
+  q-y822: { nid: 1797764590576, hash: m8iqef5c, sync: agzwsyei }
+  q-9ca9: { nid: 1797764590679, hash: 7qrs8j9w, sync: mzject2s }
 ---
 ## Keycloak #card
 
@@ -190,7 +190,7 @@ Official website: [https://www.keycloak.org/](https://www.keycloak.org/?utm_sour
 
 
 ---
-[[Backend]]
+[[Security]]
 [[Deployment]]
 [[Docker]]
 [[LDAP]]

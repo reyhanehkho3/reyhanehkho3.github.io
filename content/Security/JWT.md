@@ -3,7 +3,7 @@ title: JWT
 publish: true
 date created: 2026-08-29
 flashcards:
-  q-8xfd: { nid: 1797764590948, hash: j3z33a7j, sync: ep4pf5ug }
+  q-8xfd: { nid: 1797764590948, hash: hs92i6w2, sync: 9aaedpfs }
 ---
 ## JWT #card
 
@@ -23,7 +23,7 @@ header.payload.signature
 
 
 ---
-[[Backend]]
+[[Security]]
 [[JWT]]
 [[API]]
 ^q-8xfd

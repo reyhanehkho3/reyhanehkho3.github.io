@@ -5,9 +5,9 @@ date created: 2026-11-25
 tags:
   - Sah
 flashcards:
-  q-6b4p: { nid: 1797764601588, hash: 8c3c64uc, sync: inx8hdb4 }
-  q-9vnr: { nid: 1797764601664, hash: 4hrwbadd, sync: j2ncg9pi }
-  q-snj9: { nid: 1797764601741, hash: dpfvjixm, sync: ph54uud4 }
+  q-6b4p: { nid: 1797764601588, hash: 8c3c64uc, sync: yzp22cqn }
+  q-9vnr: { nid: 1797764601664, hash: 4hrwbadd, sync: snzmi3yi }
+  q-snj9: { nid: 1797764601741, hash: w8qzwc7p, sync: 488ujfma }
 ---
 ## Absolute Timeout (Max Session Lifetime) #card
 
@@ -63,5 +63,5 @@ Imagine an application has an Absolute Timeout of 8 hours.
 
 
 ---
-[[Backend]]
+[[Security]]
 ^q-snj9

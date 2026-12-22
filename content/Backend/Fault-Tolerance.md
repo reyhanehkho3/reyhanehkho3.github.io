@@ -5,7 +5,7 @@ date created: 2026-12-15
 flashcards:
   q-tnp3: { nid: 1797764594109, hash: ku68ia5c, sync: ynau7urr }
   q-y2i2: { nid: 1797764594174, hash: g8dv9xnx, sync: wsjpwi95 }
-  q-mqrq: { nid: 1797764594231, hash: udswkvt3, sync: dvzjq6e7 }
+  q-mqrq: { nid: 1797764594231, hash: 8c22zdru, sync: w4uuyfjb }
 ---
 ## Fault Tolerance #card
 

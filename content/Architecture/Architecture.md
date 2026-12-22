@@ -3,7 +3,7 @@ title: Architecture
 publish: true
 date created: 2026-08-12
 flashcards:
-  q-crp4: { hash: kbpchvjh }
+  q-crp4: { nid: 1797927663295, hash: kbpchvjh, sync: i9ifryzj }
 ---
 ## Architecture #card
 

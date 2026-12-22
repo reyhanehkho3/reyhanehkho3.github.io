@@ -3,7 +3,7 @@ title: Partition Tolerance
 publish: true
 date created: 2026-08-29
 flashcards:
-  q-qkk4: { nid: 1797764583555, hash: dryqc42a, sync: idq6xfbf }
+  q-qkk4: { nid: 1797764583555, hash: zjh7f2e5, sync: ac9vib72 }
 ---
 ## Partition Tolerance (CAP) #card
 

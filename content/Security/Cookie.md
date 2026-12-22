@@ -5,11 +5,11 @@ date created: 2026-11-25
 tags:
   - Sah
 flashcards:
-  q-r5yx: { nid: 1797764597635, hash: iryevqtj, sync: 47s7xfh9 }
-  q-dxkg: { nid: 1797764597711, hash: 4hwztbrj, sync: 8ut79ifz }
-  q-8dez: { nid: 1797764597755, hash: g8ry4hst, sync: zbkvdcdu }
-  q-dxz4: { nid: 1797764597804, hash: dijredh2, sync: rgcffr3c }
-  q-mz96: { nid: 1797764597858, hash: 76ni99ek, sync: ayk68twn }
+  q-r5yx: { nid: 1797764597635, hash: iryevqtj, sync: rpn4rgq9 }
+  q-dxkg: { nid: 1797764597711, hash: 4hwztbrj, sync: up9x9yim }
+  q-8dez: { nid: 1797764597755, hash: g8ry4hst, sync: qn8rcpti }
+  q-dxz4: { nid: 1797764597804, hash: dijredh2, sync: 7qcm8ix9 }
+  q-mz96: { nid: 1797764597858, hash: thaywrr7, sync: ei4zcqat }
 ---
 ## Cookie #card
 
@@ -131,7 +131,7 @@ With `Lax`:
 One important distinction: These attributes improve cookie security, but they don't guarantee complete protection against XSS, CSRF, or session hijacking.
 
 ---
-[[Backend]]
+[[Security]]
 [[CSRF]]
 [[HTTP]]
 [[PostgreSQL]]

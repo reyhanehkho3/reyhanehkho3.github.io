@@ -5,10 +5,10 @@ date created: 2026-11-25
 tags:
   - Sah
 flashcards:
-  q-d3td: { nid: 1797764573271, hash: rkf8p5ct, sync: vq36mzww }
-  q-xu9j: { nid: 1797764573334, hash: t7qxyyp9, sync: 7wdfdixr }
-  q-x37k: { nid: 1797764573410, hash: k4qak52r, sync: xi5gypxp }
-  q-qyis: { nid: 1797764573479, hash: mj4rcpgn, sync: dmwiyzp9 }
+  q-d3td: { nid: 1797764573271, hash: rkf8p5ct, sync: c6kjwxam }
+  q-xu9j: { nid: 1797764573334, hash: t7qxyyp9, sync: thfph3n2 }
+  q-x37k: { nid: 1797764573410, hash: k4qak52r, sync: cb9mgu8w }
+  q-qyis: { nid: 1797764573479, hash: tavcc7hh, sync: 4t6twkxm }
 ---
 ## XSS #card
 
@@ -81,6 +81,6 @@ Imagine a website that allows users to post comments.
 
 
 ---
-[[Backend]]
+[[Security]]
 [[CSRF]]
 ^q-qyis

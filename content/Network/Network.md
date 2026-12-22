@@ -12,3 +12,4 @@ date created: 2026-08-03
 - [[HTTP-SSE]]
 - [[Streamable-HTTP]]
 - [[WebSocket]]
+- [[HTTP-Status-Codes]]

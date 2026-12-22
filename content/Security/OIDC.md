@@ -5,13 +5,13 @@ date created: 2026-11-28
 tags:
   - Sah
 flashcards:
-  q-jb2i: { nid: 1797764585279, hash: y23zxsxk, sync: zif3pxfx }
-  q-kq9s: { nid: 1797764585323, hash: x5nsbi2d, sync: 8rrp9dv7 }
-  q-jpde: { nid: 1797764585378, hash: g9s6srv7, sync: 9w8mtct6 }
-  q-apm2: { nid: 1797764585425, hash: xrfxfrqf, sync: remc78va }
-  q-h8ut: { nid: 1797764585479, hash: 8ikzh8v4, sync: 6aisub96 }
-  q-c2ym: { nid: 1797764585527, hash: ryr44pdw, sync: zsqve4h4 }
-  q-5w7q: { nid: 1797764585613, hash: un8b2vpv, sync: 7c4snsy6 }
+  q-jb2i: { nid: 1797764585279, hash: y23zxsxk, sync: i6t6n8e3 }
+  q-kq9s: { nid: 1797764585323, hash: x5nsbi2d, sync: k9d6epe5 }
+  q-jpde: { nid: 1797764585378, hash: g9s6srv7, sync: gcnnk28r }
+  q-apm2: { nid: 1797764585425, hash: xrfxfrqf, sync: 9s5esrwn }
+  q-h8ut: { nid: 1797764585479, hash: 8ikzh8v4, sync: mi25hxab }
+  q-c2ym: { nid: 1797764585527, hash: ryr44pdw, sync: f4d6ksbn }
+  q-5w7q: { nid: 1797764585613, hash: 57jqmak6, sync: bbtkthrg }
 ---
 ## OIDC #card
 
@@ -165,7 +165,7 @@ Your application delegates authentication to Keycloak instead of handling passwo
 
 
 ---
-[[Backend]]
+[[Security]]
 [[Keycloak]]
 [[OAuth]]
 [[SSO]]

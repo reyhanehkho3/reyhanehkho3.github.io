@@ -5,11 +5,11 @@ date created: 2026-11-28
 tags:
   - Sah
 flashcards:
-  q-i4mk: { nid: 1797764591036, hash: khm4g6z2, sync: 7xkj6h95 }
-  q-99sw: { nid: 1797764591112, hash: ne3xbixc, sync: zcuniak4 }
-  q-xg47: { nid: 1797764591176, hash: fwgg7ek4, sync: vm7anrvj }
-  q-cqgw: { nid: 1797764591226, hash: tr4e67gy, sync: pk8z9e9r }
-  q-3f5y: { nid: 1797764591280, hash: emkjdimk, sync: gs6meia2 }
+  q-i4mk: { nid: 1797764591036, hash: khm4g6z2, sync: pi596qbb }
+  q-99sw: { nid: 1797764591112, hash: ne3xbixc, sync: hbd98hj6 }
+  q-xg47: { nid: 1797764591176, hash: fwgg7ek4, sync: rnn4auug }
+  q-cqgw: { nid: 1797764591226, hash: tr4e67gy, sync: 5qaxnbmv }
+  q-3f5y: { nid: 1797764591280, hash: yyjbwwkb, sync: d6esucui }
 ---
 ## Just-in-Time (JIT) Provisioning #card
 
@@ -144,7 +144,7 @@ JIT provisioning behavior depends on the application receiving the authenticatio
 **Key takeaway:** JIT Provisioning means _create the account when the user first needs it_, rather than creating it beforehand.
 
 ---
-[[Backend]]
+[[Security]]
 [[Keycloak]]
 [[OIDC]]
 [[SCIM]]

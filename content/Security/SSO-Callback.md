@@ -5,9 +5,9 @@ date created: 2026-11-25
 tags:
   - Sah
 flashcards:
-  q-zjxe: { nid: 1797764578551, hash: jevmgdye, sync: 3u97vh4x }
-  q-q7ks: { nid: 1797764578606, hash: ktbiv85e, sync: 9wexwyvc }
-  q-v7er: { nid: 1797764578675, hash: hp7ns6tb, sync: 96jx6gcg }
+  q-zjxe: { nid: 1797764578551, hash: jevmgdye, sync: t5gyaike }
+  q-q7ks: { nid: 1797764578606, hash: ktbiv85e, sync: 626h6qg4 }
+  q-v7er: { nid: 1797764578675, hash: jvcmw8yt, sync: xizkzc2i }
 ---
 ## SSO Callback #card
 
@@ -81,6 +81,6 @@ The callback allows your application to:
 
 
 ---
-[[Backend]]
+[[Security]]
 [[SSO]]
 ^q-v7er

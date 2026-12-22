@@ -2,14 +2,12 @@
 title: WAF
 publish:
 date created: 2026-08-23
-tags:
-  - security
 flashcards:
-  q-igjg: { nid: 1797764573636, hash: a9y89bz7, sync: 492wr3mx }
-  q-dsdw: { nid: 1797764573710, hash: xeixpczj, sync: pczp55kd }
-  q-ha5c: { nid: 1797764573784, hash: 2eqh29i3, sync: e4wsungb }
-  q-h8a8: { nid: 1797764573846, hash: 43yy576q, sync: rfg7revq }
-  q-s9uv: { nid: 1797764573895, hash: 9gdy8frj, sync: skeabdmz }
+  q-igjg: { nid: 1797764573636, hash: a9y89bz7, sync: 3si6kyah }
+  q-dsdw: { nid: 1797764573710, hash: xeixpczj, sync: 9wms65um }
+  q-ha5c: { nid: 1797764573784, hash: 2eqh29i3, sync: yx8bjv4u }
+  q-h8a8: { nid: 1797764573846, hash: 43yy576q, sync: td6r8k8h }
+  q-s9uv: { nid: 1797764573895, hash: j27a34nc, sync: 55xnmu69 }
 ---
 ## WAF (Web Application Firewall) #card
 
@@ -66,7 +64,7 @@ In short, a WAF is an essential security tool for any organization that operates
 
 
 ---
-[[Backend]]
+[[Security]]
 [[My-Journey-In-Codeless]]
 [[CSRF]]
 [[HTTP]]

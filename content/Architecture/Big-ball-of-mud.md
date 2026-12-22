@@ -7,7 +7,7 @@ flashcards:
   q-r5q2: { nid: 1797764600379, hash: aggvgrpn, sync: hfxwyrvy }
   q-fm78: { nid: 1797764600460, hash: bvdp7ppy, sync: z3dvjrt9 }
   q-sqhm: { nid: 1797764600528, hash: 4pqhpwyv, sync: isc2kqur }
-  q-9p4m: { nid: 1797764600578, hash: grn4zea6, sync: 8m5ukwvu }
+  q-9p4m: { nid: 1797764600578, hash: yf72dyuc, sync: p7wrj5y6 }
 ---
 ## Big Ball of Mud #card
 

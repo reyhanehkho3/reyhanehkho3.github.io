@@ -3,7 +3,7 @@ title: Security Test
 publish: true
 date created: 2026-09-11
 flashcards:
-  q-pg5n: { nid: 1797764577808, hash: 37qk4yy7, sync: 2fj6emub }
+  q-pg5n: { nid: 1797764577808, hash: 37qk4yy7, sync: 34uby2d7 }
 ---
 ## Security Test #card
 

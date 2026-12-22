@@ -5,11 +5,11 @@ date created: 2026-11-28
 tags:
   - Sah
 flashcards:
-  q-6d6c: { nid: 1797764579678, hash: 4cjq96p2, sync: pei2q725 }
-  q-hueh: { nid: 1797764579761, hash: e2if34k3, sync: vsnh8dvt }
-  q-q2v3: { nid: 1797764579833, hash: ywq2tmbz, sync: uh89rhak }
-  q-m5xh: { nid: 1797764579915, hash: c5gfk26w, sync: daaibd33 }
-  q-2mx6: { nid: 1797764579975, hash: 6fq3b98b, sync: i2bu4r7c }
+  q-6d6c: { nid: 1797764579678, hash: 4cjq96p2, sync: y6acjvg9 }
+  q-hueh: { nid: 1797764579761, hash: e2if34k3, sync: ii5irq2x }
+  q-q2v3: { nid: 1797764579833, hash: ywq2tmbz, sync: yqfrhj9h }
+  q-m5xh: { nid: 1797764579915, hash: c5gfk26w, sync: dcvc4mbu }
+  q-2mx6: { nid: 1797764579975, hash: z6m39izg, sync: mud3rtpf }
 ---
 ## SCIM #card
 
@@ -171,7 +171,7 @@ Think of it this way:
   
   
 ---
-[[Backend]]
+[[Security]]
 [[Keycloak]]
 [[OIDC]]
 [[SSO]]

@@ -5,10 +5,10 @@ date created: 2026-11-28
 tags:
   - Sah
 flashcards:
-  q-f8ed: { nid: 1797764578316, hash: eg5w7ra8, sync: u7zju3jm }
-  q-32yh: { nid: 1797764578378, hash: gy3i2qqr, sync: yqkehiwu }
-  q-7b2n: { nid: 1797764578428, hash: j2phwwc8, sync: f6v4jbkv }
-  q-cp5a: { nid: 1797764578477, hash: zayb5ad7, sync: 8d4fnssr }
+  q-f8ed: { nid: 1797764578316, hash: eg5w7ra8, sync: b3g5p2pt }
+  q-32yh: { nid: 1797764578378, hash: gy3i2qqr, sync: ca3ehsns }
+  q-7b2n: { nid: 1797764578428, hash: j2phwwc8, sync: hfzjriet }
+  q-cp5a: { nid: 1797764578477, hash: nqpn8i7p, sync: 59asxzrc }
 ---
 ## SSO (Single Sign-On) #card
 
@@ -106,7 +106,7 @@ These concepts are related but different:
 
 
 ---
-[[Backend]]
+[[Security]]
 [[Keycloak]]
 [[OAuth]]
 [[OIDC]]

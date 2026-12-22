@@ -6,7 +6,7 @@ flashcards:
   q-ym5m: { nid: 1797764576693, hash: ekp5yvh4, sync: kwe64edg }
   q-c77s: { nid: 1797764576752, hash: cc9spj9g, sync: x83wqmts }
   q-uyki: { nid: 1797764576801, hash: kd9s3wnx, sync: 2chse3dv }
-  q-e2n5: { nid: 1797764576863, hash: k72b7eh8, sync: mw2mdexx }
+  q-e2n5: { nid: 1797764576863, hash: k72b7eh8, sync: 9wbhybwc }
 ---
 ## Overview
 

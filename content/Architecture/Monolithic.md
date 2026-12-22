@@ -3,7 +3,7 @@ title: Monolithic
 publish: true
 date created: 2026-08-29
 flashcards:
-  q-yc9d: { hash: jxn9ayaz }
+  q-yc9d: { nid: 1797927661593, hash: jxn9ayaz, sync: c4vr9vja }
   q-3tsj: { nid: 1797774908724, hash: b5fh95md, sync: vfeevbbv }
   q-pbmn: { nid: 1797774908775, hash: pj8z5qan, sync: xvdu8s7k }
   q-wy9m: { nid: 1797774908831, hash: 5xdgd9zp, sync: ag3tpu27 }

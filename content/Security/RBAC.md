@@ -3,10 +3,10 @@ title: RBAC
 publish: true
 date created: 2026-11-25
 flashcards:
-  q-fba5: { nid: 1797764581653, hash: n939snqs, sync: ic5i8xm6 }
-  q-bit9: { nid: 1797764581709, hash: unafnkd6, sync: u97nvj2d }
-  q-psyf: { nid: 1797764581779, hash: 7x4my8v7, sync: s8auiifq }
-  q-s52w: { nid: 1797764581848, hash: wfbn7r2k, sync: z668zrre }
+  q-fba5: { nid: 1797764581653, hash: n939snqs, sync: xetj9cus }
+  q-bit9: { nid: 1797764581709, hash: unafnkd6, sync: xpt9q6df }
+  q-psyf: { nid: 1797764581779, hash: 7x4my8v7, sync: 8abaczm3 }
+  q-s52w: { nid: 1797764581848, hash: 9uqm53x5, sync: 6vkwvunj }
 ---
 ## RBAC #card
 
@@ -80,7 +80,7 @@ Each user receives a role, and that role determines what they are allowed to do.
 **In simple terms:** RBAC determines what users can access or do based on their assigned roles, rather than managing permissions individually for every user.
 
 ---
-[[Backend]]
+[[Security]]
 [[My-Journey-In-Codeless]]
 [[API]]
 [[Scalability]]

@@ -2,16 +2,14 @@
 title: OTP
 publish: true
 date created: 2026-08-23
-tags:
-  - security
 flashcards:
-  q-6sxb: { nid: 1797764584462, hash: 3hr7hj6d, sync: 2pw2m4q2 }
-  q-xm74: { nid: 1797764584532, hash: hsnzxyxm, sync: 78adujcb }
-  q-yawa: { nid: 1797764584609, hash: wtnvmrvd, sync: rqcda85f }
-  q-wjcv: { nid: 1797764584653, hash: up2isqnd, sync: m9esdwz9 }
-  q-9s2n: { nid: 1797764584699, hash: 87kgy7sq, sync: 2a645knz }
-  q-6dwk: { nid: 1797764584752, hash: fa9rhhyq, sync: 9kkke9jt }
-  q-fdqg: { nid: 1797764584808, hash: gjzqu6nt, sync: 63puygmk }
+  q-6sxb: { nid: 1797764584462, hash: 3hr7hj6d, sync: b7tuyec4 }
+  q-xm74: { nid: 1797764584532, hash: hsnzxyxm, sync: enf7j76e }
+  q-yawa: { nid: 1797764584609, hash: wtnvmrvd, sync: pcqpbb52 }
+  q-wjcv: { nid: 1797764584653, hash: up2isqnd, sync: kh9ttm3a }
+  q-9s2n: { nid: 1797764584699, hash: 87kgy7sq, sync: ehtf24pe }
+  q-6dwk: { nid: 1797764584752, hash: fa9rhhyq, sync: 5phsz5er }
+  q-fdqg: { nid: 1797764584808, hash: gjzqu6nt, sync: 6uuzteiq }
 ---
 ## One-Time Password (OTP) #card
 
@@ -82,5 +80,5 @@ Major tech companies (Apple, Google, Microsoft) are actively moving **away** fro
 
 
 ---
-[[Backend]]
+[[Security]]
 [[My-Journey-In-Codeless]]

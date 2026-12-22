@@ -5,9 +5,9 @@ date created: 2026-11-25
 tags:
   - Sah
 flashcards:
-  q-b32z: { nid: 1797764598913, hash: p78imu6j, sync: mf4iay5n }
-  q-pcad: { nid: 1797764598982, hash: bp9t83mz, sync: ztbvryc4 }
-  q-ucvs: { nid: 1797764599058, hash: zrkk4hja, sync: adtihg7q }
+  q-b32z: { nid: 1797764598913, hash: p78imu6j, sync: 5z84n7pb }
+  q-pcad: { nid: 1797764598982, hash: bp9t83mz, sync: 4eefzepd }
+  q-ucvs: { nid: 1797764599058, hash: 3eigeseu, sync: f2uz22k4 }
 ---
 
 ## CSRF #card
@@ -56,7 +56,7 @@ Common protection mechanisms include:
 **In simple terms:** CSRF exploits your existing login session to perform actions you didn't authorize.
 
 ---
-[[Backend]]
+[[Security]]
 [[Cookie]]
 [[HTTP]]
 [[XSS]]

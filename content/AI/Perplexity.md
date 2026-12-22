@@ -5,7 +5,7 @@ date created: 2026-10-06
 flashcards:
   q-4ew5: { nid: 1797765444949, hash: qqpayy9s, sync: vx3iqvxj }
   q-f7vw: { nid: 1797765444997, hash: txutguce, sync: bdprr64x }
-  q-j6sq: { nid: 1797765445061, hash: rfq6bkqa, sync: djs7gwep }
+  q-j6sq: { nid: 1797765445061, hash: rfq6bkqa, sync: 2xn998a6 }
 ---
 ## Perplexity #card
 

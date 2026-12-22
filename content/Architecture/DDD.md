@@ -10,7 +10,7 @@ flashcards:
   q-5mik: { nid: 1797764596776, hash: ih4c3cy6, sync: bivd2f7c }
   q-4m2h: { nid: 1797764596826, hash: vxnhnqri, sync: xqsbbv4q }
   q-qjtr: { nid: 1797764596898, hash: d447muxw, sync: 2q4g5qii }
-  q-cvgq: { nid: 1797764596959, hash: d9hiyexf, sync: qec5z34i }
+  q-cvgq: { nid: 1797764596959, hash: mctgtnwv, sync: 4ss4caij }
 ---
 ## Domain-Driven Design (DDD) #card
 

@@ -3,11 +3,11 @@ title: LDAP
 publish: true
 date created: 2026-10-21
 flashcards:
-  q-i729: { nid: 1797764589536, hash: hu2zyaqk, sync: ji2ac348 }
-  q-vk3q: { nid: 1797764589603, hash: td76v7wp, sync: 2k8r7t5a }
-  q-hpy9: { nid: 1797764589649, hash: nc5hvpjk, sync: cewtfs27 }
-  q-7bkp: { nid: 1797764589709, hash: is3jd4x4, sync: 6x9ty3n7 }
-  q-iw7q: { nid: 1797764589754, hash: 9avgnqfj, sync: reme6nqg }
+  q-i729: { nid: 1797764589536, hash: hu2zyaqk, sync: qadshfnb }
+  q-vk3q: { nid: 1797764589603, hash: td76v7wp, sync: n7qz3zjm }
+  q-hpy9: { nid: 1797764589649, hash: nc5hvpjk, sync: i4dvwzgd }
+  q-7bkp: { nid: 1797764589709, hash: is3jd4x4, sync: i7p2vsgm }
+  q-iw7q: { nid: 1797764589754, hash: 9avgnqfj, sync: qv5qun8k }
 ---
 ## LDAP #card
 
@@ -116,7 +116,7 @@ One final distinction: LDAP itself doesn't automatically give you single sign-on
 
 
 ---
-[[Backend]]
+[[Security]]
 [[API]]
 [[JWT]]
 [[Keycloak]]

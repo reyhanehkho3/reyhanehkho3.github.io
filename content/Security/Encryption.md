@@ -5,7 +5,7 @@ date created: 2026-11-10
 tags:
   - dba-agent
 flashcards:
-  q-crd2: { nid: 1797765426862, hash: raid7wiq, sync: uq4t7gc3 }
+  q-crd2: { nid: 1797765426862, hash: khdcitar, sync: 6iewpb6a }
 ---
 ## Encryption #card
 Encryption protects database information.
@@ -21,7 +21,7 @@ For example, PostgreSQL can use TLS to encrypt client connections.
 
 
 ---
-[[Database]]
+[[Security]]
 [[PostgreSQL]]
 [[TLS]]
 ^q-crd2

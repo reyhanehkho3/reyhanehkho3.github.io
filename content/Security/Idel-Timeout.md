@@ -5,9 +5,9 @@ date created: 2026-11-25
 tags:
   - Sah
 flashcards:
-  q-a98c: { nid: 1797764591703, hash: hjkwwcrw, sync: 7bxpdm22 }
-  q-arfb: { nid: 1797764591752, hash: uz6vpke5, sync: we74bkgd }
-  q-64nr: { nid: 1797764591799, hash: qk5xrd3j, sync: h8zzaw2u }
+  q-a98c: { nid: 1797764591703, hash: hjkwwcrw, sync: sydpmibn }
+  q-arfb: { nid: 1797764591752, hash: uz6vpke5, sync: 98hhuxut }
+  q-64nr: { nid: 1797764591799, hash: c5rbm7f4, sync: g46mkx23 }
 ---
 ## Idle Timeout #card
 
@@ -63,5 +63,5 @@ Imagine you're logged in to an application:
 
 
 ---
-[[Backend]]
+[[Security]]
 ^q-64nr

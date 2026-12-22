@@ -5,9 +5,9 @@ date created: 2026-11-28
 tags:
   - Sah
 flashcards:
-  q-f75y: { nid: 1797764583632, hash: btt8b42p, sync: 2gbvrmyi }
-  q-gxvi: { nid: 1797764583704, hash: cyg2r43w, sync: qb3j2p2d }
-  q-6ifc: { nid: 1797764583750, hash: h4nt5qvt, sync: 6ug8rr96 }
+  q-f75y: { nid: 1797764583632, hash: btt8b42p, sync: 96e96zsd }
+  q-gxvi: { nid: 1797764583704, hash: cyg2r43w, sync: ya3i3hmg }
+  q-6ifc: { nid: 1797764583750, hash: 9is3rttg, sync: dd4z8fa4 }
 ---
 ## PKCE #card
 
@@ -127,7 +127,7 @@ The process:
 
 
 ---
-[[Backend]]
+[[Security]]
 [[OAuth]]
 [[OIDC]]
 ^q-6ifc
